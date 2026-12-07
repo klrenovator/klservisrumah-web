@@ -1,0 +1,9 @@
+Reason,Source,Validation,Pages
+Page with redirect,Website,Not Started,360
+Not found (404),Website,Not Started,265
+Excluded by ‘noindex’ tag,Website,Not Started,23
+Blocked by robots.txt,Website,Not Started,13
+Alternative page with proper canonical tag,Website,Not Started,4
+Crawled - currently not indexed,Google systems,Not Started,695
+"Duplicate, Google chose different canonical than user",Google systems,Not Started,41
+Discovered – currently not indexed,Google systems,Passed,595

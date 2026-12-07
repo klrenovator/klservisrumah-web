@@ -17,7 +17,7 @@ export const dedicatedToolCardBySlug: Record<string, DedicatedToolCard> = {
       },
       {
         "label": "From, per room",
-        "value": "RM 450"
+        "value": "RM 650"
       },
       {
         "label": "Time to finish",
@@ -31,7 +31,7 @@ export const dedicatedToolCardBySlug: Record<string, DedicatedToolCard> = {
     "stats": [
       {
         "label": "Minor repair from",
-        "value": "RM 280"
+        "value": "RM 380"
       },
       {
         "label": "Drain clearing from",
@@ -49,11 +49,11 @@ export const dedicatedToolCardBySlug: Record<string, DedicatedToolCard> = {
     "stats": [
       {
         "label": "Flat ceiling from",
-        "value": "RM 10 / sq ft"
+        "value": "RM 14 / sq ft"
       },
       {
         "label": "Repair from",
-        "value": "RM 220"
+        "value": "RM 450"
       },
       {
         "label": "Time to finish",
@@ -67,11 +67,11 @@ export const dedicatedToolCardBySlug: Record<string, DedicatedToolCard> = {
     "stats": [
       {
         "label": "PU grouting",
-        "value": "RM 80–RM 300 / point"
+        "value": "RM 80–RM 380 / point"
       },
       {
         "label": "Ceiling repair from",
-        "value": "RM 220"
+        "value": "RM 450"
       },
       {
         "label": "Diagnosis time",
@@ -85,11 +85,11 @@ export const dedicatedToolCardBySlug: Record<string, DedicatedToolCard> = {
     "stats": [
       {
         "label": "Mounting from",
-        "value": "RM 150"
+        "value": "RM 280"
       },
       {
         "label": "Power point from",
-        "value": "RM 150 / point"
+        "value": "RM 350 / point"
       },
       {
         "label": "Advice time",

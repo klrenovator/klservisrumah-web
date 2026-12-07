@@ -42,7 +42,7 @@ export const metadata: Metadata = {
         url: siteConfig.defaultOgImage,
         width: 1200,
         height: 630,
-        alt: "KL Servis Rumah painting and ceiling services in KL & Selangor"
+        alt: "KL Servis Rumah home repairs, renovation and maintenance in Kuala Lumpur, Selangor and Putrajaya"
       }
     ],
     locale: "en_MY",
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
   // Geo + AI meta tags
   other: {
     "geo.region": "MY-10",
-    "geo.placename": "Kuala Lumpur, Selangor, Malaysia",
+    "geo.placename": "Kuala Lumpur, Selangor, Putrajaya, Malaysia",
     "geo.position": `${siteConfig.geoLat};${siteConfig.geoLng}`,
     ICBM: `${siteConfig.geoLat}, ${siteConfig.geoLng}`,
     language: "English, Bahasa Malaysia, Chinese",

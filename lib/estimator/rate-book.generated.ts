@@ -24,22 +24,22 @@ export const RATES = {
       "low": 2.5,
       "high": 6
     },
-    "roomMinimum": 450,
+    "roomMinimum": 650,
     "exteriorMinimum": 2200,
     "repairMinimum": 180,
-    "skimWallSqft": 5,
+    "skimWallSqft": 7,
     "skimCeilingSqft": 6,
     "crackLinearFt": 22,
     "dampRemedial": 350,
     "callOut": 280
   },
   "ceiling": {
-    "flatSqft": 10,
+    "flatSqft": 14,
     "tieredSqft": 14,
     "coveSqft": 22,
     "reskimSqft": 8,
     "partitionSqft": 11,
-    "repairMinimum": 220,
+    "repairMinimum": 450,
     "installPublished": 10,
     "repairBand": {
       "low": 180,
@@ -49,17 +49,17 @@ export const RATES = {
       "low": 6,
       "high": 15
     },
-    "downlightPoint": 120,
-    "fanPoint": 220,
+    "downlightPoint": 220,
+    "fanPoint": 320,
     "ceilingPaintSqft": 6
   },
   "plumbing": {
-    "minorRepair": 280,
+    "minorRepair": 380,
     "minorBand": {
       "low": 80,
       "high": 500
     },
-    "leakDiagnosis": 220,
+    "leakDiagnosis": 380,
     "drain": 180,
     "drainBand": {
       "low": 150,
@@ -68,11 +68,11 @@ export const RATES = {
     "fixtureInstall": 150,
     "heaterService": 180,
     "heaterRepair": 180,
-    "instantHeater": 250,
+    "instantHeater": 350,
     "storageHeater": 420
   },
   "waterproofing": {
-    "puPoint": 300,
+    "puPoint": 380,
     "puBand": {
       "low": 80,
       "high": 350
@@ -90,11 +90,11 @@ export const RATES = {
     "roofDiagnosis": 380,
     "roofMembraneSqft": 26,
     "gutter": 320,
-    "ceilingRepair": 220
+    "ceilingRepair": 450
   },
   "handyman": {
     "callOut": 280,
-    "tvMount": 150,
+    "tvMount": 280,
     "tvBand": {
       "low": 80,
       "high": 300
@@ -104,41 +104,41 @@ export const RATES = {
       "high": 300
     },
     "shelf": 100,
-    "powerPoint": 150,
-    "lightPoint": 120,
+    "powerPoint": 350,
+    "lightPoint": 220,
     "tvConsole": 1500
   }
 } as const;
 
 /** Published price strings, quoted verbatim in estimator explanations. */
 export const PRICE_LABELS = {
-  "painting.interior": "From RM 450 / room",
+  "painting.interior": "From RM 650 / room",
   "painting.exterior": "From RM 2,200",
   "painting.repair": "From RM 180",
-  "skim.wall": "From RM 5 / sq ft",
+  "skim.wall": "From RM 7 / sq ft",
   "skim.ceiling": "From RM 6 / sq ft",
-  "ceiling.repair": "From RM 220",
+  "ceiling.repair": "From RM 450",
   "ceiling.partition": "From RM 11 / sq ft",
-  "plasterCeiling.flat": "From RM 10 / sq ft",
+  "plasterCeiling.flat": "From RM 14 / sq ft",
   "plasterCeiling.tiered": "From RM 14 / sq ft",
   "plasterCeiling.cove": "From RM 22 / sq ft",
   "plasterCeiling.reskim": "From RM 8 / sq ft",
-  "plumbing.leak": "From RM 220",
+  "plumbing.leak": "From RM 380",
   "plumbing.drain": "From RM 180",
   "plumbing.fixture": "From RM 150",
   "waterHeater.repair": "From RM 180",
-  "waterHeater.instant": "From RM 250",
+  "waterHeater.instant": "From RM 350",
   "waterHeater.storage": "From RM 420",
-  "waterproofing.pu": "From RM 300 / point",
+  "waterproofing.pu": "From RM 380 / point",
   "waterproofing.bathroom": "From RM 1,000",
   "waterproofing.wallDamp": "From RM 350",
   "roof.diagnosis": "From RM 380",
   "roof.gutter": "From RM 320",
-  "handyman.tv": "From RM 150",
+  "handyman.tv": "From RM 280",
   "handyman.shelf": "From RM 100",
-  "electrical.powerPoint": "From RM 150 / point",
-  "lighting.downlight": "From RM 120 / point",
-  "ceilingFan.install": "From RM 220",
+  "electrical.powerPoint": "From RM 350 / point",
+  "lighting.downlight": "From RM 220 / point",
+  "ceilingFan.install": "From RM 320",
   "carpentry.tvConsole": "From RM 1,500"
 } as const;
 
@@ -168,13 +168,13 @@ export type ServiceScopeBook = {
  */
 export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
   "painting": {
-    "startPrice": 450,
+    "startPrice": 650,
     "scopes": [
       {
         "name": "Interior House Painting",
-        "amount": 450,
+        "amount": 650,
         "unit": "room",
-        "published": "From RM 450 / room",
+        "published": "From RM 650 / room",
         "desc": "Premium interior wall painting with low-odor, low-VOC washable paint."
       },
       {
@@ -219,13 +219,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     ]
   },
   "plumbing": {
-    "startPrice": 280,
+    "startPrice": 380,
     "scopes": [
       {
         "name": "Water Leakage Diagnosis & Repair",
-        "amount": 220,
+        "amount": 380,
         "unit": "job",
-        "published": "From RM 220",
+        "published": "From RM 380",
         "desc": "Detection of hidden pipe leaks behind walls or underground, followed by precise repair."
       },
       {
@@ -281,13 +281,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     ]
   },
   "ceiling": {
-    "startPrice": 220,
+    "startPrice": 450,
     "scopes": [
       {
         "name": "Water-Damaged Ceiling Repair",
-        "amount": 220,
+        "amount": 450,
         "unit": "job",
-        "published": "From RM 220",
+        "published": "From RM 450",
         "desc": "Removing moldy, rotting plasterboard, addressing the leak source, and fitting a clean moisture-resistant panel."
       },
       {
@@ -313,13 +313,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     ]
   },
   "waterproofing": {
-    "startPrice": 300,
+    "startPrice": 380,
     "scopes": [
       {
         "name": "PU High-Pressure Injection Grouting",
-        "amount": 300,
+        "amount": 380,
         "unit": "point",
-        "published": "From RM 300 / point",
+        "published": "From RM 380 / point",
         "desc": "Smart non-destructive polyurethane injection to seal inter-floor concrete slab leaks."
       },
       {
@@ -388,9 +388,9 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     "scopes": [
       {
         "name": "Heavy TV Wall Mounting",
-        "amount": 150,
+        "amount": 280,
         "unit": "job",
-        "published": "From RM 150",
+        "published": "From RM 280",
         "desc": "Safe, level wall-mounting of TVs up to 85\" on brick, concrete, or gypsum partition walls with hidden wire options."
       },
       {
@@ -509,13 +509,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     ]
   },
   "electrical": {
-    "startPrice": 280,
+    "startPrice": 350,
     "scopes": [
       {
         "name": "New Power Point & Switch Installation",
-        "amount": 150,
+        "amount": 350,
         "unit": "point",
-        "published": "From RM 150 / point",
+        "published": "From RM 350 / point",
         "desc": "Adding new 13A sockets, USB outlets, double-pole switches, and dimmer controls on existing or new circuits."
       },
       {
@@ -583,13 +583,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     ]
   },
   "water-heater": {
-    "startPrice": 180,
+    "startPrice": 350,
     "scopes": [
       {
         "name": "Instant Water Heater Installation",
-        "amount": 250,
+        "amount": 350,
         "unit": "job",
-        "published": "From RM 250",
+        "published": "From RM 350",
         "desc": "Single-point instant shower heater supply and install with proper isolator, water-proof cover, and pressure test."
       },
       {
@@ -617,13 +617,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     "quoteOnly": []
   },
   "ceiling-fan": {
-    "startPrice": 150,
+    "startPrice": 320,
     "scopes": [
       {
         "name": "New Ceiling Fan Installation",
-        "amount": 220,
+        "amount": 320,
         "unit": "job",
-        "published": "From RM 220",
+        "published": "From RM 320",
         "desc": "Mounting your supplied fan on a solid fan hook with regulator, wiring, and swing-test included."
       },
       {
@@ -651,13 +651,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     "quoteOnly": []
   },
   "lighting": {
-    "startPrice": 120,
+    "startPrice": 220,
     "scopes": [
       {
         "name": "LED Downlight Installation",
-        "amount": 120,
+        "amount": 220,
         "unit": "point",
-        "published": "From RM 120 / point",
+        "published": "From RM 220 / point",
         "desc": "Cutting and wiring new downlight points with COB LED fixtures, drivers, and proper heat dissipation."
       },
       {
@@ -685,13 +685,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     "quoteOnly": []
   },
   "tiling": {
-    "startPrice": 14,
+    "startPrice": 18,
     "scopes": [
       {
         "name": "Floor Tiling Installation",
-        "amount": 14,
+        "amount": 18,
         "unit": "sqft",
-        "published": "From RM 14 / sq ft",
+        "published": "From RM 18 / sq ft",
         "desc": "Standard 300x300mm to 600x600mm floor tile installation with cement-sand screed and tile adhesive."
       },
       {
@@ -768,13 +768,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     "quoteOnly": []
   },
   "plaster-ceiling": {
-    "startPrice": 10,
+    "startPrice": 14,
     "scopes": [
       {
         "name": "Flat Plaster Ceiling",
-        "amount": 10,
+        "amount": 14,
         "unit": "sqft",
-        "published": "From RM 10 / sq ft",
+        "published": "From RM 14 / sq ft",
         "desc": "Clean, single-level flat ceiling with skim coat finish — ideal for minimalist modern interiors."
       },
       {
@@ -851,13 +851,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     "quoteOnly": []
   },
   "skim-coat": {
-    "startPrice": 5,
+    "startPrice": 7,
     "scopes": [
       {
         "name": "Wall Skim Coating",
-        "amount": 5,
+        "amount": 7,
         "unit": "sqft",
-        "published": "From RM 5 / sq ft",
+        "published": "From RM 7 / sq ft",
         "desc": "Two-coat skim coating on plastered or previously painted walls for a glass-smooth paint-ready finish."
       },
       {
@@ -885,13 +885,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     "quoteOnly": []
   },
   "flooring": {
-    "startPrice": 14,
+    "startPrice": 18,
     "scopes": [
       {
         "name": "SPC Click-Lock Flooring Install",
-        "amount": 14,
+        "amount": 18,
         "unit": "sqft",
-        "published": "From RM 14 / sq ft",
+        "published": "From RM 18 / sq ft",
         "desc": "Waterproof stone polymer composite planks with built-in underlay, ideal for whole-home installation."
       },
       {
@@ -1070,13 +1070,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     "quoteOnly": []
   },
   "carpentry": {
-    "startPrice": 300,
+    "startPrice": 430,
     "scopes": [
       {
         "name": "Built-in Wardrobe",
-        "amount": 320,
+        "amount": 430,
         "unit": "linearft",
-        "published": "From RM 320 / linier ft",
+        "published": "From RM 430 / linear ft",
         "desc": "Floor-to-ceiling wardrobe with internal drawers, shelves, hanging rails, and mirror or laminate doors."
       },
       {
@@ -1129,13 +1129,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     ]
   },
   "door": {
-    "startPrice": 250,
+    "startPrice": 680,
     "scopes": [
       {
         "name": "Solid Timber Door Installation",
-        "amount": 550,
+        "amount": 680,
         "unit": "job",
-        "published": "From RM 550",
+        "published": "From RM 680",
         "desc": "Solid meranti or chengal door with meranti frame, 3 SS304 hinges, architrave, and basic mortice lockset."
       },
       {
@@ -1188,13 +1188,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     ]
   },
   "window-repair": {
-    "startPrice": 200,
+    "startPrice": 280,
     "scopes": [
       {
         "name": "Glass Replacement",
-        "amount": 200,
+        "amount": 280,
         "unit": "job",
-        "published": "From RM 200",
+        "published": "From RM 280",
         "desc": "Removing broken or cracked glass and installing new clear, tinted, frosted, or tempered glass to the same size and thickness."
       },
       {
@@ -1247,7 +1247,7 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     ]
   },
   "locksmith": {
-    "startPrice": 180,
+    "startPrice": 420,
     "scopes": [
       {
         "name": "Smart Lock Installation",
@@ -1281,7 +1281,7 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     "quoteOnly": []
   },
   "glass-aluminium": {
-    "startPrice": 320,
+    "startPrice": 420,
     "scopes": [
       {
         "name": "Frameless Shower Screen",
@@ -1340,7 +1340,7 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     ]
   },
   "cctv": {
-    "startPrice": 420,
+    "startPrice": 2200,
     "scopes": [
       {
         "name": "Condo Wi-Fi CCTV Package (4 cameras)",
@@ -1408,7 +1408,7 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     "quoteOnly": []
   },
   "welding": {
-    "startPrice": 280,
+    "startPrice": 42,
     "scopes": [
       {
         "name": "Custom Window Grille",
@@ -1686,7 +1686,7 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     "quoteOnly": []
   },
   "awning-installation": {
-    "startPrice": 380,
+    "startPrice": 1800,
     "scopes": [
       {
         "name": "Car Porch Awning Installation",

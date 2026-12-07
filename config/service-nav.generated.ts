@@ -6,7 +6,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "painting": {
     "slug": "painting",
     "title": "House Painting Services",
-    "startPrice": "RM 450",
+    "startPrice": "RM 650 / room",
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Mengecat Rumah"
@@ -19,7 +19,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "plumbing": {
     "slug": "plumbing",
     "title": "Plumbing & Leak Repair Services",
-    "startPrice": "RM 280",
+    "startPrice": "RM 380",
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Paip & Baiki Kebocoran"
@@ -32,7 +32,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "ceiling": {
     "slug": "ceiling",
     "title": "Ceiling & Partition Services",
-    "startPrice": "RM 220",
+    "startPrice": "RM 450",
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Siling & Partition"
@@ -45,7 +45,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "waterproofing": {
     "slug": "waterproofing",
     "title": "Waterproofing & Leak Repair Services",
-    "startPrice": "RM 300",
+    "startPrice": "RM 380 / point",
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Kalis Air & Baiki Kebocoran"
@@ -84,7 +84,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "electrical": {
     "slug": "electrical",
     "title": "Licensed Electrical Services",
-    "startPrice": "RM 280",
+    "startPrice": "RM 350 / point",
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Elektrik Berlesen"
@@ -97,7 +97,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "water-heater": {
     "slug": "water-heater",
     "title": "Water Heater Installation & Repair",
-    "startPrice": "RM 180",
+    "startPrice": "RM 350",
     "i18n": {
       "ms": {
         "title": "Pemasangan & Pembaikan Pemanas Air"
@@ -110,7 +110,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "ceiling-fan": {
     "slug": "ceiling-fan",
     "title": "Ceiling Fan Installation & Replacement",
-    "startPrice": "RM 150",
+    "startPrice": "RM 320",
     "i18n": {
       "ms": {
         "title": "Pemasangan & Penggantian Kipas Siling"
@@ -123,7 +123,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "lighting": {
     "slug": "lighting",
     "title": "Lighting Design & Installation",
-    "startPrice": "RM 120",
+    "startPrice": "RM 220 / point",
     "i18n": {
       "ms": {
         "title": "Reka Bentuk & Pemasangan Pencahayaan"
@@ -136,7 +136,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "tiling": {
     "slug": "tiling",
     "title": "Professional Tiling & Tile Repair",
-    "startPrice": "RM 14 / sq ft",
+    "startPrice": "RM 18 / sq ft",
     "i18n": {
       "ms": {
         "title": "Jubin & Pembaikan Jubin Profesional"
@@ -149,7 +149,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "plaster-ceiling": {
     "slug": "plaster-ceiling",
     "title": "Plaster Ceiling Design & Build",
-    "startPrice": "RM 10 / sq ft",
+    "startPrice": "RM 14 / sq ft",
     "i18n": {
       "ms": {
         "title": "Reka Bentuk & Bina Siling Plaster Moden"
@@ -162,7 +162,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "skim-coat": {
     "slug": "skim-coat",
     "title": "Wall & Ceiling Skim Coat",
-    "startPrice": "RM 5 / sq ft",
+    "startPrice": "RM 7 / sq ft",
     "i18n": {
       "ms": {
         "title": "Skim Coat Dinding & Siling"
@@ -175,7 +175,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "flooring": {
     "slug": "flooring",
     "title": "Vinyl, SPC & Laminate Flooring",
-    "startPrice": "RM 14 / sq ft",
+    "startPrice": "RM 18 / sq ft",
     "i18n": {
       "ms": {
         "title": "Lantai Vinyl, SPC & Laminate"
@@ -227,7 +227,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "carpentry": {
     "slug": "carpentry",
     "title": "Custom Carpentry & Joinery",
-    "startPrice": "RM 300",
+    "startPrice": "RM 430 / linear ft",
     "i18n": {
       "ms": {
         "title": "Pertukangan & Kerja Kayu Kustom"
@@ -240,7 +240,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "door": {
     "slug": "door",
     "title": "Door Repair & Installation",
-    "startPrice": "RM 250",
+    "startPrice": "RM 680",
     "i18n": {
       "ms": {
         "title": "Pembaikan & Pemasangan Pintu"
@@ -253,7 +253,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "window-repair": {
     "slug": "window-repair",
     "title": "Window Repair & Glass Replacement",
-    "startPrice": "RM 200",
+    "startPrice": "RM 280",
     "i18n": {
       "ms": {
         "title": "Pembaikan Tingkap & Penggantian Kaca"
@@ -266,7 +266,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "locksmith": {
     "slug": "locksmith",
     "title": "Locksmith & Smart Lock Services",
-    "startPrice": "RM 180",
+    "startPrice": "RM 420",
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Tukang Kunci & Kunci Pintar"
@@ -279,7 +279,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "glass-aluminium": {
     "slug": "glass-aluminium",
     "title": "Glass & Aluminium Fabrication",
-    "startPrice": "RM 320",
+    "startPrice": "RM 420 / panel",
     "i18n": {
       "ms": {
         "title": "Fabrikasi Kaca & Aluminium"
@@ -292,7 +292,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "cctv": {
     "slug": "cctv",
     "title": "CCTV & Security Camera Installation",
-    "startPrice": "RM 420",
+    "startPrice": "RM 2,200",
     "i18n": {
       "ms": {
         "title": "Pemasangan CCTV & Kamera Keselamatan"
@@ -318,7 +318,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "welding": {
     "slug": "welding",
     "title": "Welding & Metal Fabrication",
-    "startPrice": "RM 280",
+    "startPrice": "RM 42 / sq ft",
     "i18n": {
       "ms": {
         "title": "Kimpalan & Fabrikasi Logam"
@@ -370,7 +370,7 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "awning-installation": {
     "slug": "awning-installation",
     "title": "Awning Installation Services",
-    "startPrice": "RM 380",
+    "startPrice": "RM 1,800",
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Pemasangan Awning"

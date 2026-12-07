@@ -20,28 +20,28 @@
     {
       "slug": "painting",
       "title": "House Painting Services",
-      "startPrice": "RM 450",
+      "startPrice": "RM 650 / room",
       "warranty": "1-Year Paint Peeling & Craftsmanship Guarantee",
       "path": "/services/painting"
     },
     {
       "slug": "plumbing",
       "title": "Plumbing & Leak Repair Services",
-      "startPrice": "RM 280",
+      "startPrice": "RM 380",
       "warranty": "30-Day Joint Seal & Workmanship Warranty",
       "path": "/services/plumbing"
     },
     {
       "slug": "ceiling",
       "title": "Ceiling & Partition Services",
-      "startPrice": "RM 220",
+      "startPrice": "RM 450",
       "warranty": "90-Day Structural Sagging & Crack-Free Warranty",
       "path": "/services/ceiling"
     },
     {
       "slug": "waterproofing",
       "title": "Waterproofing & Leak Repair Services",
-      "startPrice": "RM 300",
+      "startPrice": "RM 380 / point",
       "warranty": "Up to 5-Year Written Leak-Free Guarantee",
       "path": "/services/waterproofing"
     },
@@ -62,56 +62,56 @@
     {
       "slug": "electrical",
       "title": "Licensed Electrical Services",
-      "startPrice": "RM 280",
+      "startPrice": "RM 350 / point",
       "warranty": "12-Month Electrical Workmanship Warranty",
       "path": "/services/electrical"
     },
     {
       "slug": "water-heater",
       "title": "Water Heater Installation & Repair",
-      "startPrice": "RM 180",
+      "startPrice": "RM 350",
       "warranty": "12-Month Installation Workmanship Warranty",
       "path": "/services/water-heater"
     },
     {
       "slug": "ceiling-fan",
       "title": "Ceiling Fan Installation & Replacement",
-      "startPrice": "RM 150",
+      "startPrice": "RM 320",
       "warranty": "12-Month Mounting & Wiring Warranty",
       "path": "/services/ceiling-fan"
     },
     {
       "slug": "lighting",
       "title": "Lighting Design & Installation",
-      "startPrice": "RM 120",
+      "startPrice": "RM 220 / point",
       "warranty": "12-Month Lighting Installation Warranty",
       "path": "/services/lighting"
     },
     {
       "slug": "tiling",
       "title": "Professional Tiling & Tile Repair",
-      "startPrice": "RM 14 / sq ft",
+      "startPrice": "RM 18 / sq ft",
       "warranty": "12-Month Tile Adhesion & Grout Warranty",
       "path": "/services/tiling"
     },
     {
       "slug": "plaster-ceiling",
       "title": "Plaster Ceiling Design & Build",
-      "startPrice": "RM 10 / sq ft",
+      "startPrice": "RM 14 / sq ft",
       "warranty": "10-Year Sag-Free & Crack-Free Warranty",
       "path": "/services/plaster-ceiling"
     },
     {
       "slug": "skim-coat",
       "title": "Wall & Ceiling Skim Coat",
-      "startPrice": "RM 5 / sq ft",
+      "startPrice": "RM 7 / sq ft",
       "warranty": "12-Month Smoothness & Adhesion Warranty",
       "path": "/services/skim-coat"
     },
     {
       "slug": "flooring",
       "title": "Vinyl, SPC & Laminate Flooring",
-      "startPrice": "RM 14 / sq ft",
+      "startPrice": "RM 18 / sq ft",
       "warranty": "5-Year Installation Workmanship Warranty",
       "path": "/services/flooring"
     },
@@ -139,42 +139,42 @@
     {
       "slug": "carpentry",
       "title": "Custom Carpentry & Joinery",
-      "startPrice": "RM 300",
+      "startPrice": "RM 430 / linear ft",
       "warranty": "5-Year Cabinet Structure Warranty",
       "path": "/services/carpentry"
     },
     {
       "slug": "door",
       "title": "Door Repair & Installation",
-      "startPrice": "RM 250",
+      "startPrice": "RM 680",
       "warranty": "12-Month Door Hanging & Hardware Warranty",
       "path": "/services/door"
     },
     {
       "slug": "window-repair",
       "title": "Window Repair & Glass Replacement",
-      "startPrice": "RM 200",
+      "startPrice": "RM 280",
       "warranty": "12-Month Hardware & Seal Warranty",
       "path": "/services/window-repair"
     },
     {
       "slug": "locksmith",
       "title": "Locksmith & Smart Lock Services",
-      "startPrice": "RM 180",
+      "startPrice": "RM 420",
       "warranty": "12-Month Lock Installation & Hardware Warranty",
       "path": "/services/locksmith"
     },
     {
       "slug": "glass-aluminium",
       "title": "Glass & Aluminium Fabrication",
-      "startPrice": "RM 320",
+      "startPrice": "RM 420 / panel",
       "warranty": "12-Month Leak-Free & Hardware Warranty",
       "path": "/services/glass-aluminium"
     },
     {
       "slug": "cctv",
       "title": "CCTV & Security Camera Installation",
-      "startPrice": "RM 420",
+      "startPrice": "RM 2,200",
       "warranty": "12-Month Camera & Installation Warranty",
       "path": "/services/cctv"
     },
@@ -188,7 +188,7 @@
     {
       "slug": "welding",
       "title": "Welding & Metal Fabrication",
-      "startPrice": "RM 280",
+      "startPrice": "RM 42 / sq ft",
       "warranty": "12-Month Welding & Fabrication Warranty",
       "path": "/services/welding"
     },
@@ -216,7 +216,7 @@
     {
       "slug": "awning-installation",
       "title": "Awning Installation Services",
-      "startPrice": "RM 380",
+      "startPrice": "RM 1,800",
       "warranty": "12-month workmanship warranty on fabrication & installation, as stated in your quotation",
       "path": "/services/awning-installation"
     }

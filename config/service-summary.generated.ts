@@ -21,9 +21,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "painting": {
     "slug": "painting",
     "title": "House Painting Services",
-    "startPrice": "RM 450",
+    "startPrice": "RM 650 / room",
     "icon": "paint-brush",
-    "tagline": "Interior, exterior and wall repainting for homes, offices and shops across KL & Selangor, with surface preparation, floor and furniture protection, and clean handover. From RM 450.",
+    "tagline": "Interior, exterior and wall repainting for homes, offices and shops across KL & Selangor, with surface preparation, floor and furniture protection, and clean handover. From RM 650 / room.",
     "subServices": [
       {
         "name": "Interior House Painting"
@@ -54,7 +54,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Mengecat Rumah",
-        "tagline": "Pengecatan interior & eksterior profesional untuk ruang kediaman dan komersial. Kemasan licin, cat premium, perlindungan tanpa kotor. Dari RM 450.",
+        "tagline": "Pengecatan interior & eksterior profesional untuk ruang kediaman dan komersial. Kemasan licin, cat premium, perlindungan tanpa kotor. Dari RM 650 / bilik.",
         "subServices": [
           {
             "name": "Pengecatan Rumah Interior"
@@ -85,7 +85,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "房屋油漆服务",
-        "tagline": "为住宅和商业空间提供专业室内外油漆服务。光滑饰面，优质涂料，全程无尘保护。从 RM 450 起。",
+        "tagline": "为住宅和商业空间提供专业室内外油漆服务。光滑饰面，优质涂料，全程无尘保护。从 RM 650 / 房间。",
         "subServices": [
           {
             "name": "室内房屋油漆"
@@ -119,9 +119,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "plumbing": {
     "slug": "plumbing",
     "title": "Plumbing & Leak Repair Services",
-    "startPrice": "RM 280",
+    "startPrice": "RM 380",
     "icon": "droplet",
-    "tagline": "Plumbing and leak repair for pipes, taps, toilets, drains, water heaters and pumps across KL & Selangor, with the scope confirmed before work. From RM 280.",
+    "tagline": "Plumbing and leak repair for pipes, taps, toilets, drains, water heaters and pumps across KL & Selangor, with the scope confirmed before work. From RM 380.",
     "subServices": [
       {
         "name": "Water Leakage Diagnosis & Repair"
@@ -158,7 +158,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Paip & Baiki Kebocoran",
-        "tagline": "Pembaikan paip yang boleh dipercayai, pembaikan kebocoran air, dan pemasangan lekapan baru. Alat ganti bertauliah SIRIM, respons pantas. Dari RM 280.",
+        "tagline": "Pembaikan paip yang boleh dipercayai, pembaikan kebocoran air, dan pemasangan lekapan baru. Alat ganti bertauliah SIRIM, respons pantas. Dari RM 380.",
         "subServices": [
           {
             "name": "Diagnosis & Pembaikan Kebocoran Air"
@@ -195,7 +195,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "水管与漏水维修服务",
-        "tagline": "可靠的水管维修、漏水修复与新洁具安装。SIRIM 认证配件，快速响应。从 RM 280 起。",
+        "tagline": "可靠的水管维修、漏水修复与新洁具安装。SIRIM 认证配件，快速响应。从 RM 380 起。",
         "subServices": [
           {
             "name": "漏水诊断与修复"
@@ -235,9 +235,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "ceiling": {
     "slug": "ceiling",
     "title": "Ceiling & Partition Services",
-    "startPrice": "RM 220",
+    "startPrice": "RM 450",
     "icon": "layout-grid",
-    "tagline": "Plaster ceiling installation and repair, gypsum partitions, cornices, L-box features and skim finishing for homes and commercial spaces across KL & Selangor. From RM 220.",
+    "tagline": "Plaster ceiling installation and repair, gypsum partitions, cornices, L-box features and skim finishing for homes and commercial spaces across KL & Selangor. From RM 450.",
     "subServices": [
       {
         "name": "Water-Damaged Ceiling Repair"
@@ -256,7 +256,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Siling & Partition",
-        "tagline": "Pembaikan siling plaster profesional, partition papan gypsum, pemasangan kornis, dan pengedapan retak dinding estetik. Dari RM 220.",
+        "tagline": "Pembaikan siling plaster profesional, partition papan gypsum, pemasangan kornis, dan pengedapan retak dinding estetik. Dari RM 450.",
         "subServices": [
           {
             "name": "Pembaikan Siling Rosak Air"
@@ -275,7 +275,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "天花板与隔墙服务",
-        "tagline": "专业石膏天花板维修、石膏板隔墙、线板安装以及美观的墙面裂缝密封。从 RM 220 起。",
+        "tagline": "专业石膏天花板维修、石膏板隔墙、线板安装以及美观的墙面裂缝密封。从 RM 450 起。",
         "subServices": [
           {
             "name": "水损天花板维修"
@@ -297,9 +297,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "waterproofing": {
     "slug": "waterproofing",
     "title": "Waterproofing & Leak Repair Services",
-    "startPrice": "RM 300",
+    "startPrice": "RM 380 / point",
     "icon": "shield",
-    "tagline": "Bathroom, roof, balcony and concrete waterproofing plus PU injection grouting for leaks across KL & Selangor, selected after assessing the cause. From RM 300.",
+    "tagline": "Bathroom, roof, balcony and concrete waterproofing plus PU injection grouting for leaks across KL & Selangor, selected after assessing the cause. From RM 380 / point.",
     "subServices": [
       {
         "name": "PU High-Pressure Injection Grouting"
@@ -336,7 +336,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Kalis Air & Baiki Kebocoran",
-        "tagline": "Kalis air profesional bilik air, bumbung, balkoni, dan slab konkrit. Grouting Poliuretana (PU), penghadang membran kimia. Dari RM 300.",
+        "tagline": "Kalis air profesional bilik air, bumbung, balkoni, dan slab konkrit. Grouting Poliuretana (PU), penghadang membran kimia. Dari RM 380 / titik.",
         "subServices": [
           {
             "name": "Grouting Suntikan Tekanan Tinggi PU"
@@ -373,7 +373,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "防水与漏水维修服务",
-        "tagline": "专业浴室、屋顶、阳台与混凝土板防水。聚氨酯（PU）灌浆，化学防水层。从 RM 300 起。",
+        "tagline": "专业浴室、屋顶、阳台与混凝土板防水。聚氨酯（PU）灌浆，化学防水层。从 RM 380 / 点。",
         "subServices": [
           {
             "name": "PU 高压灌浆注射"
@@ -636,9 +636,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "electrical": {
     "slug": "electrical",
     "title": "Licensed Electrical Services",
-    "startPrice": "RM 280",
+    "startPrice": "RM 350 / point",
     "icon": "zap",
-    "tagline": "Wiring, DB box upgrades, power point and switch installation, ceiling fan and lighting point setup by ST-licensed electricians. From RM 280.",
+    "tagline": "Wiring, DB box upgrades, power point and switch installation, ceiling fan and lighting point setup by ST-licensed electricians. From RM 350 / point.",
     "subServices": [
       {
         "name": "New Power Point & Switch Installation"
@@ -675,7 +675,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Elektrik Berlesen",
-        "tagline": "Pendawaian, naik taraf DB box, pemasangan power point dan suis, titik kipas siling dan pencahayaan oleh juruelektrik berdaftar ST. Dari RM 280.",
+        "tagline": "Pendawaian, naik taraf DB box, pemasangan power point dan suis, titik kipas siling dan pencahayaan oleh juruelektrik berdaftar ST. Dari RM 350 / titik.",
         "subServices": [
           {
             "name": "Pemasangan Power Point & Suis Baru"
@@ -712,7 +712,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "持牌电工服务",
-        "tagline": "由 ST 注册电工承接的布线、配电箱升级、插座与开关安装、吊扇与照明点位。从 RM 280 起。",
+        "tagline": "由 ST 注册电工承接的布线、配电箱升级、插座与开关安装、吊扇与照明点位。从 RM 350 / 点。",
         "subServices": [
           {
             "name": "新增插座与开关安装"
@@ -752,9 +752,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "water-heater": {
     "slug": "water-heater",
     "title": "Water Heater Installation & Repair",
-    "startPrice": "RM 180",
+    "startPrice": "RM 350",
     "icon": "flame",
-    "tagline": "Instant, storage, and heat-pump water heater supply, installation, repair, and descaling by ST-licensed technicians. From RM 180.",
+    "tagline": "Instant, storage, and heat-pump water heater supply, installation, repair, and descaling by ST-licensed technicians. From RM 350.",
     "subServices": [
       {
         "name": "Instant Water Heater Installation"
@@ -773,7 +773,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Pemasangan & Pembaikan Pemanas Air",
-        "tagline": "Bekalan, pemasangan, pembaikan dan nyahkerak pemanas air segera, tangki simpanan dan pam haba oleh juruteknik berlesen ST. Dari RM 180.",
+        "tagline": "Bekalan, pemasangan, pembaikan dan nyahkerak pemanas air segera, tangki simpanan dan pam haba oleh juruteknik berlesen ST. Dari RM 350.",
         "subServices": [
           {
             "name": "Pemasangan Pemanas Air Segera"
@@ -792,7 +792,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "热水器安装与维修",
-        "tagline": "由 ST 持牌技师提供即热式、储水式与热泵热水器的供应、安装、维修与除垢。从 RM 180 起。",
+        "tagline": "由 ST 持牌技师提供即热式、储水式与热泵热水器的供应、安装、维修与除垢。从 RM 350 起。",
         "subServices": [
           {
             "name": "即热式热水器安装"
@@ -814,9 +814,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "ceiling-fan": {
     "slug": "ceiling-fan",
     "title": "Ceiling Fan Installation & Replacement",
-    "startPrice": "RM 150",
+    "startPrice": "RM 320",
     "icon": "fan",
-    "tagline": "Safe ceiling fan mounting on concrete, plaster ceiling, and condo false ceiling with proper fan hook, regulator, and concealed wiring. From RM 150.",
+    "tagline": "Safe ceiling fan mounting on concrete, plaster ceiling, and condo false ceiling with proper fan hook, regulator, and concealed wiring. From RM 320.",
     "subServices": [
       {
         "name": "New Ceiling Fan Installation"
@@ -835,7 +835,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Pemasangan & Penggantian Kipas Siling",
-        "tagline": "Pemasangan kipas siling yang selamat pada konkrit, siling plaster dan siling palsu kondominium dengan cangkuk kipas, regulator dan pendawaian tersembunyi yang betul. Dari RM 150.",
+        "tagline": "Pemasangan kipas siling yang selamat pada konkrit, siling plaster dan siling palsu kondominium dengan cangkuk kipas, regulator dan pendawaian tersembunyi yang betul. Dari RM 320.",
         "subServices": [
           {
             "name": "Pemasangan Kipas Siling Baru"
@@ -854,7 +854,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "吊扇安装与更换",
-        "tagline": "在混凝土、石膏天花板与公寓吊顶上安全安装吊扇，配备合格的吊扇挂钩、调速器与隐蔽布线。从 RM 150 起。",
+        "tagline": "在混凝土、石膏天花板与公寓吊顶上安全安装吊扇，配备合格的吊扇挂钩、调速器与隐蔽布线。从 RM 320 起。",
         "subServices": [
           {
             "name": "新吊扇安装"
@@ -876,9 +876,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "lighting": {
     "slug": "lighting",
     "title": "Lighting Design & Installation",
-    "startPrice": "RM 120",
+    "startPrice": "RM 220 / point",
     "icon": "lightbulb",
-    "tagline": "Downlight, track light, pendant, cove, and outdoor lighting design, supply, and installation by ST-licensed electricians. From RM 120 / point.",
+    "tagline": "Downlight, track light, pendant, cove, and outdoor lighting design, supply, and installation by ST-licensed electricians. From RM 220 / point.",
     "subServices": [
       {
         "name": "LED Downlight Installation"
@@ -897,7 +897,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Reka Bentuk & Pemasangan Pencahayaan",
-        "tagline": "Reka bentuk, bekalan dan pemasangan lampu downlight, track, pendant, cove dan luar oleh juruelektrik berlesen ST. Dari RM 120 / titik.",
+        "tagline": "Reka bentuk, bekalan dan pemasangan lampu downlight, track, pendant, cove dan luar oleh juruelektrik berlesen ST. Dari RM 220 / titik.",
         "subServices": [
           {
             "name": "Pemasangan Downlight LED"
@@ -916,7 +916,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "照明设计与安装",
-        "tagline": "由 ST 持牌电工提供筒灯、轨道灯、吊灯、灯槽与户外照明的设计、供应与安装。从 RM 120 / 点位起。",
+        "tagline": "由 ST 持牌电工提供筒灯、轨道灯、吊灯、灯槽与户外照明的设计、供应与安装。从 RM 220 / 点。",
         "subServices": [
           {
             "name": "LED 筒灯安装"
@@ -938,9 +938,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "tiling": {
     "slug": "tiling",
     "title": "Professional Tiling & Tile Repair",
-    "startPrice": "RM 14 / sq ft",
+    "startPrice": "RM 18 / sq ft",
     "icon": "grid-3x3",
-    "tagline": "Floor and wall tiling for new builds, renovations, and repairs. Homogeneous, porcelain, ceramic, mosaic, and large-format slabs. From RM 14 / sq ft.",
+    "tagline": "Floor and wall tiling for new builds, renovations, and repairs. Homogeneous, porcelain, ceramic, mosaic, and large-format slabs. From RM 18 / sq ft.",
     "subServices": [
       {
         "name": "Floor Tiling Installation"
@@ -980,7 +980,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Jubin & Pembaikan Jubin Profesional",
-        "tagline": "Jubin lantai dan dinding untuk pembinaan baru, pengubahsuaian, dan pembaikan. Homogen, porselin, seramik, mozek, dan slab format besar. Dari RM 14 / kaki persegi.",
+        "tagline": "Jubin lantai dan dinding untuk pembinaan baru, pengubahsuaian, dan pembaikan. Homogen, porselin, seramik, mozek, dan slab format besar. Dari RM 18 / kaki persegi.",
         "subServices": [
           {
             "name": "Pemasangan Jubin Lantai"
@@ -1020,7 +1020,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "专业瓷砖与瓷砖修补",
-        "tagline": "新房、翻新与修补的地面和墙面瓷砖。瓷质、玻化、陶瓷、马赛克与超大板。从 RM 14 / 平方呎 起。",
+        "tagline": "新房、翻新与修补的地面和墙面瓷砖。瓷质、玻化、陶瓷、马赛克与超大板。从 RM 18 / 平方英尺。",
         "subServices": [
           {
             "name": "地面瓷砖铺贴"
@@ -1063,9 +1063,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "plaster-ceiling": {
     "slug": "plaster-ceiling",
     "title": "Plaster Ceiling Design & Build",
-    "startPrice": "RM 10 / sq ft",
+    "startPrice": "RM 14 / sq ft",
     "icon": "layers",
-    "tagline": "Modern plaster ceiling with concealed LED trough, tiered design, L-box, and cove lighting for landed and high-rise properties. From RM 10 / sq ft.",
+    "tagline": "Modern plaster ceiling with concealed LED trough, tiered design, L-box, and cove lighting for landed and high-rise properties. From RM 14 / sq ft.",
     "subServices": [
       {
         "name": "Flat Plaster Ceiling"
@@ -1105,7 +1105,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Reka Bentuk & Bina Siling Plaster Moden",
-        "tagline": "Siling plaster moden dengan alur LED tersembunyi, reka bentuk bertingkat, L-box, dan pencahayaan cove untuk hartanah bertanah dan bertingkat tinggi. Dari RM 10 / kaki persegi.",
+        "tagline": "Siling plaster moden dengan alur LED tersembunyi, reka bentuk bertingkat, L-box, dan pencahayaan cove untuk hartanah bertanah dan bertingkat tinggi. Dari RM 14 / kaki persegi.",
         "subServices": [
           {
             "name": "Siling Plaster Rata"
@@ -1145,7 +1145,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "现代石膏天花板设计与施工",
-        "tagline": "为有地与高层物业打造的现代石膏天花板，含隐藏式 LED 灯槽、错层、L 盒与灯带。从 RM 10 / 平方呎 起。",
+        "tagline": "为有地与高层物业打造的现代石膏天花板，含隐藏式 LED 灯槽、错层、L 盒与灯带。从 RM 14 / 平方英尺。",
         "subServices": [
           {
             "name": "平顶石膏天花"
@@ -1188,9 +1188,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "skim-coat": {
     "slug": "skim-coat",
     "title": "Wall & Ceiling Skim Coat",
-    "startPrice": "RM 5 / sq ft",
+    "startPrice": "RM 7 / sq ft",
     "icon": "paint-roller",
-    "tagline": "Glass-smooth skim coating for walls and ceilings, paint-ready finish, full surface preparation and crack repair. From RM 5 / sq ft.",
+    "tagline": "Glass-smooth skim coating for walls and ceilings, paint-ready finish, full surface preparation and crack repair. From RM 7 / sq ft.",
     "subServices": [
       {
         "name": "Wall Skim Coating"
@@ -1209,7 +1209,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Skim Coat Dinding & Siling",
-        "tagline": "Salutan skim licin kaca untuk dinding dan siling, kemasan siap-cat, penyediaan permukaan penuh dan pembaikan retak. Dari RM 5 / kaki persegi.",
+        "tagline": "Salutan skim licin kaca untuk dinding dan siling, kemasan siap-cat, penyediaan permukaan penuh dan pembaikan retak. Dari RM 7 / kaki persegi.",
         "subServices": [
           {
             "name": "Salutan Skim Dinding"
@@ -1228,7 +1228,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "墙面与天花腻子",
-        "tagline": "玻璃般光滑的墙面与天花腻子，可上漆的表面，全套基层处理与裂缝修补。从 RM 5 / 平方呎 起。",
+        "tagline": "玻璃般光滑的墙面与天花腻子，可上漆的表面，全套基层处理与裂缝修补。从 RM 7 / 平方英尺。",
         "subServices": [
           {
             "name": "墙面腻子"
@@ -1250,9 +1250,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "flooring": {
     "slug": "flooring",
     "title": "Vinyl, SPC & Laminate Flooring",
-    "startPrice": "RM 14 / sq ft",
+    "startPrice": "RM 18 / sq ft",
     "icon": "square",
-    "tagline": "Modern click-lock flooring for homes and offices. Waterproof SPC, scratch-resistant laminate, and luxury vinyl planks. From RM 14 / sq ft.",
+    "tagline": "Modern click-lock flooring for homes and offices. Waterproof SPC, scratch-resistant laminate, and luxury vinyl planks. From RM 18 / sq ft.",
     "subServices": [
       {
         "name": "SPC Click-Lock Flooring Install"
@@ -1292,7 +1292,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Lantai Vinyl, SPC & Laminate",
-        "tagline": "Lantai click-lock moden untuk rumah dan pejabat. SPC kalis air, laminate tahan calar dan papan vinyl mewah. Dari RM 14 / kaki persegi.",
+        "tagline": "Lantai click-lock moden untuk rumah dan pejabat. SPC kalis air, laminate tahan calar dan papan vinyl mewah. Dari RM 18 / kaki persegi.",
         "subServices": [
           {
             "name": "Pemasangan Lantai SPC Click-Lock"
@@ -1332,7 +1332,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "Vinyl、SPC 与复合地板",
-        "tagline": "适用于家庭与办公室的现代锁扣地板。防水 SPC、耐磨复合地板与豪华乙烯基地板。从 RM 14 / 平方英尺起。",
+        "tagline": "适用于家庭与办公室的现代锁扣地板。防水 SPC、耐磨复合地板与豪华乙烯基地板。从 RM 18 / 平方英尺。",
         "subServices": [
           {
             "name": "SPC 锁扣地板安装"
@@ -1415,7 +1415,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "环氧与聚氨酯地坪",
-        "tagline": "适用于车库、仓库、工厂、展厅与商业厨房的重型环氧地坪涂层。从 RM 22 / 平方英尺起。",
+        "tagline": "适用于车库、仓库、工厂、展厅与商业厨房的重型环氧地坪涂层。从 RM 22 / 平方英尺。",
         "subServices": [
           {
             "name": "自流平环氧地坪"
@@ -1561,9 +1561,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "carpentry": {
     "slug": "carpentry",
     "title": "Custom Carpentry & Joinery",
-    "startPrice": "RM 300",
+    "startPrice": "RM 430 / linear ft",
     "icon": "ruler",
-    "tagline": "Built-in wardrobes, TV consoles, study desks, feature walls, shoe racks, and custom furniture. From RM 300 / linier ft.",
+    "tagline": "Built-in wardrobes, TV consoles, study desks, feature walls, shoe racks, and custom furniture. From RM 430 / linear ft.",
     "subServices": [
       {
         "name": "Built-in Wardrobe"
@@ -1600,7 +1600,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Pertukangan & Kerja Kayu Kustom",
-        "tagline": "Almari pakaian tanam, konsol TV, meja belajar, dinding feature, rak kasut dan perabot kustom. Dari RM 300 / kaki linier.",
+        "tagline": "Almari pakaian tanam, konsol TV, meja belajar, dinding feature, rak kasut dan perabot kustom. Dari RM 430 / kaki linier.",
         "subServices": [
           {
             "name": "Almari Pakaian Tanam"
@@ -1637,7 +1637,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "定制木工与细木作",
-        "tagline": "定制入墙衣柜、电视柜、书桌、背景墙、鞋柜与定制家具。从 RM 300 / 延英尺起。",
+        "tagline": "定制入墙衣柜、电视柜、书桌、背景墙、鞋柜与定制家具。从 RM 430 / 延英尺。",
         "subServices": [
           {
             "name": "入墙衣柜"
@@ -1677,9 +1677,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "door": {
     "slug": "door",
     "title": "Door Repair & Installation",
-    "startPrice": "RM 250",
+    "startPrice": "RM 680",
     "icon": "door-open",
-    "tagline": "Solid timber, engineered, fire-rated, and laminate doors — supply, install, plane, hinge, and lock fitting. From RM 250.",
+    "tagline": "Solid timber, engineered, fire-rated, and laminate doors — supply, install, plane, hinge, and lock fitting. From RM 680.",
     "subServices": [
       {
         "name": "Solid Timber Door Installation"
@@ -1716,7 +1716,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Pembaikan & Pemasangan Pintu",
-        "tagline": "Pintu kayu pepejal, engineered, tahan api dan laminate — bekalan, pemasangan, ketam, engsel dan pemasangan kunci. Dari RM 250.",
+        "tagline": "Pintu kayu pepejal, engineered, tahan api dan laminate — bekalan, pemasangan, ketam, engsel dan pemasangan kunci. Dari RM 680.",
         "subServices": [
           {
             "name": "Pemasangan Pintu Kayu Pepejal"
@@ -1753,7 +1753,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "门维修与安装",
-        "tagline": "实木、工程木、防火与防火板门——供应、安装、刨修、铰链与锁具安装。从 RM 250 起。",
+        "tagline": "实木、工程木、防火与防火板门——供应、安装、刨修、铰链与锁具安装。从 RM 680 起。",
         "subServices": [
           {
             "name": "实木门安装"
@@ -1793,9 +1793,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "window-repair": {
     "slug": "window-repair",
     "title": "Window Repair & Glass Replacement",
-    "startPrice": "RM 200",
+    "startPrice": "RM 280",
     "icon": "square-stack",
-    "tagline": "Casement, sliding, top-hung, awning windows — glass replacement, seal repair, handle replacement, and alignment. From RM 200.",
+    "tagline": "Casement, sliding, top-hung, awning windows — glass replacement, seal repair, handle replacement, and alignment. From RM 280.",
     "subServices": [
       {
         "name": "Glass Replacement"
@@ -1832,7 +1832,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Pembaikan Tingkap & Penggantian Kaca",
-        "tagline": "Tingkap casement, gelangsar, top-hung, awning — penggantian kaca, pembaikan pengedap, penggantian pemegang dan penjajaran. Dari RM 200.",
+        "tagline": "Tingkap casement, gelangsar, top-hung, awning — penggantian kaca, pembaikan pengedap, penggantian pemegang dan penjajaran. Dari RM 280.",
         "subServices": [
           {
             "name": "Penggantian Kaca"
@@ -1869,7 +1869,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "窗户维修与玻璃更换",
-        "tagline": "平开窗、推拉窗、上悬窗、外开下悬窗——玻璃更换、密封条维修、执手更换与调校。从 RM 200 起。",
+        "tagline": "平开窗、推拉窗、上悬窗、外开下悬窗——玻璃更换、密封条维修、执手更换与调校。从 RM 280 起。",
         "subServices": [
           {
             "name": "玻璃更换"
@@ -1909,9 +1909,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "locksmith": {
     "slug": "locksmith",
     "title": "Locksmith & Smart Lock Services",
-    "startPrice": "RM 180",
+    "startPrice": "RM 420",
     "icon": "key",
-    "tagline": "Digital smart locks, key cutting, lock replacement, door reinforcement, and emergency lockout service. From RM 180.",
+    "tagline": "Digital smart locks, key cutting, lock replacement, door reinforcement, and emergency lockout service. From RM 420.",
     "subServices": [
       {
         "name": "Smart Lock Installation"
@@ -1930,7 +1930,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Tukang Kunci & Kunci Pintar",
-        "tagline": "Kunci pintar digital, pemotongan kunci, penggantian kunci, pengukuhan pintu dan perkhidmatan kecemasan terkunci. Dari RM 180.",
+        "tagline": "Kunci pintar digital, pemotongan kunci, penggantian kunci, pengukuhan pintu dan perkhidmatan kecemasan terkunci. Dari RM 420.",
         "subServices": [
           {
             "name": "Pemasangan Kunci Pintar"
@@ -1949,7 +1949,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "锁匠与智能锁服务",
-        "tagline": "数字智能锁、配钥匙、换锁、门体加固与紧急开锁服务。从 RM 180 起。",
+        "tagline": "数字智能锁、配钥匙、换锁、门体加固与紧急开锁服务。从 RM 420 起。",
         "subServices": [
           {
             "name": "智能锁安装"
@@ -1971,9 +1971,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "glass-aluminium": {
     "slug": "glass-aluminium",
     "title": "Glass & Aluminium Fabrication",
-    "startPrice": "RM 320",
+    "startPrice": "RM 420 / panel",
     "icon": "panel-top",
-    "tagline": "Shower screens, glass partitions, aluminium windows, sliding doors, and mirror installation across KL & Selangor. From RM 320.",
+    "tagline": "Shower screens, glass partitions, aluminium windows, sliding doors, and mirror installation across KL & Selangor. From RM 420 / panel.",
     "subServices": [
       {
         "name": "Frameless Shower Screen"
@@ -2010,7 +2010,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Fabrikasi Kaca & Aluminium",
-        "tagline": "Skrin pancuran, partition kaca, tingkap aluminium, pintu gelangsar dan pemasangan cermin di seluruh KL & Selangor. Dari RM 320.",
+        "tagline": "Skrin pancuran, partition kaca, tingkap aluminium, pintu gelangsar dan pemasangan cermin di seluruh KL & Selangor. Dari RM 420 / panel.",
         "subServices": [
           {
             "name": "Skrin Pancuran Tanpa Bingkai"
@@ -2047,7 +2047,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "玻璃与铝业工程",
-        "tagline": "吉隆坡与雪兰莪的淋浴屏、玻璃隔断、铝合金窗、推拉门与镜子安装。从 RM 320 起。",
+        "tagline": "吉隆坡与雪兰莪的淋浴屏、玻璃隔断、铝合金窗、推拉门与镜子安装。从 RM 420 / 扇。",
         "subServices": [
           {
             "name": "无框淋浴屏"
@@ -2087,9 +2087,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "cctv": {
     "slug": "cctv",
     "title": "CCTV & Security Camera Installation",
-    "startPrice": "RM 420",
+    "startPrice": "RM 2,200",
     "icon": "camera",
-    "tagline": "Hikvision, Dahua, Ezviz, TP-Link, Tuya CCTV supply, install, network setup, and remote viewing. From RM 420 / camera.",
+    "tagline": "Hikvision, Dahua, Ezviz, TP-Link, Tuya CCTV supply, install, network setup, and remote viewing. From RM 2,200.",
     "subServices": [
       {
         "name": "Condo Wi-Fi CCTV Package (4 cameras)"
@@ -2108,7 +2108,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Pemasangan CCTV & Kamera Keselamatan",
-        "tagline": "Bekalan, pemasangan, persediaan rangkaian dan tontonan jauh CCTV Hikvision, Dahua, Ezviz, TP-Link, Tuya. Dari RM 420 / kamera.",
+        "tagline": "Bekalan, pemasangan, persediaan rangkaian dan tontonan jauh CCTV Hikvision, Dahua, Ezviz, TP-Link, Tuya. Dari RM 2,200.",
         "subServices": [
           {
             "name": "Pakej CCTV Wi-Fi Kondominium (4 kamera)"
@@ -2127,7 +2127,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "CCTV 与监控摄像头安装",
-        "tagline": "Hikvision、Dahua、Ezviz、TP-Link、Tuya 监控的供应、安装、网络设置与远程查看。从 RM 420 / 台起。",
+        "tagline": "Hikvision、Dahua、Ezviz、TP-Link、Tuya 监控的供应、安装、网络设置与远程查看。从 RM 2,200台起。",
         "subServices": [
           {
             "name": "公寓 Wi-Fi 监控套餐（4 台）"
@@ -2211,9 +2211,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "welding": {
     "slug": "welding",
     "title": "Welding & Metal Fabrication",
-    "startPrice": "RM 280",
+    "startPrice": "RM 42 / sq ft",
     "icon": "welding-spark",
-    "tagline": "Custom grilles, gates, structural repair, staircase fabrication, and on-site welding across KL & Selangor. From RM 280.",
+    "tagline": "Custom grilles, gates, structural repair, staircase fabrication, and on-site welding across KL & Selangor. From RM 42 / sq ft.",
     "subServices": [
       {
         "name": "Custom Window Grille"
@@ -2250,7 +2250,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Kimpalan & Fabrikasi Logam",
-        "tagline": "Grilles kustom, pagar, pembaikan struktur, fabrikasi tangga dan kimpalan di tapak di seluruh KL & Selangor. Dari RM 280.",
+        "tagline": "Grilles kustom, pagar, pembaikan struktur, fabrikasi tangga dan kimpalan di tapak di seluruh KL & Selangor. Dari RM 42 / kaki persegi.",
         "subServices": [
           {
             "name": "Grille Tingkap Kustom"
@@ -2287,7 +2287,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "焊接与金属加工",
-        "tagline": "吉隆坡与雪兰莪的定制防护格栅、大门、结构维修、楼梯制作与现场焊接。从 RM 280 起。",
+        "tagline": "吉隆坡与雪兰莪的定制防护格栅、大门、结构维修、楼梯制作与现场焊接。从 RM 42 / 平方英尺。",
         "subServices": [
           {
             "name": "定制窗户防护格栅"
@@ -2666,9 +2666,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "awning-installation": {
     "slug": "awning-installation",
     "title": "Awning Installation Services",
-    "startPrice": "RM 380",
+    "startPrice": "RM 1,800",
     "icon": "awning-canopy",
-    "tagline": "Custom awnings and awning roofing for car porches, entrances, windows, balconies and yards across the Klang Valley (KL & Selangor) — polycarbonate, metal deck, aluminium composite (ACP), glass and fabric systems, plus retractable awnings and outdoor roller blinds, fabricated and installed to suit your site. Starting from RM 380 with per-sq-ft rates for every material, project-quoted with a 12-month workmanship warranty.",
+    "tagline": "Custom awnings and awning roofing for car porches, entrances, windows, balconies and yards across the Klang Valley (KL & Selangor) — polycarbonate, metal deck, aluminium composite (ACP), glass and fabric systems, plus retractable awnings and outdoor roller blinds, fabricated and installed to suit your site. Starting from RM 1,800 with per-sq-ft rates for every material, project-quoted with a 12-month workmanship warranty.",
     "subServices": [
       {
         "name": "Car Porch Awning Installation"
@@ -2702,7 +2702,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Pemasangan Awning",
-        "tagline": "Awning tersuai dan bumbung awning untuk car porch, pintu masuk, tingkap, balkoni dan halaman rumah di seluruh Lembah Klang (KL & Selangor) — sistem polikarbonat, metal deck, panel komposit aluminium (ACP), kaca dan fabrik, serta awning boleh-tarik dan bidai luar (roller blind), difabrikasi dan dipasang mengikut tapak anda. Bermula dari RM 380 dengan kadar sekaki persegi untuk setiap bahan, sebut harga projek dengan waranti mutu kerja 12 bulan.",
+        "tagline": "Awning tersuai dan bumbung awning untuk car porch, pintu masuk, tingkap, balkoni dan halaman rumah di seluruh Lembah Klang (KL & Selangor) — sistem polikarbonat, metal deck, panel komposit aluminium (ACP), kaca dan fabrik, serta awning boleh-tarik dan bidai luar (roller blind), difabrikasi dan dipasang mengikut tapak anda. Bermula dari RM 1,800 dengan kadar sekaki persegi untuk setiap bahan, sebut harga projek dengan waranti mutu kerja 12 bulan.",
         "subServices": [
           {
             "name": "Pemasangan Awning Car Porch"
@@ -2736,7 +2736,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "雨棚安装服务",
-        "tagline": "为巴生谷（吉隆坡与雪兰莪）的车棚、入口、窗户、阳台及庭院定制雨棚与雨棚屋顶——聚碳酸酯、金属瓦、铝塑板（ACP）、玻璃与布艺系统，另有伸缩雨棚与户外卷帘，按现场尺寸制作安装。小型工程从 RM 380 起，每种材料均公布每平方尺起步价，按项目报价，含12个月工艺保修。",
+        "tagline": "为巴生谷（吉隆坡与雪兰莪）的车棚、入口、窗户、阳台及庭院定制雨棚与雨棚屋顶——聚碳酸酯、金属瓦、铝塑板（ACP）、玻璃与布艺系统，另有伸缩雨棚与户外卷帘，按现场尺寸制作安装。小型工程从 RM 1,800 起，每种材料均公布每平方尺起步价，按项目报价，含12个月工艺保修。",
         "subServices": [
           {
             "name": "车棚雨棚安装"

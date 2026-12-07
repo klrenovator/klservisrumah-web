@@ -243,8 +243,11 @@ export function buildServiceEstimator({ slug, title, warranty, t }: ServiceEstim
     const minimumApplied = price > rounded;
 
     // Generic engine, so the band is deliberately wide and honest.
-    const low = roundMoney(price * 0.85);
-    const high = roundMoney(price * 1.3);
+    // Rounded minimums can exceed small published prices (e.g. a new RM 18
+    // per-sq-ft rate rounds its 85% band upward to RM 20). Keep the displayed
+    // estimate range ordered and never let its rounded low exceed the price.
+    const low = Math.min(price, roundMoney(price * 0.85));
+    const high = Math.max(price, roundMoney(price * 1.3));
 
     const materials = roundMoney(price * materialShare(scope), 5);
     const labour = price - materials;

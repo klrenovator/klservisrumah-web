@@ -30,9 +30,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### House Painting Services
 - Page: https://www.klservisrumah.my/services/painting
-- Starting price: RM 450
+- Starting price: RM 650 / room
 - Warranty: 1-Year Paint Peeling & Craftsmanship Guarantee
-- Interior House Painting — From RM 450 / room
+- Interior House Painting — From RM 650 / room
 - Exterior House Painting — From RM 2,200
 - Commercial & Office Painting — On Quote
 - Wall Crack & Moisture Repair — From RM 180
@@ -44,9 +44,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Plumbing & Leak Repair Services
 - Page: https://www.klservisrumah.my/services/plumbing
-- Starting price: RM 280
+- Starting price: RM 380
 - Warranty: 30-Day Joint Seal & Workmanship Warranty
-- Water Leakage Diagnosis & Repair — From RM 220
+- Water Leakage Diagnosis & Repair — From RM 380
 - Toilet, Tap & Sink Installation — From RM 150
 - Drain Unclogging & Cleaning — From RM 180
 - Water Heater & Pump Installation — From RM 180
@@ -60,9 +60,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Ceiling & Partition Services
 - Page: https://www.klservisrumah.my/services/ceiling
-- Starting price: RM 220
+- Starting price: RM 450
 - Warranty: 90-Day Structural Sagging & Crack-Free Warranty
-- Water-Damaged Ceiling Repair — From RM 220
+- Water-Damaged Ceiling Repair — From RM 450
 - Plaster Ceiling Installation — From RM 10 / sq ft
 - Gypsum Board Partition Wall — From RM 11 / sq ft
 - Cornice & L-Box Concealed Light Trough — On Quote
@@ -70,9 +70,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Waterproofing & Leak Repair Services
 - Page: https://www.klservisrumah.my/services/waterproofing
-- Starting price: RM 300
+- Starting price: RM 380 / point
 - Warranty: Up to 5-Year Written Leak-Free Guarantee
-- PU High-Pressure Injection Grouting — From RM 300 / point
+- PU High-Pressure Injection Grouting — From RM 380 / point
 - Bathroom & Wet Area Waterproofing — From RM 1,000
 - Roof & Concrete Slab Waterproofing — On Quote
 - Wall Dampness & Efflorescence Repair — From RM 350
@@ -88,7 +88,7 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Page: https://www.klservisrumah.my/services/handyman
 - Starting price: RM 280
 - Warranty: 30-Day Workmanship Safety Warranty
-- Heavy TV Wall Mounting — From RM 150
+- Heavy TV Wall Mounting — From RM 280
 - Door, Hinge & Lockset Repair — From RM 120
 - Furniture Assembly (IKEA/Taobao) — From RM 120
 - Curtains, Blinds & Shelves Hanging — From RM 100
@@ -117,9 +117,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Licensed Electrical Services
 - Page: https://www.klservisrumah.my/services/electrical
-- Starting price: RM 280
+- Starting price: RM 350 / point
 - Warranty: 12-Month Electrical Workmanship Warranty
-- New Power Point & Switch Installation — From RM 150 / point
+- New Power Point & Switch Installation — From RM 350 / point
 - DB Box Upgrade & Rewiring — From RM 2,200
 - Lighting Point & Downlight Installation — From RM 120 / point
 - Aircond, Water Heater & Oven Point — From RM 220 / point
@@ -133,9 +133,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Water Heater Installation & Repair
 - Page: https://www.klservisrumah.my/services/water-heater
-- Starting price: RM 180
+- Starting price: RM 350
 - Warranty: 12-Month Installation Workmanship Warranty
-- Instant Water Heater Installation — From RM 250
+- Instant Water Heater Installation — From RM 350
 - Storage Tank Heater Installation — From RM 420
 - Water Heater Repair & Descaling — From RM 180
 - Heat Pump Water Heater Install — From RM 2,200
@@ -143,9 +143,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Ceiling Fan Installation & Replacement
 - Page: https://www.klservisrumah.my/services/ceiling-fan
-- Starting price: RM 150
+- Starting price: RM 320
 - Warranty: 12-Month Mounting & Wiring Warranty
-- New Ceiling Fan Installation — From RM 220
+- New Ceiling Fan Installation — From RM 320
 - Ceiling Fan Replacement — From RM 250
 - DC Motor Smart Fan Install — From RM 320
 - Industrial / Shoplot Fan Install — From RM 420
@@ -153,9 +153,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Lighting Design & Installation
 - Page: https://www.klservisrumah.my/services/lighting
-- Starting price: RM 120
+- Starting price: RM 220 / point
 - Warranty: 12-Month Lighting Installation Warranty
-- LED Downlight Installation — From RM 120 / point
+- LED Downlight Installation — From RM 220 / point
 - Pendant & Chandelier Install — From RM 180
 - Cove & Strip LED Installation — From RM 22 / ft
 - Smart Lighting & Dimmer Retrofit — From RM 250 / point
@@ -163,9 +163,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Professional Tiling & Tile Repair
 - Page: https://www.klservisrumah.my/services/tiling
-- Starting price: RM 14 / sq ft
+- Starting price: RM 18 / sq ft
 - Warranty: 12-Month Tile Adhesion & Grout Warranty
-- Floor Tiling Installation — From RM 14 / sq ft
+- Floor Tiling Installation — From RM 18 / sq ft
 - Wall Tiling Installation — From RM 16 / sq ft
 - Floor Tile Replacement & Tile Hacking — From RM 18 / sq ft
 - Porcelain Tiles Installation — From RM 16 / sq ft
@@ -180,9 +180,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Plaster Ceiling Design & Build
 - Page: https://www.klservisrumah.my/services/plaster-ceiling
-- Starting price: RM 10 / sq ft
+- Starting price: RM 14 / sq ft
 - Warranty: 10-Year Sag-Free & Crack-Free Warranty
-- Flat Plaster Ceiling — From RM 10 / sq ft
+- Flat Plaster Ceiling — From RM 14 / sq ft
 - False Ceiling Installation — From RM 10 / sq ft
 - Gypsum Ceiling — From RM 10 / sq ft
 - Tiered & L-Box Ceiling — From RM 14 / sq ft
@@ -197,9 +197,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Wall & Ceiling Skim Coat
 - Page: https://www.klservisrumah.my/services/skim-coat
-- Starting price: RM 5 / sq ft
+- Starting price: RM 7 / sq ft
 - Warranty: 12-Month Smoothness & Adhesion Warranty
-- Wall Skim Coating — From RM 5 / sq ft
+- Wall Skim Coating — From RM 7 / sq ft
 - Ceiling Skim Coating — From RM 6 / sq ft
 - Crack & Joint Repair — From RM 22 / linier ft
 - Full Condo Re-Skim Package — From RM 4,200
@@ -207,9 +207,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Vinyl, SPC & Laminate Flooring
 - Page: https://www.klservisrumah.my/services/flooring
-- Starting price: RM 14 / sq ft
+- Starting price: RM 18 / sq ft
 - Warranty: 5-Year Installation Workmanship Warranty
-- SPC Click-Lock Flooring Install — From RM 14 / sq ft
+- SPC Click-Lock Flooring Install — From RM 18 / sq ft
 - Laminate Flooring Install — From RM 11 / sq ft
 - Luxury Vinyl Plank (LVP) Install — From RM 16 / sq ft
 - Vinyl Flooring Installation — From RM 12 / sq ft
@@ -254,9 +254,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Custom Carpentry & Joinery
 - Page: https://www.klservisrumah.my/services/carpentry
-- Starting price: RM 300
+- Starting price: RM 430 / linear ft
 - Warranty: 5-Year Cabinet Structure Warranty
-- Built-in Wardrobe — From RM 320 / linier ft
+- Built-in Wardrobe — From RM 430 / linear ft
 - TV Console & Feature Wall — From RM 1,500
 - Study Desk & Home Office — From RM 1,100
 - Shoe Cabinet & Entry Storage — From RM 1,800
@@ -270,9 +270,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Door Repair & Installation
 - Page: https://www.klservisrumah.my/services/door
-- Starting price: RM 250
+- Starting price: RM 680
 - Warranty: 12-Month Door Hanging & Hardware Warranty
-- Solid Timber Door Installation — From RM 550
+- Solid Timber Door Installation — From RM 680
 - Laminate Door Installation — From RM 250
 - Door Planing & Adjustment — From RM 120
 - Fire-Rated Door Installation — From RM 950
@@ -286,9 +286,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Window Repair & Glass Replacement
 - Page: https://www.klservisrumah.my/services/window-repair
-- Starting price: RM 200
+- Starting price: RM 280
 - Warranty: 12-Month Hardware & Seal Warranty
-- Glass Replacement — From RM 200
+- Glass Replacement — From RM 280
 - Window Seal Replacement — From RM 30 / linier ft
 - Window Handle & Hinge Repair — From RM 120
 - Sliding Window Roller Replacement — From RM 150
@@ -302,7 +302,7 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Locksmith & Smart Lock Services
 - Page: https://www.klservisrumah.my/services/locksmith
-- Starting price: RM 180
+- Starting price: RM 420
 - Warranty: 12-Month Lock Installation & Hardware Warranty
 - Smart Lock Installation — From RM 420
 - Mortice / Deadbolt Lock Replacement — From RM 220
@@ -312,7 +312,7 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Glass & Aluminium Fabrication
 - Page: https://www.klservisrumah.my/services/glass-aluminium
-- Starting price: RM 320
+- Starting price: RM 420 / panel
 - Warranty: 12-Month Leak-Free & Hardware Warranty
 - Frameless Shower Screen — From RM 420 / panel
 - Aluminium Sliding Window — From RM 320 / sq ft
@@ -328,7 +328,7 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### CCTV & Security Camera Installation
 - Page: https://www.klservisrumah.my/services/cctv
-- Starting price: RM 420
+- Starting price: RM 2,200
 - Warranty: 12-Month Camera & Installation Warranty
 - Condo Wi-Fi CCTV Package (4 cameras) — From RM 2,200
 - Landed House PoE CCTV (8 cameras) — From RM 4,200
@@ -348,7 +348,7 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Welding & Metal Fabrication
 - Page: https://www.klservisrumah.my/services/welding
-- Starting price: RM 280
+- Starting price: RM 42 / sq ft
 - Warranty: 12-Month Welding & Fabrication Warranty
 - Custom Window Grille — From RM 42 / sq ft
 - Main Gate Fabrication — From RM 2,800
@@ -411,7 +411,7 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Awning Installation Services
 - Page: https://www.klservisrumah.my/services/awning-installation
-- Starting price: RM 380
+- Starting price: RM 1,800
 - Warranty: 12-month workmanship warranty on fabrication & installation, as stated in your quotation
 - Car Porch Awning Installation — From RM 1,800
 - Polycarbonate Awning — From RM 25 / sq ft

@@ -79,7 +79,13 @@ export function Logo({
       alt="KL Servis Rumah — Professional Home Services"
       width={width}
       height={height}
-      sizes={`${width}px`}
+      sizes={
+        /* Match the responsive CSS widths: narrow phones show a 133px logo,
+           then 156px and 203px at the existing breakpoints. */
+        heightClassName
+          ? "(max-width: 429px) 133px, (max-width: 639px) 156px, 203px"
+          : `${width}px`
+      }
       className={
         heightClassName
           ? `object-contain w-auto ${heightClassName}${className ? ` ${className}` : ""}`
