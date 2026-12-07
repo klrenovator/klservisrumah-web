@@ -127,7 +127,7 @@ One short, stable link per service (https://www.klservisrumah.my/estimate/<servi
 - Custom Carpentry & Joinery (from RM 430 / linear ft): https://www.klservisrumah.my/estimate/carpentry
 - Door Repair & Installation (from RM 680): https://www.klservisrumah.my/estimate/door
 - Window Repair & Glass Replacement (from RM 280): https://www.klservisrumah.my/estimate/window-repair
-- Locksmith & Smart Lock Services (from RM 180): https://www.klservisrumah.my/estimate/locksmith
+- Locksmith & Smart Lock Services (from RM 420): https://www.klservisrumah.my/estimate/locksmith
 - Glass & Aluminium Fabrication (from RM 420 / panel): https://www.klservisrumah.my/estimate/glass-aluminium
 - CCTV & Security Camera Installation (from RM 2,200): https://www.klservisrumah.my/estimate/cctv
 - Auto Gate & Motorised Gate (from RM 2,200): https://www.klservisrumah.my/estimate/autogate
