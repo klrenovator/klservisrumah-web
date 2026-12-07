@@ -14,7 +14,7 @@ export const marketRateBaseline: MarketRateItem[] = [
   {
     serviceSlug: "painting",
     label: "Interior room painting",
-    publishedRate: "From RM 450 / room",
+    publishedRate: "From RM 650 / room",
     marketRange: "RM 300–RM 900 / room or RM 1.50–RM 6.80 / sq ft",
     pricingUnit: "room / sq ft",
     validationNote: `Aligned to typical Klang Valley ${RATE_YEAR_LABEL} room-painting ranges; final quote depends on wall repair, ceiling height, paint grade, and protection scope.`,
@@ -32,7 +32,7 @@ export const marketRateBaseline: MarketRateItem[] = [
   {
     serviceSlug: "plumbing",
     label: "Minor plumbing repair",
-    publishedRate: "From RM 280",
+    publishedRate: "From RM 380",
     marketRange: "RM 80–RM 500 depending on repair complexity",
     pricingUnit: "task",
     validationNote: "Within the usual local range for tap, valve, sink, minor pipe, and troubleshooting tasks.",
@@ -50,7 +50,7 @@ export const marketRateBaseline: MarketRateItem[] = [
   {
     serviceSlug: "ceiling",
     label: "Plaster ceiling repair",
-    publishedRate: "From RM 220",
+    publishedRate: "From RM 450",
     marketRange: "RM 180–RM 1,500+ depending on board and frame damage",
     pricingUnit: "task / area",
     validationNote: "Small patch repairs start at standard callout scope; larger replacement priced by measured area.",
@@ -68,7 +68,7 @@ export const marketRateBaseline: MarketRateItem[] = [
   {
     serviceSlug: "waterproofing",
     label: "PU injection grouting",
-    publishedRate: "From RM 300 / point",
+    publishedRate: "From RM 380 / point",
     marketRange: "RM 80–RM 350 / point depending on leak severity",
     pricingUnit: "injection point",
     validationNote: "Fits the typical range for active concrete slab leaks where point count and access vary.",

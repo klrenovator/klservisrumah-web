@@ -53,7 +53,7 @@ const HOMEPAGE_FAQS = [
   },
   {
     q: "Which areas in KL & Selangor do you cover?",
-    a: `We cover all of Kuala Lumpur and Selangor including ${siteConfig.areas.slice(0, 24).join(", ")} and more. Same-day dispatch is available across the entire Klang Valley — WhatsApp ${siteConfig.phoneDisplay} for coverage confirmation.`
+    a: `We provide home services across Kuala Lumpur, Selangor and Putrajaya, including ${siteConfig.areas.slice(0, 24).join(", ")} and nearby areas. For service-area and appointment availability, WhatsApp ${siteConfig.phoneDisplay}.`
   }
 ];
 
