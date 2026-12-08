@@ -18,7 +18,7 @@ function post(entry: Omit<BlogPost, "author" | "readTime">): BlogPost {
   return {
     author: "KL Servis Rumah Editorial Team",
     readTime: "6 min read",
-    ...entry
+   ...entry
   };
 }
 
@@ -27,11 +27,11 @@ export const batch4BlogPosts: BlogPost[] = [
     slug: "plaster-ceiling-design-build-kl",
     date: "August 5, 2026",
     title: "Plaster Ceiling Design & Build in Kuala Lumpur & Selangor",
-    excerpt: "Flat, tiered, L-box, cove and curved plaster ceilings with concealed lighting, designed and built across KL & Selangor from RM 10 per sq ft.",
+ excerpt: "Flat, tiered, L-box, cove and curved plaster ceilings with concealed lighting, designed and built from RM 14 per sq ft.",
     category: "Ceiling",
     coverImage: "/hero/home-services-plaster-ceiling-kl.jpg",
     metaTitle: "Plaster Ceiling Design & Build in KL & Selangor",
-    metaDesc: "Plaster ceiling design & build in KL & Selangor — flat, tiered, L-box, cove and curved ceilings with concealed lighting. From RM 10 per sq ft.",
+ metaDesc: "Plaster ceiling design & build — flat, tiered, L-box, cove and curved ceilings with concealed lighting. From RM 14 per sq ft.",
     content: `
 A plaster ceiling transforms a plain room into a polished, modern space — and it is one of the most popular home upgrades in Kuala Lumpur and Selangor. KL Servis Rumah provides plaster ceiling design and build across the Klang Valley, from simple flat ceilings to tiered L-box designs with concealed lighting.
 
@@ -64,7 +64,7 @@ We use quality gypsum board and plaster to create smooth, even, paint-ready surf
 
 | Ceiling type | Starting price |
 |---|---|
-| Flat plaster ceiling | From RM 10 / sq ft |
+| Flat plaster ceiling | From RM 14 / sq ft |
 | Tiered & L-box ceiling | From RM 14 / sq ft |
 | Cove & curved ceiling | From RM 22 / sq ft |
 | Ceiling repair & re-skim | From RM 8 / sq ft |
@@ -94,13 +94,13 @@ KL Servis Rumah provides professional plaster ceiling design and build across Ku
     slug: "flat-plaster-ceiling-kl",
     date: "August 6, 2026",
     title: "Flat Plaster Ceiling Installation in KL & Selangor",
-    excerpt: "A clean, smooth flat plaster ceiling across KL & Selangor — hides wiring, evens out the surface and gives rooms a modern look, from RM 10 per sq ft.",
+ excerpt: "A clean, smooth flat plaster ceiling — hides wiring, evens out the surface and gives rooms a modern look, from RM 14 per sq ft.",
     category: "Ceiling",
     coverImage: "/hero/home-services-plaster-ceiling-kl.jpg",
     metaTitle: "Flat Plaster Ceiling Installation in KL & Selangor",
-    metaDesc: "Install a clean, smooth flat plaster ceiling in KL & Selangor — hides wiring, evens the surface and gives rooms a modern look. From RM 10 per sq ft.",
+ metaDesc: "Install a clean, smooth flat plaster ceiling — hides wiring, evens the surface and gives rooms a modern look. From RM 14 per sq ft.",
     content: `
-A flat plaster ceiling is the clean, simple ceiling choice that most Malaysian homes use. It hides wiring and uneven surfaces, evens out an old ceiling, and gives any room a smooth, modern finish. KL Servis Rumah provides flat plaster ceiling installation across Kuala Lumpur and Selangor, from RM 10 per sq ft.
+A flat plaster ceiling is the clean, simple ceiling choice that most homes use. It hides wiring and uneven surfaces, evens out an old ceiling, and gives any room a smooth, modern finish. KL Servis Rumah provides flat plaster ceiling installation, from RM 14 per sq ft.
 
 ## What is a flat plaster ceiling?
 
@@ -123,7 +123,7 @@ It is a single-level ceiling built with gypsum board on a metal frame, finished 
 
 ## How much does a flat ceiling cost?
 
-A flat plaster ceiling starts from RM 10 per sq ft. The final cost depends on ceiling area, the condition of the existing surface, whether downlight holes are required, and access.
+A flat plaster ceiling starts from RM 14 per sq ft. The final cost depends on ceiling area, the condition of the existing surface, whether downlight holes are required, and access.
 
 ## Frequently asked questions
 
@@ -144,13 +144,13 @@ For a clean, modern ceiling that hides imperfections and wiring, a flat plaster 
     slug: "tiered-l-box-ceiling-kl",
     date: "August 6, 2026",
     title: "Tiered & L-Box Ceiling Installation in KL & Selangor",
-    excerpt: "Add depth and elegance to a room with a tiered or L-box ceiling and concealed lighting across KL & Selangor, from RM 14 per sq ft.",
+ excerpt: "Add depth and elegance to a room with a tiered or L-box ceiling and concealed lighting, from RM 14 per sq ft.",
     category: "Ceiling",
     coverImage: "/hero/home-services-plaster-ceiling-kl.jpg",
     metaTitle: "Tiered & L-Box Ceiling Installation in KL & Selangor",
-    metaDesc: "Add depth and elegance with a tiered or L-box ceiling and concealed lighting in KL & Selangor. Professional installation from RM 14 per sq ft.",
+ metaDesc: "Add depth and elegance with a tiered or L-box ceiling and concealed lighting. Professional installation from RM 14 per sq ft.",
     content: `
-A tiered or L-box ceiling is one of the most popular ways to give a living room or master bedroom a premium, modern look. The stepped design adds depth and dimension, and when combined with a concealed light trough, it creates soft, elegant indirect lighting. KL Servis Rumah provides tiered and L-box ceiling installation across Kuala Lumpur and Selangor, from RM 14 per sq ft.
+A tiered or L-box ceiling is one of the most popular ways to give a living room or master bedroom a premium, modern look. The stepped design adds depth and dimension, and when combined with a concealed light trough, it creates soft, elegant indirect lighting. KL Servis Rumah provides tiered and L-box ceiling installation, from RM 14 per sq ft.
 
 ## What is an L-box / tiered ceiling?
 
@@ -188,13 +188,13 @@ Add depth, elegance, and soft concealed lighting to your home with a tiered or L
     slug: "wall-ceiling-skim-coat-kl",
     date: "August 7, 2026",
     title: "Wall & Ceiling Skim Coat in Kuala Lumpur & Selangor",
-    excerpt: "Smooth, even walls and ceilings with professional skim coating across KL & Selangor — wall and ceiling skim coat, crack repair and full condo re-skim, from RM 5 per sq ft.",
+ excerpt: "Smooth, even walls and ceilings with professional skim coating — wall and ceiling skim coat, crack repair and full condo re-skim, from RM 7 per sq ft.",
     category: "Skim Coat",
     coverImage: "/hero/home-services-skim-coat-kl.jpg",
     metaTitle: "Wall & Ceiling Skim Coat in KL & Selangor",
-    metaDesc: "Smooth, even walls and ceilings with professional skim coating in KL & Selangor — wall & ceiling skim coat, crack repair and full condo re-skim. From RM 5 per sq ft.",
+ metaDesc: "Smooth, even walls and ceilings with professional skim coating — wall & ceiling skim coat, crack repair and full condo re-skim. From RM 7 per sq ft.",
     content: `
-If your walls are rough, wavy, or patchy from old paint, stains, or previous repairs, a skim coat gives them a smooth, even finish. KL Servis Rumah provides professional wall and ceiling skim coating across Kuala Lumpur and Selangor, from RM 5 per sq ft.
+If your walls are rough, wavy, or patchy from old paint, stains, or previous repairs, a skim coat gives them a smooth, even finish. KL Servis Rumah provides professional wall and ceiling skim coating, from RM 7 per sq ft.
 
 ## Skim coating services we provide
 
@@ -218,7 +218,7 @@ Skim coating is the application of a thin layer of plaster or joint compound ove
 
 | Service | Starting price |
 |---|---|
-| Wall skim coating | From RM 5 / sq ft |
+| Wall skim coating | From RM 7 / sq ft |
 | Ceiling skim coating | From RM 6 / sq ft |
 | Crack & joint repair | From RM 22 / linier ft |
 | Full condo re-skim package | From RM 4,200 |
@@ -242,13 +242,13 @@ Give your walls and ceilings a smooth, flawless finish. WhatsApp us for a free a
     slug: "wall-skim-coating-kl",
     date: "August 7, 2026",
     title: "Wall Skim Coating Cost & Process Guide (2026) — KL & Selangor",
-    excerpt: "Smooth, even walls with professional wall skim coating across KL & Selangor — evens rough or patchy surfaces and creates a flawless paint-ready finish, from RM 5 per sq ft.",
+ excerpt: "Smooth, even walls with professional wall skim coating — evens rough or patchy surfaces and creates a flawless paint-ready finish, from RM 7 per sq ft.",
     category: "Skim Coat",
     coverImage: "/hero/home-services-skim-coat-kl.jpg",
     metaTitle: "Wall Skim Coating Cost & Process Guide | KL",
-    metaDesc: "Smooth, even walls with professional wall skim coating in KL & Selangor — evens rough or patchy surfaces and creates a flawless paint-ready finish. From RM 5 per sq ft.",
+ metaDesc: "Smooth, even walls with professional wall skim coating — evens rough or patchy surfaces and creates a flawless paint-ready finish. From RM 7 per sq ft.",
     content: `
-Rough, wavy, or patchy walls ruin an otherwise good paint job. Wall skim coating evens out the surface so the final paint finish looks smooth and professional. KL Servis Rumah provides professional wall skim coating across Kuala Lumpur and Selangor, from RM 5 per sq ft.
+Rough, wavy, or patchy walls ruin an otherwise good paint job. Wall skim coating evens out the surface so the final paint finish looks smooth and professional. KL Servis Rumah provides professional wall skim coating, from RM 7 per sq ft.
 
 ## What is wall skim coating?
 
@@ -271,7 +271,7 @@ It is the application of a thin layer of plaster or joint compound over the enti
 
 ## How much does wall skim coating cost?
 
-Wall skim coating starts from RM 5 per sq ft. The final cost depends on the wall area and its condition.
+Wall skim coating starts from RM 7 per sq ft. The final cost depends on the wall area and its condition.
 
 ## Frequently asked questions
 
@@ -292,13 +292,13 @@ For smooth, even walls and a flawless paint finish, wall skim coating is the ans
     slug: "ceiling-skim-coating-kl",
     date: "August 8, 2026",
     title: "Ceiling Skim Coating Cost & Process Guide (2026) — KL & Selangor",
-    excerpt: "Level and smooth your ceiling with professional ceiling skim coating across KL & Selangor — evens joints, cracks and uneven surfaces for a clean paint-ready finish, from RM 6 per sq ft.",
+ excerpt: "Level and smooth your ceiling with professional ceiling skim coating — evens joints, cracks and uneven surfaces for a clean paint-ready finish, from RM 6 per sq ft.",
     category: "Skim Coat",
     coverImage: "/hero/home-services-skim-coat-kl.jpg",
     metaTitle: "Ceiling Skim Coating Cost & Process Guide | KL",
-    metaDesc: "Level and smooth your ceiling with professional ceiling skim coating in KL & Selangor — evens joints, cracks and uneven surfaces for a clean paint-ready finish. From RM 6 per sq ft.",
+ metaDesc: "Level and smooth your ceiling with professional ceiling skim coating — evens joints, cracks and uneven surfaces for a clean paint-ready finish. From RM 6 per sq ft.",
     content: `
-An uneven or cracked ceiling is very visible and detracts from the whole room. Ceiling skim coating levels the surface, evens out joints and small cracks, and gives you a clean, smooth ceiling ready for painting. KL Servis Rumah provides professional ceiling skim coating across Kuala Lumpur and Selangor, from RM 6 per sq ft.
+An uneven or cracked ceiling is very visible and detracts from the whole room. Ceiling skim coating levels the surface, evens out joints and small cracks, and gives you a clean, smooth ceiling ready for painting. KL Servis Rumah provides professional ceiling skim coating, from RM 6 per sq ft.
 
 ## When do you need ceiling skim coating?
 
@@ -338,13 +338,13 @@ Give your ceiling a clean, smooth finish. WhatsApp us for a free quote — [chat
     slug: "vinyl-spc-laminate-flooring-kl",
     date: "August 8, 2026",
     title: "Vinyl, SPC & Laminate Flooring in Kuala Lumpur & Selangor",
-    excerpt: "Professional flooring installation across KL & Selangor — SPC click-lock, laminate and luxury vinyl plank plus skirting & transition fitting, from RM 14 per sq ft.",
+ excerpt: "Professional flooring installation — SPC click-lock, laminate and luxury vinyl plank plus skirting & transition fitting, from RM 18 per sq ft.",
     category: "Flooring",
     coverImage: "/hero/home-services-flooring-kl.jpg",
     metaTitle: "Vinyl, SPC & Laminate Flooring in KL & Selangor",
-    metaDesc: "Professional flooring installation in KL & Selangor — SPC click-lock, laminate and luxury vinyl plank plus skirting & transition fitting. From RM 14 per sq ft.",
+ metaDesc: "Professional flooring installation — SPC click-lock, laminate and luxury vinyl plank plus skirting & transition fitting. From RM 18 per sq ft.",
     content: `
-Vinyl, SPC, and laminate flooring have become the most popular flooring choices for Malaysian homes — they look great, handle humidity well, and cost far less than solid timber. KL Servis Rumah provides professional flooring installation across Kuala Lumpur and Selangor, from RM 14 per sq ft.
+Vinyl, SPC, and laminate flooring have become the most popular flooring choices in homes — they look great, handle humidity well, and cost far less than solid timber. KL Servis Rumah provides professional flooring installation, from RM 18 per sq ft.
 
 ## Flooring types we install
 
@@ -373,9 +373,9 @@ Vinyl, SPC, and laminate flooring have become the most popular flooring choices 
 
 | Flooring type | Starting price |
 |---|---|
-| SPC click-lock flooring install | From RM 14 / sq ft |
-| Laminate flooring install | From RM 11 / sq ft |
-| Luxury vinyl plank (LVP) install | From RM 16 / sq ft |
+| SPC click-lock flooring install | From RM 18 / sq ft |
+| Laminate flooring install | From RM 18 / sq ft |
+| Luxury vinyl plank (LVP) install | From RM 18 / sq ft |
 | Skirting & transition strip fitting | From RM 8 / linier ft |
 
 ## Frequently asked questions
@@ -397,13 +397,13 @@ Whether you prefer SPC, laminate, or vinyl plank, KL Servis Rumah provides profe
     slug: "spc-click-lock-flooring-kl",
     date: "August 9, 2026",
     title: "SPC Click-Lock Flooring Installation in KL & Selangor",
-    excerpt: "Durable, waterproof SPC click-lock flooring installed across KL & Selangor — perfect for kitchens and wet areas, from RM 14 per sq ft.",
+ excerpt: "Durable, waterproof SPC click-lock flooring installed — perfect for kitchens and wet areas, from RM 18 per sq ft.",
     category: "Flooring",
     coverImage: "/hero/home-services-flooring-kl.jpg",
     metaTitle: "SPC Click-Lock Flooring Installation in KL & Selangor",
-    metaDesc: "Durable, waterproof SPC click-lock flooring installed in KL & Selangor — perfect for kitchens and wet areas, with neat skirting and transitions. From RM 14 per sq ft.",
+ metaDesc: "Durable, waterproof SPC click-lock flooring installed — perfect for kitchens and wet areas, with neat skirting and transitions. From RM 18 per sq ft.",
     content: `
-SPC (stone-plastic composite) click-lock flooring is one of the most popular flooring choices in Malaysian homes because it is durable, waterproof, and looks like real timber. KL Servis Rumah provides professional SPC click-lock flooring installation across Kuala Lumpur and Selangor, from RM 14 per sq ft.
+SPC (stone-plastic composite) click-lock flooring is one of the most popular flooring choices in homes because it is durable, waterproof, and looks like real timber. KL Servis Rumah provides professional SPC click-lock flooring installation, from RM 18 per sq ft.
 
 ## Why choose SPC flooring?
 
@@ -423,7 +423,7 @@ SPC (stone-plastic composite) click-lock flooring is one of the most popular flo
 
 ## How much does SPC flooring cost?
 
-SPC click-lock flooring installation starts from RM 14 per sq ft. The final cost depends on the area, the SPC product chosen, subfloor condition, and whether skirting and transitions are included.
+SPC click-lock flooring installation starts from RM 18 per sq ft. The final cost depends on the area, the SPC product chosen, subfloor condition, and whether skirting and transitions are included.
 
 ## Frequently asked questions
 
@@ -444,13 +444,13 @@ Enjoy a durable, waterproof floor with a realistic timber look. WhatsApp us for 
     slug: "laminate-flooring-kl",
     date: "August 10, 2026",
     title: "Laminate Flooring Installation in KL & Selangor",
-    excerpt: "Cost-effective timber-look laminate flooring installed across KL & Selangor — great for bedrooms and living areas, from RM 11 per sq ft.",
+ excerpt: "Cost-effective timber-look laminate flooring installed — great for bedrooms and living areas, from RM 18 per sq ft.",
     category: "Flooring",
     coverImage: "/hero/home-services-flooring-kl.jpg",
     metaTitle: "Laminate Flooring Installation in KL & Selangor",
-    metaDesc: "Cost-effective timber-look laminate flooring installed in KL & Selangor — great for bedrooms and living areas, with proper spacing and neat finishing. From RM 11 per sq ft.",
+ metaDesc: "Cost-effective timber-look laminate flooring installed — great for bedrooms and living areas, with proper spacing and neat finishing. From RM 18 per sq ft.",
     content: `
-Laminate flooring gives your home the warm look of timber at a fraction of the cost. It is a popular, affordable choice for bedrooms and living areas across Kuala Lumpur and Selangor. KL Servis Rumah provides professional laminate flooring installation, from RM 11 per sq ft.
+Laminate flooring gives your home the warm look of timber at a fraction of the cost. It is a popular, affordable choice for bedrooms and living areas. KL Servis Rumah provides professional laminate flooring installation, from RM 18 per sq ft.
 
 ## Why choose laminate flooring?
 
@@ -470,7 +470,7 @@ Laminate flooring gives your home the warm look of timber at a fraction of the c
 
 ## How much does laminate flooring cost?
 
-Laminate flooring installation starts from RM 11 per sq ft. The final cost depends on the area, the product chosen, subfloor condition, and whether skirting and transitions are included.
+Laminate flooring installation starts from RM 18 per sq ft. The final cost depends on the area, the product chosen, subfloor condition, and whether skirting and transitions are included.
 
 ## Frequently asked questions
 
@@ -491,13 +491,13 @@ Add the warm look of timber at an affordable price. WhatsApp us for a free quote
     slug: "epoxy-polyurethane-flooring-kl",
     date: "August 10, 2026",
     title: "Epoxy & Polyurethane Flooring in Kuala Lumpur & Selangor",
-    excerpt: "Professional epoxy & polyurethane flooring across KL & Selangor — self-levelling, flake/quartz broadcast and heavy-duty mortar screed floors plus repair, from RM 22 per sq ft.",
+ excerpt: "Professional epoxy & polyurethane flooring — self-levelling, flake/quartz broadcast and heavy-duty mortar screed floors plus repair, from RM 22 per sq ft.",
     category: "Flooring",
     coverImage: "/hero-epoxy-flooring.svg",
     metaTitle: "Epoxy & Polyurethane Flooring in KL & Selangor",
-    metaDesc: "Professional epoxy & polyurethane flooring in KL & Selangor — self-levelling, flake/quartz broadcast and heavy-duty mortar screed plus repair. From RM 22 per sq ft.",
+ metaDesc: "Professional epoxy & polyurethane flooring — self-levelling, flake/quartz broadcast and heavy-duty mortar screed plus repair. From RM 22 per sq ft.",
     content: `
-Epoxy flooring is the go-to choice for garages, balconies, car porches, offices, and industrial spaces because it is tough, seamless, and easy to clean. KL Servis Rumah provides professional epoxy and polyurethane flooring across Kuala Lumpur and Selangor, from RM 22 per sq ft.
+Epoxy flooring is the go-to choice for garages, balconies, car porches, offices, and industrial spaces because it is tough, seamless, and easy to clean. KL Servis Rumah provides professional epoxy and polyurethane flooring, from RM 22 per sq ft.
 
 ## Epoxy flooring types we provide
 
@@ -542,13 +542,13 @@ Give your garage, balcony, or commercial space a tough, seamless, easy-to-clean 
     slug: "self-levelling-epoxy-floor-kl",
     date: "August 11, 2026",
     title: "How Self-Levelling Epoxy Floors Work in KL Homes",
-    excerpt: "A smooth, seamless, self-levelling epoxy floor installed across KL & Selangor — ideal for garages, offices, balconies and showrooms, from RM 22 per sq ft.",
+ excerpt: "A smooth, seamless, self-levelling epoxy floor installed — ideal for garages, offices, balconies and showrooms, from RM 22 per sq ft.",
     category: "Flooring",
     coverImage: "/hero-epoxy-flooring.svg",
     metaTitle: "Self-Levelling Epoxy Flooring Guide for KL Homes",
-    metaDesc: "A smooth, seamless, self-levelling epoxy floor installed in KL & Selangor — ideal for garages, offices, balconies and showrooms. From RM 22 per sq ft.",
+ metaDesc: "A smooth, seamless, self-levelling epoxy floor installed — ideal for garages, offices, balconies and showrooms. From RM 22 per sq ft.",
     content: `
-A self-levelling epoxy floor is a smooth, seamless, and durable flooring system that spreads to create a flat, even surface. It is a popular choice for garages, car porches, offices, balconies, and showrooms across Kuala Lumpur and Selangor. KL Servis Rumah provides professional self-levelling epoxy flooring, from RM 22 per sq ft.
+A self-levelling epoxy floor is a smooth, seamless, and durable flooring system that spreads to create a flat, even surface. It is a popular choice for garages, car porches, offices, balconies, and showrooms. KL Servis Rumah provides professional self-levelling epoxy flooring, from RM 22 per sq ft.
 
 ## Why choose self-levelling epoxy?
 
@@ -589,13 +589,13 @@ Give your garage, office, or balcony a smooth, seamless, durable floor. WhatsApp
     slug: "flake-quartz-broadcast-epoxy-kl",
     date: "August 11, 2026",
     title: "Flake vs Quartz Broadcast Epoxy: Which Finish Fits?",
-    excerpt: "A decorative, slip-resistant flake or quartz broadcast epoxy floor installed across KL & Selangor — ideal for garages, balconies and high-traffic areas, from RM 26 per sq ft.",
+ excerpt: "A decorative, slip-resistant flake or quartz broadcast epoxy floor installed — ideal for garages, balconies and high-traffic areas, from RM 26 per sq ft.",
     category: "Flooring",
     coverImage: "/hero-epoxy-flooring.svg",
     metaTitle: "Flake vs Quartz Epoxy Flooring Guide for KL Homes",
-    metaDesc: "A decorative, slip-resistant flake or quartz broadcast epoxy floor installed in KL & Selangor — ideal for garages, balconies and high-traffic areas. From RM 26 per sq ft.",
+ metaDesc: "A decorative, slip-resistant flake or quartz broadcast epoxy floor installed — ideal for garages, balconies and high-traffic areas. From RM 26 per sq ft.",
     content: `
-A flake or quartz broadcast epoxy floor combines durability with a decorative, slip-resistant finish. It is an excellent choice for garages, car porches, balconies, and high-traffic areas across Kuala Lumpur and Selangor. KL Servis Rumah provides professional flake and quartz broadcast epoxy flooring, from RM 26 per sq ft.
+A flake or quartz broadcast epoxy floor combines durability with a decorative, slip-resistant finish. It is an excellent choice for garages, car porches, balconies, and high-traffic areas. KL Servis Rumah provides professional flake and quartz broadcast epoxy flooring, from RM 26 per sq ft.
 
 ## Why choose broadcast epoxy?
 
@@ -672,7 +672,7 @@ A leaking or damaged roof can cause serious damage to your home — stained ceil
 | Roof leak diagnosis & repair | From RM 380 |
 | Ridge re-bedding & re-pointing | From RM 22 / linier ft |
 | Gutter cleaning & realignment | From RM 320 |
-| Full torch-on membrane waterproofing | From RM 26 / sq ft |
+| Full torch-on membrane waterproofing (two-layer, fully prepared flat roof) | RM 10–20 / sq ft |
 
 ## Frequently asked questions
 
@@ -693,13 +693,13 @@ Protect your home from roof damage with professional repair and waterproofing. W
     slug: "roof-leak-diagnosis-repair-kl",
     date: "August 12, 2026",
     title: "Roof Leak Diagnosis & Repair Cost Guide (2026) — KL & Selangor",
-    excerpt: "Find and fix the source of your roof leak across KL & Selangor — professional diagnosis of tiles, ridges, flashings and gutters, with targeted repair from RM 380.",
+ excerpt: "Find and fix the source of your roof leak — professional diagnosis of tiles, ridges, flashings and gutters, with targeted repair from RM 380.",
     category: "Roof Repair",
     coverImage: "/hero-roof-repair.svg",
     metaTitle: "Roof Leak Diagnosis & Repair Cost Guide | KL",
-    metaDesc: "Find and fix the source of your roof leak in KL & Selangor — professional diagnosis of tiles, ridges, flashings and gutters, with targeted repair. From RM 380.",
+ metaDesc: "Find and fix the source of your roof leak — professional diagnosis of tiles, ridges, flashings and gutters, with targeted repair. From RM 380.",
     content: `
-A leaking roof damages ceilings, walls, insulation, and even the structure over time. KL Servis Rumah provides professional roof leak diagnosis and repair across Kuala Lumpur and Selangor, from RM 380.
+A leaking roof damages ceilings, walls, insulation, and even the structure over time. KL Servis Rumah provides professional roof leak diagnosis and repair, from RM 380.
 
 ## Why roof leaks are hard to find
 
@@ -744,13 +744,13 @@ If your roof is leaking, a proper diagnosis finds the source and a targeted repa
     slug: "ridge-re-bedding-re-pointing-kl",
     date: "August 13, 2026",
     title: "When Does a Roof Ridge Need Re-Bedding or Re-Pointing?",
-    excerpt: "Reseal cracked or loose roof ridge tiles to stop leaks across KL & Selangor — professional ridge re-bedding and re-pointing, from RM 22 per linier ft.",
+ excerpt: "Reseal cracked or loose roof ridge tiles to stop leaks — professional ridge re-bedding and re-pointing, from RM 22 per linier ft.",
     category: "Roof Repair",
     coverImage: "/hero-roof-repair.svg",
     metaTitle: "Roof Ridge Re-Bedding Guide for KL & Selangor",
-    metaDesc: "Reseal cracked or loose roof ridge tiles to stop leaks in KL & Selangor — professional ridge re-bedding and re-pointing. From RM 22 per linier ft.",
+ metaDesc: "Reseal cracked or loose roof ridge tiles to stop leaks — professional ridge re-bedding and re-pointing. From RM 22 per linier ft.",
     content: `
-The ridge is the highest point of your roof — and one of the most common places for leaks to start. When the mortar between ridge tiles cracks or washes away, water can enter. Ridge re-bedding and re-pointing reseals the ridge to stop leaks. KL Servis Rumah provides this service across Kuala Lumpur and Selangor, from RM 22 per linier ft.
+The ridge is the highest point of your roof — and one of the most common places for leaks to start. When the mortar between ridge tiles cracks or washes away, water can enter. Ridge re-bedding and re-pointing reseals the ridge to stop leaks. KL Servis Rumah provides this service, from RM 22 per linier ft.
 
 ## What is ridge re-bedding & re-pointing?
 

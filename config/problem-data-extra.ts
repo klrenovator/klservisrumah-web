@@ -17,7 +17,7 @@ export const extraProblemPages: ProblemDetail[] = [
     serviceSlug: "painting",
     title: "White Walls Turning Yellow / Cream",
     symptom: "Once-white walls start looking cream, yellow, or dirty after 12–36 months even without touching them.",
-    costRange: "RM 400–RM 3,500+ depending on room count and cause",
+    costRange: "RM 650–RM 3,500+ depending on room count and cause",
     urgency: "Low",
     causes: [
       "Cheap emulsion paint with poor UV stability",
@@ -54,7 +54,7 @@ export const extraProblemPages: ProblemDetail[] = [
       "Add ventilation or UV film on west-facing windows so the paint film is not baking all afternoon",
       "Repaint white walls every 3–5 years rather than waiting for the cream colour to set in",
     ],
-    costDetail: "A single room — clean, stain-block, and two coats of a premium white acrylic — runs RM400–RM900 depending on wall area and height. A whole-home repaint to restore white sits at RM2,000–RM3,500+ for a typical 3-bedroom, and the price moves up where the sealer needs replacing or the walls need full cleaning preparation. We match the paint system to the cause (UV, grease, or sealer bleed) rather than just the colour, and the work carries the standard warranty."
+    costDetail: "A single room — clean, stain-block, and two coats of a premium white acrylic — runs RM650–RM900 depending on wall area and height. A whole-home repaint to restore white sits at RM2,000–RM3,500+ for a typical 3-bedroom, and the price moves up where the sealer needs replacing or the walls need full cleaning preparation. We match the paint system to the cause (UV, grease, or sealer bleed) rather than just the colour, and the work carries the standard warranty."
   },
   {
     slug: "paint-cracking-hairline-walls",
@@ -107,7 +107,7 @@ export const extraProblemPages: ProblemDetail[] = [
     serviceSlug: "plumbing",
     title: "Leaking Bathroom (Wet Floor Below, Damp Walls)",
     symptom: "The floor below your upstairs bathroom is wet or damp, or the wall next to the bathroom shows brown stains and paint bubbling.",
-    costRange: "RM 350–RM 4,500+ depending on leak source",
+    costRange: "RM 350–RM 9,000+ depending on leak source and repair scope",
     urgency: "High",
     causes: [
       "Cracked bathroom floor waterproofing membrane",
@@ -128,7 +128,7 @@ export const extraProblemPages: ProblemDetail[] = [
     ],
     faqs: [
       { q: "Do I need to hack up the tiles to fix a bathroom leak?", a: "Not usually. In most cases we can seal the leak from below using high-pressure PU grouting — no tile damage. Full hacking is only needed when the membrane has completely failed." },
-      { q: "How much does bathroom leak repair cost in KL?", a: "PU grouting from below: RM 350 to RM 1,500. Silicone reseal: RM 180 to RM 350. Full membrane redo: RM 3,500 to RM 8,500 for a standard bathroom." },
+ { q: "How much does bathroom leak repair cost ?", a: "PU grouting from below is published at RM 380 per injection point; the total depends on how many points the leak needs. Silicone reseal: RM 180 to RM 350. Full hacking and membrane replacement: RM 4,500 to RM 9,000 for a standard bathroom." },
       { q: "How fast can you attend an active bathroom leak?", a: "For active leaks in the Klang Valley we dispatch same-day, typically arriving within 45 to 90 minutes." }
     ],
     overview: "A leaking bathroom is the one leak that a Malaysian home can never afford to ignore, because the water is not staying in your walls — it is travelling, and it is travelling down. The floor membrane has failed at the grout lines, the slab, or a pipe joint, and the water now has a direct route to the ceiling and the walls of the floor below. The pattern tells you the source: a wet patch that grows after every shower is the floor surface; a constant damp wall beside the bathroom is a pipe or the shower screen seal; and a drip that continues with no water running is a pipe or a trap. The modern good news is that most of these can be stopped without hacking your tiles — PU grouting from below, or a no-hack coating where the failure is at the grout — and the active ones we attend same-day in the Klang Valley, usually within 45–90 minutes.",
@@ -144,7 +144,7 @@ export const extraProblemPages: ProblemDetail[] = [
       "Fix any weeping pipe joint the week it is found, not the month",
       "In a condo, report a slow ceiling stain to the JMB early — the leak is cheapest to fix before it becomes a claim",
     ],
-    costDetail: "Silicone resealing of the shower screen or tub runs RM180–RM350. PU grouting the slab from below — no tile hacking — runs RM350–RM1,500 depending on the leak line. Where the membrane has fully failed, the full re-waterproofing with tile hacking is the RM3,500–RM8,500 job for a standard bathroom. We diagnose the source first — pressure test for pipes, tap-test for the slab — and quote the method that matches the actual failure. Active leaks in the Klang Valley get a same-day dispatch, and the work carries the standard warranty."
+ costDetail: "Silicone resealing of the shower screen or tub runs RM180–RM350. PU grouting the slab from below — no tile hacking — is published at RM380 per injection point; the total depends on the leak line and number of points confirmed. Where the membrane has fully failed, full tile hacking and membrane replacement is RM4,500–RM9,000 for a standard bathroom. We diagnose the source first — pressure-test for pipes, tap-test for the slab — and quote the method that matches the actual failure. Active leaks get same-day dispatch, and the work carries the standard warranty."
   },
   {
     slug: "low-water-pressure",
@@ -175,7 +175,7 @@ export const extraProblemPages: ProblemDetail[] = [
       { q: "Can old galvanised pipes cause low pressure?", a: "Yes — internal rust narrows the pipe diameter over 20+ years. Full swap to PPR/PEX pipes restores flow and prevents future rust leaks." },
       { q: "How do I know if my water heater filter is clogged?", a: "Shut off the heater, close inlet valve, unscrew the inlet filter and inspect. If it's brown/scaled, rinse or replace — takes 10 minutes." }
     ],
-    overview: "Low water pressure in a Malaysian home is a narrowing problem: somewhere between the mains and your tap, the flow path has gotten smaller. The classic causes, in order of how often we see them: a clogged shower-head or inlet filter (the cheap one), old galvanized pipes that have rusted their diameter away over 20+ years, a partially closed stop valve, a failing booster pump in a multi-storey house, or — rarely — a mains-side issue from the utility. The tell is the scope. One tap weak points at that tap's aerator or its local pipe run; the whole house weak points at the valve, the pump, or the main line; and pressure that dropped suddenly after road works points at the supply. The fix matches the cause — a RM50 filter swap or a RM2,000 pump — which is why the diagnosis comes first.",
+ overview: "Low water pressure in a home is a narrowing problem: somewhere between the mains and your tap, the flow path has gotten smaller. The classic causes, in order of how often we see them: a clogged shower-head or inlet filter (the cheap one), old galvanized pipes that have rusted their diameter away over 20+ years, a partially closed stop valve, a failing booster pump in a multi-storey house, or — rarely — a mains-side issue from the utility. The tell is the scope. One tap weak points at that tap's aerator or its local pipe run; the whole house weak points at the valve, the pump, or the main line; and pressure that dropped suddenly after road works points at the supply. The fix matches the cause — a RM50 filter swap or a RM2,000 pump — which is why the diagnosis comes first.",
     diyChecks: [
       "Unscrew the shower-head aerator and the tap filter and rinse them — a rusty mesh is the most common and the free fix",
       "Test one tap against the others: if only one is weak, the problem is local to that fixture",
@@ -195,7 +195,7 @@ export const extraProblemPages: ProblemDetail[] = [
     serviceSlug: "plumbing",
     title: "Clogged Kitchen or Bathroom Drain",
     symptom: "Water drains slowly, sits in the sink or shower tray, or backs up when you run multiple taps.",
-    costRange: "RM 150–RM 700+ depending on clog severity",
+    costRange: "RM 380–RM 700+ depending on clog severity and clearing method",
     urgency: "Medium",
     causes: [
       "Kitchen grease build-up in the P-trap and horizontal run",
@@ -216,7 +216,7 @@ export const extraProblemPages: ProblemDetail[] = [
     ],
     faqs: [
       { q: "Are chemical drain openers safe for my pipes?", a: "Strong caustic chemicals can damage older PVC joints and are unsafe for enclosed spaces. We recommend mechanical clearing plus enzyme treatments — safer and longer-lasting." },
-      { q: "How much to unblock a kitchen drain?", a: "Manual snaking: RM 150 to RM 250. High-pressure jetting: RM 350 to RM 700 for a full kitchen line." },
+      { q: "How much to unblock a kitchen drain?", a: "Manual snaking: RM 380 to RM 500. High-pressure jetting: RM 380 to RM 700 for a full kitchen line." },
       { q: "How can I prevent future kitchen clogs?", a: "Never pour cooking grease down the sink; use a mesh strainer; and run hot water + a monthly enzyme treatment to keep the line clean." }
     ],
     overview: "A slow or clogged drain in a Malaysian kitchen or bathroom is almost always one of three things building up over months: grease in the kitchen P-trap and the horizontal run, hair in the bathroom traps, or — the one that surprises people — a foreign object (wet wipe, sanitary product, a lost bottle cap) that has worked its way into the toilet line. The tell is the pattern. A kitchen drain that slows after every fry points at grease. A bathroom drain that slows in weeks points at hair. A sudden total blockage with gurgling from another drain points at an object or a main-line problem. The fix depends on the cause: mechanical clearing first, enzyme treatment to keep it clean, and high-pressure jetting only where the line is badly crusted.",
@@ -232,7 +232,7 @@ export const extraProblemPages: ProblemDetail[] = [
       "Run hot water plus a monthly enzyme treatment to keep the line clean",
       "Flush only toilet paper in toilets — wet wipes and sanitary items are the classic main-line clog",
     ],
-    costDetail: "Manual snaking or rodding of a single fixture starts around RM150–RM250. Where the kitchen line is badly crusted with grease, high-pressure water jetting of the full run runs RM350–RM700. A camera inspection is added where the blockage keeps returning, so the actual obstruction is seen and priced correctly. We clear the line mechanically first — strong caustic chemicals damage older PVC joints and make follow-up work unsafe — and the work carries the standard warranty."
+    costDetail: "Drain unclogging starts from RM380 for a single fixture. Where the kitchen line is badly crusted with grease, high-pressure water jetting of the full run runs RM380–RM700. A camera inspection is added where the blockage keeps returning, so the actual obstruction is seen and priced correctly. We clear the line mechanically first — strong caustic chemicals damage older PVC joints and make follow-up work unsafe — and the work carries the standard warranty."
   },
   {
     slug: "toilet-not-flushing",
@@ -260,8 +260,8 @@ export const extraProblemPages: ProblemDetail[] = [
     ],
     faqs: [
       { q: "Should I repair or replace my old toilet?", a: "If the ceramic is cracked, or you've replaced parts multiple times in the last 2 years, replacing the whole suite (RM 550 to RM 1,800 installed) is usually more cost-effective." },
-      { q: "Why does my toilet keep running?", a: "Nearly always a worn flapper valve or fill-valve seal. Both are quick fixes — RM 150 to RM 250 including parts." },
-      { q: "How much for a new toilet installation in KL?", a: "Supply + install of a good dual-flush suite typically runs RM 850 to RM 1,800 including removing the old unit and disposing of it." }
+      { q: "Why does my toilet keep running?", a: "Nearly always a worn flapper valve or fill-valve seal. Both are quick fixes — RM 150 to RM 350 including parts." },
+ { q: "How much for a new toilet installation ?", a: "Supply + install of a good dual-flush suite typically runs RM 850 to RM 1,800 including removing the old unit and disposing of it." }
     ],
     overview: "A toilet that flushes weakly, needs two or three presses, or keeps running after the flush is a mechanism problem, not a ceramic problem — and in a Malaysian home the parts that fail are predictable. The flapper valve wears out and no longer seals, so water runs quietly into the bowl and the tank never refills with enough pressure. The rim jets around the bowl edge clog with the hard lime scale that Malaysian water leaves behind, so the flush has less and less to push with. The fill valve's float drifts, and the S-trap under the floor clogs with sludge. Each of these is a small part and a small job; the only expensive outcome is choosing to replace a 15-year-old suite piecemeal for years instead of once.",
     diyChecks: [
@@ -276,7 +276,7 @@ export const extraProblemPages: ProblemDetail[] = [
       "Keep the water soft where possible; hard water is what clogs the rim jets",
       "If you have replaced two or more parts in the last two years, price a new suite — the parts budget will pass the replacement budget",
     ],
-    costDetail: "A flapper or fill-valve replacement with parts runs RM150–RM250. Rim-jet descaling and a cistern service sit in the same band. Where the S-trap or waste line is the problem, snaking or trap replacement adds to the job. A full suite replacement — removing the old unit, supply and install of a dual-flush suite, and disposal — runs RM550–RM1,800 depending on the suite grade. We identify the failing part first and quote the smallest fix that actually works, and the work carries the standard warranty."
+    costDetail: "A flapper or fill-valve replacement with parts runs RM150–RM350. Rim-jet descaling and a cistern service sit in the same band. Where the S-trap or waste line is the problem, snaking or trap replacement adds to the job. A full suite replacement — removing the old unit, supply and install of a dual-flush suite, and disposal — runs RM550–RM1,800 depending on the suite grade. We identify the failing part first and quote the smallest fix that actually works, and the work carries the standard warranty."
   },
 
   // ── CEILING extras ─────────────────────────────────────────────────────
@@ -398,14 +398,14 @@ export const extraProblemPages: ProblemDetail[] = [
       "Do not let planters sit in standing water against the slab edge",
       "Re-membrane the balcony at the 10–15 year mark even if it has not leaked yet — replacement is far cheaper than a claim",
     ],
-    costDetail: "PU grouting the slab from below — with the downstairs owner's permission, no hacking of your tiles — starts around RM800–RM2,500 depending on the crack line. A partial re-membrane of the failed zone runs RM2,500–RM4,500. Full tile-hack, new membrane, and re-tiling of the whole balcony is the RM4,500–RM6,500+ job, typically 3–5 working days. We do a ponding test first so the method matches the actual leak path, and the waterproofing carries the standard written warranty."
+    costDetail: "PU grouting the slab from below — with the downstairs owner's permission, no hacking of your tiles — is published at RM380 per injection point; the total depends on the number of points confirmed along the leak line. A partial re-membrane of the failed zone runs RM2,500–RM4,500. For a standard condo balcony, full tile hacking, new membrane and re-tiling typically totals RM1,200–RM4,000. Larger terrace decks or difficult access and substrate work can reach RM4,500–RM6,500+, typically over 3–5 working days. We do a ponding test first so the method matches the actual leak path, and the waterproofing carries the standard written warranty."
   },
   {
     slug: "concrete-slab-crack-leak",
     serviceSlug: "waterproofing",
     title: "Concrete Slab Cracks Leaking During Heavy Rain",
     symptom: "Water appears on the ceiling only during heavy monsoon rains, tracing a specific crack line in the slab above.",
-    costRange: "RM 650–RM 3,800+ depending on crack length",
+    costRange: "PU injection RM 380 per point; total depends on point count and access",
     urgency: "High",
     causes: [
       "Structural or shrinkage cracks in the concrete slab",
@@ -442,7 +442,7 @@ export const extraProblemPages: ProblemDetail[] = [
       "Report inter-floor leaks in condos to the JMB early so the slab is treated before the crack widens",
       "Have slab cracks over 3 mm assessed by a structural engineer before any injection work",
     ],
-    costDetail: "PU grouting of a slab crack is priced by crack length and access, and a typical monsoon leak runs RM650–RM1,800 for a single line, rising toward RM3,800+ for multiple lines or difficult access. The job takes 2–4 hours, is done from below with no roof access needed, cures the same day, and carries a written warranty of up to 5 years. Where the surface above is accessible, we can also reseal it with an acrylic membrane in the same visit for longer-term cover. We confirm the crack line by tracing the drip before quoting."
+    costDetail: "PU grouting for a slab crack is published at RM380 per injection point. The total depends on how many points are needed along the traced crack and on access; any accessible-surface membrane reseal is a separate scope and quote. Work is done from below without roof access, typically takes 2–4 hours, and carries a written warranty of up to 5 years. We trace the drip line and confirm the injection points before quoting."
   },
 
   // ── HANDYMAN extras ────────────────────────────────────────────────────
@@ -564,7 +564,7 @@ export const extraProblemPages: ProblemDetail[] = [
       "Protect the lift, the lobby, and the common corridors — JMB claims for damage are expensive and slow",
       "Keep a dated photo log of the unit before, during, and after — it settles disputes and documents the work",
     ],
-    costDetail: "A full 3-bedroom condo refurbishment in the Klang Valley runs RM22,000–RM180,000+ depending on unit size, material grade, and scope. The schedule is typically 6–10 weeks: hacking plus waterproofing, tiling plus plumbing plus electrical, kitchen plus carpentry, then paint plus handover. After the site visit we issue an itemised quote with each scope line priced separately, so you approve which lines proceed. JMB deposit, permits, work hours, lift protection, and debris removal are handled as standard, and each phase carries the standard warranty."
+ costDetail: "A full 3-bedroom condo refurbishment runs RM22,000–RM180,000+ depending on unit size, material grade, and scope. The schedule is typically 6–10 weeks: hacking plus waterproofing, tiling plus plumbing plus electrical, kitchen plus carpentry, then paint plus handover. After the site visit we issue an itemised quote with each scope line priced separately, so you approve which lines proceed. JMB deposit, permits, work hours, lift protection, and debris removal are handled as standard, and each phase carries the standard warranty."
   },
 
   // ── ELECTRICAL extra ────────────────────────────────────────────────────
@@ -595,7 +595,7 @@ export const extraProblemPages: ProblemDetail[] = [
     faqs: [
       { q: "Is a tripping RCD dangerous?", a: "The RCD is protecting you — never bypass it. It's tripping because of a real earth-leak or short. Get it diagnosed within 24 hours." },
       { q: "Can I upgrade my DB box without rewiring the whole house?", a: "Yes. We can upgrade the DB box, breakers and RCDs in a single day without rewiring, giving you modern protection." },
-      { q: "How much for a full DB box upgrade in KL?", a: "Typical DB box upgrade with 6 to 12 way breakers, RCD and neat labelling: RM 850 to RM 1,800 installed by a ST-licensed electrician." }
+ { q: "How much for a full DB box upgrade ?", a: "Typical DB box upgrade with 6 to 12 way breakers, RCD and neat labelling: RM 850 to RM 1,800 installed by a ST-licensed electrician." }
     ],
     overview: "A main breaker or RCD that trips several times a day is a fault that is repeating on schedule — and the schedule is the clue. Trips that happen the moment one specific appliance starts point at that appliance's wiring or a shared overload. Trips that only happen after rain point at moisture finding a path to earth through a socket, a ceiling rose, or the DB box itself. Trips that are immediate and repeat within seconds point at a hard short or a failed breaker. What matters is that the RCD is doing its job: it is the device that protects a person from electrocution, and bypassing it to keep the power on is how house fires and shocks start. The fix is to isolate the fault circuit by circuit, and to upgrade the DB where the breakers themselves have aged out.",
     diyChecks: [
@@ -1835,7 +1835,7 @@ export const extraProblemPages: ProblemDetail[] = [
       { q: "Why do floor tiles pop or buckle suddenly in Malaysia?", a: "Malaysia's tropical heat and humidity cause tile expansion. Without expansion joints, thermal movement creates compressive stress that forces tiles upward away from debonded screed." },
       { q: "Can popped tiles be glued back directly without hacking?", a: "No. The underlying cement bed is usually hollow or crumbled. Re-gluing without hacking the failed screed will cause the new tiles to pop again quickly." },
       { q: "How do you prevent popping tiles during a renovation?", a: "Ensure perimeter expansion gaps (5–8mm) along walls hidden under skirting, use flexible polymer-modified tile adhesive, and back-butter each tile for 100% adhesive contact." },
-      { q: "How much does it cost to repair popped tiles in KL and Selangor?", a: "Localized repairs for a small patch start from around RM 350 to RM 600, while re-hacking and re-tiling larger living halls range from RM 1,200 to RM 2,800+ depending on tile size." }
+ { q: "How much does it cost to repair popped tiles ?", a: "Localized repairs for a small patch start from around RM 350 to RM 600, while re-hacking and re-tiling larger living halls range from RM 1,200 to RM 2,800+ depending on tile size." }
     ],
     overview: "A tile that tents up in an inverted V, or pops with a loud crack, is the floor telling you the pressure under it has won. In Malaysia's heat and humidity the tiles expand every day, and where there is no expansion gap or the screed beneath has debonded, that expansion has nowhere to go but up. The trapped moisture under the screed makes it worse: it vaporises in the heat, the vapour pressure lifts the tile, and the first tile that finally pops up can crack its neighbours as it lands. It is also the most dangerous floor fault in the house — a tented tile is a sharp, sudden trip hazard, and a loose tile that has not popped yet can shear without warning. The repair is not a glue patch: the failed screed has to be hacked out, re-levelled with a proper bonding mix, and the tile re-laid with full back-buttering.",
     diyChecks: [
@@ -1880,7 +1880,7 @@ export const extraProblemPages: ProblemDetail[] = [
       { q: "Can a hole in a gypsum partition wall be repaired invisibly?", a: "Yes. Professional drywall repair uses timber backing, bevelled gypsum patches, fiber joint tape, and multi-layer feathered skim coating to create a completely seamless finish after painting." },
       { q: "What causes gypsum partition walls to soften or crumble at the base?", a: "Regular floor mopping without baseboard skirting or water seepage from nearby bathrooms allows water to wick into the gypsum core, breaking down the plaster structure." },
       { q: "Can I hang a TV or heavy shelf on a repaired gypsum partition?", a: "Heavy items should be anchored directly into the metal C-studs or reinforced with plywood backing installed behind the drywall during repair, not into hollow plasterboard." },
-      { q: "How much does gypsum partition wall repair cost in KL & Selangor?", a: "Small patch repairs (doorknob holes) start from RM 180–RM 300, while larger board replacements with stud reinforcement and repainting range from RM 450 to RM 1,200." }
+ { q: "How much does gypsum partition wall repair cost ?", a: "Small patch repairs (doorknob holes) start from RM 180–RM 300, while larger board replacements with stud reinforcement and repainting range from RM 450 to RM 1,200." }
     ],
     overview: "A gypsum partition wall is a dry, fast, and lightweight way to divide a space — and it fails in the predictable ways that lightweight walls fail. Impact damage is the common one: a furniture move, a door handle, a trolley, a dropped tool. The slower one is moisture: a floor that is mopped without a skirting, a pipe drip behind the board, or a bathroom wall that was never properly sealed — the gypsum core swells, softens, and crumbles from the base up. And the third is load: a TV, a cabinet, or a shelf hung into hollow board with basic plugs, until one day the plug simply gives way. The repair is as clean as the damage allows: cut the damage back to the studs, back it with timber or new board, tape, skim in layers, and paint it back to invisible.",
     diyChecks: [
@@ -1902,7 +1902,7 @@ export const extraProblemPages: ProblemDetail[] = [
     serviceSlug: "bathroom-renovation",
     title: "Aging Bathroom with Deteriorated Pipes & Tiles",
     symptom: "Outdated 15–25 year old bathroom suffers from rusty water, concealed pipe drips, porous worn tiles, stubborn lime stains, foul drain odors, and failing waterproofing.",
-    costRange: "RM 800–RM 8,500+ depending on minor overhaul vs complete hacking and waterproofing re-build",
+    costRange: "RM 800–RM 20,000+ depending on minor repairs vs a full rebuild; premium finishes or layout changes may exceed RM 50,000",
     urgency: "Medium",
     causes: [
       "Old galvanized iron (GI) pipes corroded internally, causing rust deposits and pinhole leaks",
@@ -1925,7 +1925,7 @@ export const extraProblemPages: ProblemDetail[] = [
       { q: "Is it better to repair an old bathroom piecemeal or do a full renovation overhaul?", a: "For bathrooms over 15–20 years old with concealed GI pipes and failing waterproofing, piecemeal repairs often lead to repeat leaks. A complete hack-and-replace renovation resolves piping, waterproofing, and aesthetics in one go." },
       { q: "How long does a full bathroom renovation overhaul take in KL?", a: "A standard condo or terrace bathroom renovation typically takes 7 to 12 working days, including hacking, pipe re-routing, 3-day waterproofing flood test, tiling, and sanitary installation." },
       { q: "Can bathroom renovation be done without hacking tiles?", a: "Overlaying tiles and chemical waterproofing can work for minor cosmetic upgrades, but if concealed pipes are leaking or the subfloor membrane is failed, hacking to the bare slab is necessary." },
-      { q: "What is the typical cost to overhaul an old bathroom in KL & Selangor?", a: "Targeted pipe and fixture replacement starts from RM 800–RM 2,000, while a complete hack-down bathroom overhaul with new waterproofing, tiling, and sanitaryware ranges from RM 4,500 to RM 8,500+." }
+ { q: "What is the typical cost to overhaul an old bathroom ?", a: "Targeted pipe and fixture replacement starts from RM 800–RM 2,000, while a complete mid-range bathroom overhaul with hacking, re-piping, new waterproofing, tiling, and sanitaryware is typically RM 12,000 to RM 20,000. Premium finishes or layout changes can raise a full renovation to RM 25,000–RM 50,000+." }
     ],
     overview: "A 15–25 year old bathroom is a building that has spent two decades doing its hardest work in the wettest room in the house, and it shows: rust-tinted water from corroded galvanized pipes, a floor membrane that has aged out beneath the tiles, grout that has gone black with mould, and a drain that smells because the old P-trap floor drain no longer seals. The individual complaints are cheap to fix one by one — and that is exactly the trap. Every piecemeal repair on a bathroom this old is a bet that the next failure is somewhere else, and the next one is usually under the floor, where it costs ten times more. The honest fix at this age is a full overhaul: pressure-test the concealed lines, replace the corroded pipes, hack to the bare slab, re-membrane in three layers, flood-test for 72 hours, and re-tile. It is the one bathroom spend that pays for itself by stopping the next three claims.",
     diyChecks: [
@@ -1940,7 +1940,7 @@ export const extraProblemPages: ProblemDetail[] = [
       "Keep the floor draining — a flooded bathroom floor tests the membrane every single day",
       "In a condo, report any new inter-floor stain immediately so the warranty and the JMB record line up",
     ],
-    costDetail: "Targeted work — replacing the corroded supply pipes and the failed fixtures — starts around RM800–RM2,000. A full bathroom overhaul — hacking, pipe re-routing, three-layer membrane, 72-hour flood test, tiling, and sanitaryware — runs RM4,500–RM8,500+ for a standard bathroom, typically 7–12 working days. We pressure-test the lines before and after, document the flood test, and the waterproofing carries the standard written warranty."
+    costDetail: "Targeted work — replacing the corroded supply pipes and the failed fixtures — starts around RM800–RM2,000. A full mid-range bathroom overhaul — hacking, pipe re-routing, three-layer membrane, 72-hour flood test, tiling, and sanitaryware — typically runs RM12,000–RM20,000 for a standard bathroom. Premium finishes or layout changes can raise the total to RM25,000–RM50,000+, and the work typically takes 7–12 working days. We pressure-test the lines before and after, document the flood test, and the waterproofing carries the standard written warranty."
   },
   {
     slug: "old-kitchen-cabinet-plumbing-damage",
@@ -1970,7 +1970,7 @@ export const extraProblemPages: ProblemDetail[] = [
       { q: "What is the best material for under-sink kitchen cabinets to prevent water damage?", a: "Aluminium carcasses or high-grade marine plywood with waterproof laminate and internal aluminium foil liners provide the best resistance against future plumbing drips." },
       { q: "Can I replace just the water-damaged sink base cabinet without redoing the entire kitchen?", a: "Yes. KL Servis Rumah can modularly dismantle and replace the damaged sink carcass while preserving your existing solid countertop and surrounding cabinets." },
       { q: "Do kitchen renovations require upgrading electrical points and wiring?", a: "Yes. Older kitchens often lack dedicated 15A/20A circuits for induction hobs, built-in ovens, and dishwashers. Upgrading wiring prevents dangerous MCB tripping." },
-      { q: "How much does it cost to fix a water-damaged sink cabinet in KL?", a: "Sink plumbing leak repair and base reinforcement start from RM 450–RM 900, while custom waterproof aluminium sink cabinet replacement ranges from RM 1,200 to RM 2,800." }
+ { q: "How much does it cost to fix a water-damaged sink cabinet ?", a: "Sink plumbing leak repair and base reinforcement start from RM 450–RM 900, while custom waterproof aluminium sink cabinet replacement ranges from RM 1,200 to RM 2,800." }
     ],
     overview: "A kitchen sink cabinet that has swollen, rotted, or gone soft at the base is the kitchen's most common slow failure — and it is almost always water that has been winning for years. The bottle trap drips, the flexible hose weeps at the connection, the mixer tap base seeps, and the chipboard or MDF carcass soaks it up every single day until the base has collapsed. It is also the kitchen's most common electrical fault in older homes: a layout with too few sockets, shared circuits, and no dedicated line for the oven or the induction hob, so the breaker trips every time the cooktop, the kettle, and the oven run together. The good news: the sink base can be replaced on its own without redoing the kitchen, and the plumbing and electrical upgrades can be done in the same visit.",
     diyChecks: [
@@ -2015,7 +2015,7 @@ export const extraProblemPages: ProblemDetail[] = [
       { q: "Why must concrete subfloors be leveled before laying SPC or vinyl flooring?", a: "SPC click-lock and vinyl flooring are semi-rigid. If installed over dips or ridges, the locking tongue-and-groove joints experience cyclic stress, breaking and causing seams to separate." },
       { q: "What is self-leveling cement compound and how does it work?", a: "Self-leveling compound is a polymer-modified, free-flowing cementitious slurry that flows into low spots under gravity, curing into a dense, glassy-flat surface ready for flooring within 24 hours." },
       { q: "Can self-leveling compound be applied over old tiles?", a: "Yes, provided the existing tiles are solid, non-hollow, degreased, and treated with an epoxy or polymer bonding primer for mechanical adhesion." },
-      { q: "How much does floor leveling and screeding cost in KL & Selangor?", a: "Minor cement patch leveling starts from RM 3.50–RM 5.50 per sq ft, while premium self-leveling underlayment ranges from RM 6.50 to RM 12.00 per sq ft depending on required thickness." }
+ { q: "How much does floor leveling and screeding cost ?", a: "Minor cement patch leveling starts from RM 3.50–RM 5.50 per sq ft, while premium self-leveling underlayment ranges from RM 6.50 to RM 12.00 per sq ft depending on required thickness." }
     ],
     overview: "An uneven subfloor is the quiet killer of new flooring. SPC click-lock and vinyl planks are semi-rigid: they need a flat base, and where the concrete has bumps, hollow dips, or wave patterns over 3 mm, the locking joints flex under every step. The result is a floor that bounces, clicks, and — within a season or two — pops its seams and lifts its edges. The same uneven base also ruins ceramic tile: hollow sounds, cracked grout, and tiles that ring when tapped. The fix is to level the base properly: grind down the high spots, clean the dust, prime for adhesion, and pour a self-leveling compound that flows itself flat and cures into a dense, glassy surface. It is the one prep job in a flooring project that you genuinely cannot DIY-ify without the right tools and material.",
     diyChecks: [
@@ -2060,7 +2060,7 @@ export const extraProblemPages: ProblemDetail[] = [
       { q: "How do I know if a wall crack is cosmetic or structural?", a: "Cosmetic hairline cracks are usually under 1mm and stay within the plaster layer. Structural settlement cracks are wider (>3mm), step along brick mortar joints, go through the wall, or cause doors to stick." },
       { q: "Why do kitchen extensions often crack along the joint with the main house?", a: "New extensions settle at a different rate than the original decades-old house foundation. If starter rebar was omitted, thermal movement and soil settlement create a visible separation line." },
       { q: "Can a cracked brick wall be repaired permanently without rebuilding?", a: "Yes. Once settlement has stabilized, helical rebar stitching embedded in polymer resin locks the masonry together, followed by flexible joint sealing and skim coat repainting." },
-      { q: "How much does masonry wall crack repair cost in KL & Selangor?", a: "Localized crack stitching and skim replastering start from RM 600–RM 1,200 per crack line, while extensive structural joint reinforcement and stabilization range from RM 2,200 to RM 4,500+." }
+ { q: "How much does masonry wall crack repair cost ?", a: "Localized crack stitching and skim replastering start from RM 600–RM 1,200 per crack line, while extensive structural joint reinforcement and stabilization range from RM 2,200 to RM 4,500+." }
     ],
     overview: "A diagonal, stepped crack running along brick joints — or a growing gap where a kitchen extension meets the main house — is the masonry version of a settlement conversation, and it is the one crack you should not treat as cosmetic. Unlike a hairline paint crack, a masonry settlement crack is the wall itself moving: the extension's footing has settled at a different rate from the original house, the starter bars that should have tied the two together were omitted, and every thermal cycle and every monsoon season opens the joint a little more. The risk is not the crack's appearance but its progression — a crack that is still moving after a year of monitoring is an active structural issue, not a finishing one. The proper response is to stop the movement (stitching or, in the serious case, underpinning assessment), then seal, mesh, and finish the joint so it can flex without opening again.",
     diyChecks: [

@@ -296,7 +296,7 @@ function buildAeoFaq(): string {
         "plumbing"
       )}, plaster ceiling repair from ${priced("ceiling")}, waterproofing from ${priced(
         "waterproofing"
-      )}, painting from ${priced("painting")} per room, electrical from ${priced(
+      )}, painting from ${priced("painting")}, electrical from ${priced(
         "electrical"
       )}, aircon servicing from ${priced("aircon")}, and full-house renovation from ${priced(
         "house-renovation"
@@ -367,7 +367,7 @@ function buildAeoFaq(): string {
     ],
     [
       "How much does house painting cost?",
-      `Interior painting starts from ${priced("painting")} per room; exterior and full-house repaints are priced per scope in the painting cost guide at ${url(
+      `Interior painting starts from ${priced("painting")}; exterior and full-house repaints are priced per scope in the painting cost guide at ${url(
         "/services/painting/cost"
       )}, which includes paint quantity and wall-area calculators.`
     ],
@@ -480,7 +480,7 @@ function buildSiteSummary() {
       indexablePages: indexablePageCount
     },
     pricingPrinciple:
-      "fair standard Malaysian pricing, itemised and confirmed in writing before work begins",
+      "fair, itemised pricing confirmed in writing before work begins",
     hours: siteConfig.hours,
     languages: ["en-MY", "ms-MY", "zh-MY"],
     generatedFrom: "config/site.ts, config/services-data.ts, config/area-data.ts, config/problem-data.ts"

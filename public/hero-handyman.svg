@@ -19,7 +19,7 @@
   <!-- Text -->
   <text x="80" y="200" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#E0F2FE" letter-spacing="4">PREMIUM HOME SERVICES</text>
   <text x="80" y="280" font-family="Arial, sans-serif" font-size="72" font-weight="900" fill="#ffffff" letter-spacing="-1">Handyman Services</text>
-  <text x="80" y="350" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#E0F2FE">TV Mounting • Furniture Assembly • Odd Jobs • From RM 150</text>
+  <text x="80" y="350" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#E0F2FE">TV Mounting • Furniture Assembly • Odd Jobs • From RM 280</text>
   <!-- Badge -->
   <rect x="80" y="400" width="200" height="44" rx="22" fill="#fff" opacity="0.15"/>
   <text x="180" y="428" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">Same-Day Service</text>

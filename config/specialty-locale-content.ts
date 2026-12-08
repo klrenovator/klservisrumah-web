@@ -59,7 +59,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah pembaikan retak dinding termasuk?", a: "Retakan halus, lubang paku dan kesan kecil termasuk dalam persediaan standard. Retakan struktur besar atau kerosakan lembapan memerlukan sebut harga berasingan." },
         { q: "Adakah anda menyediakan konsultasi warna?", a: "Ya, pengurus projek kami membawa katalog warna fizikal ke tapak untuk membantu anda memilih skema warna dalaman yang moden dan sesuai dengan pencahayaan rumah anda." },
       ],
-      metaTitle: "Pengecatan Dalaman Rumah KL & Selangor | Harga Dari RM450",
+      metaTitle: "Pengecatan Dalaman Rumah | Harga Dari RM650",
       metaDesc: "Pengecatan dinding dalaman premium di KL & Selangor. Cat Nippon, Dulux atau Jotun, persediaan dinding penuh, perlindungan perabot & jaminan bertulis. Dapatkan sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -86,7 +86,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "是否包含墙面裂缝修补？", a: "细裂缝、钉孔与小瑕疵均包含在标准处理内。结构性大裂缝或潮气损坏需另行报价。" },
         { q: "是否提供配色咨询？", a: "是的，我们的项目经理会携带实体色卡到现场，协助您根据家中光线选择现代室内配色方案。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪室内墙面油漆 | 起价RM450",
+      metaTitle: "室内墙面油漆 | 起价RM650",
       metaDesc: "吉隆坡与雪兰莪优质室内墙面油漆。立邦、多乐士或佐敦涂料，完整墙面处理，家具保护与书面保修。通过WhatsApp获取免费报价。",
     },
   },
@@ -115,7 +115,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Cat apa yang terbaik untuk dinding panas?", a: "Kami mengesyorkan sistem eksterior tahan cuaca dengan sealer dan topcoat tahan UV daripada jenama terkemuka." },
         { q: "Bagaimana anda mengendalikan dinding tinggi?", a: "Untuk dinding tinggi, kami menggunakan tangga, scaffold atau perancah yang selamat mengikut keperluan, dengan langkah keselamatan pekerja yang ketat." },
       ],
-      metaTitle: "Pengecatan Rumah Eksterior KL & Selangor | Harga Dari RM2,200",
+      metaTitle: "Pengecatan Rumah Eksterior | Harga Dari RM2,200",
       metaDesc: "Pengecatan eksterior tahan cuaca di KL & Selangor. Pencucian tekanan, rawatan kulat, sealer anti-alkali & cat tahan UV. Jaminan bertulis. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -142,7 +142,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "什么涂料最适合炎热外墙？", a: "我们推荐采用优质品牌、含封闭底漆与抗紫外线面漆的耐候外墙系统。" },
         { q: "如何处理高处墙面？", a: "对于高处墙面，我们会根据需要使用安全的梯子、脚手架或升降平台，并严格落实工人安全措施。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪房屋外墙油漆 | 起价RM2,200",
+      metaTitle: "房屋外墙油漆 | 起价RM2,200",
       metaDesc: "吉隆坡与雪兰莪耐候外墙油漆。高压清洗、霉菌处理、防碱底漆与抗紫外线涂料。书面保修。WhatsApp免费报价。",
     },
   },
@@ -171,7 +171,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah anda memadankan warna jenama korporat?", a: "Ya, kami boleh memadankan warna jenama atau korporat anda dengan tepat menggunakan sistem pencampuran warna profesional." },
         { q: "Adakah perabot dan peralatan dilindungi?", a: "Ya, kami melindungi lantai, perabot, komputer dan peralatan dengan kain penutup berat sebelum kerja bermula." },
       ],
-      metaTitle: "Pengecatan Komersial & Pejabat KL | Atas Sebut Harga",
+      metaTitle: "Pengecatan Komersial & Pejabat | Atas Sebut Harga",
       metaDesc: "Pengecatan pejabat, kedai & ruang runcit di KL & Selangor. Jadual ketat, cat berbau rendah, padanan warna jenama & gangguan minimum. Sebut harga percuma.",
     },
     zh: {
@@ -227,7 +227,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah ini termasuk dalam pakej pengecatan?", a: "Pembaikan retakan kecil termasuk dalam persediaan pengecatan standard. Pembaikan meluas atau rawatan lembapan disebutharga berasingan." },
         { q: "Berapa lama sebelum boleh mengecat?", a: "Pengisi dan sealer perlu kering mengikut spesifikasi produk, biasanya beberapa jam hingga sehari, sebelum topcoat disapu." },
       ],
-      metaTitle: "Pembaikan Retak & Lembapan Dinding KL | Harga Dari RM180",
+      metaTitle: "Pembaikan Retak & Lembapan Dinding | Harga Dari RM180",
       metaDesc: "Mengisi retakan, merawat lembapan & menyedia dinding sebelum mengecat di KL & Selangor. Elakkan cat mengelupas & kesan air. Sebut harga percuma.",
     },
     zh: {
@@ -254,7 +254,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "是否包含在油漆套餐内？", a: "小裂缝修补包含在标准油漆准备工序中。大规模修补或潮气处理需另行报价。" },
         { q: "修补后多久可以油漆？", a: "填缝料与封闭底漆需按产品说明干燥，通常数小时至一天，之后才能涂刷面漆。" },
       ],
-      metaTitle: "吉隆坡墙面裂缝与潮湿修补 | 起价RM180",
+      metaTitle: "墙面裂缝与潮湿修补 | 起价RM180",
       metaDesc: "吉隆坡与雪兰莪油漆前墙面裂缝填补、潮气处理与表面准备。防止剥落与水痕。免费报价。",
     },
   },
@@ -278,12 +278,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "Pemeriksaan & Serahan", desc: "Kawasan dibersihkan, semakan bersama dijalankan dan unit diserahkan dalam keadaan bersih." },
       ],
       faqs: [
-        { q: "Berapa harga untuk mengecat kondominium saya?", a: "Kami menilai harga per bilik bermula dari RM 450, bergantung pada saiz, keadaan dinding, ketinggian siling dan jenis cat. Sebut harga penuh diberikan selepas pemeriksaan tapak atau konsultasi WhatsApp." },
+        { q: "Berapa harga untuk mengecat kondominium saya?", a: "Kami menilai harga per bilik bermula dari RM 650, bergantung pada saiz, keadaan dinding, ketinggian siling dan jenis cat. Sebut harga penuh diberikan selepas pemeriksaan tapak atau konsultasi WhatsApp." },
         { q: "Bolehkah anda menguruskan akses lif untuk bangunan bertingkat?", a: "Ya, kami menyelaras akses lif dan koridor dengan pihak pengurusan bangunan serta menguruskan sisa kerja mengikut peraturan bangunan strata." },
         { q: "Apakah jenis cat yang sesuai untuk apartmen?", a: "Kami mengesyorkan cat boleh basuh berbau rendah daripada jenama premium, yang sesuai untuk unit berhawa dingin dan rumah yang ada anak kecil." },
         { q: "Berapa lama masa untuk mengecat unit 1,000 kaki persegi?", a: "Unit sekitar 1,000 kaki persegi biasanya mengambil 2 hingga 3 hari, termasuk persediaan, pengeringan antara lapisan dan pembersihan akhir." },
       ],
-      metaTitle: "Pengecatan Kondominium & Apartmen KL | Sebut Harga Percuma",
+      metaTitle: "Pengecatan Kondominium & Apartmen | Sebut Harga Percuma",
       metaDesc: "Pengecatan dalaman kondominium & apartmen di KL & Selangor. Perancangan akses lif, perlindungan perabot penuh, cat boleh basuh & jaminan bertulis. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -305,7 +305,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "检查与交接", desc: "清洁场地、进行联合检查并以整洁状态交付单元。" },
       ],
       faqs: [
-        { q: "粉刷我的公寓要多少钱？", a: "我们按房间评估，从 RM 450 起，具体视面积、墙面状况、层高与涂料类型而定。现场勘查或 WhatsApp 咨询后提供完整报价。" },
+        { q: "粉刷我的公寓要多少钱？", a: "我们按房间评估，从 RM 650 起，具体视面积、墙面状况、层高与涂料类型而定。现场勘查或 WhatsApp 咨询后提供完整报价。" },
         { q: "你们能协调高层建筑的电梯通行吗？", a: "可以，我们与物业管理协调电梯和走廊通行，并按照分层管理规定处理施工垃圾。" },
         { q: "适合公寓使用什么涂料？", a: "我们推荐优质品牌的可擦洗低气味涂料，适合空调单元与有孩子的家庭。" },
         { q: "粉刷约 1,000 平方英尺的单元需要多长时间？", a: "约 1,000 平方英尺的单元通常需要 2 至 3 天，包括准备工作、层间干燥时间与最终清洁。" },
@@ -339,7 +339,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana anda merawat kesan air pada siling?", a: "Kami mengenal pasti punca, mengeringkan kawasan, merawat noda dan menyapu primer penyekat supaya noda tidak tembus semula." },
         { q: "Adakah anda mengecat siling lama yang mengelupas?", a: "Ya, kami mengikis cat yang mengelupas, mengamplas dan menyediakan permukaan sebelum mengecat semula untuk lekatan yang baik." },
       ],
-      metaTitle: "Pengecatan Siling KL & Selangor | Sebut Harga Percuma",
+      metaTitle: "Pengecatan Siling | Sebut Harga Percuma",
       metaDesc: "Pengecatan siling dalaman di KL & Selangor. Rawatan kesan air & kulat, primer penyekat & cat siling boleh basuh. Jaminan bertulis. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -395,7 +395,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama masa untuk menyediakan sebuah bilik?", a: "Sebuah bilik biasa biasanya mengambil masa beberapa jam hingga sehari untuk persediaan penuh, bergantung pada keadaan dinding." },
         { q: "Adakah persediaan termasuk dalam pakej pengecatan anda?", a: "Persediaan asas seperti menampal retakan halus dan menyapu primer termasuk dalam pakej pengecatan standard kami." },
       ],
-      metaTitle: "Persediaan & Primer Dinding KL | Sebut Harga",
+      metaTitle: "Persediaan & Primer Dinding | Sebut Harga",
       metaDesc: "Persediaan dinding profesional di KL & Selangor—mengisi retakan, mengamplas, menyekat lembapan & menyapu primer. Untuk kemasan cat yang sekata dan tahan lama. Sebut harga percuma.",
     },
     zh: {
@@ -451,7 +451,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa harga untuk dinding ciri?", a: "Harga bergantung pada saiz dinding dan kerumitan kemasan. Kami menyediakan sebut harga selepas pemeriksaan." },
         { q: "Bolehkah saya menukar dinding ciri kemudian?", a: "Ya, dinding ciri boleh dicat semula bila-bila masa. Warna aksen biasanya mudah diganti dengan pengecatan semula standard." },
       ],
-      metaTitle: "Pengecatan Dinding Ciri KL & Selangor | Sebut Harga",
+      metaTitle: "Pengecatan Dinding Ciri | Sebut Harga",
       metaDesc: "Kemasan dinding ciri berpereka di KL & Selangor—warna aksen, kesan dua nada, tekstur & kemasan tiruan. Konsultasi warna & jaminan bertulis. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -509,7 +509,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana jika papan perlu diganti?", a: "Papan yang lembut atau berkulat akan diganti dengan papan kalis lembapan baharu untuk memastikan keselamatan dan ketahanan." },
         { q: "Berapa lama masa pembaikan?", a: "Pembaikan siling biasa mengambil masa 1–2 hari bergantung pada saiz kerosakan dan keperluan penggantian papan." },
       ],
-      metaTitle: "Pembaikan Siling Rosak Air KL | Harga Dari RM180",
+      metaTitle: "Pembaikan Siling Rosak Air | Harga Dari RM180",
       metaDesc: "Pembaikan siling bernoda, kendur atau rosak air di KL & Selangor. Pengesanan punca, penggantian papan kalis lembapan & kemasan semula. Sebut harga percuma.",
     },
     zh: {
@@ -536,7 +536,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "如果需要更换板材怎么办？", a: "软化或发霉的板材将更换为新的防潮板材，以确保安全与耐久。" },
         { q: "维修需要多长时间？", a: "常见天花板维修约需1至2天，具体取决于损坏范围与板材更换需求。" },
       ],
-      metaTitle: "吉隆坡受潮天花板维修 | 起价RM180",
+      metaTitle: "受潮天花板维修 | 起价RM180",
       metaDesc: "吉隆坡与雪兰莪有污渍、下垂或受潮天花板的维修。源头检测、防潮板材更换与饰面重做。免费报价。",
     },
   },
@@ -565,7 +565,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Papan apa yang anda gunakan?", a: "Kami menggunakan papan gypsum berkualiti, termasuk papan kalis lembapan untuk kawasan seperti bilik air dan dapur." },
         { q: "Adakah kemasan skim coat termasuk?", a: "Ya, tape sambungan dan skim coat termasuk untuk memastikan permukaan rata dan licin sebelum dicat." },
       ],
-      metaTitle: "Pemasangan Siling Plaster KL & Selangor | Sebut Harga",
+      metaTitle: "Pemasangan Siling Plaster | Sebut Harga",
       metaDesc: "Pemasangan siling plaster moden di KL & Selangor. Kerangka aras laser, papan gypsum, skim coat licin & penyelarasan downlight. Sebut harga percuma.",
     },
     zh: {
@@ -621,7 +621,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah pintu dimasukkan dalam sekatan?", a: "Ya, kami boleh menyediakan pembukaan pintu dan memasang bingkai pintu sebagai sebahagian daripada pembinaan sekatan." },
         { q: "Adakah kemasan licin termasuk?", a: "Ya, tape sambungan dan skim coat termasuk supaya permukaan sedia untuk dicat." },
       ],
-      metaTitle: "Dinding Sekatan Gypsum KL & Selangor | Sebut Harga",
+      metaTitle: "Dinding Sekatan Gypsum | Sebut Harga",
       metaDesc: "Pembinaan dinding sekatan gypsum untuk rumah & pejabat di KL & Selangor. Kerangka logam, rockwool penebat bunyi & kemasan licin. Sebut harga percuma.",
     },
     zh: {
@@ -677,7 +677,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama masa untuk memasang L-box?", a: "L-box untuk satu bilik biasanya mengambil masa 1–2 hari, termasuk kerangka, papan dan kemasan." },
         { q: "Adakah ini termasuk dalam pakej siling?", a: "L-box dan cornice biasanya disebutharga berasingan daripada siling rata kerana kerja reka bentuk dan pencahayaan tambahan." },
       ],
-      metaTitle: "Cornice & L-Box Lampu Tersembunyi KL | Sebut Harga",
+      metaTitle: "Cornice & L-Box Lampu Tersembunyi | Sebut Harga",
       metaDesc: "Pemasangan cornice & L-box dengan lampu tersembunyi di KL & Selangor. Pencahayaan siling moden & mewah, kemasan licin. Sebut harga percuma.",
     },
     zh: {
@@ -735,7 +735,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama masa untuk memasang siling rata sebuah bilik?", a: "Siling rata sebuah bilik biasa mengambil masa 2–4 hari, termasuk kerangka, papan, skim coat dan pengeringan." },
         { q: "Adakah panel akses disediakan?", a: "Ya, kami menyediakan panel akses pada kedudukan strategik supaya pendawaian dan penyelenggaraan mudah dijalankan." },
       ],
-      metaTitle: "Siling Plaster Rata KL & Selangor | Harga Dari RM10/kaki",
+      metaTitle: "Siling Plaster Rata | Harga Dari RM14/kaki",
       metaDesc: "Pemasangan siling plaster rata satu aras di KL & Selangor. Kerangka GI kalis karat, papan gypsum berkualiti, kemasan skim licin sedia cat. Sebut harga percuma.",
     },
     zh: {
@@ -762,7 +762,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "安装一间房间的平顶天花需要多久？", a: "一间标准房间通常需要2至4天，包括龙骨、板材、披灰与干燥时间。" },
         { q: "是否提供检修口？", a: "是的，我们会在关键位置设置检修口，便于日后布线维修与维护。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪平顶石膏天花 | 每平方尺RM10起",
+      metaTitle: "平顶石膏天花 | 每平方尺RM14起",
       metaDesc: "吉隆坡与雪兰莪单层平顶石膏天花安装。防锈GI龙骨、优质石膏板、平滑披灰可涂刷。免费报价。",
     },
   },
@@ -791,7 +791,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa tinggi aras siling yang disyorkan?", a: "Ketinggian bergantung pada siling asal; aras biasanya turun 2 hingga 4 inci setiap peringkat supaya ruang tidak terasa rendah." },
         { q: "Adakah siling bertingkat lebih mahal?", a: "Siling bertingkat dan L-box memerlukan lebih banyak kerangka dan kerja kemasan, jadi harganya lebih tinggi daripada siling rata, bergantung pada kerumitan reka bentuk." },
       ],
-      metaTitle: "Siling Bertingkat & L-Box KL | Harga Dari RM14/kaki",
+      metaTitle: "Siling Bertingkat & L-Box | Harga Dari RM14/kaki",
       metaDesc: "Siling bertingkat dan L-box dengan jalur LED tersembunyi di KL & Selangor. Reka bentuk moden, kerangka kukuh, kemasan licin. Sebut harga percuma.",
     },
     zh: {
@@ -818,7 +818,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "推荐吊顶高度多少？", a: "视原有天花高度而定；每层通常下降约2至4英寸，以免空间显得压抑。" },
         { q: "分层吊顶是否更贵？", a: "分层吊顶与L-Box需要更多龙骨与饰面工作，因此比平顶更贵，具体取决于设计的复杂程度。" },
       ],
-      metaTitle: "吉隆坡分层与L-Box吊顶 | 每平方尺RM14起",
+      metaTitle: "分层与L-Box吊顶 | 每平方尺RM14起",
       metaDesc: "吉隆坡与雪兰莪分层吊顶与隐藏LED灯带L-Box。现代设计、坚固龙骨、平滑饰面。免费报价。",
     },
   },
@@ -847,7 +847,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah siling melengkung lebih mahal?", a: "Ya, siling melengkung memerlukan kerja membentuk papan dan kemasan yang lebih tinggi, jadi harganya lebih tinggi daripada siling rata." },
         { q: "Berapa lama masa untuk memasangnya?", a: "Siling cove atau melengkung biasanya mengambil masa 3–5 hari bergantung pada saiz dan kerumitan lengkung." },
       ],
-      metaTitle: "Siling Cove & Melengkung KL | Harga Dari RM22/kaki",
+      metaTitle: "Siling Cove & Melengkung | Harga Dari RM22/kaki",
       metaDesc: "Siling cove, melengkung & barrel tersuai di KL & Selangor. Pencahayaan ambien mewah, kemasan licin tanpa sambungan. Sebut harga percuma.",
     },
     zh: {
@@ -874,7 +874,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "弧形吊顶是否更贵？", a: "是的，弧形吊顶需要更多板材成形与饰面工艺，因此价格高于平顶。" },
         { q: "安装需要多长时间？", a: "灯槽或弧形吊顶通常需要3至5天，具体取决于面积与曲线的复杂程度。" },
       ],
-      metaTitle: "吉隆坡弧形与灯槽吊顶 | 每平方尺RM22起",
+      metaTitle: "弧形与灯槽吊顶 | 每平方尺RM22起",
       metaDesc: "吉隆坡与雪兰莪定制灯槽、弧形与拱形吊顶。奢华环境照明，无缝平滑饰面，工艺精湛。免费报价。",
     },
   },
@@ -903,7 +903,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana jika kerangka juga rosak?", a: "Kami akan mengukuhkan atau menggantikan bahagian kerangka yang rosak untuk memastikan siling stabil dan selamat." },
         { q: "Berapa lama masa untuk membaiki siling?", a: "Pembaikan siling biasa mengambil masa 1–2 hari bergantung pada saiz kerosakan dan keperluan penggantian." },
       ],
-      metaTitle: "Pembaikan & Skim Semula Siling KL | Harga Dari RM8/kaki",
+      metaTitle: "Pembaikan & Skim Semula Siling | Harga Dari RM8/kaki",
       metaDesc: "Pembaikan siling rosak air, kendur & retak di KL & Selangor. Penggantian papan, rawatan kulat & skim semula licin. Sebut harga percuma.",
     },
     zh: {
@@ -930,7 +930,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "如果龙骨也损坏了怎么办？", a: "我们会加固或更换受损的龙骨部位，确保天花板稳固安全。" },
         { q: "维修天花板需要多长时间？", a: "常见天花板维修约需1至2天，具体取决于损坏范围与更换需求。" },
       ],
-      metaTitle: "吉隆坡天花板维修与重新披灰 | 每平方尺RM8起",
+      metaTitle: "天花板维修与重新披灰 | 每平方尺RM8起",
       metaDesc: "吉隆坡与雪兰莪受潮、下垂与开裂天花板的维修。板材更换、霉斑处理与平滑披灰。免费报价。",
     },
   },
@@ -962,7 +962,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah saya perlu memecahkan jubin saya?", a: "Tidak. Kaedah ini direka khusus untuk mengelakkan pemecahan jubin. Hanya lubang kecil 10mm digerudi dari bawah slab (siling bilik bawah)." },
         { q: "Berapa lama proses ini mengambil masa?", a: "Kebanyakan kerja grouting PU untuk satu kawasan boleh disiapkan dalam satu hari, dengan ujian kolam dijalankan selama 24–48 jam selepas itu." },
       ],
-      metaTitle: "Grouting Suntikan PU KL & Selangor | Harga Dari RM300/titik",
+      metaTitle: "Grouting Suntikan PU | Harga Dari RM380/titik",
       metaDesc: "Grouting suntikan tekanan tinggi PU untuk kebocoran slab konkrit di KL & Selangor. Tanpa pecah jubin, pengedap kekal fleksibel. Sebut harga percuma.",
     },
     zh: {
@@ -990,7 +990,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "需要砸开我的瓷砖吗？", a: "不需要。此方法专为避免砸砖而设计。仅需从下方天花板钻取 10 毫米小孔。" },
         { q: "整个过程需要多久？", a: "大多数单区域的 PU 灌浆可在一天内完成，之后进行 24–48 小时蓄水测试。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪 PU 灌浆注射 | 每点 RM300 起",
+      metaTitle: "PU 灌浆注射 | 每点 RM380 起",
       metaDesc: "吉隆坡与雪兰莪混凝土板漏水的 PU 高压灌浆。无需凿砖，永久柔韧密封。免费报价。",
     },
   },
@@ -1004,7 +1004,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         "Membran kalis air berbilang lapisan (simen atau akrilik bertetulang gentian)",
         "Persediaan substrat sehingga konkrit mentah untuk lekatan maksimum",
         "Ujian kolam air 24–48 jam sebelum jubin dipasang",
-        "Rawatan sudut dan sendi dengan bahan fleksibel untuk mengelakkan retak",
+        "Rawatan sudut dan sendengan bahan fleksibel untuk mengelakkan retak",
         "Jaminan bertulis sehingga 5 tahun terhadap kebocoran",
       ],
       process: [
@@ -1020,7 +1020,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah anda mengalis air tanpa menanggalkan jubin?", a: "Terdapat produk kalis air permukaan (clear sealant) yang boleh disapu di atas jubin sedia ada, tetapi ia hanya penyelesaian sementara (6–12 bulan). Untuk penyelesaian kekal, jubin perlu ditanggalkan." },
         { q: "Berapa lama proses ini mengambil masa?", a: "Kalis air bilik air standard (tidak termasuk penanggalan dan pemasangan jubin) mengambil masa 2–3 hari, termasuk ujian kolam 24–48 jam." },
       ],
-      metaTitle: "Kalis Air Bilik Air KL & Selangor | Harga Dari RM1,000",
+      metaTitle: "Kalis Air Bilik Air | Harga Dari RM1,000",
       metaDesc: "Kalis air bilik air & kawasan basah profesional di KL & Selangor. Membran berbilang lapisan, ujian kolam 48 jam, jaminan 5 tahun. Sebut harga percuma.",
     },
     zh: {
@@ -1048,7 +1048,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "可以不砸砖做防水吗？", a: "市面上有透明密封剂可直接涂在现有瓷砖上，但只是临时方案（6–12 个月）。要永久解决，必须砸砖。" },
         { q: "整个过程需要多久？", a: "标准浴室防水（不含砸砖与铺砖）约需 2–3 天，包括 24–48 小时蓄水测试。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪浴室防水 | 从 RM1,000 起",
+      metaTitle: "浴室防水 | 从 RM1,000 起",
       metaDesc: "吉隆坡与雪兰莪专业浴室与湿区防水。多层防水层、48 小时蓄水测试、5 年保修。免费报价。",
     },
   },
@@ -1078,7 +1078,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah anda boleh mengalis air di atas membran lama?", a: "Bergantung pada keadaan membran lama. Jika ia masih kukuh dan tidak mengelupas, kami boleh menyapu sistem baharu di atasnya. Jika ia telah gagal, ia perlu ditanggalkan dahulu." },
         { q: "Bolehkah anda mengalis air bumbung yang mempunyai genangan air?", a: "Ya, tetapi genangan air perlu ditangani dahulu dengan penambahbaikan cerun (screed) supaya air boleh mengalir ke saliran. Membran tidak boleh direndam secara kekal." },
       ],
-      metaTitle: "Kalis Air Bumbung & Slab KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Kalis Air Bumbung & Slab | Atas Sebut Harga",
       metaDesc: "Kalis air bumbung rata & slab konkrit di KL & Selangor. Membran akrilik atau torch-on, ujian kolam 48 jam, jaminan 5 tahun. Sebut harga percuma.",
     },
     zh: {
@@ -1135,7 +1135,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah rawatan ini kekal?", a: "Rawatan penghadang epoksi atau kristal adalah sangat tahan lama (5–10 tahun). Walau bagaimanapun, jika punca kelembapan (contohnya kebocoran paip) tidak diselesaikan, simptom boleh muncul semula." },
         { q: "Bolehkah anda memasang penghadang kalis lembapan fizikal?", a: "Ya, untuk kes rising damp yang teruk, kami boleh memasang penghadang kalis lembapan fizikal (damp-proof course) dengan menyuntik bahan kimia atau memasang membran fizikal pada dinding." },
       ],
-      metaTitle: "Pembaikan Lembapan & Kesan Garam Dinding KL | Dari RM350",
+      metaTitle: "Pembaikan Lembapan & Kesan Garam Dinding | Dari RM350",
       metaDesc: "Pembaikan dinding lembap, cat mengelupas & kesan garam di KL & Selangor. Penghadang epoksi, rawatan garam & pengecatan semula. Sebut harga percuma.",
     },
     zh: {
@@ -1162,7 +1162,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "这种处理是永久的吗？", a: "环氧或结晶型屏障处理非常耐久（5–10 年）。但如果潮气源头（如管道漏水）未解决，症状可能再次出现。" },
         { q: "可以安装物理防潮层吗？", a: "可以，对于严重的毛细返潮，我们可通过注射化学品或在墙体安装物理隔膜来加装防潮层。" },
       ],
-      metaTitle: "吉隆坡墙面潮湿与盐析修复 | 从 RM350 起",
+      metaTitle: "墙面潮湿与盐析修复 | 从 RM350 起",
       metaDesc: "吉隆坡与雪兰莪潮湿墙面、油漆剥落与盐析修复。环氧屏障、盐分处理与重新涂刷。免费报价。",
     },
   },
@@ -1192,7 +1192,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Mengapa tandas saya bocor ke siling bawah?", a: "Punca biasa termasuk cerun floor trap yang salah, membran gagal pada sudut dan penembusan paip, atau grout retak. Kami membetulkan kesemuanya semasa kerja kalis air penuh." },
         { q: "Adakah kalis air tandas datang dengan jaminan?", a: "Ya, kerja kalis air lengkap membawa jaminan bertulis sehingga 5 tahun terhadap kebocoran berulang, tertakluk pada skop kerja yang diluluskan." },
       ],
-      metaTitle: "Kalis Air Tandas KL & Selangor | Harga Dari RM900",
+      metaTitle: "Kalis Air Tandas | Harga Dari RM1,000",
       metaDesc: "Kalis air tandas/WC profesional di KL & Selangor. Pembetulan cerun, membran 3 lapis, ujian kolam 48 jam. Jaminan sehingga 5 tahun. Sebut harga percuma.",
     },
     zh: {
@@ -1220,7 +1220,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "为什么马桶会漏到楼下天花板？", a: "常见原因包括地漏坡度不对、阴阳角与管道穿透处防水失效，或美缝开裂。我们在完整防水中会一并处理。" },
         { q: "马桶防水有保修吗？", a: "有。完整防水工程享有最长 5 年的书面防漏水保修，以已批准的施工范围为准。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪马桶防水 | 从 RM900 起",
+      metaTitle: "马桶防水 | 从 RM1,000 起",
       metaDesc: "吉隆坡与雪兰莪专业马桶/WC 防水。坡度修正、3 层防水膜、48 小时蓄水测试。长达 5 年保修。免费报价。",
     },
   },
@@ -1250,7 +1250,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana anda mengelakkan air bertakung di balkoni?", a: "Kami membetulkan cerun ke arah floor trap dan memastikan saliran tidak tersumbat. Air bertakung adalah punca utama kegagalan balkoni, jadi ia ditangani sebelum membran." },
         { q: "Berapa lama kalis air balkoni bertahan?", a: "Membran profesional dengan topcoat tahan UV biasanya bertahan 5–10 tahun dalam iklim Malaysia. Penyelenggaraan berkala memanjangkan jangka hayatnya." },
       ],
-      metaTitle: "Kalis Air Balkoni KL & Selangor | Harga Dari RM1,200",
+      metaTitle: "Kalis Air Balkoni | Harga Dari RM1,200",
       metaDesc: "Kalis air balkoni terbuka, kotak penanam & teres bumbung di KL & Selangor. Membran tahan UV, semakan saliran, ujian kolam 48 jam. Sebut harga percuma.",
     },
     zh: {
@@ -1278,7 +1278,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "如何避免阳台积水？", a: "我们修正指向地漏的坡度并确保排水口不堵塞。积水是阳台失效的主因，因此会在施工前处理。" },
         { q: "阳台防水能用多久？", a: "配抗紫外线面层的优质防水层在马来西亚气候下通常可用 5–10 年。定期维护可延长使用寿命。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪阳台防水 | 从 RM1,200 起",
+      metaTitle: "阳台防水 | 从 RM1,200 起",
       metaDesc: "吉隆坡与雪兰莪开放阳台、花池与屋顶露台防水。抗紫外线防水层、排水检查、48 小时蓄水测试。免费报价。",
     },
   },
@@ -1308,7 +1308,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana anda merawat retakan pada porch kereta?", a: "Kami bersihkan retakan, sapu sealant fleksibel untuk membolehkan pergerakan, kemudian sapu sistem membran di atasnya supaya retakan tidak kembali membocorkan air." },
         { q: "Berapa lama sistem ini bertahan?", a: "Sistem membran simenan dengan topcoat tahan UV biasanya bertahan 5–10 tahun pada slab terdedah, tertakluk kepada penyelenggaraan dan keadaan saliran." },
       ],
-      metaTitle: "Kalis Air Porch Kereta & Slab Konkrit KL | Atas Sebut Harga",
+      metaTitle: "Kalis Air Porch Kereta & Slab Konkrit | Atas Sebut Harga",
       metaDesc: "Kalis air porch kereta, laluan & slab konkrit di KL & Selangor. Pengedapan retak, membran, topcoat tahan UV. Cegah karat tetulang. Sebut harga percuma.",
     },
     zh: {
@@ -1362,11 +1362,11 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "Bagaimana anda mencari punca kebocoran tanpa memecahkan dinding?", a: "Kami menggunakan kamera pengimejan terma dan meter lembapan untuk mengesan suhu dan kelembapan yang berbeza, memetakan laluan air dengan tepat dan hanya membuka kawasan yang perlu." },
-        { q: "Berapa kos untuk membetulkan kebocoran?", a: "Kos bergantung pada punca dan kawasan. Suntikan PU bermula dari RM 300/titik, membran kecil mengikut keluasan, dan pembaikan paip mengikut penyambungan. Kami memberi sebut harga tetap selepas diagnosis." },
+        { q: "Berapa kos untuk membetulkan kebocoran?", a: "Kos bergantung pada punca dan kawasan. Suntikan PU bermula dari RM 380/titik, membran kecil mengikut keluasan, dan pembaikan paip mengikut penyambungan. Kami memberi sebut harga tetap selepas diagnosis." },
         { q: "Adakah kebocoran air perlu dibaiki segera?", a: "Ya. Kebocoran yang dibiarkan boleh menyebabkan karat tetulang, siling melendut, pertumbuhan kulat dan kos pembaikan lebih tinggi. Kami mengesyorkan diagnosis dalam 24–48 jam bagi kes aktif." },
         { q: "Apakah jaminan untuk pembaikan kebocoran?", a: "Suntikan PU dan kerja membran lengkap membawa jaminan bertulis sehingga 5 tahun; pembaikan sambungan paip biasanya dilindungi jaminan kerja 30 hari." },
       ],
-      metaTitle: "Pembaikan Kebocoran Air KL & Selangor | Dari RM350",
+      metaTitle: "Pembaikan Kebocoran Air | Dari RM350",
       metaDesc: "Pembaikan kebocoran air di KL & Selangor. Pengimejan terma, suntikan PU, pembaikan paip & membran. Tanpa pecah dinding. Sebut harga percuma.",
     },
     zh: {
@@ -1390,11 +1390,11 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "如何在不砸墙的情况下找到漏水点？", a: "我们用热成像相机与湿度计检测温湿度差异，精确绘制水流路径，并只打开必要区域。" },
-        { q: "修复漏水要多少钱？", a: "费用取决于成因与范围。PU 注浆每点从 RM 300 起，局部防水层按面积计，管道修复按接头计。我们诊断后提供固定报价。" },
+        { q: "修复漏水要多少钱？", a: "费用取决于成因与范围。PU 注浆每点从 RM 380 起，局部防水层按面积计，管道修复按接头计。我们诊断后提供固定报价。" },
         { q: "漏水需要马上修吗？", a: "是的。放任不管会导致钢筋锈蚀、天花板下垂、霉菌滋生并带来更高维修成本。活跃漏水建议在 24–48 小时内诊断。" },
         { q: "漏水修复有保修吗？", a: "PU 注浆与完整防水层工程享有最长 5 年书面保修；管道接头修复通常为 30 天工艺保修。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪漏水修复 | 从 RM350 起",
+      metaTitle: "漏水修复 | 从 RM350 起",
       metaDesc: "吉隆坡与雪兰莪漏水修复。热成像诊断、PU 注浆、管道与防水层修复。无需砸墙。免费报价。",
     },
   },
@@ -1424,7 +1424,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama kerja pembaikan siling mengambil masa?", a: "Siling kepada satu bilik biasanya mengambil 1–2 hari bergantung pada keluasan dan penyediaan. Sekiranya pembaikan punca kebocoran diperlukan, tambah masa bergantung pada kerumitan." },
         { q: "Adakah anda membaiki punca kebocoran atau hanya siling?", a: "Kami sentiasa menangani punca dahulu. Membaiki siling tanpa membetulkan kebocoran hanya menangguhkan masalah dan membazir kos." },
       ],
-      metaTitle: "Pembaikan Siling Rosak Air KL & Selangor | Dari RM420",
+      metaTitle: "Pembaikan Siling Rosak Air | Dari RM420",
       metaDesc: "Pembaikan siling rosak air di KL & Selangor. Rawatan punca bocor, penggantian papan plaster & kemasan sedia cat. Sebut harga percuma.",
     },
     zh: {
@@ -1452,7 +1452,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "天花板修复需要多久？", a: "单间天花板通常需 1–2 天，视面积与准备情况而定。如需先修复漏水源头，则按复杂程度增加时间。" },
         { q: "你们既修漏水源头也修天花板吗？", a: "我们总是先处理源头。只修天花板而不解决漏水只是推迟问题，并浪费费用。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪天花板水损修复 | 从 RM420 起",
+      metaTitle: "天花板水损修复 | 从 RM420 起",
       metaDesc: "吉隆坡与雪兰莪天花板水损修复。先处理漏水源头，再更换石膏板并完成上漆前饰面。免费报价。",
     },
   },
@@ -1482,7 +1482,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah sapu semula lebih murah daripada penggantian?", a: "Ya, biasanya jauh lebih murah kerana tidak memerlukan penanggalan, pelupusan dan penyediaan substrat penuh. Ia sesuai apabila sistem sedia ada masih kukuh." },
         { q: "Adakah anda menjalankan ujian kolam selepas sapu semula?", a: "Ya, kami menjalankan ujian kolam 24–48 jam selepas sapu semula untuk mengesahkan pengedap sebelum lapisan penutup atau kemasan dipasang." },
       ],
-      metaTitle: "Pembaikan & Sapu Semula Kalis Air KL | Dari RM500",
+      metaTitle: "Pembaikan & Sapu Semula Kalis Air | Dari RM500",
       metaDesc: "Pembaikan & sapu semula membran kalis air di KL & Selangor. Penilaian, pembersihan, primer & ujian kolam. Jimat berbanding penggantian. Sebut harga percuma.",
     },
     zh: {
@@ -1510,7 +1510,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "重涂比更换便宜吗？", a: "通常便宜得多，因为无需拆除、清运与全面基层处理。它最适合旧层仍牢固的情况。" },
         { q: "重涂后会做蓄水测试吗？", a: "会。我们会在重涂后进行 24–48 小时蓄水测试，确认密封后铺饰面层。" },
       ],
-      metaTitle: "吉隆坡防水层维修与重涂 | 从 RM500 起",
+      metaTitle: "防水层维修与重涂 | 从 RM500 起",
       metaDesc: "吉隆坡与雪兰莪防水层维修与重涂。状况评估、清洁、底漆与蓄水测试。比更换更省钱。免费报价。",
     },
   },
@@ -2205,7 +2205,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       name: "Pemasangan Pancuran & Rain Shower",
       tagline: "Memasang set pancuran, rain shower, bidet tangan dan pengadun dengan pengedap yang betul, penjajaran dan ujian aliran.",
       description:
-        "Kami memasang set pancuran, rain shower siling atau dinding, bidet tangan dan pengadun mandi untuk bilik mandi baharu atau kerja penggantian. Pemasangan termasuk semakan titik bekalan air dan tekanan air, pemasangan penyambung dinding yang kukuh, pengedap yang betul untuk mencegah kebocoran ke dalam dinding, penjajaran, dan ujian aliran. Jika tekanan air rendah, kami menasihati penyelesaian yang sesuai. Lekapan yang dibeli sendiri oleh pelanggan juga boleh dipasang. Perkhidmatan ini menggunakan harga pemasangan lekapan sedia ada bermula dari RM 150, dengan harga akhir bergantung pada jenis lekapan dan keadaan paip.",
+        "Kami memasang set pancuran, rain shower siling atau dinding, bidet tangan dan pengadun manuntuk bilik mandi baharu atau kerja penggantian. Pemasangan termasuk semakan titik bekalan air dan tekanan air, pemasangan penyambung dinding yang kukuh, pengedap yang betul untuk mencegah kebocoran ke dalam dinding, penjajaran, dan ujian aliran. Jika tekanan air rendah, kami menasihati penyelesaian yang sesuai. Lekapan yang dibeli sendiri oleh pelanggan juga boleh dipasang. Perkhidmatan ini menggunakan harga pemasangan lekapan sedia ada bermula dari RM 150, dengan harga akhir bergantung pada jenis lekapan dan keadaan paip.",
       highlights: [
         "Pemasangan set pancuran, rain shower siling dan dinding",
         "Bidet tangan dan pengadun mandi dipasang kemas",
@@ -2225,8 +2225,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah rain shower siling sesuai untuk bilik mandi saya?", a: "Kami menyemak ketinggian siling, tekanan air dan titik bekalan terlebih dahulu sebelum mencadangkan model yang sesuai." },
         { q: "Berapa lama pemasangan mengambil masa?", a: "Pemasangan standard biasanya siap dalam hari yang sama, bergantung pada skop kerja." },
       ],
-      metaTitle: "Pemasangan Pancuran & Rain Shower KL & Selangor | Dari RM150",
-      metaDesc: "Pasang set pancuran, rain shower dan bidet di KL & Selangor. Pengedap betul, ujian aliran, harga pemasangan lekapan dari RM 150.",
+      metaTitle: "Pemasangan Pancuran & Rain Shower | Dari RM150",
+ metaDesc: "Pasang set pancuran, rain shower dan bidet. Pengedap betul, ujian aliran, harga pemasangan lekapan dari RM 150.",
     },
     zh: {
       name: "花洒与顶喷安装",
@@ -2252,8 +2252,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "我的卫生间适合装天花板顶喷吗？", a: "我们会先检查天花高度、水压与供水点位，再推荐合适的款式。" },
         { q: "安装需要多长时间？", a: "标准安装通常当天完成，具体视施工范围而定。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪花洒与顶喷安装 | RM150起",
-      metaDesc: "吉隆坡与雪兰莪安装花洒、顶喷与妇洗器。密封防漏、出水测试，洁具安装从 RM 150 起。",
+      metaTitle: "花洒与顶喷安装 | RM150起",
+ metaDesc: "安装花洒、顶喷与妇洗器。密封防漏、出水测试，洁具安装从 RM 150 起，适用于常见浴室配件升级与更换需求。",
     },
   },
   "plumbing/renovation-plumbing-work": {
@@ -2334,12 +2334,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "Ujian & Serahan", desc: "Kami menguji setiap soket, suis dan perlindungan RCD, kemudian melabel litar dan membersihkan kawasan kerja." },
       ],
       faqs: [
-        { q: "Berapa harga tambah satu power point?", a: "Harga bermula dari RM150 setiap point untuk pemasangan standard. Sebut harga akhir bergantung pada jarak pendawaian, jenis aksesori dan sama ada litar baharu diperlukan." },
+        { q: "Berapa harga tambah satu power point?", a: "Harga bermula dari RM350 setiap point untuk pemasangan standard. Sebut harga akhir bergantung pada jarak pendawaian, jenis aksesori dan sama ada litar baharu diperlukan." },
         { q: "Bolehkah soket sedia ada ditukar ke soket USB?", a: "Ya, banyak soket 13A boleh ditukar kepada unit dengan port USB, tetapi kami akan semak kedalaman kotak dan pendawaian pembumian terlebih dahulu." },
         { q: "Perlukah litar baharu untuk beberapa soket tambahan?", a: "Ia bergantung pada beban sedia ada. Jika litar semula hampir had, kami akan cadangkan litar baharu supaya penggunaan lebih selamat." },
         { q: "Adakah kerja ini sesuai untuk kondominium?", a: "Ya. Kami biasa membuat kerja elektrik di kondominium dan boleh menyelaraskan permit, waktu kerja serta perlindungan lif jika diperlukan." },
       ],
-      metaTitle: "Pemasangan Power Point & Suis KL | Dari RM150",
+      metaTitle: "Pemasangan Power Point & Suis | Dari RM350",
       metaDesc: "Tambah soket 13A, USB outlet, suis dan dimmer di KL & Selangor. Semakan beban litar, pemasangan kemas, ujian RCD dan sebut harga telus.",
     },
     zh: {
@@ -2361,12 +2361,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "测试交付", desc: "逐个测试插座、开关和RCD保护，贴好回路标签并清理现场。" },
       ],
       faqs: [
-        { q: "加一个插座多少钱？", a: "标准安装从RM150/位起。最终报价取决于走线距离、配件款式，以及是否需要新增回路。" },
+        { q: "加一个插座多少钱？", a: "标准安装从RM350/位起。最终报价取决于走线距离、配件款式，以及是否需要新增回路。" },
         { q: "旧插座可以换成USB插座吗？", a: "可以，多数13A插座可换成带USB端口的款式，但我们会先检查底盒深度和接地接线。" },
         { q: "多加几个插座需要新回路吗？", a: "要看现有负荷。如果原回路已接近上限，为了安全我们会建议增设新回路。" },
         { q: "公寓可以施工吗？", a: "可以。我们熟悉公寓电工流程，可配合办理施工许可、施工时段和电梯保护。" },
       ],
-      metaTitle: "吉隆坡新增插座与开关安装 | RM150起",
+      metaTitle: "新增插座与开关安装 | RM350起",
       metaDesc: "吉隆坡与雪兰莪13A插座、USB插座、开关和调光器安装。检查回路负荷，走线整齐，完成RCD测试并透明报价。",
     },
   },
@@ -2395,7 +2395,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah bekalan elektrik akan terputus sepanjang kerja?", a: "Akan ada tempoh pemotongan ketika sambungan akhir. Kami akan memaklumkan jadualnya dan boleh menyelaraskan dengan TNB atau pengurusan bangunan jika perlu." },
         { q: "Adakah anda memberikan rekod ujian?", a: "Ya, kami akan menunjukkan keputusan ujian asas seperti rintangan penebat, kekutuban, pembumian dan trip RCD selepas siap." },
       ],
-      metaTitle: "Naik Taraf DB Box & Pendawaian Semula KL | RM2,200",
+      metaTitle: "Naik Taraf DB Box & Pendawaian Semula | RM2,200",
       metaDesc: "Ganti kotak fius lama dengan DB box MCB/RCCB dan pendawaian semula di KL & Selangor. Audit beban, ujian penebat serta rekod ujian asas disediakan.",
     },
     zh: {
@@ -2422,7 +2422,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "施工期间会整天停电吗？", a: "最终接线阶段会停电。我们会提前告知时间，并在需要时与TNB或管理处协调。" },
         { q: "会提供测试记录吗？", a: "会。完工后我们会说明绝缘电阻、极性、接地和RCD跳闸等基本测试结果。" },
       ],
-      metaTitle: "吉隆坡配电箱升级与重新布线 | RM2,200起",
+      metaTitle: "配电箱升级与重新布线 | RM2,200起",
       metaDesc: "吉隆坡与雪兰莪老旧保险丝盒升级、MCB/RCCB配电箱和重新布线。包含负荷审计、绝缘测试、接地测试和基本测试记录。",
     },
   },
@@ -2451,7 +2451,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah anda membekalkan lampu atau hanya pasang?", a: "Kami boleh membekalkan lampu atau memasang unit yang anda sediakan, tertakluk pada kesesuaian teknikal dan jaminan produk." },
         { q: "Adakah pemasangan akan merosakkan siling?", a: "Kami memotong hanya pada kedudukan yang dipersetujui dan menggunakan kemasan yang sesuai. Jika pembaikan plaster diperlukan, ia akan disebut terlebih dahulu." },
       ],
-      metaTitle: "Pasang Downlight & Titik Lampu KL | Dari RM120",
+      metaTitle: "Pasang Downlight & Titik Lampu | Dari RM120",
       metaDesc: "Pemasangan downlight LED, lampu pendant, trek lampu dan suis di KL & Selangor. Semakan siling, pendawaian selamat dan ujian lampu.",
     },
     zh: {
@@ -2478,7 +2478,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "你们提供灯具还是只负责安装？", a: "我们可以提供灯具，也可安装您自备的产品，但需先确认技术适配和产品保修条件。" },
         { q: "安装会损坏天花吗？", a: "我们只在确认的位置开孔并做好收口。如需要修补石膏，会先说明并另行报价。" },
       ],
-      metaTitle: "吉隆坡筒灯与照明点位安装 | RM120起",
+      metaTitle: "筒灯与照明点位安装 | RM120起",
       metaDesc: "吉隆坡与雪兰莪LED筒灯、吊灯、轨道灯和开关安装。检查天花结构，安全接线，并完成亮度与稳定性测试。",
     },
   },
@@ -2507,7 +2507,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah anda pasang titik untuk ketuhar dan dapur induksi?", a: "Ya, tetapi kami memerlukan spesifikasi perkakas terlebih dahulu untuk menentukan saiz kabel dan rating pemutus yang betul." },
         { q: "Adakah DB box sedia ada perlu diubah?", a: "Kadangkala ya, jika tiada ruang pemutus atau kapasiti bekalan tidak mencukupi. Kami akan memaklumkannya selepas semakan tapak." },
       ],
-      metaTitle: "Titik Aircond, Pemanas Air & Ketuhar KL | RM220",
+      metaTitle: "Titik Aircond, Pemanas Air & Ketuhar | RM220",
       metaDesc: "Pemasangan titik beban tinggi 20A–32A untuk aircond, pemanas air, ketuhar dan EV di KL & Selangor. Kabel, isolator serta ujian beban disediakan.",
     },
     zh: {
@@ -2534,7 +2534,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "可以安装烤箱和电磁炉点位吗？", a: "可以，但需要先提供电器规格，以便确定正确电缆尺寸和断路器额定值。" },
         { q: "现有配电箱需要改吗？", a: "如果没有断路器位或供电容量不足，有时需要升级。我们会在现场检查后说明。" },
       ],
-      metaTitle: "吉隆坡空调、热水器与烤箱点位 | RM220起",
+      metaTitle: "空调、热水器与烤箱点位 | RM220起",
       metaDesc: "吉隆坡与雪兰莪20A–32A空调、热水器、烤箱和EV充电桩专用点位。配置合适电缆、隔离开关并完成负载测试。",
     },
   },
@@ -2563,7 +2563,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah kuasa akan terputus sepanjang kerja?", a: "Akan ada tempoh pemotongan ketika sambungan akhir. Kami memaklumkan jadualnya dan boleh menyelaraskan dengan TNB atau pengurusan bangunan jika perlu." },
         { q: "Adakah anda memberikan rekod ujian?", a: "Ya. Kami menunjukkan keputusan ujian asas seperti rintangan penebat, kekutuban, pembumian dan trip RCD selepas siap." },
       ],
-      metaTitle: "Pendawaian Semula Rumah KL & Selangor | Dari RM2,200",
+      metaTitle: "Pendawaian Semula Rumah | Dari RM2,200",
       metaDesc: "Pendawaian semula rumah teres, kondominium dan banglo lama di KL & Selangor. Ujian penebat, gelung bumi dan rekod ujian. Sebut harga telus.",
     },
     zh: {
@@ -2590,7 +2590,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "施工期间会整天停电吗？", a: "最终接线阶段会停电。我们会提前告知时间，并在需要时与 TNB 或管理处协调。" },
         { q: "会提供测试记录吗？", a: "会。完工后我们会说明绝缘电阻、极性、接地和 RCD 跳闸等基本测试结果。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪全屋重新布线 | RM2,200起",
+      metaTitle: "全屋重新布线 | RM2,200起",
       metaDesc: "吉隆坡与雪兰莪老旧排屋、公寓与洋房重新布线。绝缘测试、接地回路测试与基本测试记录。透明报价。",
     },
   },
@@ -2614,12 +2614,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "Ujian & Serahan", desc: "Setiap soket diuji, litar dilabel jika perlu, dan kawasan kerja dibersihkan." },
       ],
       faqs: [
-        { q: "Berapa harga satu power point tambahan?", a: "Harga bermula dari RM 150 setiap point untuk pemasangan standard. Sebut harga akhir bergantung pada jarak pendawaian, jenis aksesori dan sama ada litar baharu diperlukan." },
+        { q: "Berapa harga satu power point tambahan?", a: "Harga bermula dari RM 350 setiap point untuk pemasangan standard. Sebut harga akhir bergantung pada jarak pendawaian, jenis aksesori dan sama ada litar baharu diperlukan." },
         { q: "Bolehkah soket ditambah semasa pengubahsuaian dapur?", a: "Ya. Kami selaras kedudukan dengan kabinet, countertop dan island supaya soket tidak terhalang dan selamat dari air." },
         { q: "Perlukah litar baharu untuk beberapa soket tambahan?", a: "Ia bergantung pada beban sedia ada. Jika litar hampir had, kami cadangkan litar baharu supaya penggunaan lebih selamat." },
         { q: "Adakah kerja ini sesuai untuk kondominium?", a: "Ya. Kami biasa menambah soket di kondominium dan boleh menyelaraskan permit, waktu kerja serta perlindungan lif jika diperlukan." },
       ],
-      metaTitle: "Power Point Tambahan KL & Selangor | Dari RM150",
+      metaTitle: "Power Point Tambahan | Dari RM350",
       metaDesc: "Tambah soket 13A semasa pengubahsuaian di KL & Selangor. Semakan beban litar, pendawaian kemas dan ujian RCD. Sebut harga telus.",
     },
     zh: {
@@ -2641,12 +2641,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "测试与交付", desc: "逐个测试插座，必要时贴回路标签，并清理施工现场。" },
       ],
       faqs: [
-        { q: "加一个插座多少钱？", a: "标准安装从 RM 150 / 位起。最终报价取决于走线距离、配件款式，以及是否需要新增回路。" },
+        { q: "加一个插座多少钱？", a: "标准安装从 RM 350 / 位起。最终报价取决于走线距离、配件款式，以及是否需要新增回路。" },
         { q: "厨房翻新时可以加插座吗？", a: "可以。我们会与橱柜、台面和中岛位置配合，确保插座不被挡住并远离水源。" },
         { q: "多加几个插座需要新回路吗？", a: "要看现有负荷。如果原回路已接近上限，为了安全我们会建议增设新回路。" },
         { q: "公寓可以施工吗？", a: "可以。我们熟悉公寓电工流程，可配合办理施工许可、施工时段和电梯保护。" },
       ],
-      metaTitle: "吉隆坡新增电源插座 | RM150起",
+      metaTitle: "新增电源插座 | RM350起",
       metaDesc: "吉隆坡与雪兰莪装修加装 13A 插座。检查回路负荷，走线整齐，完成 RCD 测试并透明报价。",
     },
   },
@@ -2675,7 +2675,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah anda memasang suis pintar?", a: "Ya. Kami boleh memasang suis pintar pada litar lampu sedia ada, tertakluk pada keserasian wayar neutral dan rangkaian rumah anda." },
         { q: "Apa itu suis dua hala?", a: "Suis dua hala membolehkan satu kumpulan lampu dikawal dari dua lokasi, biasanya di tangga, koridor atau bilik tidur dengan dua pintu." },
       ],
-      metaTitle: "Pemasangan Suis KL & Selangor | Dari RM150",
+      metaTitle: "Pemasangan Suis | Dari RM150",
       metaDesc: "Pemasangan suis, dimmer, suis dua hala dan suis pintar di KL & Selangor. Semakan litar, ujian RCD dan sebut harga telus.",
     },
     zh: {
@@ -2702,7 +2702,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "你们安装智能开关吗？", a: "安装。我们可在现有照明回路上安装智能开关，但需确认中性线与家庭网络是否兼容。" },
         { q: "什么是双控开关？", a: "双控开关可在两个位置控制同一组灯，常见于楼梯、走廊或有两扇门的卧室。" },
       ],
-      metaTitle: "吉隆坡开关安装 | RM150起",
+      metaTitle: "开关安装服务 | RM150起",
       metaDesc: "吉隆坡与雪兰莪开关、调光器、双控与智能开关安装。检查回路、完成 RCD 测试并透明报价。",
     },
   },
@@ -2731,7 +2731,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah kerja ini digabung dengan pengubahsuaian dapur?", a: "Ya. Kami selaras rough-in elektrik dengan hacking, kabinet dan countertop supaya titik tidak perlu dipindah semula." },
         { q: "Adakah hood perlukan titik khas?", a: "Hood biasanya menggunakan titik 13A, tetapi kedudukan mesti sepadan dengan kabinet atas dan saluran ekzos. Kami menanda titik sebelum kabinet dipasang." },
       ],
-      metaTitle: "Elektrik Dapur KL & Selangor | Dari RM220",
+      metaTitle: "Elektrik Dapur | Dari RM220",
       metaDesc: "Pendawaian dapur di KL & Selangor: ketuhar, hob, hood, dishwasher dan soket tambahan. Diselaras dengan kabinet. Sebut harga telus.",
     },
     zh: {
@@ -2758,7 +2758,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "可以和厨房翻新一起做吗？", a: "可以。我们会把电气隐蔽工程与拆除、橱柜和台面配合，避免点位事后再改。" },
         { q: "油烟机需要专用点位吗？", a: "油烟机通常用 13A 点位，但位置必须与吊柜和排风管对齐。我们会在装柜前标点。" },
       ],
-      metaTitle: "吉隆坡厨房电路 | RM220起",
+      metaTitle: "厨房电路安装 | RM220起",
       metaDesc: "吉隆坡与雪兰莪厨房布线：烤箱、灶具、油烟机、洗碗机与额外插座。配合橱柜布局。透明报价。",
     },
   },
@@ -2787,7 +2787,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah kipas ekzos termasuk dalam kerja ini?", a: "Ya, kami boleh memasang titik dan pendawaian kipas ekzos, termasuk penyelarasan dengan siling tahan lembapan." },
         { q: "Bolehkah kerja ini digabung dengan pengubahsuaian bilik mandi?", a: "Ya. Rough-in elektrik dilakukan selepas pecah dan sebelum kalis air serta jubin, supaya paip dan kabel tidak diganggu semula." },
       ],
-      metaTitle: "Elektrik Bilik Mandi KL & Selangor | Dari RM220",
+      metaTitle: "Elektrik Bilik Mandi | Dari RM220",
       metaDesc: "Pendawaian bilik mandi di KL & Selangor: pemanas air, kipas ekzos, lampu dan titik pencukur. Aksesori IP, isolator dan ujian RCD.",
     },
     zh: {
@@ -2814,7 +2814,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "排气扇包含在这项服务里吗？", a: "包含。我们可以安装排气扇点位与布线，并与防潮天花配合。" },
         { q: "可以和卫生间翻新一起做吗？", a: "可以。电气隐蔽工程在拆除之后、防水与贴砖之前进行，避免水管和电缆事后再改。" },
       ],
-      metaTitle: "吉隆坡卫生间电路 | RM220起",
+      metaTitle: "卫生间电路 | RM220起",
       metaDesc: "吉隆坡与雪兰莪卫生间布线：热水器、排气扇、照明与剃须插座。IP 配件、隔离开关与 RCD 测试。",
     },
   },
@@ -2843,7 +2843,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah naik taraf DB termasuk?", a: "Jika DB sedia ada tidak mencukupi ruang atau perlindungan RCCB, naik taraf akan dicadangkan. Harga DB yang diterbitkan bermula dari RM 2,200 jika skop itu diperlukan." },
         { q: "Bolehkah anda bekerja dengan kontraktor pengubahsuaian lain?", a: "Ya. Kami boleh menyelaraskan jadual first-fix dan second-fix dengan kontraktor anda supaya elektrik tidak menghalang kerja lain." },
       ],
-      metaTitle: "Kerja Elektrik Pengubahsuaian KL | Atas Sebut Harga",
+      metaTitle: "Kerja Elektrik Pengubahsuaian | Atas Sebut Harga",
       metaDesc: "First-fix dan second-fix elektrik untuk pengubahsuaian rumah, dapur dan bilik mandi di KL & Selangor. Perancangan DB, ujian dan sebut harga tapak.",
     },
     zh: {
@@ -2883,14 +2883,14 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       description: "Memasang TV berat pada dinding bukan sekadar menggerudi dua lubang. Pasukan kami mula dengan mengimbas dinding menggunakan pengesan stud elektronik untuk memastikan tiada kabel elektrik atau paip air tersembunyi di belakangnya. Kurungan dipilih mengikut saiz dan berat TV, dan sauh tugas berat yang sesuai digunakan untuk dinding bata, konkrit atau partition gypsum. Untuk dinding partition, kami menggunakan sauh spring keluli yang mencengkam di belakang papan gypsum supaya TV 85 inci pun selamat digantung. Selepas pemasangan, kedudukan disemak dengan aras semangat dan diuji beban. Pilihan pendawaian tersembunyi disediakan supaya ruang anda kelihatan kemas tanpa kabel bergantungan.",
       highlights: [
         "Sokongan TV sehingga 85 inci pada dinding bata, konkrit atau partition gypsum",
-        "Pengimbasan stud, paip dan kabel elektrik sebelum menggerudi untuk keselamatan",
+        "Pengimbasan stud, paip dan kabel elektrik sebelum menggeruuntuk keselamatan",
         "Sauh spring keluli tugas berat untuk partition gypsum—bukan plug plastik biasa",
         "Pemeriksaan aras dan ujian beban selepas setiap pemasangan",
         "Pilihan pendawaian tersembunyi untuk ruang yang kemas",
       ],
       process: [
         { step: "01", title: "Semakan lokasi & dinding", desc: "Kami menilai jenis dinding, mengimbas stud logam, kabel dan paip, serta menentukan ketinggian TV yang sesuai." },
-        { step: "02", title: "Penandaan & penggerudian", desc: "Titik lubang ditanda dengan aras laser, kemudian digerudi dengan saiz bit yang betul untuk sauh yang dipilih." },
+        { step: "02", title: "Penandaan & penggerudian", desc: "Titik lubang ditanda dengan aras laser, kemudian digerudengan saiz bit yang betul untuk sauh yang dipilih." },
         { step: "03", title: "Pemasangan kurungan", desc: "Sauh tugas berat ditanam dan kurungan diikat kemas sebelum TV digantung pada bracket." },
         { step: "04", title: "Ujian & pendawaian", desc: "TV disangkut, diuji kestabilan, dan pendawaian tersembunyi disusun sebelum kawasan dibersihkan." },
       ],
@@ -2900,7 +2900,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama masa pemasangan TV?", a: "Pemasangan TV biasa mengambil masa kira-kira 45–90 minit, bergantung pada jenis dinding, saiz TV dan sama ada pendawaian tersembunyi diperlukan." },
         { q: "Bolehkah pendawaian kabel TV disembunyikan?", a: "Boleh. Kami menyediakan pilihan pendawaian tersembunyi dalam saluran plastik yang dicat sepadan dengan dinding, atau pemasangan outlet di belakang TV untuk rupa yang lebih kemas." },
       ],
-      metaTitle: "Pemasangan Dinding TV Berat KL & Selangor | Dari RM150",
+      metaTitle: "Pemasangan Dinding TV Berat | Dari RM280",
       metaDesc: "Pemasangan TV 32–85 inci yang selamat di KL & Selangor. Pengimbasan kabel & paip, sauh tugas berat, aras sempurna & pilihan wayar tersembunyi. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -2926,7 +2926,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "安装一台电视需要多久？", a: "一般约45–90分钟，视墙体类型、电视尺寸以及是否需要隐藏线材而定。" },
         { q: "电视线材可以藏起来吗？", a: "可以。我们提供与墙面同色的线槽方案，或在电视背后加装插座，让走线更整洁。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪重型电视挂墙安装 | 起价RM150",
+      metaTitle: "重型电视挂墙安装 | 起价RM280",
       metaDesc: "吉隆坡与雪兰莪专业电视挂墙安装。安装前扫描电线与水管，使用重型锚栓，水平校准并负重测试，可选隐藏线材。WhatsApp免费报价。",
     },
   },
@@ -2954,7 +2954,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama masa untuk mengganti kunci?", a: "Penggantian kunci tuil standard mengambil masa 30–60 minit. Kunci digital pintar mengambil masa lebih kurang 1–2 jam kerana termasuk penjajaran dan tetapan." },
         { q: "Bolehkah semua kunci rumah diseragamkan dengan satu kunci utama?", a: "Untuk kebanyakan jenama, kami boleh menyusun semula silinder supaya beberapa kunci menggunakan satu kunci utama. Kami akan terangkan pilihan ini semasa pemeriksaan." },
       ],
-      metaTitle: "Pembaikan Pintu, Engsel & Kunci KL | Dari RM120",
+      metaTitle: "Pembaikan Pintu, Engsel & Kunci | Dari RM120",
       metaDesc: "Pembaikan pintu melendut, penggantian engsel berkarat dan pemasangan kunci tuil atau kunci digital pintar di KL & Selangor. Cepat, kemas dan bergaransi.",
     },
     zh: {
@@ -2980,7 +2980,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "更换门锁需要多久？", a: "普通执手锁约30–60分钟；智能门锁约1–2小时，因为包含校准与功能设定。" },
         { q: "能把家里几把锁统一成同一把钥匙吗？", a: "多数品牌可以通过重排锁芯实现一匙通用。我们会在检查时向您说明这项选项。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪房门、铰链与门锁维修 | 起价RM120",
+      metaTitle: "房门、铰链与门锁维修 | 起价RM120",
       metaDesc: "吉隆坡与雪兰莪门扇下沉维修、生锈铰链更换及执手锁或智能门锁安装。快速、整洁，附保修。WhatsApp免费报价。",
     },
   },
@@ -3008,7 +3008,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah anda memasang lampu atau aksesori tambahan?", a: "Ya, aksesori seperti lampu dalaman, pemegang dan soft-close boleh dipasang bersama. Sila beritahu kami semasa membuat tempahan." },
         { q: "Bolehkah perabot sedia ada dipindahkan selepas pemasangan?", a: "Kami boleh membantu memindahkan perabot dalam jarak munasabah dan menyusun semula mengikut keperluan anda." },
       ],
-      metaTitle: "Pemasangan Perabot IKEA/Taobao KL | Dari RM120",
+      metaTitle: "Pemasangan Perabot IKEA/Taobao | Dari RM120",
       metaDesc: "Pemasangan perabot flat-pack IKEA, Taobao, Harvey Norman dan Courts di KL & Selangor. Almari, katil, kabinet dan meja dipasang pantas, kemas dan bergaransi.",
     },
     zh: {
@@ -3034,7 +3034,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "可以顺便安装灯或配件吗？", a: "可以，例如柜内灯、把手与阻尼铰链都可以一并安装，请在预约时告知。" },
         { q: "装好后可以帮忙移动家具吗？", a: "在合理范围内，我们可以帮您将家具移到指定位置并摆放整齐。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪家具组装（宜家/淘宝）| 起价RM120",
+      metaTitle: "家具组装（宜家/淘宝）| 起价RM120",
       metaDesc: "吉隆坡与雪兰莪宜家、淘宝、Harvey Norman平板家具组装服务。衣柜、床架、展示柜与办公桌快速组装，检查到位。WhatsApp免费报价。",
     },
   },
@@ -3062,7 +3062,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah anda memasang cermin besar?", a: "Ya, kami memasang cermin dinding dan cermin almari dengan klip atau pelekat industri yang sesuai, memastikan ia rata dan kukuh." },
         { q: "Bolehkah langsir lama ditanggalkan dahulu?", a: "Boleh. Kami boleh menanggalkan langsir dan trek sedia ada, membaiki lubang lama jika perlu, dan memasang yang baharu." },
       ],
-      metaTitle: "Penggantungan Langsir, Bidai & Rak KL | Dari RM100",
+      metaTitle: "Penggantungan Langsir, Bidai & Rak | Dari RM100",
       metaDesc: "Pemasangan trek langsir, bidai roman, rak terapung, cermin dan bingkai gambar di KL & Selangor. Kukuh, rata, diuji beban. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -3088,7 +3088,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "可以安装大镜面吗？", a: "可以。我们使用合适的挂件或工业级胶粘固定镜面，确保水平且牢固。" },
         { q: "可以先把旧窗帘拆下来吗？", a: "可以。我们可以拆除旧窗帘与轨道，视需要修补旧孔，再安装新配件。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪窗帘、百叶窗与搁板安装 | 起价RM100",
+      metaTitle: "窗帘、百叶窗与搁板安装 | 起价RM100",
       metaDesc: "吉隆坡与雪兰莪窗帘轨道、罗马帘、壁挂搁板、镜面与相框安装。牢固水平，负重测试，快速整洁。WhatsApp免费报价。",
     },
   },
@@ -3118,9 +3118,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa saiz jubin lantai yang paling popular di Malaysia?", a: "Jubin 600x600mm ialah pilihan paling popular untuk rumah dan kondominium di Malaysia kerana saiznya yang sederhana besar memberikan ruang yang kemas dengan kos pemasangan yang berpatutan. Jubin 800x800mm semakin diminati untuk ruang tamu yang luas." },
         { q: "Bolehkah jubin lantai dipasang di atas lantai sedia ada?", a: "Tidak disyorkan. Meletakkan jubin di atas jubin lama menaikkan aras lantai, menyukarkan pembukaan pintu dan mengurangkan ketinggian siling. Jubin lama perlu ditanggalkan dan permukaan disediakan dahulu untuk lekatan dan ketahanan jangka panjang." },
         { q: "Berapa lama masa untuk memasang jubin lantai satu ruang tamu?", a: "Ruang tamu seluas 20m² biasanya mengambil masa 2–3 hari termasuk penyediaan substrat, pemasangan dan grouting. Pelekat perlu kering selama 24 jam sebelum grout boleh diisi." },
-        { q: "Adakah harga termasuk jubin?", a: "Harga asas RM14 setiap kaki persegi adalah untuk buruh pemasangan sahaja. Jubin boleh dibeli oleh anda sendiri, atau kami boleh membantu membekalkannya dengan kos berasingan mengikut pilihan anda." },
+        { q: "Adakah harga termasuk jubin?", a: "Harga asas RM18 setiap kaki persegi adalah untuk buruh pemasangan sahaja. Jubin boleh dibeli oleh anda sendiri, atau kami boleh membantu membekalkannya dengan kos berasingan mengikut pilihan anda." },
       ],
-      metaTitle: "Pemasangan Jubin Lantai KL & Selangor | Harga Dari RM14/kaki²",
+      metaTitle: "Pemasangan Jubin Lantai | Harga Dari RM18/kaki²",
       metaDesc: "Pasang jubin lantai homogen, porselin & seramik di KL & Selangor. Pelekat polimer, self-levelling, grout tahan kulat. Jaminan 12 bulan. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -3146,9 +3146,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "马来西亚最流行的地砖尺寸是什么？", a: "600x600mm 是马来西亚住宅与公寓最流行的地砖尺寸，砖面适中、铺贴成本合理。800x800mm 大砖越来越受欢迎，适合空间较大的客厅。" },
         { q: "可以在旧地砖上直接铺新砖吗？", a: "不建议。在旧砖上铺新砖会抬高地面，影响门扇开合并压低层高。应先拆除旧砖并处理好基层，才能保证粘结牢固、经久耐用。" },
         { q: "铺一个客厅的地砖需要多久？", a: "约 20 平方米的客厅通常需要 2–3 天，包括基层处理、铺贴与勾缝。勾缝前需等待瓷砖胶养护 24 小时。" },
-        { q: "报价含瓷砖吗？", a: "RM14/平方英尺 的基础价只含铺贴人工。瓷砖可由您自购，我们也可代为采购，费用另计。" },
+        { q: "报价含瓷砖吗？", a: "RM18/平方英尺 的基础价只含铺贴人工。瓷砖可由您自购，我们也可代为采购，费用另计。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪地砖铺贴 | 每平方英尺RM14起",
+      metaTitle: "地砖铺贴 | 每平方英尺RM18起",
       metaDesc: "吉隆坡与雪兰莪地砖铺贴服务。瓷质、玻化与陶瓷砖，聚合物瓷砖胶，自流平找平，防霉勾缝。12个月保修。WhatsApp免费报价。",
     },
   },
@@ -3157,7 +3157,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       name: "Pemasangan Jubin Dinding",
       tagline: "Jubin dinding dapur, bilik mandi dan dinding ciri dengan corak lurus, bata atau herringbone, kemasan kalis air dan sendi kemas.",
       description:
-        "Kami memasang jubin dinding untuk splashback dapur, dinding bilik mandi dan dinding ciri menggunakan pelekat polimer berkualiti. Permukaan dinding diperiksa kerataan dan kekuatannya, diprima jika perlu, dan garis datum ditanda dengan aras sebelum jubin dilekatkan. Corak lurus, bata atau herringbone dirancang bersama anda, dengan potongan kemas di sudut dan sekitar suis serta paip. Sendi diisi dengan grout tahan kulat, dan kawasan basah ditutup dengan silikon anti-kulat di sudut dan sendi untuk mengelakkan kebocoran. Jubin dinding dipasang tegak, sekata dan sedia untuk digunakan serta-merta selepas grout kering.",
+        "Kami memasang jubin dinding untuk splashback dapur, dinding bilik mandi dan dinding ciri menggunakan pelekat polimer berkualiti. Permukaan dinding diperiksa kerataan dan kekuatannya, diprima jika perlu, dan garis datum ditanda dengan aras sebelum jubin dilekatkan. Corak lurus, bata atau herringbone dirancang bersama anda, dengan potongan kemas di sudut dan sekitar suis serta paip. Sendi diisi dengan grout tahan kulat, dan kawasan basah ditutup dengan silikon anti-kulat di sudut dan senuntuk mengelakkan kebocoran. Jubin dinding dipasang tegak, sekata dan sedia untuk digunakan serta-merta selepas grout kering.",
       highlights: [
         "Splashback dapur, dinding bilik mandi & dinding ciri",
         "Corak lurus, bata atau herringbone pilihan anda",
@@ -3176,9 +3176,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Apakah corak jubin dinding yang paling popular?", a: "Corak lurus ialah pilihan paling popular kerana kemas dan mudah diselenggara. Corak bata memberi tekstur menarik untuk splashback dapur, manakala corak herringbone sesuai untuk dinding ciri yang ingin menonjol." },
         { q: "Berapa tinggi jubin dinding bilik mandi perlu dipasang?", a: "Kebanyakan pemilik rumah memasang jubin dinding bilik mandi sehingga siling untuk perlindungan penuh daripada percikan air. Pilihan separa tinggi (1.2–1.5m) lebih murah tetapi memerlukan kemasan atas yang kemas dan cat kalis air di bahagian atas." },
         { q: "Bolehkah jubin dinding dipasang di atas jubin lama?", a: "Untuk dinding, jubin lama perlu ditanggalkan dahulu kerana permukaan berkilat tidak memberikan lekatan yang baik dan menambah beban pada dinding. Kami menanggalkan, membaiki dan menyediakan permukaan sebelum pemasangan baharu." },
-        { q: "Apakah perbezaan harga jubin dinding dan lantai?", a: "Jubin dinding (RM16 setiap kaki persegi) lebih mahal sedikit daripada jubin lantai (RM14 setiap kaki persegi) kerana kerja dinding memerlukan lebih ketelitian dalam penjajaran menegak, potongan di sudut dan pengendalian jubin." },
+        { q: "Apakah perbezaan harga jubin dinding dan lantai?", a: "Harga jubin dinding dan lantai bermula pada RM 18 setiap kaki persegi. Jumlah akhir boleh berbeza mengikut corak, potongan sudut, keadaan permukaan dan skop persediaan." },
       ],
-      metaTitle: "Pemasangan Jubin Dinding KL & Selangor | Harga Dari RM16/kaki²",
+      metaTitle: "Pemasangan Jubin Dinding | Harga Dari RM 18/kaki²",
       metaDesc: "Pasang jubin dinding dapur & bilik mandi di KL & Selangor. Splashback, dinding ciri, corak lurus/bata/herringbone. Grout tahan kulat. Jaminan 12 bulan. Sebut harga percuma.",
     },
     zh: {
@@ -3204,9 +3204,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "最流行的墙面砖图案是什么？", a: "直拼最受欢迎，整齐且易于清洁。工字拼为厨房防溅墙增添质感，人字拼则适合想让主题墙出彩的空间。" },
         { q: "卫生间墙砖要铺多高？", a: "多数业主选择通顶铺贴，以全面防溅。半高方案（1.2–1.5m）更省钱，但需要整洁的收边并在上部使用防水漆。" },
         { q: "可以在旧墙砖上直接铺新砖吗？", a: "墙面不建议。旧砖表面光滑、附着力差，且增加墙体负荷。我们会先拆旧、修补并处理基层再铺新砖。" },
-        { q: "墙砖和地砖价格为何不同？", a: "墙砖铺贴（RM16/平方英尺）略高于地砖（RM14/平方英尺），因为立面铺贴更考验垂直对齐、转角切割与瓷砖搬运。" },
+        { q: "墙砖和地砖价格为何不同？", a: "墙砖与地砖的起价均为 RM 18/平方英尺。最终费用会因铺贴图案、转角切割、基层状况和准备工作范围而异。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪墙砖铺贴 | 每平方英尺RM16起",
+      metaTitle: "墙砖铺贴 | 每平方英尺RM18起",
       metaDesc: "吉隆坡与雪兰莪厨房与卫生间墙砖铺贴。防溅墙、主题墙，直拼/工字拼/人字拼。防霉勾缝。12个月保修。免费报价。",
     },
   },
@@ -3236,7 +3236,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah slab besar dipasang di atas lantai yang tidak rata?", a: "Tidak digalakkan. Slab besar sangat sensitif terhadap permukaan yang tidak rata — sebarang ketidaksamaan akan kelihatan sebagai jurang tinggi antara slab. Kami meratakan substrat dengan self-levelling terlebih dahulu." },
         { q: "Apakah itu back-buttering?", a: "Back-buttering ialah menyapu pelekat pada bahagian belakang slab selain pelekat di lantai, untuk memastikan liputan penuh. Ini penting untuk slab melebihi 600mm bagi mengelakkan bintik berongga." },
       ],
-      metaTitle: "Pemasangan Slab Format Besar KL & Selangor | Dari RM26/kaki²",
+      metaTitle: "Pemasangan Slab Format Besar | Dari RM26/kaki²",
       metaDesc: "Pemasangan slab 600x1200mm, 800x1800mm & 1200x2400mm di KL & Selangor. Self-levelling, cawan sedutan, lippage tuning. Kemasan rata & mewah. Sebut harga percuma.",
     },
     zh: {
@@ -3264,7 +3264,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "基层不平能铺超大板吗？", a: "不建议。超大板对基层平整度极其敏感，任何不平都会显现为板间高低差。我们先用自流平把基层找平再铺贴。" },
         { q: "什么是背涂？", a: "背涂是在板材背面额外批刮瓷砖胶，与地面胶层共同保证满浆。超过 600mm 的大板必须背涂，以避免空鼓。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪超大板铺贴 | 每平方英尺RM26起",
+      metaTitle: "超大板铺贴 | 每平方英尺RM26起",
       metaDesc: "吉隆坡与雪兰莪 600x1200mm/800x1800mm/1200x2400mm 超大板铺贴。自流平、吸盘搬运、找平器调平。平整大气。免费报价。",
     },
   },
@@ -3294,7 +3294,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Mengapa grout saya berkulat dan berubah warna?", a: "Grout simen berliang dan mudah menyerap lembapan, menjadikannya tempat tumbuh kulat di kawasan basah. Kami menggantikannya dengan grout epoksi atau grout tahan kulat yang kurang berliang, dan menutup sudut dengan silikon anti-kulat." },
         { q: "Berapa lama pembaikan jubin mengambil masa?", a: "Penggantian beberapa jubin berongga biasanya siap dalam satu hari, termasuk masa pengeringan pelekat. Kerja grout semula untuk kawasan yang lebih besar boleh mengambil masa 1–2 hari." },
       ],
-      metaTitle: "Pembaikan Jubin & Grout Semula KL | Dari RM22/kaki²",
+      metaTitle: "Pembaikan Jubin & Grout Semula | Dari RM22/kaki²",
       metaDesc: "Baiki jubin berongga, retak & longgar di KL & Selangor. Ujian ketukan, substrat dibaiki, grout tahan kulat. Kemas & cepat. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -3322,7 +3322,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "为什么勾缝会发霉变黑？", a: "水泥基勾缝剂多孔易吸潮，在湿区容易滋生霉菌。我们会换用低孔率的环氧或防霉勾缝剂，并在阴角打防霉硅胶。" },
         { q: "瓷砖修补需要多久？", a: "更换几块空鼓砖通常一天内完成，包括瓷砖胶养护时间。较大面积的重新勾缝约需 1–2 天。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪瓷砖修补与重新勾缝 | 每平方英尺RM22起",
+      metaTitle: "瓷砖修补与重新勾缝 | 每平方英尺RM22起",
       metaDesc: "吉隆坡与雪兰莪空鼓、开裂、松动瓷砖修补。敲击检测、基层修补、防霉勾缝剂。快速整洁。WhatsApp免费报价。",
     },
   },
@@ -3333,7 +3333,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       name: "Pemasangan Lantai SPC Click-Lock",
       tagline: "Pemasangan lantai SPC kalis air 100% seluruh rumah dengan sistem click-lock tanpa gam, underlay terbina dalam dan jaminan kerja 5 tahun.",
       description:
-        "Lantai SPC (Stone Polymer Composite) ialah pilihan paling popular untuk rumah Malaysia kerana teras batu-plastiknya kalis air 100%, stabil dimensi dan tahan lama sehingga 15+ tahun. Kami membekalkan dan memasang jenama FloorEver, Quick-Step, Kronotex dan Audacity dengan sistem click-lock—tiada gam, tiada paku, tiada habuk pengisaran. Setiap projek bermula dengan ujian kelembapan subfloor; kandungan melebihi 3% memerlukan halangan wap 6-mil untuk mengelakkan cupping dan kulat. Subfloor yang tidak rata diratakan dengan sebatian self-levelling (toleransi 3mm atas 2m) sebelum papan dipasang baris demi baris dengan sambungan selang-seli dan jurang pengembangan 8–12mm pada semua dinding. Bingkai pintu diundercut untuk kemasan rata, dan skirting serta jalur peralihan dipasang untuk kemasan bilik-ke-bilik yang kemas. Harga dari RM14 setiap kaki persegi termasuk underlayment dan kemasan skirting standard.",
+ "Lantai SPC (Stone Polymer Composite) ialah pilihan paling popular untuk rumah kerana teras batu-plastiknya kalis air 100%, stabil dimensi dan tahan lama sehingga 15+ tahun. Kami membekalkan dan memasang jenama FloorEver, Quick-Step, Kronotex dan Audacity dengan sistem click-lock—tiada gam, tiada paku, tiada habuk pengisaran. Setiap projek bermula dengan ujian kelembapan subfloor; kandungan melebihi 3% memerlukan halangan wap 6-mil untuk mengelakkan cupping dan kulat. Subfloor yang tidak rata diratakan dengan sebatian self-levelling (toleransi 3mm atas 2m) sebelum papan dipasang baris demi baris dengan sambungan selang-seli dan jurang pengembangan 8–12mm pada semua dinding. Bingkai pintu diundercut untuk kemasan rata, dan skirting serta jalur peralihan dipasang untuk kemasan bilik-ke-bilik yang kemas. Harga dari RM18 setiap kaki persegi termasuk underlayment dan kemasan skirting standard.",
       highlights: [
         "Papan SPC kalis air 100% sesuai untuk dapur, bilik mandi dan rumah berkelembapan tinggi",
         "Sistem click-lock tanpa gam, tanpa paku dan tanpa habuk di tapak",
@@ -3353,16 +3353,16 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah lantai SPC dipasang di atas jubin sedia ada?", a: "Ya, jika jubin sedia ada pepejal, rata dalam 3mm atas 2m dan bebas lippage. Kami menggunakan underlayment berkualiti untuk merentangi tekstur grout, menjimatkan kos perobohan dan masa pemasangan." },
         { q: "Berapa lama pemasangan untuk kondominium 1,000 kaki persegi?", a: "Biasanya 2 hingga 3 hari untuk SPC termasuk persediaan subfloor, underlayment dan skirting. Susun atur kompleks dengan banyak sudut atau potongan bilik mandi boleh mengambil 4 hingga 5 hari." },
         { q: "Adakah SPC benar-benar kalis air untuk dapur dan bilik mandi?", a: "Ya, teras SPC tidak menyerap air, jadi ia selamat untuk dapur dan bilik mandi. Pastikan jurang pengembangan dan skirting dipasang dengan betul supaya air tidak meresap ke bawah lantai." },
-        { q: "Berapa harga pemasangan lantai SPC?", a: "Harga bermula RM14 setiap kaki persegi termasuk underlayment dan skirting standard. Kos akhir bergantung pada keluasan, keadaan subfloor dan kerumitan susun atur." },
+        { q: "Berapa harga pemasangan lantai SPC?", a: "Harga bermula RM18 setiap kaki persegi termasuk underlayment dan skirting standard. Kos akhir bergantung pada keluasan, keadaan subfloor dan kerumitan susun atur." },
       ],
-      metaTitle: "Pemasangan Lantai SPC Click-Lock KL & Selangor | Dari RM14/kaki²",
+      metaTitle: "Pemasangan Lantai SPC Click-Lock | Dari RM18/kaki²",
       metaDesc: "Pasang lantai SPC kalis air 100% di KL & Selangor. FloorEver, Quick-Step, Kronotex. Click-lock tanpa gam, ujian kelembapan, skirting termasuk. Jaminan 5 tahun. WhatsApp percuma.",
     },
     zh: {
       name: "SPC 锁扣地板安装",
       tagline: "全屋铺设 100% 防水 SPC 锁扣地板，免胶免钉、内置垫层，附 5 年施工保修。",
       description:
-        "SPC（石塑复合地板）是马来西亚家庭最受欢迎的地板选择，其石粉塑料芯材 100% 防水、尺寸稳定，使用寿命可达 15 年以上。我们供应并安装 FloorEver、Quick-Step、Kronotex 与 Audacity 等品牌，采用锁扣系统——免胶、免钉、现场无打磨粉尘。每个项目都先进行基层含水率测试；含水率超过 3% 需铺设 6-mil 防潮膜，防止日后起拱与发霉。不平的基层用自流平找平（2 米内 3mm 公差），然后逐排错缝安装地板，所有墙体处按规范预留 8–12mm 伸缩缝。门框下切处理保证收口平整，最后安装踢脚线与收边条，房间之间过渡干净利落。价格从 RM14/平方英尺起，含垫层与标准踢脚线收尾。",
+ "SPC（石塑复合地板）是家庭最受欢迎的地板选择，其石粉塑料芯材 100% 防水、尺寸稳定，使用寿命可达 15 年以上。我们供应并安装 FloorEver、Quick-Step、Kronotex 与 Audacity 等品牌，采用锁扣系统——免胶、免钉、现场无打磨粉尘。每个项目都先进行基层含水率测试；含水率超过 3% 需铺设 6-mil 防潮膜，防止日后起拱与发霉。不平的基层用自流平找平（2 米内 3mm 公差），然后逐排错缝安装地板，所有墙体处按规范预留 8–12mm 伸缩缝。门框下切处理保证收口平整，最后安装踢脚线与收边条，房间之间过渡干净利落。价格从 RM18/平方英尺起，含垫层与标准踢脚线收尾。",
       highlights: [
         "100% 防水 SPC，适合厨房、浴室与高湿度的马来西亚家庭",
         "锁扣系统免胶、免钉，现场无打磨或上漆粉尘",
@@ -3382,9 +3382,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "可以在现有瓷砖上直接铺 SPC 吗？", a: "大多数情况可以：瓷砖需坚实无空鼓、2 米内平整度 3mm 以内且无高低差。我们会用优质垫层弥合砖缝纹理，省去拆除费用与时间。" },
         { q: "1,000 平方英尺的公寓铺 SPC 要多久？", a: "通常 2 到 3 天，含基层处理、垫层与踢脚线。转角多或带浴室缺口的复杂布局需要 4 到 5 天。" },
         { q: "SPC 真的能用于厨房和浴室吗？", a: "可以。SPC 芯材不吸水，适合厨房与浴室，但伸缩缝与踢脚线必须按规范安装，防止水渗入地板下方。" },
-        { q: "SPC 安装怎么收费？", a: "每平方英尺 RM14 起，含垫层与标准踢脚线。最终价格取决于面积、基层状况与布局复杂程度。" },
+        { q: "SPC 安装怎么收费？", a: "每平方英尺 RM18 起，含垫层与标准踢脚线。最终价格取决于面积、基层状况与布局复杂程度。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪 SPC 锁扣地板安装 | 每平方英尺RM14起",
+      metaTitle: "SPC 锁扣地板安装 | 每平方英尺RM18起",
       metaDesc: "吉隆坡与雪兰莪 100% 防水 SPC 锁扣地板安装。FloorEver、Quick-Step、Kronotex。免胶免钉，含水率测试，含踢脚线。5年保修。WhatsApp免费报价。",
     },
   },
@@ -3393,10 +3393,10 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       name: "Pemasangan Lantai Laminate",
       tagline: "Pemasangan lantai laminate HDF rupa kayu yang mesra bajet dengan penarafan haus AC4–AC5, underlayment akustik dan kemasan profesional.",
       description:
-        "Lantai laminate ialah pilihan mesra bajet untuk bilik tidur, ruang tamu dan pejabat di KL & Selangor. Teras HDF (high-density fibreboard) dengan lapisan cetakan rupa kayu dan penarafan haus AC4–AC5 memberikan rintangan calar yang sangat baik untuk trafik kediaman. Penting: laminate bukan kalis air, jadi ia hanya sesuai untuk ruang kering seperti bilik tidur dan ruang tamu. Kami memasang jenama seperti Kronotex, Quick-Step dan FloorEver dengan underlayment akustik IXPE atau EVA, jurang pengembangan 8–12mm pada semua dinding, undercut bingkai pintu dan skirting kemasan. Subfloor diperiksa dan diratakan dahulu dengan toleransi 3mm atas 2m. Harga bermula RM11 setiap kaki persegi termasuk underlayment; jangka hayat 10–20 tahun jika dikekalkan kering.",
+ "Lantai laminate ialah pilihan mesra bajet untuk bilik tidur, ruang tamu dan pejabat. Teras HDF (high-density fibreboard) dengan lapisan cetakan rupa kayu dan penarafan haus AC4–AC5 memberikan rintangan calar yang sangat baik untuk trafik kediaman. Penting: laminate bukan kalis air, jadi ia hanya sesuai untuk ruang kering seperti bilik tidur dan ruang tamu. Kami memasang jenama seperti Kronotex, Quick-Step dan FloorEver dengan underlayment akustik IXPE atau EVA, jurang pengembangan 8–12mm pada semua dinding, undercut bingkai pintu dan skirting kemasan. Subfloor diperiksa dan diratakan dahulu dengan toleransi 3mm atas 2m. Harga bermula RM 18 setiap kaki persegi termasuk underlayment; jangka hayat 10–20 tahun jika dikekalkan kering.",
       highlights: [
         "Laminate HDF dengan penarafan haus AC4–AC5 untuk trafik kediaman",
-        "Paling mesra bajet antara tiga sistem lantai click-lock utama",
+        "Harga permulaan bersaing dengan sistem click-lock lantai utama yang lain",
         "Underlayment akustik mengurangkan bunyi antara lantai",
         "Jurang pengembangan, undercut bingkai pintu dan skirting termasuk",
         "Sesuai untuk bilik tidur, ruang tamu dan ruang kering lain",
@@ -3413,19 +3413,19 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Apa itu penarafan haus AC4–AC5?", a: "Penarafan haus Eropah menunjukkan ketahanan lapisan permukaan: AC4 sesuai untuk trafik kediaman berat hingga komersial ringan, manakala AC5 untuk komersial. Kedua-duanya sangat tahan calar untuk kegunaan rumah." },
         { q: "Bolehkah laminate dipasang di atas jubin sedia ada?", a: "Ya, jika jubin pepejal dan rata. Underlayment berkualiti digunakan untuk merentangi tekstur grout, dan kami memastikan aras pintu masih sesuai." },
         { q: "Berapa lama pemasangan untuk 1,000 kaki persegi?", a: "2 hingga 3 hari termasuk persediaan subfloor, underlayment dan skirting. Kami menjadualkan sehari tambahan jika sebatian self-levelling perlu kering." },
-        { q: "Berapa harga laminate berbanding SPC?", a: "Laminate bermula RM11 setiap kaki persegi, lebih murah daripada SPC (RM14) dan LVP (RM16). Kos akhir bergantung pada keluasan dan keadaan subfloor." },
+        { q: "Bagaimana harga laminate berbanding SPC dan LVP?", a: "Ketiga-tiga pilihan bermula RM 18 setiap kaki persegi. Harga akhir bergantung pada produk, keluasan, keadaan subfloor dan kerja kemasan yang diperlukan." },
       ],
-      metaTitle: "Pemasangan Lantai Laminate KL & Selangor | Dari RM11/kaki²",
-      metaDesc: "Pasang lantai laminate HDF di KL & Selangor. Kronotex, Quick-Step, FloorEver. AC4–AC5, underlayment akustik, skirting termasuk. Dari RM11/kaki². WhatsApp percuma.",
+      metaTitle: "Pemasangan Lantai Laminate | Dari RM 18/kaki²",
+ metaDesc: "Pasang lantai laminate HDF. Kronotex, Quick-Step, FloorEver. AC4–AC5, underlayment akustik, skirting termasuk. Dari RM 18/kaki². WhatsApp percuma.",
     },
     zh: {
       name: "复合地板安装",
       tagline: "经济实惠的仿木纹 HDF 复合地板安装，AC4–AC5 耐磨等级，含隔音垫层与专业收口。",
       description:
-        "复合地板是吉隆坡与雪兰莪卧室、客厅与办公室的经济之选。HDF（高密度纤维板）芯材加上仿木纹印刷耐磨层，AC4–AC5 耐磨等级在家居环境下抗刮性能出色。请注意：复合地板不防水，只适合卧室、客厅等干燥空间。我们安装 Kronotex、Quick-Step 与 FloorEver 等品牌，配 IXPE 或 EVA 隔音垫层、墙体 8–12mm 伸缩缝、门框下切与踢脚线收尾。基层先检查并找平（2 米内 3mm 公差）。价格从 RM11/平方英尺起，含垫层；保持干燥可使用 10–20 年。",
+ "复合地板是卧室、客厅与办公室的经济之选。HDF（高密度纤维板）芯材加上仿木纹印刷耐磨层，AC4–AC5 耐磨等级在家居环境下抗刮性能出色。请注意：复合地板不防水，只适合卧室、客厅等干燥空间。我们安装 Kronotex、Quick-Step 与 FloorEver 等品牌，配 IXPE 或 EVA 隔音垫层、墙体 8–12mm 伸缩缝、门框下切与踢脚线收尾。基层先检查并找平（2 米内 3mm 公差）。价格从 RM 18/平方英尺起，含垫层；保持干燥可使用 10–20 年。",
       highlights: [
         "HDF 复合地板，AC4–AC5 耐磨等级适合家庭使用",
-        "三大锁扣地板系统中价格最实惠",
+        "起步价与其他主流锁扣地板系统相当",
         "隔音垫层降低楼层间噪音",
         "含伸缩缝、门框下切与踢脚线收口",
         "适合卧室、客厅等干燥空间",
@@ -3442,10 +3442,10 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "什么是 AC4–AC5 耐磨等级？", a: "欧洲耐磨等级表示表面层耐用度：AC4 适合重度家用至轻度商用，AC5 适合商用。两者在家居环境下都足够抗刮。" },
         { q: "可以在现有瓷砖上铺复合地板吗？", a: "可以，只要瓷砖坚实平整。我们会用优质垫层弥合砖缝纹理，并确认门底高度足够。" },
         { q: "1,000 平方英尺要铺多久？", a: "通常 2 到 3 天，含基层处理、垫层与踢脚线。如需自流平施工，会预留一天干燥时间。" },
-        { q: "复合地板比 SPC 便宜多少？", a: "复合地板每平方英尺 RM11 起，比 SPC（RM14）与 LVP（RM16）更经济，最终价格取决于面积与基层状况。" },
+        { q: "复合地板与 SPC、LVP 的起价有何不同？", a: "三种地板的起价均为每平方英尺 RM 18。最终费用取决于产品、面积、基层状况及所需收边工作。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪复合地板安装 | 每平方英尺RM11起",
-      metaDesc: "吉隆坡与雪兰莪 HDF 复合地板安装。Kronotex、Quick-Step、FloorEver。AC4–AC5 耐磨，隔音垫层，含踢脚线。每平方英尺RM11起。WhatsApp免费报价。",
+      metaTitle: "复合地板安装 | 每平方英尺RM18起",
+ metaDesc: "HDF 复合地板安装。Kronotex、Quick-Step、FloorEver。AC4–AC5 耐磨，隔音垫层，含踢脚线。每平方英尺RM18起。WhatsApp免费报价。",
     },
   },
   "flooring/luxury-vinyl-plank-lvp-install": {
@@ -3453,7 +3453,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       name: "Pemasangan Papan Vinyl Mewah (LVP)",
       tagline: "Pemasangan LVP 100% kalis air dengan urat kayu realistik untuk dapur basah, bilik mandi dan kawasan lembap lain.",
       description:
-        "Luxury Vinyl Plank (LVP) ialah papan PVC tulen dengan cetakan urat kayu yang realistik, 100% kalis air dan lebih lembut di kaki berbanding SPC atau laminate. Ia pilihan terbaik untuk dapur basah, bilik mandi, balkoni tertutup dan ruang bawah tanah. Kami memasang LVP jenis click-lock atau glue-down bergantung pada keadaan tapak, dengan ujian kelembapan subfloor, pemerataan jika perlu, underlayment untuk jenis click-lock dan jurang pengembangan yang betul. Setiap projek disiapkan dengan undercut bingkai pintu, skirting dan jalur peralihan untuk kemasan profesional. Harga bermula RM16 setiap kaki persegi; jangka hayat 15–25 tahun dengan penyelenggaraan minimum.",
+        "Luxury Vinyl Plank (LVP) ialah papan PVC tulen dengan cetakan urat kayu yang realistik, 100% kalis air dan lebih lembut di kaki berbanding SPC atau laminate. Ia pilihan terbaik untuk dapur basah, bilik mandi, balkoni tertutup dan ruang bawah tanah. Kami memasang LVP jenis click-lock atau glue-down bergantung pada keadaan tapak, dengan ujian kelembapan subfloor, pemerataan jika perlu, underlayment untuk jenis click-lock dan jurang pengembangan yang betul. Setiap projek disiapkan dengan undercut bingkai pintu, skirting dan jalur peralihan untuk kemasan profesional. Harga bermula RM 18 setiap kaki persegi; jangka hayat 15–25 tahun dengan penyelenggaraan minimum.",
       highlights: [
         "LVP 100% kalis air untuk dapur basah, bilik mandi dan besmen",
         "Cetakan urat kayu realistik dengan permukaan lebih lembut di kaki",
@@ -3473,16 +3473,16 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah LVP dipasang di bilik mandi?", a: "Ya. LVP kalis air 100% dan kerap dipasang di bilik mandi serta dapur basah. Pastikan skirting dan silikon kedap air dipasang di tepi untuk perlindungan tambahan." },
         { q: "Adakah LVP tahan calar?", a: "Permukaan LVP mempunyai lapisan haus yang tahan calar untuk kegunaan rumah. Untuk mengelakkan calar dalam, gunakan pelapik pada kaki perabot dan elak menyeret barang berat." },
         { q: "Berapa lama pemasangan untuk satu rumah teres?", a: "Rumah teres 1,500–2,000 kaki persegi biasanya mengambil 3 hingga 5 hari termasuk penyediaan subfloor dan kemasan, bergantung pada kerumitan susun atur." },
-        { q: "Kenapa LVP lebih mahal daripada laminate?", a: "LVP diperbuat daripada PVC kalis air sepenuhnya dengan lapisan haus lebih tebal, manakala laminate berteras HDF yang tidak tahan air. Kos RM16/kaki persegi mencerminkan ketahanan dan fleksibiliti penggunaannya." },
+        { q: "Kenapa LVP lebih mahal daripada laminate?", a: "LVP diperbuat daripada PVC kalis air sepenuhnya dengan lapisan haus lebih tebal, manakala laminate berteras HDF yang tidak tahan air. Kos RM 18/kaki persegi mencerminkan ketahanan dan fleksibiliti penggunaannya." },
       ],
-      metaTitle: "Pemasangan LVP (Vinyl Mewah) KL & Selangor | Dari RM16/kaki²",
-      metaDesc: "Pasang LVP 100% kalis air di KL & Selangor. Urat kayu realistik, sesuai untuk dapur basah & bilik mandi. Click-lock atau glue-down. Dari RM16/kaki². WhatsApp percuma.",
+      metaTitle: "Pemasangan LVP (Vinyl Mewah) | Dari RM 18/kaki²",
+ metaDesc: "Pasang LVP 100% kalis air. Urat kayu realistik, sesuai untuk dapur basah & bilik mandi. Click-lock atau glue-down. Dari RM 18/kaki². WhatsApp percuma.",
     },
     zh: {
       name: "豪华乙烯基地板 (LVP) 安装",
       tagline: "100% 防水 LVP 地板安装，木纹逼真，适合湿厨房、浴室等潮湿区域。",
       description:
-        "豪华乙烯基地板（LVP）由纯 PVC 制成，木纹印刷逼真，100% 防水，脚感比 SPC 与复合地板更柔软舒适。它是湿厨房、浴室、封闭阳台与地下室的最佳选择。我们根据现场条件安装锁扣式或胶粘式 LVP，包含基层含水率测试、必要时的找平、锁扣型的垫层铺设与规范的伸缩缝处理。每个项目均含门框下切、踢脚线与收边条安装。价格从 RM16/平方英尺起；维护成本低，使用寿命 15–25 年。",
+        "豪华乙烯基地板（LVP）由纯 PVC 制成，木纹印刷逼真，100% 防水，脚感比 SPC 与复合地板更柔软舒适。它是湿厨房、浴室、封闭阳台与地下室的最佳选择。我们根据现场条件安装锁扣式或胶粘式 LVP，包含基层含水率测试、必要时的找平、锁扣型的垫层铺设与规范的伸缩缝处理。每个项目均含门框下切、踢脚线与收边条安装。价格从 RM 18/平方英尺起；维护成本低，使用寿命 15–25 年。",
       highlights: [
         "100% 防水 LVP，适合湿厨房、浴室与地下室",
         "木纹逼真，脚感柔软，比瓷砖安静温暖",
@@ -3502,10 +3502,10 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "LVP 可以铺在浴室吗？", a: "可以。LVP 100% 防水，常用于浴室与湿厨房。建议在边缘加打防水硅胶，提供进一步保护。" },
         { q: "LVP 耐刮吗？", a: "LVP 表面有耐磨层，家用抗刮表现良好。避免拖拽重物，家具脚加保护垫可防止深划痕。" },
         { q: "铺一整套排屋要多久？", a: "1,500–2,000 平方英尺的排屋通常 3 到 5 天，含基层处理与收尾，具体视布局复杂程度而定。" },
-        { q: "为什么 LVP 比复合地板贵？", a: "LVP 由纯 PVC 制成、完全防水且耐磨层更厚；复合地板是 HDF 芯材、不防水。RM16/平方英尺的价格反映其耐用性与使用灵活性。" },
+        { q: "为什么 LVP 比复合地板贵？", a: "LVP 由纯 PVC 制成、完全防水且耐磨层更厚；复合地板是 HDF 芯材、不防水。RM 18/平方英尺的价格反映其耐用性与使用灵活性。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪 LVP 豪华乙烯基地板安装 | 每平方英尺RM16起",
-      metaDesc: "吉隆坡与雪兰莪 100% 防水 LVP 地板安装。木纹逼真，适合湿厨房与浴室。锁扣式或胶粘式。每平方英尺RM16起。WhatsApp免费报价。",
+      metaTitle: "LVP 豪华乙烯基地板安装 | 每平方英尺RM18起",
+ metaDesc: "100% 防水 LVP 地板安装。木纹逼真，适合湿厨房与浴室。锁扣式或胶粘式。每平方英尺RM18起。WhatsApp免费报价。",
     },
   },
   "flooring/skirting-and-transition-strip-fitting": {
@@ -3535,8 +3535,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa harga pemasangan skirting?", a: "Harga bermula RM8 setiap kaki linier termasuk bahan standard dan pemasangan. Skirting aluminium atau reka bentuk khas dikenakan kos tambahan." },
         { q: "Bolehkah skirting dipadankan dengan warna lantai?", a: "Ya, kami boleh memadankan warna skirting dengan lantai, dinding atau kontras mengikut citarasa anda. Contoh warna boleh disemak sebelum pemasangan." },
       ],
-      metaTitle: "Pemasangan Skirting & Jalur Peralihan KL & Selangor | Dari RM8/kaki",
-      metaDesc: "Pasang skirting PVC, MDF, aluminium & jalur peralihan di KL & Selangor. T-mould, reducer, end-cap. Sudut mitred kemas. Dari RM8/kaki linier. WhatsApp percuma.",
+      metaTitle: "Pemasangan Skirting & Jalur Peralihan | Dari RM8/kaki",
+ metaDesc: "Pasang skirting PVC, MDF, aluminium & jalur peralihan. T-mould, reducer, end-cap. Sudut mitred kemas. Dari RM8/kaki linier. WhatsApp percuma.",
     },
     zh: {
       name: "踢脚线与收边条安装",
@@ -3564,8 +3564,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "装踢脚线怎么收费？", a: "每延英尺 RM8 起，含标准材料与安装。铝合金或特别造型需另计。" },
         { q: "踢脚线颜色可以和地板搭配吗？", a: "可以，踢脚线颜色可搭配地板、墙面或做对比色。安装前可先看色样确认。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪踢脚线与收边条安装 | 每延英尺RM8起",
-      metaDesc: "吉隆坡与雪兰莪踢脚线及收边条安装。PVC、MDF、铝合金，T 型条、高低扣、收边条，斜切整齐。每延英尺RM8起。WhatsApp免费报价。",
+      metaTitle: "踢脚线与收边条安装 | 每延英尺RM8起",
+ metaDesc: "踢脚线及收边条安装。PVC、MDF、铝合金，T 型条、高低扣、收边条，斜切整齐。每延英尺RM8起。WhatsApp免费报价。",
     },
   },
 
@@ -3596,7 +3596,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah saya memilih kemasan pintu?", a: "Ya. Anda boleh memilih kemasan laminate tekanan tinggi, akrilik berkilat atau cat semburan. Kami menunjukkan sampel fizikal semasa konsultasi reka bentuk 3D." },
         { q: "Adakah penyelarasan titik paip dan elektrik termasuk?", a: "Kami menyelaraskan kedudukan titik paip dan elektrik dengan susun atur baharu. Kerja pendawaian dan paip sebenar diselaraskan dengan juruelektrik dan tukang paip kami." },
       ],
-      metaTitle: "Kabinet Dapur Modular L-Shape 10ft KL | Dari RM7,500",
+      metaTitle: "Kabinet Dapur Modular L-Shape 10ft | Dari RM7,500",
       metaDesc: "Kabinet dapur modular L-shape 10 kaki di KL & Selangor. Rangka melamin 18mm, perkakasan Häfele/Blum, reka bentuk 3D, siap 14–21 hari. Jaminan struktur 5 tahun. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -3624,7 +3624,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "门板饰面可以自选吗？", a: "可以。可选高压防火板、亮面亚克力或喷漆饰面，3D 设计咨询时提供实物样板。" },
         { q: "包含水电点位协调吗？", a: "我们会按新布局协调水电点位位置，实际水电施工由我们的电工与水管工完成。" },
       ],
-      metaTitle: "吉隆坡10英尺L型模块化橱柜 | RM7,500起",
+      metaTitle: "10英尺L型模块化橱柜 | RM7,500起",
       metaDesc: "吉隆坡与雪兰莪 10 英尺 L 型模块化厨房橱柜。18mm 柜体、Häfele/Blum 五金、3D 设计、14–21 天交付、5 年结构保修。WhatsApp免费报价。",
     },
   },
@@ -3654,7 +3654,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah anda menggunakan MDF murah?", a: "Tidak. Kami menggunakan papan lapis berkualiti dengan para 25mm tebal untuk daya tahan, bukan MDF murah yang mudah mengembang apabila lembap." },
         { q: "Bolehkah saya termasuk unit pantry penuh tinggi?", a: "Ya. Kami kerap memasukkan unit pantry penuh tinggi, laci khas periuk dan rak tersembunyi untuk memaksimumkan storan mengikut keperluan anda." },
       ],
-      metaTitle: "Kabinet Dapur Papan Lapis Kustom KL | Dari RM11,000",
+      metaTitle: "Kabinet Dapur Papan Lapis Kustom | Dari RM11,000",
       metaDesc: "Kabinet dapur papan lapis bina-mengikut-ukuran di KL & Selangor. Para 25mm, unit pantry penuh tinggi, perkakasan Häfele/Blum, siap 21–28 hari. Jaminan 5 tahun. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -3682,7 +3682,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "你们用廉价 MDF 吗？", a: "不会。我们使用优质胶合板配 25mm 加厚层板以确保耐用，而非受潮易膨胀的廉价 MDF。" },
         { q: "可以包含通顶 pantry 柜吗？", a: "可以。我们通常配置通顶 pantry 柜、专用锅具抽屉与隐藏层架，按需最大化收纳。" },
       ],
-      metaTitle: "吉隆坡定制胶合板厨房橱柜 | RM11,000起",
+      metaTitle: "定制胶合板厨房橱柜 | RM11,000起",
       metaDesc: "吉隆坡与雪兰莪按尺寸打造的胶合板厨房。25mm 层板、通顶 pantry 柜、Häfele/Blum 五金、21–28 天交付、5 年保修。WhatsApp免费报价。",
     },
   },
@@ -3712,7 +3712,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bilakah kaunter dipasang selepas kabinet?", a: "Kaunter ditemplat selepas kabinet siap dipasang, dipotong di kilang dalam 5–7 hari, kemudian dipasang. Jumlah masa tambahan kira-kira 1–2 minggu selepas kabinet siap." },
         { q: "Adakah potongan singki termasuk?", a: "Ya. Kami menyediakan potongan singki bawah-duduk (undermount) yang tepat mengikut model singki anda. Soket dapur dan tepi khas juga termasuk dalam templat." },
       ],
-      metaTitle: "Permukaan Kaunter Kuarza & Granit KL | Dari RM220/kaki",
+      metaTitle: "Permukaan Kaunter Kuarza & Granit | Dari RM220/kaki",
       metaDesc: "Permukaan kaunter kuarza (Caesarstone, Silestone) & granit di KL & Selangor. Potongan singki bawah-duduk, sambungan lancar, templating tepat. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -3740,7 +3740,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "柜体装完多久能装台面？", a: "柜体安装完成后现场制模，工厂切割 5–7 天，再行安装。整体在柜体完工后约再需 1–2 周。" },
         { q: "包含水槽开孔吗？", a: "包含。我们按您的水槽型号精准开台下盆孔位，灶具开孔与特殊边型也一并计入模板。" },
       ],
-      metaTitle: "吉隆坡石英与花岗岩台面 | 每延英尺RM220起",
+      metaTitle: "石英与花岗岩台面 | 每延英尺RM220起",
       metaDesc: "吉隆坡与雪兰莪石英（Caesarstone、Silestone）与花岗岩台面。台下盆开孔、无缝拼接、精准制模。WhatsApp免费报价。",
     },
   },
@@ -3770,7 +3770,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama makeover dapur mengambil masa?", a: "Kebanyakan projek siap dalam 1–3 hari di tapak, selepas pintu baharu dibuat di bengkel (biasanya 7–14 hari)." },
         { q: "Bolehkah pemegang dan knob dikemas kini?", a: "Ya. Kami menawarkan pelbagai pemegang dan knob baharu—dari gaya minimalis sehingga klasik—untuk menyempurnakan rupa baharu dapur anda." },
       ],
-      metaTitle: "Makeover Dapur (Pintu & Perkakasan) KL | Dari RM4,200",
+      metaTitle: "Makeover Dapur (Pintu & Perkakasan) | Dari RM4,200",
       metaDesc: "Segarkan kabinet dapur sedia ada di KL & Selangor—tukar pintu, pemegang, engsel tutup lembut Häfele/Blum & rel laci. Jimat dan pantas, siap 1–3 hari. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -3798,7 +3798,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "厨房翻新需要多久？", a: "新门板在工厂制作（通常 7–14 天）后，现场施工多数 1–3 天即可完成。" },
         { q: "拉手和旋钮可以更新吗？", a: "可以。我们提供多种新拉手与旋钮——从极简到经典——为厨房焕新画龙点睛。" },
       ],
-      metaTitle: "吉隆坡厨房门板与五金翻新 | RM4,200起",
+      metaTitle: "厨房门板与五金翻新 | RM4,200起",
       metaDesc: "吉隆坡与雪兰莪厨房柜体焕新——更换门板、拉手、Häfele/Blum 缓冲铰链与全拉出滑轨。省时省钱，1–3 天完工。WhatsApp免费报价。",
     },
   },
@@ -3830,7 +3830,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah dalaman disesuaikan dengan keperluan saya?", a: "Ya sepenuhnya. Kami mereka susunan rel gantungan, ruang berkembar, laci dalam, rak kasut dan laci kemasan mengikut koleksi pakaian dan tabiat anda, ditunjukkan dalam render 3D." },
         { q: "Adakah anda membina almari tanam di kondominium?", a: "Ya. Kami berpengalaman di kondominium di seluruh KL—Mont Kiara, Bangsar, KLCC, Damansara—mematuhi peraturan waktu kerja pengurusan, menggunakan perlindungan lif dan mengendalikan penyingkiran serpihan." },
       ],
-      metaTitle: "Almari Pakaian Tanam Custom KL & Selangor | Dari RM320/kaki",
+      metaTitle: "Almari Pakaian Tanam Custom | Dari RM320/kaki",
       metaDesc: "Almari pakaian tanam lantai-ke-siling di KL & Selangor. Rangka papan lapis 18mm, para 25mm, perkakasan Häfele/Blum, reka bentuk 3D, dalaman disesuaikan. Jaminan struktur 5 tahun. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -3858,7 +3858,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "内部可以按我的需求定制吗？", a: "可以，完全定制。挂衣杆、双挂区、内置抽屉、鞋架、配件抽都按您的衣物与习惯设计，并在 3D 渲染中呈现。" },
         { q: "公寓可以做入墙衣柜吗？", a: "可以。我们在吉隆坡各地公寓（Mont Kiara、Bangsar、KLCC、Damansara）经验丰富，遵守管理处工时、使用电梯保护并负责废料清运。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪定制入墙衣柜 | 每延英尺RM320起",
+      metaTitle: "定制入墙衣柜 | 每延英尺RM320起",
       metaDesc: "吉隆坡与雪兰莪顶天立地定制入墙衣柜。18mm 胶合板柜体、25mm 层板、Häfele/Blum 五金、3D 设计、内部按需定制。5 年结构保修。WhatsApp免费报价。",
     },
   },
@@ -3888,7 +3888,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa tinggi konsol TV sepatutnya?", a: "Ketinggian konsol bergantung pada ketinggian duduk anda dan saiz TV; kami menetapkan ketinggian supaya pusat skrin selaras dengan paras mata semasa duduk, biasanya konsol 18–24 inci tinggi." },
         { q: "Bolehkah konsol menampung konsol permainan dan pembesar suara?", a: "Ya. Kami mereka ruang storan dan rak terbuka mengikut peralatan anda—konsol permainan, pembesar suara soundbar, penghala dan pengumpul habuk semuanya diambil kira dalam reka bentuk." },
       ],
-      metaTitle: "Konsol TV & Dinding Feature Custom KL | Dari RM1,500",
+      metaTitle: "Konsol TV & Dinding Feature Custom | Dari RM1,500",
       metaDesc: "Konsol TV kustom dengan laci storan, pengurusan kabel tersembunyi dan dinding feature sepadan di KL & Selangor. Rangka papan lapis, reka bentuk 3D. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -3916,7 +3916,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "电视柜应该多高？", a: "高度取决于您的坐高与电视尺寸；我们设定高度让屏幕中心与落座时的视线齐平，柜体一般 18–24 英寸高。" },
         { q: "柜体能放下游戏主机和音响吗？", a: "可以。我们按您的设备——游戏主机、回音壁、路由器、防尘位——设计储物格与开放层架。" },
       ],
-      metaTitle: "吉隆坡定制电视柜与背景墙 | RM1,500起",
+      metaTitle: "定制电视柜与背景墙 | RM1,500起",
       metaDesc: "吉隆坡与雪兰莪定制电视柜，配收纳抽屉、隐藏走线与配套背景墙。胶合板柜体、3D 设计。WhatsApp免费报价。",
     },
   },
@@ -3946,7 +3946,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa tinggi meja belajar yang selesa?", a: "Ketinggian standard sekitar 74cm untuk kegunaan dewasa, tetapi kami boleh disesuaikan mengikut ketinggian anda dan sama ada anda menggunakan kerusi ergonomik." },
         { q: "Bolehkah saya termasuk kabinet atas dan rak buku?", a: "Ya. Kabinet atas, rak buku dinding dan unit storan sepadan sentiasa direka bersama meja untuk rupa yang bersepadu dan storan maksimum." },
       ],
-      metaTitle: "Meja Belajar & Pejabat Rumah Custom KL | Dari RM1,100",
+      metaTitle: "Meja Belajar & Pejabat Rumah Custom | Dari RM1,100",
       metaDesc: "Meja belajar dan pejabat rumah tanam di KL & Selangor. Pengurusan kabel, laci tutup lembut, kabinet atas dan rak sepadan, reka bentuk 3D. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -3974,7 +3974,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "书桌多高比较舒适？", a: "成人标准桌高约 74cm，但可按您的身高及是否使用人体工学椅定制。" },
         { q: "可以加吊柜和书架吗？", a: "可以。吊柜、墙挂书架与配套收纳柜通常与书桌一体设计，外观协调、收纳最大化。" },
       ],
-      metaTitle: "吉隆坡定制书桌与家庭办公 | RM1,100起",
+      metaTitle: "定制书桌与家庭办公 | RM1,100起",
       metaDesc: "吉隆坡与雪兰莪入墙书桌与家庭办公柜。走线管理、缓冲抽屉、配套吊柜与层架、3D 设计。WhatsApp免费报价。",
     },
   },
@@ -4004,7 +4004,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah kabinet dipasang di laluan masuk yang sangat sempit?", a: "Ya. Kabinet kedalaman nipis (serendah 15–20cm) dengan laci tilt-out direka khas untuk laluan sempit di mana kabinet tradisional tidak muat." },
         { q: "Adakah pencahayaan dan cermin termasuk?", a: "Pencahayaan LED bersepadu dan cermin penuh atau separa boleh disertakan. Kami menyambung pencahayaan ke suis atau sensor sedia ada semasa pemasangan." },
       ],
-      metaTitle: "Kabinet Kasut & Storan Pintu Masuk KL | Dari RM1,800",
+      metaTitle: "Kabinet Kasut & Storan Pintu Masuk | Dari RM1,800",
       metaDesc: "Kabinet kasut kedalaman nipis dengan laci tilt-out, bangku duduk, cermin & lampu LED di KL & Selangor. Rangka papan lapis, reka bentuk 3D. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -4032,7 +4032,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "非常狭窄的玄关能装吗？", a: "可以。薄进深鞋柜（薄至 15–20cm）配翻斗抽屉专为狭窄过道设计，传统柜体放不下的地方也能装。" },
         { q: "包含灯光和镜面吗？", a: "内嵌 LED 灯与整镜/半身镜可一并配置。安装时将灯光接入现有开关或感应器。" },
       ],
-      metaTitle: "吉隆坡鞋柜与玄关收纳 | RM1,800起",
+      metaTitle: "鞋柜与玄关收纳 | RM1,800起",
       metaDesc: "吉隆坡与雪兰莪薄进深鞋柜，配翻斗抽屉、换鞋凳、镜面与 LED 灯。胶合板柜体、3D 设计。WhatsApp免费报价。",
     },
   },
@@ -4062,7 +4062,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama masa untuk membina walk-in wardrobe?", a: "Biasanya 5 hingga 7 minggu dari kelulusan reka bentuk: 1–2 minggu reka bentuk, 3 minggu pembuatan, 1–2 hari pemasangan dan pendawaian lampu." },
         { q: "Bolehkah ia dibina di kondominium?", a: "Ya. Kami biasa membina sistem walk-in di kondominium dan apartmen servis—mematuhi waktu kerja pengurusan, menggunakan perlindungan lif dan menguruskan penyingkiran serpihan." },
       ],
-      metaTitle: "Walk-in Wardrobe Custom KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Walk-in Wardrobe Custom | Atas Sebut Harga",
       metaDesc: "Sistem walk-in wardrobe lantai-ke-siling di KL & Selangor. Zon gantungan, laci, unit pulau, lampu LED, rangka papan lapis 18mm, reka bentuk 3D. Jaminan struktur 5 tahun. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -4120,7 +4120,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana dengan kelembapan di bilik mandi?", a: "Kami menggunakan papan lapis 18mm dengan kemasan laminate, akrilik atau cat semburan yang menutup tepi dan permukaan—tahan kelembapan tinggi dan mudah disapu bersih." },
         { q: "Adakah pemasangan paip termasuk?", a: "Pemasangan paip sinki boleh ditambah ke dalam sebut harga—pasukan paip kami menyiapkan sambungan air, sifon dan pengedap supaya semuanya berfungsi dengan sempurna." },
       ],
-      metaTitle: "Kabinet Vanity Custom KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Kabinet Vanity Custom | Atas Sebut Harga",
       metaDesc: "Kabinet vanity bilik mandi dan meja solek bilik tidur kustom di KL & Selangor. Papan lapis 18mm tahan lembapan, laci tutup lembut, reka bentuk 3D, pemasangan paip pilihan. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -4178,7 +4178,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah rak pameran dipasang tanpa kabinet tertutup?", a: "Ya. Rak pameran terbuka dengan para tebal dan pengikat dinding tersedia untuk koleksi buku, cenderamata atau barangan hiasan—dengan kemasan yang sama seperti kabinet." },
         { q: "Adakah sesuai untuk pejabat rumah?", a: "Ya. Kami mereka kabinet storan dan rak pameran untuk pejabat rumah—filing, perkakasan, buku rujukan dan barangan pameran—dengan susun atur yang kemas dan profesional." },
       ],
-      metaTitle: "Kabinet Storan & Rak Pameran Custom KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Kabinet Storan & Rak Pameran Custom | Atas Sebut Harga",
       metaDesc: "Kabinet storan lantai-ke-siling dan rak pameran kustom di KL & Selangor. Para 25mm tahan beban, kemasan premium, reka bentuk 3D. Jaminan struktur 5 tahun. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -4231,12 +4231,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "05", title: "Lampu & Serahan", desc: "Lampu LED tersembunyi dipasang, permukaan dibersihkan, dan kawasan kerja diserahkan kemas." },
       ],
       faqs: [
-        { q: "Berapa kos untuk dinding feature panel? ", a: "Kos bergantung pada jenis panel (fluted, slat atau laminate), keluasan dinding dan sama ada rak serta lampu disertakan. Kami berikan sebut harga terperinci selepas ukuran di tapak." },
+        { q: "Berapa kos untuk dinding feature panel?", a: "Kos bergantung pada jenis panel (fluted, slat atau laminate), keluasan dinding dan sama ada rak serta lampu disertakan. Kami berikan sebut harga terperinci selepas ukuran di tapak." },
         { q: "Bolehkah panel dipasang di dinding yang tidak rata?", a: "Ya. Kami memasang tapak kayu yang diratakan terlebih dahulu, jadi panel kelihatan licin walaupun dinding asal tidak rata. Ini juga menyediakan ruang untuk pendawaian lampu tersembunyi." },
         { q: "Adakah panel sesuai untuk ruang komersial?", a: "Ya. Panel laminate tekanan tinggi tahan calar dan mudah dibersihkan—sesuai untuk restoran, butik, pejabat dan ruang pameran yang memerlukan penampilan premium." },
         { q: "Berapa lama pemasangan mengambil masa?", a: "Dinding biasa seluas 3m × 3m mengambil 2 hingga 3 hari termasuk penyediaan tapak, pemasangan panel dan lampu. Projek dengan rak dan kabinet tersembunyi mengambil masa lebih lama." },
       ],
-      metaTitle: "Dinding Feature & Panel Dinding KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Dinding Feature & Panel Dinding | Atas Sebut Harga",
       metaDesc: "Panel dinding fluted, slat dan laminate untuk ruang tamu, bilik tidur dan dinding TV di KL & Selangor. Rak dan lampu LED bersepadu, reka bentuk 3D. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -4289,12 +4289,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "05", title: "Serahan", desc: "Kusyen, laci dan pintu storan diuji; kad jaminan struktur 5 tahun diserahkan." },
       ],
       faqs: [
-        { q: "Berapa ramai yang boleh duduk di bangku banquette? ", a: "Bangku sepanjang 1.8m memuatkan 3 hingga 4 orang dewasa; bentuk L atau U memuatkan lebih ramai di sudut ruang. Kami cadangkan susunan mengikut saiz meja dan ruang laluan anda." },
+        { q: "Berapa ramai yang boleh duduk di bangku banquette?", a: "Bangku sepanjang 1.8m memuatkan 3 hingga 4 orang dewasa; bentuk L atau U memuatkan lebih ramai di sudut ruang. Kami cadangkan susunan mengikut saiz meja dan ruang laluan anda." },
         { q: "Bolehkah banquette menggantikan kerusi makan sepenuhnya?", a: "Ya. Banquette tetap di satu sisi atau sudut digabung dengan kerusi di sisi lain adalah susunan paling popular—memaksimumkan kapasiti tanpa menyempitkan laluan." },
         { q: "Apakah pilihan upholsteri yang tersedia?", a: "Fabrik tahan kotor, kulit sintetik dan kemasan kayu penuh dengan kusyen boleh tanggal. Kami boleh padankan warna dengan konsep ruang makan anda." },
         { q: "Adakah sesuai untuk kafe atau restoran kecil?", a: "Ya. Banquette popular untuk kafe dan restoran kecil kerana memaksimumkan tempat duduk dalam ruang sempit. Untuk komersial, kami gunakan fabrik gred komersial yang tahan lasak." },
       ],
-      metaTitle: "Bangku Makan & Banquette Custom KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Bangku Makan & Banquette Custom | Atas Sebut Harga",
       metaDesc: "Bangku makan dan tempat duduk banquette kustom di KL & Selangor. Storan terbina, upholsteri pilihan, rangka papan lapis 18mm, reka bentuk 3D. Jaminan struktur 5 tahun. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -4352,7 +4352,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama pembaikan almari mengambil masa?", a: "Pembaikan biasa seperti penjajaran pintu atau penggantian engsel siap dalam beberapa jam. Refacing penuh atau penggantian pintu mengambil 3 hingga 7 hari bergantung pada skop." },
         { q: "Adakah anda membaiki kabinet dapur juga?", a: "Ya. Kami membaiki dan menggantikan pintu kabinet dapur, perkakasan, para dan rak—termasuk menukar gaya kabinet dapur sedia ada dengan pintu baharu sahaja." },
       ],
-      metaTitle: "Pembaikan Almari & Kabinet KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Pembaikan Almari & Kabinet | Atas Sebut Harga",
       metaDesc: "Pembaikan almari pakaian dan kabinet tanam di KL & Selangor. Penjajaran pintu, engsel dan rel baharu, para dikuatkan, refacing kabinet. Jaminan kerja. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -4412,7 +4412,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah epoxy rata-sendiri menutup retakan lantai?", a: "Lapisan rata-sendiri mengisi ketidakrataan dan retakan halus semasa merebak sendiri. Retakan struktur besar akan dibuka dan diisi dengan mortar epoxy dahulu sebelum lapisan badan disapu." },
         { q: "Adakah ia akan menguning di bawah cahaya matahari?", a: "Tidak. Kami sentiasa menutup dengan topcoat polyurethane alifatik stabil UV (Sika, BASF atau RPM) yang kekal jernih 10+ tahun walaupun di beranda kereta terdedah matahari." },
       ],
-      metaTitle: "Lantai Epoxy Rata-Sendiri KL & Selangor | Harga Dari RM22/sq ft",
+      metaTitle: "Lantai Epoxy Rata-Sendiri | Harga Dari RM22/sq ft",
       metaDesc: "Lantai epoxy rata-sendiri licin cermin 2–3mm untuk kediaman, bilik pameran dan komersial ringan di KL & Selangor. Mudah dibersihkan, tahan kimia, topcoat UV-stabil. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -4440,7 +4440,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "自流平环氧能遮盖地面裂缝吗？", a: "自流平层在流动时可填补细微不平与裂缝。较大结构性裂缝会先开槽并用环氧砂浆填补，再涂中层。" },
         { q: "它在阳光下会发黄吗？", a: "不会。我们始终以紫外稳定脂肪族聚氨酯面漆（Sika、BASF或RPM）罩面，即使在曝晒的车棚下也能保持清澈10年以上。" },
       ],
-      metaTitle: "吉隆坡自流平环氧地坪 | RM22/sq ft起",
+      metaTitle: "自流平环氧地坪 | RM22/sq ft起",
       metaDesc: "吉隆坡与雪兰莪2–3毫米镜面自流平环氧地坪，适用于住宅、展厅与轻型商业。易清洁、耐化学、紫外稳定面漆。WhatsApp免费报价。",
     },
   },
@@ -4470,7 +4470,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama ia tahan?", a: "Dengan topcoat polyurethane alifatik dua lapisan, lantai kekal tahan lasak dan warna flake kekal ceria 10+ tahun walaupun di kawasan terdedah matahari." },
         { q: "Adakah ia menyembunyikan calar lantai?", a: "Ya. Corak flake hiasan memecahkan cahaya dan menyembunyikan calar kecil serta kotoran dengan lebih baik berbanding epoxy licin cermin." },
       ],
-      metaTitle: "Epoxy Taburan Flake / Kuarza KL & Selangor | Harga Dari RM26/sq ft",
+      metaTitle: "Epoxy Taburan Flake / Kuarza | Harga Dari RM26/sq ft",
       metaDesc: "Epoxy taburan flake atau kuarza berwarna dengan kemasan rintangan gelincir untuk garaj dan dapur di KL & Selangor. Hiasan, selamat dan tahan lama. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -4498,7 +4498,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "它能用多久？", a: "采用两道脂肪族聚氨酯面漆罩面，地面耐磨且片材颜色可保持鲜亮10年以上，即使在曝晒区域亦然。" },
         { q: "它能遮盖地面划痕吗？", a: "能。装饰性片材纹理可打散光线，比镜面环氧更能隐藏细微划痕与污渍。" },
       ],
-      metaTitle: "吉隆坡片材/石英砂抛洒环氧地坪 | RM26/sq ft起",
+      metaTitle: "片材/石英砂抛洒环氧地坪 | RM26/sq ft起",
       metaDesc: "吉隆坡与雪兰莪片材或彩色石英砂抛洒环氧地坪，防滑饰面，适用于车库与厨房。美观、安全、耐用。WhatsApp免费报价。",
     },
   },
@@ -4528,7 +4528,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah ia tahan kimia kilang?", a: "Ya. Sistem mortar screed dengan topcoat polyurethane alifatik menahan minyak, pelarut dan bahan kimia industri dengan baik, sesuai untuk lantai kilang dan gudang." },
         { q: "Berapa lama sebelum forklift boleh digunakan semula?", a: "Kenderaan berat dibenarkan selepas 72 jam; trafik forklift berterusan disyorkan selepas 7 hari apabila rintangan kimia penuh tercapai." },
       ],
-      metaTitle: "Mortar Screed Tugas Berat KL & Selangor | Harga Dari RM38/sq ft",
+      metaTitle: "Mortar Screed Tugas Berat | Harga Dari RM38/sq ft",
       metaDesc: "Mortar screed epoxy tugas berat 5–10mm untuk gudang, kilang dan zon forklift di KL & Selangor. Tahan impak, tahan kimia, perapat kelembapan. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -4556,7 +4556,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "它能耐受工厂化学品吗？", a: "能。环氧砂浆配脂肪族聚氨酯面漆可良好抵御油品、溶剂与工业化学品，适合工厂与仓库地面。" },
         { q: "叉车多久可重新通行？", a: "重型车辆72小时后可通行；建议7天达到完全耐化学性后再进行持续叉车作业。" },
       ],
-      metaTitle: "吉隆坡重型环氧砂浆镘涂 | RM38/sq ft起",
+      metaTitle: "重型环氧砂浆镘涂 | RM38/sq ft起",
       metaDesc: "吉隆坡与雪兰莪5–10毫米重型环氧砂浆镘涂，适用于仓库、工厂与叉车通道。抗冲击、耐化学、防潮。WhatsApp免费报价。",
     },
   },
@@ -4586,7 +4586,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah perlu mengalih jubin atau lapisan lama?", a: "Tidak untuk epoxy sedia ada. Kami mengisar dan menyambung terus di atasnya. Jika ada jubin asas, ia perlu dibuang dahulu supaya epoxy melekat pada konkrit." },
         { q: "Berapa cepat ia boleh digunakan semula?", a: "Kebanyakan kerja penyambungan semula selesai dalam 2–3 hari; trafik kaki selepas 24 jam, kenderaan selepas 72 jam." },
       ],
-      metaTitle: "Pembaikan & Salutan Semula Lantai Epoxy KL & Selangor | Dari RM14/sq ft",
+      metaTitle: "Pembaikan & Salutan Semula Lantai Epoxy | Dari RM14/sq ft",
       metaDesc: "Pembaikan dan salutan semula lantai epoxy di KL & Selangor. Pengisaran intan, baiki retakan/gelembung, topcoat UV-stabil. Lebih menjimatkan daripada pasang baharu. Sebut harga percuma di WhatsApp.",
     },
     zh: {
@@ -4614,7 +4614,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "需要铲除瓷砖或旧层吗？", a: "既有环氧无需铲除，可直接打磨重涂。若底层为瓷砖，则需先铲除以使环氧附着混凝土。" },
         { q: "多久可重新使用？", a: "多数重涂工程2–3天完工；24小时后可步行，72小时后可行车。" },
       ],
-      metaTitle: "吉隆坡环氧地坪修补与重涂 | RM14/sq ft起",
+      metaTitle: "环氧地坪修补与重涂 | RM14/sq ft起",
       metaDesc: "吉隆坡与雪兰莪环氧地坪修补与重涂。金刚石打磨、补裂缝气泡、紫外稳定面漆。比重新施工更省。WhatsApp免费报价。",
     },
   },
@@ -4646,7 +4646,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Boleh kamera dipasang menghadap koridor kondominium?", a: "Kamera dalam unit sendiri biasanya dibenarkan, tetapi koridor ialah kawasan bersama. Kami membantu menyediakan spesifikasi dan pelan kedudukan; pemasangan hanya diteruskan selepas syarat atau kelulusan pengurusan dipenuhi." },
         { q: "Boleh saya melihat rakaman semasa berada di luar negara?", a: "Ya. Selepas aplikasi dipasangkan, anda boleh melihat siaran langsung dan main semula dari mana-mana lokasi selagi internet rumah dan telefon berfungsi. Kami menguji capaian jauh sebelum serahan." },
       ],
-      metaTitle: "Pakej CCTV Wi-Fi Kondominium KL | 4 Kamera RM2,200",
+      metaTitle: "Pakej CCTV Wi-Fi Kondominium | 4 Kamera RM2,200",
       metaDesc: "Pakej 4 kamera CCTV Wi-Fi 4MP untuk kondominium KL & Selangor. Storan awan, aplikasi telefon, tontonan jauh, pemasangan kemas dan jaminan 12 bulan.",
     },
     zh: {
@@ -4674,7 +4674,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "摄像头可以对着公寓走廊吗？", a: "自己单位内安装通常没有问题，但走廊属于公共区域。我们可协助准备规格与布点图，须符合管理处要求或取得批准后才施工。" },
         { q: "人在国外可以查看录像吗？", a: "可以。App配对后，只要家中网络和手机网络正常，就能在外地查看实时画面与录像回放。交付前我们会实际测试远程连接。" },
       ],
-      metaTitle: "吉隆坡公寓 Wi-Fi CCTV 套餐 | 4台 RM2,200起",
+      metaTitle: "公寓 Wi-Fi CCTV 套餐 | 4台 RM2,200起",
       metaDesc: "吉隆坡与雪兰莪公寓4台4MP Wi-Fi监控套餐，含云端存储配置、手机App、远程查看、整洁安装及12个月保修。",
     },
   },
@@ -4704,7 +4704,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah HDD 2TB benar-benar menyimpan rakaman seminggu?", a: "Ia disasarkan untuk kira-kira satu minggu rakaman berterusan bagi lapan kamera 4MP. Tempoh sebenar berubah mengikut kadar bit, bilangan bingkai, pemampatan dan sama ada rakaman gerakan digunakan." },
         { q: "Boleh sistem terus berfungsi semasa gangguan elektrik?", a: "Sistem standard berhenti apabila bekalan elektrik terputus. UPS untuk NVR dan suis PoE boleh ditambah sebagai pilihan supaya sistem terus merakam untuk tempoh sandaran yang ditetapkan." },
       ],
-      metaTitle: "CCTV PoE Rumah Landed KL | 8 Kamera Dari RM4,200",
+      metaTitle: "CCTV PoE Rumah Landed | 8 Kamera Dari RM4,200",
       metaDesc: "Sistem CCTV PoE 8 kamera 4MP untuk rumah landed KL & Selangor. NVR 8 saluran, HDD 2TB, CAT6 tersembunyi, aplikasi telefon dan jaminan 12 bulan.",
     },
     zh: {
@@ -4732,7 +4732,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "2TB硬盘一定能保存一周吗？", a: "本套餐以8台4MP摄像头约一周连续录像为配置目标。实际天数取决于码率、帧率、压缩方式以及是否启用移动侦测录像。" },
         { q: "停电时系统还能录像吗？", a: "标准系统在断电时会停止。可选配为NVR与PoE交换机供电的UPS，按所选容量在停电期间维持一段时间的录像。" },
       ],
-      metaTitle: "吉隆坡有地住宅 PoE CCTV | 8台 RM4,200起",
+      metaTitle: "有地住宅 PoE CCTV | 8台 RM4,200起",
       metaDesc: "吉隆坡与雪兰莪有地住宅8台4MP PoE监控系统，含8路NVR、2TB硬盘、隐蔽CAT6布线、手机App及12个月保修。",
     },
   },
@@ -4762,7 +4762,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana jika semua saluran NVR sudah digunakan?", a: "Kami akan terangkan pilihan sebelum pemasangan—menggantikan satu titik, menaik taraf kepada perakam lebih banyak saluran, atau menggunakan kamera awan berasingan jika itu lebih praktikal." },
         { q: "Adakah menambah kamera mengurangkan tempoh rakaman?", a: "Ya, satu kamera tambahan menggunakan ruang HDD dan boleh memendekkan hari simpanan. Kami mengira anggaran tempoh baharu dan mencadangkan peningkatan HDD jika perlu." },
       ],
-      metaTitle: "Tambah Satu Kamera CCTV KL & Selangor | Dari RM420",
+      metaTitle: "Tambah Satu Kamera CCTV | Dari RM420",
       metaDesc: "Tambah kamera Hikvision, Dahua, Ezviz atau Tapo pada sistem CCTV sedia ada. Semakan keserasian, kabel, pemasangan, aplikasi dan ujian rakaman dari RM420.",
     },
     zh: {
@@ -4790,7 +4790,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "如果NVR通道已经用满怎么办？", a: "施工前会说明可选方案：替换一个点位、升级更多通道的录像机，或在合适情况下采用独立云端摄像头。" },
         { q: "多一台摄像头会缩短录像保存天数吗？", a: "会。新增摄像头会占用硬盘容量，可能缩短保存天数。我们会估算新的录像周期，并在需要时建议升级硬盘。" },
       ],
-      metaTitle: "吉隆坡单台 CCTV 摄像头加装 | RM420起",
+      metaTitle: "单台 CCTV 摄像头加装 | RM420起",
       metaDesc: "为现有Hikvision、Dahua、Ezviz或Tapo监控系统加装摄像头，含兼容检查、布线、安装、App配对与录像测试，RM420起。",
     },
   },
@@ -4820,8 +4820,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Kenapa ada paparan langsung tetapi tiada rakaman?", a: "Punca biasa termasuk HDD gagal atau penuh, jadual rakaman salah, cap masa tidak tepat, saluran tidak ditetapkan untuk merekod, atau masalah perisian tegar. Kami menguji main semula selepas pembaikan." },
         { q: "Boleh kamera dipindahkan selepas renovasi?", a: "Ya. Kami menilai sudut baharu, panjang dan jenis kabel, permukaan pemasangan serta liputan malam. Harga akhir bergantung pada jarak pemindahan, akses dan sama ada kabel lama boleh digunakan semula." },
       ],
-      metaTitle: "Pemeriksaan & Pemindahan CCTV KL | Dari RM220",
-      metaDesc: "Diagnosis CCTV di KL & Selangor: kamera, DVR/NVR, HDD, kabel, rangkaian dan aplikasi. Pembersihan, sasaran semula atau pemindahan dari RM220.",
+      metaTitle: "Pemeriksaan & Pemindahan CCTV | Dari RM220",
+ metaDesc: "Diagnosis CCTV : kamera, DVR/NVR, HDD, kabel, rangkaian dan aplikasi. Pembersihan, sasaran semula atau pemindahan dari RM220.",
     },
     zh: {
       name: "CCTV 系统检查与移机",
@@ -4848,8 +4848,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "为什么有实时画面却没有录像？", a: "常见原因包括硬盘故障或已满、录像计划设置错误、系统时间不准、通道未启用录像或固件问题。修复后我们会实际测试回放。" },
         { q: "装修后可以移动摄像头吗？", a: "可以。我们会评估新角度、线缆长度与类型、安装表面及夜间覆盖。最终费用取决于移动距离、施工高度及旧线能否继续使用。" },
       ],
-      metaTitle: "吉隆坡 CCTV 系统检查与移机 | RM220起",
-      metaDesc: "吉隆坡与雪兰莪CCTV故障检测：摄像头、DVR/NVR、硬盘、线缆、网络与App。可清洁、重新调校或移机，RM220起。",
+      metaTitle: "CCTV 系统检查与移机 | RM220起",
+ metaDesc: "CCTV故障检测：摄像头、DVR/NVR、硬盘、线缆、网络与App。可清洁、重新调校或移机，RM220起。",
     },
   },
 
@@ -4881,9 +4881,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Apakah perbezaan antara kaca jernih, tinted, frosted dan tempered?", a: "Kaca jernih ialah pilihan lutsinar standard. Kaca tinted (kelabu, gangsa, hijau) mengurangkan pemanasan matahari 30–40% dan sesuai untuk tingkap menghadap barat. Kaca frosted lut cahaya tetapi memberikan privasi. Kaca tempered ialah kaca keselamatan yang pecah menjadi serpihan kecil tanpa bahaya, sesuai untuk kawasan kanak-kanak dan pintu." },
         { q: "Adakah anda menyediakan perkhidmatan penggantian kaca kecemasan?", a: "Ya, untuk rumah landed. Kami membawa saiz biasa dalam van dan boleh menggantikan kaca pecah di tempat kejadian pada hari yang sama. Untuk saiz kustom, tempered atau dua lapisan, kami menutup bukaan dengan papan dengan selamat dan kembali dalam 2–5 hari bekerja untuk pemasangan kekal." },
       ],
-      metaTitle: "Penggantian Kaca Tingkap KL & Selangor | Dari RM 200",
+      metaTitle: "Penggantian Kaca Tingkap | Dari RM 200",
       metaDesc:
-        "Ganti kaca tingkap retak atau pecah di KL & Selangor — jernih, tinted, frosted atau tempered. Kecemasan hari sama untuk rumah landed. Dari RM200. WhatsApp untuk sebut harga.",
+ "Ganti kaca tingkap retak atau pecah — jernih, tinted, frosted atau tempered. Kecemasan hari sama untuk rumah landed. Dari RM200. WhatsApp untuk sebut harga.",
     },
     zh: {
       name: "窗户玻璃更换",
@@ -4911,9 +4911,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "白玻、茶色玻、磨砂玻和钢化玻璃有什么区别？", a: "白玻是标准透明玻璃。茶色玻（灰、青铜、绿）可减少 30–40% 太阳热量，适合西晒窗户。磨砂玻透光但保隐私。钢化玻璃是安全玻璃，碎后成细小圆粒不伤人，适合儿童房间与门扇。" },
         { q: "你们提供紧急玻璃更换服务吗？", a: "有地住宅提供。服务车常备常用规格，可当日到场更换碎玻璃。定制尺寸、钢化玻璃或中空玻璃，我们会先安全封板，2–5 个工作日内回来正式安装。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪窗玻璃更换 | RM200起",
+      metaTitle: "窗玻璃更换 | RM200起",
       metaDesc:
-        "吉隆坡与雪兰莪更换开裂或碎裂窗玻璃——白玻、茶色玻、磨砂玻或钢化玻璃。有地住宅当日紧急服务。从RM200起。",
+ "更换开裂或碎裂窗玻璃——白玻、茶色玻、磨砂玻或钢化玻璃。有地住宅当日紧急服务。从RM200起。",
     },
   },
   "window-repair/window-seal-replacement": {
@@ -4943,9 +4943,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama kerja menggantikan pengedap tingkap?", a: "Kebanyakan tingkap boleh disiapkan dalam masa 30–60 minit setiap satu, bergantung pada saiz dan bilangan tingkap. Kerja ini biasanya tidak memerlukan anda meninggalkan rumah." },
         { q: "Boleh pengedap baharu menyelesaikan masalah pemeluwapan antara kaca?", a: "Tidak semestinya. Pemeluwapan antara dua lapisan kaca biasanya menunjukkan pengedap kaca itu sendiri (bukan pengedap tingkap) gagal dan mungkin memerlukan penggantian kaca dua lapisan. Pengedap tingkap baharu membantu menghentikan resapan air dan bahang angin di sekeliling bingkai, tetapi tidak membaiki kaca dua lapisan yang telah rosak." },
       ],
-      metaTitle: "Penggantian Pengedap Tingkap KL & Selangor | Dari RM30/kaki linier",
+      metaTitle: "Penggantian Pengedap Tingkap | Dari RM30/kaki linier",
       metaDesc:
-        "Ganti pengedap getah EPDM tingkap haus di KL & Selangor untuk menghentikan resapan air, bahang angin dan kehilangan penghawa dingin. Dari RM30/kaki linier.",
+ "Ganti pengedap getah EPDM tingkap haus untuk menghentikan resapan air, bahang angin dan kehilangan penghawa dingin. Dari RM30/kaki linier.",
     },
     zh: {
       name: "窗户密封条更换",
@@ -4973,9 +4973,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "换密封条要多久？", a: "多数窗户每扇 30–60 分钟内完成，视尺寸和数量而定。您通常无需离开家中。" },
         { q: "换密封条能解决中空玻璃结雾吗？", a: "不一定。玻璃夹层间结雾通常意味着中空玻璃本身的封胶失效，可能需要更换中空玻璃单元。新的窗密封条能阻止窗框四周渗水和穿堂风，但无法修复已损坏的中空玻璃。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪窗户密封条更换 | RM30/延英尺起",
+      metaTitle: "窗户密封条更换 | RM30/延英尺起",
       metaDesc:
-        "吉隆坡与雪兰莪更换老化 EPDM 窗密封条，阻止渗水、穿堂风与冷气流失。从RM30/延英尺起。",
+ "更换老化 EPDM 窗密封条，阻止渗水、穿堂风与冷气流失。从RM30/延英尺起。",
     },
   },
   "window-repair/window-handle-and-hinge-repair": {
@@ -5005,9 +5005,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Mengapa tingkap casement saya tidak menutup rapat?", a: "Biasanya disebabkan oleh engsel yang longgar atau bengkok, pemegang atau mekanisme kunci yang rosak, atau sengkuap yang tidak jajar dengan bingkai. Kami memeriksa semua bahagian dan membaiki atau menjajarkan semula supaya tingkap menutup rapat." },
         { q: "Adakah anda melincirkan perkakasan tingkap?", a: "Ya, selepas pembaikan kami melincirkan semua bahagian bergerak dengan pelincir sesuai untuk memastikan operasi lancar dan mengurangkan kekakuan pada masa depan." },
       ],
-      metaTitle: "Pembaikan Pemegang & Engsel Tingkap KL | Dari RM 120",
+      metaTitle: "Pembaikan Pemegang & Engsel Tingkap | Dari RM 120",
       metaDesc:
-        "Baiki atau ganti pemegang, engsel, stay & kunci tingkap casement/top-hung di KL & Selangor. Dari RM120. Pemegang berkarat, engsel bengkok, kunci rosak.",
+ "Baiki atau ganti pemegang, engsel, stay & kunci tingkap casement/top-hung. Dari RM120. Pemegang berkarat, engsel bengkok, kunci rosak.",
     },
     zh: {
       name: "窗户执手与铰链维修",
@@ -5035,9 +5035,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "为什么我的平开窗关不严？", a: "通常是因为铰链松动或弯曲、执手或锁闭机构损坏，或窗扇与窗框错位。我们会检查各部件并修复或重新调校，使窗户关得严密。" },
         { q: "你们会给窗五金上油吗？", a: "会的。维修完成后，我们为所有活动部件涂上合适的润滑剂，确保操作顺滑并减少日后卡涩。" },
       ],
-      metaTitle: "吉隆坡窗户执手与铰链维修 | RM120起",
+      metaTitle: "窗户执手与铰链维修 | RM120起",
       metaDesc:
-        "吉隆坡与雪兰莪维修或更换窗户执手、铰链、撑挡与锁闭机构。平开窗、上悬窗。从RM120起。",
+ "维修或更换窗户执手、铰链、撑挡与锁闭机构。适用于平开窗和上悬窗，可恢复开关顺畅并检查锁点对位。从 RM 120 起。",
     },
   },
   "window-repair/sliding-window-roller-replacement": {
@@ -5067,9 +5067,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Perlukah saya menggantikan seluruh tingkap jika roller haus?", a: "Tidak. Kebanyakan tingkap gelangsar menjadi sukar dikendalikan kerana roller haus atau trek kotor, bukan kerana tingkap rosak. Menggantikan roller biasanya memulihkan operasi lancar pada sebahagian kecil kos tingkap baharu." },
         { q: "Berapa lama kerja menggantikan roller?", a: "Sebuah tingkap gelangsar biasanya mengambil masa 30–60 minit untuk siap, termasuk penggantian roller, pembersihan trek dan pelarasan. Anda boleh menggunakan tingkap dengan segera selepas serahan." },
       ],
-      metaTitle: "Penggantian Roller Tingkap Gelangsar KL | Dari RM 150",
+      metaTitle: "Penggantian Roller Tingkap Gelangsar | Dari RM 150",
       metaDesc:
-        "Ganti roller tingkap gelangsar haus di KL & Selangor. Roller nilon/keluli, pembersihan & pelinciran trek, penjajaran sengkuap. Dari RM150/tingkap.",
+ "Ganti roller tingkap gelangsar haus. Roller nilon/keluli, pembersihan & pelinciran trek, penjajaran sengkuap. Dari RM150/tingkap.",
     },
     zh: {
       name: "推拉窗滑轮更换",
@@ -5097,9 +5097,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "滑轮磨损需要整扇换窗吗？", a: "不需要。大多数推拉窗变涩是因为滑轮磨损或轨道积灰，而非窗户损坏。更换滑轮通常只需新窗零头的价格即可恢复顺滑。" },
         { q: "换滑轮要多久？", a: "一扇推拉窗通常 30–60 分钟完成，含更换滑轮、清洁轨道与调校。交付后即可正常使用。" },
       ],
-      metaTitle: "吉隆坡推拉窗滑轮更换 | RM150起",
+      metaTitle: "推拉窗滑轮更换 | RM150起",
       metaDesc:
-        "吉隆坡与雪兰莪更换磨损推拉窗滑轮。尼龙/钢滑轮、轨道清洁润滑、窗扇调校。每扇从RM150起。",
+ "更换磨损推拉窗滑轮，提供尼龙或钢滑轮、轨道清洁润滑与窗扇调校。适用于常见窗型，完成后现场测试。每扇从 RM 150 起。",
     },
   },
   "window-repair/window-installation": {
@@ -5128,7 +5128,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama masa pemasangan?", a: "Selepas tingkap difabrikasi, pemasangan satu hingga dua tingkap lazimnya siap dalam sehari. Tempoh fabrikasi bergantung pada saiz tempahan dan sistem yang dipilih, dan tarikh disahkan semasa sebut harga." },
         { q: "Berapakah kos pemasangan tingkap?", a: "Kerja ini disebut harga selepas ukuran kerana harga bergantung pada saiz, bilangan panel, sistem bingkai, ketebalan kaca, tingkat unit dan keperluan kerja tampalan dinding." },
       ],
-      metaTitle: "Pemasangan Tingkap KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Pemasangan Tingkap | Atas Sebut Harga",
       metaDesc: "Pasang tingkap aluminium atau UPVC di KL & Selangor. Gelangsar, casement dan top-hung, kedap silikon luaran, ujian air. Sebut harga selepas ukuran tapak.",
     },
     zh: {
@@ -5186,7 +5186,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah saiz tingkap dikekalkan?", a: "Ya, kaedah biasa ialah memfabrikasi set baharu mengikut bukaan sedia ada supaya tiada kerja struktur diperlukan. Jika anda mahu bukaan lebih besar, ia melibatkan kerja potong dinding dan lintel yang perlu dinilai berasingan." },
         { q: "Berapakah kos menukar tingkap?", a: "Kos disebut harga selepas ukuran kerana ia bergantung pada saiz dan bilangan tingkap, sistem bingkai, jenis kaca, tingkat unit, kesukaran penanggalan serta skop tampalan dinding." },
       ],
-      metaTitle: "Penggantian Tingkap KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Penggantian Tingkap | Atas Sebut Harga",
       metaDesc: "Ganti tingkap besi berkarat atau aluminium bocor di KL & Selangor. Penanggalan selamat, set baharu ikut ukuran, tampalan plaster dan ujian air.",
     },
     zh: {
@@ -5244,7 +5244,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah grill boleh dipasang di kondominium?", a: "Kebanyakan pengurusan kondominium membenarkan grill dalaman tetapi mempunyai garis panduan reka bentuk dan warna. Sila sahkan dengan pihak pengurusan terlebih dahulu; kami memfabrikasi mengikut spesifikasi yang diluluskan." },
         { q: "Berapakah harga grill tingkap?", a: "Grill disebut harga selepas ukuran kerana harga bergantung pada keluasan, jenis bahan, ketebalan profil, kerumitan corak, bilangan panel boleh buka dan kemasan cat yang dipilih." },
       ],
-      metaTitle: "Pemasangan Grill Tingkap KL & Selangor | Sebut Harga",
+      metaTitle: "Pemasangan Grill Tingkap | Sebut Harga",
       metaDesc: "Grill tingkap besi dan aluminium ikut ukuran di KL & Selangor. Angkur ke struktur, panel keluar kecemasan, primer kalis karat dan cat akhir.",
     },
     zh: {
@@ -5302,7 +5302,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah kerja ini menyelesaikan masalah bocor?", a: "Ia menyelesaikan kebocoran yang berpunca daripada jurang bingkai dan pengedapan yang gagal. Jika air masuk melalui retakan dinding atau bahagian atas bukaan, kerja pengedapan tambahan atau kerja kalis air mungkin diperlukan dan akan dinyatakan selepas pemeriksaan." },
         { q: "Berapakah kos pembaikan bingkai tingkap?", a: "Kos disebut harga selepas pemeriksaan kerana ia bergantung pada tahap kesenget, bilangan tingkap, keperluan angkur dan tampalan, tingkat unit serta sama ada pengedapan luaran perlu diperbaharui sepenuhnya." },
       ],
-      metaTitle: "Pembaikan Bingkai Tingkap Senget KL | Atas Sebut Harga",
+      metaTitle: "Pembaikan Bingkai Tingkap Senget | Atas Sebut Harga",
       metaDesc: "Jajarkan semula bingkai tingkap senget dan longgar di KL & Selangor. Angkur baharu, tampalan mortar, pengedapan semula dan pelarasan daun tingkap.",
     },
     zh: {
@@ -5360,7 +5360,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah tingkap louvre boleh menjadi kedap sepenuhnya?", a: "Tingkap louvre direka untuk pengudaraan, jadi ia tidak sekedap tingkap casement walaupun selepas dibaiki. Selepas klip dan pelarasan dibetulkan, bilah menutup jauh lebih rapat dan tempias hujan berkurangan dengan ketara." },
         { q: "Berapakah kos pembaikan tingkap louvre?", a: "Kos disebut harga selepas pemeriksaan kerana ia bergantung pada bilangan bilah dan klip yang perlu diganti, sama ada engkol atau engsel gunting perlu ditukar, dan tahap karat pada bingkai." },
       ],
-      metaTitle: "Pembaikan Tingkap Louvre & Top-Hung KL | Sebut Harga",
+      metaTitle: "Pembaikan Tingkap Louvre & Top-Hung | Sebut Harga",
       metaDesc: "Baiki tingkap louvre dan top-hung di KL & Selangor. Klip bilah, kaca louvre, engkol tersekat dan engsel gunting berkarat diganti serta dilaras.",
     },
     zh: {
@@ -5418,7 +5418,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama sealant baharu perlu sembuh?", a: "Kebanyakan sealant gred luaran membentuk kulit dalam beberapa jam dan sembuh sepenuhnya dalam beberapa hari bergantung pada kelembapan. Kami menasihatkan supaya kawasan itu tidak dibasuh dengan kuat sehingga tempoh sembuh selesai." },
         { q: "Berapakah kos kerja pengedapan semula tingkap?", a: "Kos disebut harga selepas pemeriksaan kerana ia bergantung pada jumlah panjang sambungan, bilangan tingkap, tingkat unit, keperluan akses luaran dan sama ada tampalan retakan turut diperlukan." },
       ],
-      metaTitle: "Pengedapan Semula & Kalis Air Tingkap KL | Sebut Harga",
+      metaTitle: "Pengedapan Semula & Kalis Air Tingkap | Sebut Harga",
       metaDesc: "Hentikan bocor tingkap di KL & Selangor. Buang silikon lama, kedap semula dengan sealant gred luaran, bersihkan lubang saliran dan uji air.",
     },
     zh: {
@@ -5453,21 +5453,21 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
 
   /* ── GLASS & ALUMINIUM ───────────────────────────────────────────────── */
   "glass-aluminium/frameless-shower-screen": {
-    ms: { name: "Skrin Pancuran Tanpa Bingkai", tagline: "Skrin pancuran kaca tempered tanpa bingkai yang dipotong mengikut bilik mandi anda, lengkap dengan engsel dan pengedap anti-bocor.", description: "Kami mereka bentuk dan memasang skrin pancuran tanpa bingkai untuk bilik mandi kondominium dan rumah di KL serta Selangor. Panel menggunakan kaca keselamatan tempered 10mm untuk panel tetap sehingga 1.5m; pintu atau panel lebih besar biasanya memerlukan 12mm. Selepas ukuran tapak, kaca dipotong dan digilap di kilang, kemudian dipasang dengan engsel serta pengikat yang betul. Kami menyemak cerun lantai, kedudukan saliran dan sambungan jubin, memasang drip-edge serta silikon sanitari tahan kulat. Harga bermula RM420 setiap panel dan pengedap dilindungi jaminan bebas bocor 12 bulan.", highlights: ["Kaca keselamatan tempered 10–12mm, bukan kaca biasa", "Ukuran mengikut cerun lantai, jubin dan kedudukan saliran", "Drip-edge dan silikon sanitari tahan kulat untuk kurangkan percikan", "Engsel serta pengikat dipasang dan dilaras dengan teliti", "Jaminan pengedap bebas bocor selama 12 bulan"], process: [{step:"01",title:"Ukuran Bilik Mandi",desc:"Kami mengukur bukaan, memeriksa cerun lantai, saliran dan keadaan jubin sebelum mencadangkan susun atur."},{step:"02",title:"Pengesahan Reka Bentuk",desc:"Ketebalan kaca, jenis engsel, arah pintu dan kedudukan drip-edge disahkan dalam sebut harga terperinci."},{step:"03",title:"Fabrikasi Kaca",desc:"Kaca dipotong, ditemper dan digilap tepinya; fabrikasi lazimnya mengambil lima hingga tujuh hari bekerja."},{step:"04",title:"Pemasangan",desc:"Panel dipasang menggunakan pengikat sesuai, blok sokongan dan silikon struktur tanpa menegangkan kaca."},{step:"05",title:"Ujian Air",desc:"Kami menguji pintu, penjajaran dan aliran air untuk memastikan pengedap berfungsi sebelum serahan."}], faqs: [{q:"Kaca berapa mm sesuai untuk skrin pancuran?",a:"Panel tetap tunggal sehingga 1.5m biasanya menggunakan tempered 10mm. Untuk pintu tanpa bingkai atau panel yang lebih besar, kami lazimnya mengesyorkan 12mm. Reka bentuk berbingkai atau gelangsar boleh menggunakan 8mm selepas ukuran tapak."},{q:"Boleh pasang skrin pada jubin sedia ada?",a:"Boleh, jika jubin dan dinding kukuh. Kami menilai kedudukan stud, corak jubin, paip tersembunyi dan cerun lantai sebelum menggerudi atau memilih kaedah pengikat."},{q:"Adakah skrin benar-benar tidak akan bocor?",a:"Skrin tanpa bingkai bukan tab mandi tertutup sepenuhnya, tetapi drip-edge, jurang yang betul dan silikon sanitari mengawal percikan biasa. Kami menguji pemasangan dan memberi jaminan 12 bulan pada pengedap."},{q:"Berapa lama siap selepas ukuran?",a:"Kaca tempered lazimnya memerlukan lima hingga tujuh hari bekerja untuk difabrikasi. Pemasangan di tapak biasanya siap dalam satu lawatan, tertakluk kepada akses dan keadaan bilik mandi."}], metaTitle:"Skrin Pancuran Tanpa Bingkai KL | Dari RM420/Panel",metaDesc:"Pasang skrin pancuran tanpa bingkai di KL & Selangor. Kaca tempered 10–12mm, engsel berkualiti, drip-edge dan pengedap anti-bocor. Dari RM420/panel." },
-    zh: { name:"无框淋浴屏",tagline:"按浴室尺寸定制的无框钢化玻璃淋浴屏，配优质铰链与防渗漏密封。",description:"我们为吉隆坡与雪兰莪的公寓和住宅设计、制作及安装无框淋浴屏。固定玻璃通常采用10mm安全钢化玻璃；无框门或较大面板一般建议12mm。现场量尺后，玻璃会在工厂裁切、钢化并磨边，再配合合适的铰链和固定件安装。我们会检查地面坡度、地漏位置和瓷砖接缝，设置滴水边并使用防霉卫浴硅胶。价格从每片RM420起，密封享有12个月防漏保修。",highlights:["采用10–12mm安全钢化玻璃，而非普通玻璃","按地面坡度、瓷砖与地漏位置量身设计","滴水边及防霉卫浴硅胶，减少日常溅水","铰链与固定件经过仔细校正和测试","密封提供12个月防漏保修"],process:[{step:"01",title:"浴室量尺",desc:"测量洞口并检查地面坡度、地漏和瓷砖状况，再建议合适布局。"},{step:"02",title:"确认设计",desc:"在逐项报价中确认玻璃厚度、铰链、开门方向与滴水边位置。"},{step:"03",title:"玻璃制作",desc:"玻璃裁切、钢化并磨边；制作一般需五至七个工作日。"},{step:"04",title:"现场安装",desc:"采用合适固定件、垫块和结构胶安装面板，避免玻璃受力不均。"},{step:"05",title:"试水验收",desc:"测试门扇、对齐度与水流，确认密封效果后交付。"}],faqs:[{q:"淋浴屏该选多厚的玻璃？",a:"宽度不超过1.5米的单块固定屏一般可用10mm钢化玻璃；无框门或较大的面板通常建议12mm。8mm适用于部分有框或推拉设计，实际以现场量尺为准。"},{q:"可否在现有瓷砖上安装？",a:"可以，前提是墙砖与基层稳固。我们会先检查龙骨位置、瓷砖状况、隐藏水管和地面坡度，再决定钻孔与固定方法。"},{q:"无框淋浴屏会不会漏水？",a:"无框设计并非完全密闭的浴缸隔间，但正确的滴水边、间隙和卫浴硅胶可控制正常溅水。我们会试水，并为密封提供12个月保修。"},{q:"量尺后多久可以安装？",a:"钢化玻璃通常需五至七个工作日制作。若现场条件正常，安装一般在一次上门内完成。"}],metaTitle:"吉隆坡无框淋浴屏 | 每片RM420起",metaDesc:"吉隆坡与雪兰莪定制无框淋浴屏。10–12mm钢化玻璃、优质铰链、滴水边与防霉密封。每片RM420起，12个月防漏保修。" }
+ ms: { name: "Skrin Pancuran Tanpa Bingkai", tagline: "Skrin pancuran kaca tempered tanpa bingkai yang dipotong mengikut bilik mandi anda, lengkap dengan engsel dan pengedap anti-bocor.", description: "Kami mereka bentuk dan memasang skrin pancuran tanpa bingkai untuk bilik mandi kondominium dan rumah. Panel menggunakan kaca keselamatan tempered 10mm untuk panel tetap sehingga 1.5m; pintu atau panel lebih besar biasanya memerlukan 12mm. Selepas ukuran tapak, kaca dipotong dan digilap di kilang, kemudian dipasang dengan engsel serta pengikat yang betul. Kami menyemak cerun lantai, kedudukan saliran dan sambungan jubin, memasang drip-edge serta silikon sanitari tahan kulat. Harga bermula RM420 setiap panel dan pengedap dilindungi jaminan bebas bocor 12 bulan.", highlights: ["Kaca keselamatan tempered 10–12mm, bukan kaca biasa", "Ukuran mengikut cerun lantai, jubin dan kedudukan saliran", "Drip-edge dan silikon sanitari tahan kulat untuk kurangkan percikan", "Engsel serta pengikat dipasang dan dilaras dengan teliti", "Jaminan pengedap bebas bocor selama 12 bulan"], process: [{step:"01",title:"Ukuran Bilik Mandi",desc:"Kami mengukur bukaan, memeriksa cerun lantai, saliran dan keadaan jubin sebelum mencadangkan susun atur."},{step:"02",title:"Pengesahan Reka Bentuk",desc:"Ketebalan kaca, jenis engsel, arah pintu dan kedudukan drip-edge disahkan dalam sebut harga terperinci."},{step:"03",title:"Fabrikasi Kaca",desc:"Kaca dipotong, ditemper dan digilap tepinya; fabrikasi lazimnya mengambil lima hingga tujuh hari bekerja."},{step:"04",title:"Pemasangan",desc:"Panel dipasang menggunakan pengikat sesuai, blok sokongan dan silikon struktur tanpa menegangkan kaca."},{step:"05",title:"Ujian Air",desc:"Kami menguji pintu, penjajaran dan aliran air untuk memastikan pengedap berfungsi sebelum serahan."}], faqs: [{q:"Kaca berapa mm sesuai untuk skrin pancuran?",a:"Panel tetap tunggal sehingga 1.5m biasanya menggunakan tempered 10mm. Untuk pintu tanpa bingkai atau panel yang lebih besar, kami lazimnya mengesyorkan 12mm. Reka bentuk berbingkai atau gelangsar boleh menggunakan 8mm selepas ukuran tapak."},{q:"Boleh pasang skrin pada jubin sedia ada?",a:"Boleh, jika jubin dan dinding kukuh. Kami menilai kedudukan stud, corak jubin, paip tersembunyi dan cerun lantai sebelum menggerudi atau memilih kaedah pengikat."},{q:"Adakah skrin benar-benar tidak akan bocor?",a:"Skrin tanpa bingkai bukan tab mandi tertutup sepenuhnya, tetapi drip-edge, jurang yang betul dan silikon sanitari mengawal percikan biasa. Kami menguji pemasangan dan memberi jaminan 12 bulan pada pengedap."},{q:"Berapa lama siap selepas ukuran?",a:"Kaca tempered lazimnya memerlukan lima hingga tujuh hari bekerja untuk difabrikasi. Pemasangan di tapak biasanya siap dalam satu lawatan, tertauk kepada akses dan keadaan bilik mandi."}], metaTitle:"Skrin Pancuran Tanpa Bingkai | Dari RM420/Panel",metaDesc:"Pasang skrin pancuran tanpa bingkai. Kaca tempered 10–12mm, engsel berkualiti, drip-edge dan pengedap anti-bocor. Dari RM420/panel." },
+ zh: { name:"无框淋浴屏",tagline:"按浴室尺寸定制的无框钢化玻璃淋浴屏，配优质铰链与防渗漏密封。",description:"我们为的公寓和住宅设计、制作及安装无框淋浴屏。固定玻璃通常采用10mm安全钢化玻璃；无框门或较大面板一般建议12mm。现场量尺后，玻璃会在工厂裁切、钢化并磨边，再配合合适的铰链和固定件安装。我们会检查地面坡度、地漏位置和瓷砖接缝，设置滴水边并使用防霉卫浴硅胶。价格从每片RM420起，密封享有12个月防漏保修。",highlights:["采用10–12mm安全钢化玻璃，而非普通玻璃","按地面坡度、瓷砖与地漏位置量身设计","滴水边及防霉卫浴硅胶，减少日常溅水","铰链与固定件经过仔细校正和测试","密封提供12个月防漏保修"],process:[{step:"01",title:"浴室量尺",desc:"测量洞口并检查地面坡度、地漏和瓷砖状况，再建议合适布局。"},{step:"02",title:"确认设计",desc:"在逐项报价中确认玻璃厚度、铰链、开门方向与滴水边位置。"},{step:"03",title:"玻璃制作",desc:"玻璃裁切、钢化并磨边；制作一般需五至七个工作日。"},{step:"04",title:"现场安装",desc:"采用合适固定件、垫块和结构胶安装面板，避免玻璃受力不均。"},{step:"05",title:"试水验收",desc:"测试门扇、对齐度与水流，确认密封效果后交付。"}],faqs:[{q:"淋浴屏该选多厚的玻璃？",a:"宽度不超过1.5米的单块固定屏一般可用10mm钢化玻璃；无框门或较大的面板通常建议12mm。8mm适用于部分有框或推拉设计，实际以现场量尺为准。"},{q:"可否在现有瓷砖上安装？",a:"可以，前提是墙砖与基层稳固。我们会先检查龙骨位置、瓷砖状况、隐藏水管和地面坡度，再决定钻孔与固定方法。"},{q:"无框淋浴屏会不会漏水？",a:"无框设计并非完全密闭的浴缸隔间，但正确的滴水边、间隙和卫浴硅胶可控制正常溅水。我们会试水，并为密封提供12个月保修。"},{q:"量尺后多久可以安装？",a:"钢化玻璃通常需五至七个工作日制作。若现场条件正常，安装一般在一次上门内完成。"}],metaTitle:"无框淋浴屏 | 每片RM420起",metaDesc:"定制无框淋浴屏。10–12mm钢化玻璃、优质铰链、滴水边与防霉密封。每片RM420起，12个月防漏保修。" }
   },
   "glass-aluminium/aluminium-sliding-window": {
-    ms: { name:"Tingkap Gelangsar Aluminium",tagline:"Tingkap gelangsar aluminium fabrikasi mengikut saiz dengan kaca 5mm, roller nilon dan weatherstrip untuk rumah serta premis.",description:"Kami memfabrikasi tingkap gelangsar aluminium mengikut ukuran bukaan sebenar untuk kediaman dan projek ringan-komersial. Pilihan standard menggunakan kaca jernih atau tinted 5mm, roller nilon dan weatherstrip; profil aluminium boleh dipilih daripada Akasia, Hua Ho, YKK AP atau kemasan powder-coat tersuai. Pasukan mengukur bukaan, memeriksa ambang, dinding dan saliran sebelum bingkai dipotong serta dimitre. Kami memasang bingkai dengan pengikat sesuai, mendudukkan kaca dengan kemas dan melaras roller agar setiap daun bergerak lancar. Harga bermula RM320 setiap kaki persegi; masa fabrikasi bingkai lazimnya tiga hingga lima hari bekerja.",highlights:["Dibuat mengikut ukuran bukaan, ambang dan keadaan dinding", "Kaca jernih atau tinted 5mm dengan pilihan profil aluminium", "Roller nilon dan weatherstrip untuk gelongsoran serta kedapan lebih baik", "Pilihan Akasia, Hua Ho, YKK AP atau warna powder-coat", "Bingkai dipasang, dilaras dan diuji sebelum serahan"],process:[{step:"01",title:"Ukuran Bukaan",desc:"Kami mengambil ukuran tepat dan memeriksa ambang, dinding serta laluan air hujan."},{step:"02",title:"Pilih Profil & Kaca",desc:"Anda memilih warna bingkai, kaca jernih atau tinted dan konfigurasi daun tingkap."},{step:"03",title:"Fabrikasi Bingkai",desc:"Aluminium dipotong, dimitre dan dipasang dengan kaca serta aksesori di bengkel."},{step:"04",title:"Pemasangan Tingkap",desc:"Bingkai disauh dengan kemas, jurang ditutup dan daun tingkap dipasang pada trek."},{step:"05",title:"Pelarasan Akhir",desc:"Roller, kunci dan weatherstrip dilaras lalu tingkap diuji berulang kali."}],faqs:[{q:"Berapakah harga tingkap gelangsar aluminium?",a:"Harga bermula RM320 setiap kaki persegi untuk konfigurasi asas, bergantung pada saiz, profil, jenis kaca, bilangan daun dan kerja pembukaan. Kami memberi sebut harga selepas ukuran."},{q:"Patut pilih kaca jernih atau tinted?",a:"Kaca jernih memberi cahaya maksimum. Kaca tinted kelabu, gangsa atau hijau membantu mengurangkan haba matahari dan lazim untuk fasad yang menerima matahari petang. Sampel boleh dibincangkan semasa ukuran."},{q:"Berapa lama fabrikasi mengambil masa?",a:"Bingkai aluminium lazimnya mengambil tiga hingga lima hari bekerja. Tempoh boleh berubah jika profil atau warna khas perlu dipesan, atau jika kerja pembukaan diperlukan."},{q:"Adakah tingkap baru termasuk roller dan weatherstrip?",a:"Ya, tingkap gelangsar standard dipasang dengan roller nilon dan weatherstrip. Kami melarasnya semasa pemasangan supaya daun tingkap menggelongsor dan mengunci dengan baik."}],metaTitle:"Tingkap Gelangsar Aluminium KL | Dari RM320/kp",metaDesc:"Tingkap gelangsar aluminium kustom di KL & Selangor. Kaca jernih/tinted 5mm, roller nilon, weatherstrip dan profil Akasia, Hua Ho atau YKK AP. Dari RM320/kaki persegi."},
-    zh: {name:"铝合金推拉窗",tagline:"按洞口尺寸制作的铝合金推拉窗，配5mm玻璃、尼龙滑轮和密封毛条，适用于住宅及轻型商业空间。",description:"我们按实际洞口尺寸制作铝合金推拉窗，服务住宅及轻型商业项目。标准方案可选5mm白玻或茶色玻璃，配尼龙滑轮和密封毛条；铝型材可选Akasia、Hua Ho、YKK AP或定制粉末喷涂颜色。团队会先量尺并检查窗台、墙体与排水，再切割和拼角制作框架。安装时使用合适固定件，妥善安放玻璃，并调校滑轮，确保每扇窗顺畅推拉。价格从每平方英尺RM320起，铝框制作通常需三至五个工作日。",highlights:["按洞口、窗台和墙体实际状况定制","5mm白玻或茶色玻，搭配多种铝型材","尼龙滑轮和密封毛条，推拉顺畅且密封更好","可选Akasia、Hua Ho、YKK AP或定制喷涂色","安装后调校滑轮、锁具并进行测试"],process:[{step:"01",title:"测量洞口",desc:"精确量尺并检查窗台、墙体和雨水排放路径。"},{step:"02",title:"选择型材与玻璃",desc:"确认框架颜色、白玻或茶色玻璃，以及窗扇配置。"},{step:"03",title:"制作框架",desc:"在工坊裁切、拼角并装配铝材、玻璃和配件。"},{step:"04",title:"安装窗户",desc:"牢固固定框架，处理周边缝隙，并把窗扇装入轨道。"},{step:"05",title:"最终调校",desc:"调校滑轮、锁具和密封毛条，反复测试开关。"}],faqs:[{q:"铝合金推拉窗多少钱？",a:"基础配置从每平方英尺RM320起，实际费用取决于尺寸、型材、玻璃、窗扇数量和洞口施工。量尺后会提供逐项报价。"},{q:"该选白玻还是茶色玻璃？",a:"白玻采光最好。灰色、茶色或绿色玻璃可帮助降低太阳热量，尤其适合西晒立面。量尺时可参考样品选择。"},{q:"制作需要多长时间？",a:"铝框通常需三至五个工作日。若需特殊型材、颜色或洞口改造，工期可能相应调整。"},{q:"新窗是否包含滑轮和密封条？",a:"是的，标准推拉窗含尼龙滑轮和密封毛条。安装时会调校，使窗扇推拉和锁闭正常。"}],metaTitle:"吉隆坡铝合金推拉窗 | RM320/平方英尺起",metaDesc:"吉隆坡与雪兰莪定制铝合金推拉窗。5mm白玻/茶色玻、尼龙滑轮、密封毛条，Akasia、Hua Ho或YKK AP型材。RM320/平方英尺起。"}
+ ms: { name:"Tingkap Gelangsar Aluminium",tagline:"Tingkap gelangsar aluminium fabrikasi mengikut saiz dengan kaca 5mm, roller nilon dan weatherstrip untuk rumah serta premis.",description:"Kami memfabrikasi tingkap gelangsar aluminium mengikut ukuran bukaan sebenar untuk kediaman dan projek ringan-komersial. Pilihan standard menggunakan kaca jernih atau tinted 5mm, roller nilon dan weatherstrip; profil aluminium boleh dipilih daripada Akasia, Hua Ho, YKK AP atau kemasan powder-coat tersuai. Pasukan mengukur bukaan, memeriksa ambang, dinding dan saliran sebelum bingkai dipotong serta dimitre. Kami memasang bingkai dengan pengikat sesuai, mendudukkan kaca dengan kemas dan melaras roller agar setiap daun bergerak lancar. Harga bermula RM320 setiap kaki persegi; masa fabrikasi bingkai lazimnya tiga hingga lima hari bekerja.",highlights:["Dibuat mengikut ukuran bukaan, ambang dan keadaan dinding", "Kaca jernih atau tinted 5mm dengan pilihan profil aluminium", "Roller nilon dan weatherstrip untuk gelongsoran serta kedapan lebih baik", "Pilihan Akasia, Hua Ho, YKK AP atau warna powder-coat", "Bingkai dipasang, dilaras dan diuji sebelum serahan"],process:[{step:"01",title:"Ukuran Bukaan",desc:"Kami mengambil ukuran tepat dan memeriksa ambang, dinding serta laluan air hujan."},{step:"02",title:"Pilih Profil & Kaca",desc:"Anda memilih warna bingkai, kaca jernih atau tinted dan konfigurasi daun tingkap."},{step:"03",title:"Fabrikasi Bingkai",desc:"Aluminium dipotong, dimitre dan dipasang dengan kaca serta aksesori di bengkel."},{step:"04",title:"Pemasangan Tingkap",desc:"Bingkai disauh dengan kemas, jurang ditutup dan daun tingkap dipasang pada trek."},{step:"05",title:"Pelarasan Akhir",desc:"Roller, kunci dan weatherstrip dilaras lalu tingkap diuji berulang kali."}],faqs:[{q:"Berapakah harga tingkap gelangsar aluminium?",a:"Harga bermula RM320 setiap kaki persegi untuk konfigurasi asas, bergantung pada saiz, profil, jenis kaca, bilangan daun dan kerja pembukaan. Kami memberi sebut harga selepas ukuran."},{q:"Patut pilih kaca jernih atau tinted?",a:"Kaca jernih memberi cahaya maksimum. Kaca tinted kelabu, gangsa atau hijau membantu mengurangkan haba matahari dan lazim untuk fasad yang menerima matahari petang. Sampel boleh dibincangkan semasa ukuran."},{q:"Berapa lama fabrikasi mengambil masa?",a:"Bingkai aluminium lazimnya mengambil tiga hingga lima hari bekerja. Tempoh boleh berubah jika profil atau warna khas perlu dipesan, atau jika kerja pembukaan diperlukan."},{q:"Adakah tingkap baru termasuk roller dan weatherstrip?",a:"Ya, tingkap gelangsar standard dipasang dengan roller nilon dan weatherstrip. Kami melarasnya semasa pemasangan supaya daun tingkap menggelongsor dan mengunci dengan baik."}],metaTitle:"Tingkap Gelangsar Aluminium | Dari RM320/kp",metaDesc:"Tingkap gelangsar aluminium kustom. Kaca jernih/tinted 5mm, roller nilon, weatherstrip dan profil Akasia, Hua Ho atau YKK AP. Dari RM320/kaki persegi."},
+    zh: {name:"铝合金推拉窗",tagline:"按洞口尺寸制作的铝合金推拉窗，配5mm玻璃、尼龙滑轮和密封毛条，适用于住宅及轻型商业空间。",description:"我们按实际洞口尺寸制作铝合金推拉窗，服务住宅及轻型商业项目。标准方案可选5mm白玻或茶色玻璃，配尼龙滑轮和密封毛条；铝型材可选Akasia、Hua Ho、YKK AP或定制粉末喷涂颜色。团队会先量尺并检查窗台、墙体与排水，再切割和拼角制作框架。安装时使用合适固定件，妥善安放玻璃，并调校滑轮，确保每扇窗顺畅推拉。价格从每平方英尺RM320起，铝框制作通常需三至五个工作日。",highlights:["按洞口、窗台和墙体实际状况定制","5mm白玻或茶色玻，搭配多种铝型材","尼龙滑轮和密封毛条，推拉顺畅且密封更好","可选Akasia、Hua Ho、YKK AP或定制喷涂色","安装后调校滑轮、锁具并进行测试"],process:[{step:"01",title:"测量洞口",desc:"精确量尺并检查窗台、墙体和雨水排放路径。"},{step:"02",title:"选择型材与玻璃",desc:"确认框架颜色、白玻或茶色玻璃，以及窗扇配置。"},{step:"03",title:"制作框架",desc:"在工坊裁切、拼角并装配铝材、玻璃和配件。"},{step:"04",title:"安装窗户",desc:"牢固固定框架，处理周边缝隙，并把窗扇装入轨道。"},{step:"05",title:"最终调校",desc:"调校滑轮、锁具和密封毛条，反复测试开关。"}],faqs:[{q:"铝合金推拉窗多少钱？",a:"基础配置从每平方英尺RM320起，实际费用取决于尺寸、型材、玻璃、窗扇数量和洞口施工。量尺后会提供逐项报价。"},{q:"该选白玻还是茶色玻璃？",a:"白玻采光最好。灰色、茶色或绿色玻璃可帮助降低太阳热量，尤其适合西晒立面。量尺时可参考样品选择。"},{q:"制作需要多长时间？",a:"铝框通常需三至五个工作日。若需特殊型材、颜色或洞口改造，工期可能相应调整。"},{q:"新窗是否包含滑轮和密封条？",a:"是的，标准推拉窗含尼龙滑轮和密封毛条。安装时会调校，使窗扇推拉和锁闭正常。"}],metaTitle:"铝合金推拉窗 | RM320/平方英尺起",metaDesc:"定制铝合金推拉窗。5mm白玻/茶色玻、尼龙滑轮、密封毛条，Akasia、Hua Ho或YKK AP型材。RM320/平方英尺起。"}
   },
 
   "glass-aluminium/glass-office-partition": {
-    ms:{name:"Partition Pejabat Kaca",tagline:"Partition kaca tempered untuk pejabat rumah, bilik mesyuarat dan ruang kedai, dengan saluran aluminium atau sistem tanpa bingkai.",description:"Kami membina partition kaca untuk memisahkan ruang tanpa mengorbankan cahaya semula jadi. Sistem ini sesuai untuk pejabat rumah, bilik mesyuarat dan fit-out kedai ringan, menggunakan kaca tempered 10–12mm dengan saluran-U aluminium atau pemasangan tanpa bingkai. Ukuran tapak mengambil kira siling, lantai, akses lif dan keperluan pintu. Anda boleh memilih pintu hayun atau gelangsar, filem frosted untuk privasi, serta pilihan kaca laminated akustik bagi ruang yang memerlukan pengurangan bunyi. Harga bermula RM220 setiap kaki persegi termasuk perancangan fabrikasi dan pemasangan asas; kami menyediakan sebut harga terperinci sebelum kerja dimulakan.",highlights:["Kaca tempered 10–12mm untuk partition kediaman dan komersial ringan","Saluran-U aluminium atau rupa tanpa bingkai yang kemas","Pilihan pintu kaca hayun atau gelangsar serta perkakasan sesuai","Filem frosted untuk privasi tanpa menghalang cahaya","Perancangan akses lif dan perlindungan kawasan kerja bangunan tinggi"],process:[{step:"01",title:"Tinjauan Ruang",desc:"Kami mengukur lantai ke siling, semak akses dan mengenal pasti kedudukan pintu serta sokongan."},{step:"02",title:"Susun Atur & Sebut Harga",desc:"Panel, jenis pintu, saluran dan pilihan privasi disahkan dalam lukisan serta sebut harga."},{step:"03",title:"Fabrikasi",desc:"Kaca dipotong, ditemper dan digilap; saluran serta perkakasan disediakan mengikut ukuran."},{step:"04",title:"Pemasangan Terlindung",desc:"Lantai dan laluan dilindungi, saluran dipasang lurus, kemudian panel kaca didudukkan dengan selamat."},{step:"05",title:"Ujian Operasi",desc:"Kami memeriksa penjajaran, pintu, pengikat dan kemasan sebelum pembersihan serta serahan."}],faqs:[{q:"Adakah partition kaca sesuai untuk pejabat rumah?",a:"Ya. Ia membahagikan ruang kerja sambil mengekalkan cahaya dan pandangan terbuka. Filem frosted boleh digunakan pada bahagian tertentu jika anda memerlukan privasi untuk panggilan atau mesyuarat."},{q:"Kaca tempered atau laminated untuk partition?",a:"Tempered 10–12mm sesuai untuk kebanyakan partition dalaman. Kaca laminated akustik boleh dipertimbangkan apabila pengurangan bunyi atau spesifikasi bangunan memerlukannya; kami menilai penggunaan dan bajet anda."},{q:"Bolehkah anda masukkan pintu ke dalam partition?",a:"Boleh. Kami boleh mengintegrasikan pintu kaca hayun atau gelangsar dengan engsel, pemegang dan kunci yang sesuai. Konfigurasi diputuskan selepas semakan ruang dan laluan pengguna."},{q:"Berapa lama pemasangan partition mengambil masa?",a:"Fabrikasi kaca tempered lazimnya lima hingga tujuh hari bekerja selepas ukuran disahkan. Tempoh pemasangan bergantung pada bilangan panel, akses bangunan dan perlindungan yang diperlukan."}],metaTitle:"Partition Pejabat Kaca KL | Dari RM220/kp",metaDesc:"Partition pejabat kaca di KL & Selangor. Kaca tempered 10–12mm, saluran aluminium atau tanpa bingkai, pintu dan filem frosted. Dari RM220/kaki persegi."},
-    zh:{name:"玻璃办公隔断",tagline:"适用于家庭办公室、会议室与商铺的钢化玻璃隔断，可选铝合金地槽或无框系统。",description:"我们用玻璃隔断划分空间，同时保留自然采光，适合家庭办公室、会议室和轻型商铺装修。系统采用10–12mm钢化玻璃，配铝合金U型槽或无框安装。现场量尺会考虑天花、地面、电梯运输和门的位置。您可选择平开或推拉玻璃门、磨砂膜增加隐私，以及对隔音有要求时使用夹层隔音玻璃。价格从每平方英尺RM220起，包含制作规划与基本安装；开工前会提供逐项报价。",highlights:["10–12mm钢化玻璃，适合住宅与轻型商业隔断","铝合金U型槽或简洁无框视觉效果","可整合平开/推拉玻璃门及合适五金","磨砂膜兼顾隐私与自然采光","为高层项目规划电梯运输及施工区域保护"],process:[{step:"01",title:"空间勘测",desc:"测量地面至天花高度，检查运输通道，并确定门位和支撑条件。"},{step:"02",title:"布局与报价",desc:"确认面板、门型、地槽和隐私选项，并提供图示及逐项报价。"},{step:"03",title:"定制制作",desc:"玻璃裁切、钢化、磨边，地槽与五金按实测尺寸备料。"},{step:"04",title:"保护式安装",desc:"保护地面和通道，校直安装地槽，再安全安放玻璃面板。"},{step:"05",title:"操作测试",desc:"检查对齐、门扇、固定件和收口，清洁后交付。"}],faqs:[{q:"玻璃隔断适合家庭办公室吗？",a:"适合。它能划分工作区，同时保留光线和开阔感。如果通话或会议需要隐私，可在局部加贴磨砂膜。"},{q:"隔断该用钢化还是夹层玻璃？",a:"大多数室内隔断使用10–12mm钢化玻璃即可。若对隔音或大楼规范有更高要求，可考虑夹层隔音玻璃；我们会结合用途和预算建议。"},{q:"隔断内可以安装门吗？",a:"可以。可整合平开或推拉玻璃门，并配置合适的铰链、拉手和锁具。具体方案会根据空间与人流动线确定。"},{q:"安装玻璃隔断要多久？",a:"量尺确认后，钢化玻璃制作通常需五至七个工作日。现场安装时间取决于面板数量、大楼出入规定和保护工作。"}],metaTitle:"吉隆坡玻璃办公隔断 | RM220/平方英尺起",metaDesc:"吉隆坡与雪兰莪玻璃办公隔断。10–12mm钢化玻璃、铝合金地槽或无框系统、玻璃门与磨砂膜。从RM220/平方英尺起。"}
+ ms:{name:"Partition Pejabat Kaca",tagline:"Partition kaca tempered untuk pejabat rumah, bilik mesyuarat dan ruang kedai, dengan saluran aluminium atau sistem tanpa bingkai.",description:"Kami membina partition kaca untuk memisahkan ruang tanpa mengorbankan cahaya semula jadi. Sistem ini sesuai untuk pejabat rumah, bilik mesyuarat dan fit-out kedai ringan, menggunakan kaca tempered 10–12mm dengan saluran-U aluminium atau pemasangan tanpa bingkai. Ukuran tapak mengambil kira siling, lantai, akses lif dan keperluan pintu. Anda boleh memilih pintu hayun atau gelangsar, filem frosted untuk privasi, serta pilihan kaca laminated akustik bagi ruang yang memerlukan pengurangan bunyi. Harga bermula RM220 setiap kaki persegi termasuk perancangan fabrikasi dan pemasangan asas; kami menyediakan sebut harga terperinci sebelum kerja dimulakan.",highlights:["Kaca tempered 10–12mm untuk partition kediaman dan komersial ringan","Saluran-U aluminium atau rupa tanpa bingkai yang kemas","Pilihan pintu kaca hayun atau gelangsar serta perkakasan sesuai","Filem frosted untuk privasi tanpa menghalang cahaya","Perancangan akses lif dan perlindungan kawasan kerja bangunan tinggi"],process:[{step:"01",title:"Tinjauan Ruang",desc:"Kami mengukur lantai ke siling, semak akses dan mengenal pasti kedudukan pintu serta sokongan."},{step:"02",title:"Susun Atur & Sebut Harga",desc:"Panel, jenis pintu, saluran dan pilihan privasi disahkan dalam lukisan serta sebut harga."},{step:"03",title:"Fabrikasi",desc:"Kaca dipotong, ditemper dan digilap; saluran serta perkakasan disediakan mengikut ukuran."},{step:"04",title:"Pemasangan Terlindung",desc:"Lantai dan laluan dilindungi, saluran dipasang lurus, kemudian panel kaca didudukkan dengan selamat."},{step:"05",title:"Ujian Operasi",desc:"Kami memeriksa penjajaran, pintu, pengikat dan kemasan sebelum pembersihan serta serahan."}],faqs:[{q:"Adakah partition kaca sesuai untuk pejabat rumah?",a:"Ya. Ia membahagikan ruang kerja sambil mengekalkan cahaya dan pandangan terbuka. Filem frosted boleh digunakan pada bahagian tertentu jika anda memerlukan privasi untuk panggilan atau mesyuarat."},{q:"Kaca tempered atau laminated untuk partition?",a:"Tempered 10–12mm sesuai untuk kebanyakan partition dalaman. Kaca laminated akustik boleh dipertimbangkan apabila pengurangan bunyi atau spesifikasi bangunan memerlukannya; kami menilai penggunaan dan bajet anda."},{q:"Bolehkah anda masukkan pintu ke dalam partition?",a:"Boleh. Kami boleh mengintegrasikan pintu kaca hayun atau gelangsar dengan engsel, pemegang dan kunci yang sesuai. Konfigurasi diputuskan selepas semakan ruang dan laluan pengguna."},{q:"Berapa lama pemasangan partition mengambil masa?",a:"Fabrikasi kaca tempered lazimnya lima hingga tujuh hari bekerja selepas ukuran disahkan. Tempoh pemasangan bergantung pada bilangan panel, akses bangunan dan perlindungan yang diperlukan."}],metaTitle:"Partition Pejabat Kaca | Dari RM220/kp",metaDesc:"Partition pejabat kaca. Kaca tempered 10–12mm, saluran aluminium atau tanpa bingkai, pintu dan filem frosted. Dari RM220/kaki persegi."},
+    zh:{name:"玻璃办公隔断",tagline:"适用于家庭办公室、会议室与商铺的钢化玻璃隔断，可选铝合金地槽或无框系统。",description:"我们用玻璃隔断划分空间，同时保留自然采光，适合家庭办公室、会议室和轻型商铺装修。系统采用10–12mm钢化玻璃，配铝合金U型槽或无框安装。现场量尺会考虑天花、地面、电梯运输和门的位置。您可选择平开或推拉玻璃门、磨砂膜增加隐私，以及对隔音有要求时使用夹层隔音玻璃。价格从每平方英尺RM220起，包含制作规划与基本安装；开工前会提供逐项报价。",highlights:["10–12mm钢化玻璃，适合住宅与轻型商业隔断","铝合金U型槽或简洁无框视觉效果","可整合平开/推拉玻璃门及合适五金","磨砂膜兼顾隐私与自然采光","为高层项目规划电梯运输及施工区域保护"],process:[{step:"01",title:"空间勘测",desc:"测量地面至天花高度，检查运输通道，并确定门位和支撑条件。"},{step:"02",title:"布局与报价",desc:"确认面板、门型、地槽和隐私选项，并提供图示及逐项报价。"},{step:"03",title:"定制制作",desc:"玻璃裁切、钢化、磨边，地槽与五金按实测尺寸备料。"},{step:"04",title:"保护式安装",desc:"保护地面和通道，校直安装地槽，再安全安放玻璃面板。"},{step:"05",title:"操作测试",desc:"检查对齐、门扇、固定件和收口，清洁后交付。"}],faqs:[{q:"玻璃隔断适合家庭办公室吗？",a:"适合。它能划分工作区，同时保留光线和开阔感。如果通话或会议需要隐私，可在局部加贴磨砂膜。"},{q:"隔断该用钢化还是夹层玻璃？",a:"大多数室内隔断使用10–12mm钢化玻璃即可。若对隔音或大楼规范有更高要求，可考虑夹层隔音玻璃；我们会结合用途和预算建议。"},{q:"隔断内可以安装门吗？",a:"可以。可整合平开或推拉玻璃门，并配置合适的铰链、拉手和锁具。具体方案会根据空间与人流动线确定。"},{q:"安装玻璃隔断要多久？",a:"量尺确认后，钢化玻璃制作通常需五至七个工作日。现场安装时间取决于面板数量、大楼出入规定和保护工作。"}],metaTitle:"玻璃办公隔断 | RM220/平方英尺起",metaDesc:"玻璃办公隔断。10–12mm钢化玻璃、铝合金地槽或无框系统、玻璃门与磨砂膜。从RM220/平方英尺起。"}
   },
   "glass-aluminium/wall-mirror-installation": {
-    ms:{name:"Pemasangan Cermin Dinding",tagline:"Cermin dinding, cermin pakaian dan cermin gim 5–6mm yang diukur serta dipasang kemas dengan saluran aluminium tersembunyi.",description:"Kami membekal dan memasang cermin silver-backed 5–6mm untuk bilik mandi, ruang persalinan, studio dan gim rumah. Setiap cermin diukur mengikut dinding sebenar, dengan perhatian pada soket, suis, paip dan kerataan permukaan. Untuk hasil kemas, kami menggunakan saluran aluminium tersembunyi serta pengikat yang sesuai, bukannya sekadar pelekat pada dinding yang tidak disediakan. Tepi boleh digilap dan susun atur beberapa panel boleh dirancang bagi dinding besar. Harga bermula RM320, bergantung pada saiz, potongan, akses dan keadaan dinding. Pasukan melindungi kawasan kerja, memasang cermin dengan selamat dan memeriksa penjajaran sebelum serahan.",highlights:["Cermin silver-backed 5–6mm untuk bilik mandi, persalinan dan gim","Ukuran tepat sekitar suis, soket, paip dan sudut dinding","Saluran aluminium serta pengikat tersembunyi untuk kemasan bersih","Pilihan tepi digilap dan susun atur panel untuk dinding besar","Pemasangan selamat dengan perlindungan kawasan kerja dan penjajaran akhir"],process:[{step:"01",title:"Semakan Dinding",desc:"Kami mengukur dinding dan mengenal pasti soket, suis, paip, kerataan serta akses membawa panel."},{step:"02",title:"Sahkan Saiz",desc:"Saiz, tepi, susun atur panel dan jenis pengikat dipersetujui dalam sebut harga."},{step:"03",title:"Potong & Siapkan",desc:"Cermin dipotong mengikut ukuran dan tepi digilap jika diperlukan sebelum dihantar."},{step:"04",title:"Pasang Pengikat",desc:"Saluran aluminium atau pengikat tersembunyi dipasang lurus pada dinding yang sesuai."},{step:"05",title:"Dudukkan & Periksa",desc:"Cermin didudukkan dengan selamat, diselaraskan dan diperiksa sebelum kawasan dibersihkan."}],faqs:[{q:"Cermin berapa tebal untuk dinding gim atau pakaian?",a:"Cermin silver-backed 5–6mm sesuai untuk kebanyakan dinding pakaian, studio dan gim rumah. Saiz panel, keadaan dinding dan kaedah pengikat akan ditentukan selepas ukuran tapak."},{q:"Bolehkah cermin dipasang di bilik mandi?",a:"Boleh. Kami menggunakan cermin berkualiti dengan pemasangan yang sesuai dan menyemak kedudukan air serta pengudaraan. Elakkan semburan air berterusan pada tepi cermin untuk memanjangkan hayat lapisan belakangnya."},{q:"Adakah anda perlu menggerudi dinding?",a:"Kaedah bergantung pada berat cermin dan keadaan dinding. Saluran atau pengikat mekanikal memberi sokongan yang boleh dipercayai; kami menyemak paip dan kabel yang mungkin tersembunyi sebelum kerja."},{q:"Berapakah harga pemasangan cermin dinding?",a:"Harga bermula RM320. Sebut harga sebenar bergantung pada dimensi, jumlah potongan, kemasan tepi, akses dan sama ada dinding memerlukan persediaan."}],metaTitle:"Pemasangan Cermin Dinding KL | Dari RM320",metaDesc:"Cermin dinding, cermin pakaian & cermin gim di KL & Selangor. Cermin silver-backed 5–6mm, saluran aluminium tersembunyi dan pemasangan selamat. Dari RM320."},
-    zh:{name:"墙镜安装",tagline:"按墙面实测定制的5–6mm镀银墙镜、穿衣镜与健身镜，采用暗藏铝槽整洁固定。",description:"我们提供5–6mm镀银镜的供应与安装，适用于浴室、更衣区、工作室和家庭健身房。每面镜子均按实际墙面量尺，并特别留意插座、开关、水管和墙面平整度。为了获得整洁可靠的效果，我们采用暗藏铝槽和合适固定件，而不是直接把镜子随意粘在未经处理的墙上。大面积墙面可规划多片镜面布局，边缘也可磨光。价格从RM320起，取决于尺寸、裁切、运输条件和墙体状况。团队会保护施工区，安全固定镜面，并在交付前检查对齐。",highlights:["5–6mm镀银镜，适合浴室、更衣区和健身房","精确避开开关、插座、水管及墙角量尺","暗藏铝槽和固定件，收口干净利落","可选磨边及大墙面多片镜面布局","安全安装、施工区保护与最终对齐检查"],process:[{step:"01",title:"检查墙面",desc:"量测墙体并确认插座、开关、水管、平整度及面板搬运通道。"},{step:"02",title:"确认尺寸",desc:"在报价中确认尺寸、边缘处理、面板布局和固定方式。"},{step:"03",title:"裁切处理",desc:"按实测尺寸裁切镜子，如有需要则进行边缘磨光。"},{step:"04",title:"安装固定件",desc:"将暗藏铝槽或固定件水平、牢固地装在合适墙体上。"},{step:"05",title:"就位检查",desc:"安全安放镜面，校正对齐并清洁施工区域后交付。"}],faqs:[{q:"健身房或穿衣镜该选多厚？",a:"大多数穿衣墙、工作室和家庭健身房可使用5–6mm镀银镜。面板尺寸、墙体状况和固定方法会在现场量尺后确定。"},{q:"浴室里可以安装墙镜吗？",a:"可以。我们会选用合适镜材并检查水源位置和通风。为延长背漆寿命，应避免让镜边长期直接受到持续水喷淋。"},{q:"安装时一定要在墙上打孔吗？",a:"方式取决于镜子重量和墙体状况。铝槽或机械固定件能提供可靠支撑；施工前会检查可能隐藏的水管和电线。"},{q:"墙镜安装多少钱？",a:"价格从RM320起。实际报价取决于尺寸、裁切数量、磨边、运输条件及墙面是否需预处理。"}],metaTitle:"吉隆坡墙镜安装 | RM320起",metaDesc:"吉隆坡与雪兰莪墙镜、穿衣镜与健身镜安装。5–6mm镀银镜、暗藏铝槽及安全固定。RM320起，按墙面尺寸定制。"}
+ ms:{name:"Pemasangan Cermin Dinding",tagline:"Cermin dinding, cermin pakaian dan cermin gim 5–6mm yang diukur serta dipasang kemas dengan saluran aluminium tersembunyi.",description:"Kami membekal dan memasang cermin silver-backed 5–6mm untuk bilik mandi, ruang persalinan, studio dan gim rumah. Setiap cermin diukur mengikut dinding sebenar, dengan perhatian pada soket, suis, paip dan kerataan permukaan. Untuk hasil kemas, kami menggunakan saluran aluminium tersembunyi serta pengikat yang sesuai, bukannya sekadar pelekat pada dinding yang tidak disediakan. Tepi boleh digilap dan susun atur beberapa panel boleh dirancang bagi dinding besar. Harga bermula RM320, bergantung pada saiz, potongan, akses dan keadaan dinding. Pasukan melindungi kawasan kerja, memasang cermin dengan selamat dan memeriksa penjajaran sebelum serahan.",highlights:["Cermin silver-backed 5–6mm untuk bilik mandi, persalinan dan gim","Ukuran tepat sekitar suis, soket, paip dan sudut dinding","Saluran aluminium serta pengikat tersembunyi untuk kemasan bersih","Pilihan tepi digilap dan susun atur panel untuk dinding besar","Pemasangan selamat dengan perlindungan kawasan kerja dan penjajaran akhir"],process:[{step:"01",title:"Semakan Dinding",desc:"Kami mengukur dinding dan mengenal pasti soket, suis, paip, kerataan serta akses membawa panel."},{step:"02",title:"Sahkan Saiz",desc:"Saiz, tepi, susun atur panel dan jenis pengikat dipersetujui dalam sebut harga."},{step:"03",title:"Potong & Siapkan",desc:"Cermin dipotong mengikut ukuran dan tepi digilap jika diperlukan sebelum dihantar."},{step:"04",title:"Pasang Pengikat",desc:"Saluran aluminium atau pengikat tersembunyi dipasang lurus pada dinding yang sesuai."},{step:"05",title:"Dudukkan & Periksa",desc:"Cermin didudukkan dengan selamat, diselaraskan dan diperiksa sebelum kawasan dibersihkan."}],faqs:[{q:"Cermin berapa tebal untuk dinding gim atau pakaian?",a:"Cermin silver-backed 5–6mm sesuai untuk kebanyakan dinding pakaian, studio dan gim rumah. Saiz panel, keadaan dinding dan kaedah pengikat akan ditentukan selepas ukuran tapak."},{q:"Bolehkah cermin dipasang di bilik mandi?",a:"Boleh. Kami menggunakan cermin berkualiti dengan pemasangan yang sesuai dan menyemak kedudukan air serta pengudaraan. Elakkan semburan air berterusan pada tepi cermin untuk memanjangkan hayat lapisan belakangnya."},{q:"Adakah anda perlu menggerudi dinding?",a:"Kaedah bergantung pada berat cermin dan keadaan dinding. Saluran atau pengikat mekanikal memberi sokongan yang boleh dipercayai; kami menyemak paip dan kabel yang mungkin tersembunyi sebelum kerja."},{q:"Berapakah harga pemasangan cermin dinding?",a:"Harga bermula RM320. Sebut harga sebenar bergantung pada dimensi, jumlah potongan, kemasan tepi, akses dan sama ada dinding memerlukan persediaan."}],metaTitle:"Pemasangan Cermin Dinding | Dari RM320",metaDesc:"Cermin dinding, cermin pakaian & cermin gim. Cermin silver-backed 5–6mm, saluran aluminium tersembunyi dan pemasangan selamat. Dari RM320."},
+    zh:{name:"墙镜安装",tagline:"按墙面实测定制的5–6mm镀银墙镜、穿衣镜与健身镜，采用暗藏铝槽整洁固定。",description:"我们提供5–6mm镀银镜的供应与安装，适用于浴室、更衣区、工作室和家庭健身房。每面镜子均按实际墙面量尺，并特别留意插座、开关、水管和墙面平整度。为了获得整洁可靠的效果，我们采用暗藏铝槽和合适固定件，而不是直接把镜子随意粘在未经处理的墙上。大面积墙面可规划多片镜面布局，边缘也可磨光。价格从RM320起，取决于尺寸、裁切、运输条件和墙体状况。团队会保护施工区，安全固定镜面，并在交付前检查对齐。",highlights:["5–6mm镀银镜，适合浴室、更衣区和健身房","精确避开开关、插座、水管及墙角量尺","暗藏铝槽和固定件，收口干净利落","可选磨边及大墙面多片镜面布局","安全安装、施工区保护与最终对齐检查"],process:[{step:"01",title:"检查墙面",desc:"量测墙体并确认插座、开关、水管、平整度及面板搬运通道。"},{step:"02",title:"确认尺寸",desc:"在报价中确认尺寸、边缘处理、面板布局和固定方式。"},{step:"03",title:"裁切处理",desc:"按实测尺寸裁切镜子，如有需要则进行边缘磨光。"},{step:"04",title:"安装固定件",desc:"将暗藏铝槽或固定件水平、牢固地装在合适墙体上。"},{step:"05",title:"就位检查",desc:"安全安放镜面，校正对齐并清洁施工区域后交付。"}],faqs:[{q:"健身房或穿衣镜该选多厚？",a:"大多数穿衣墙、工作室和家庭健身房可使用5–6mm镀银镜。面板尺寸、墙体状况和固定方法会在现场量尺后确定。"},{q:"浴室里可以安装墙镜吗？",a:"可以。我们会选用合适镜材并检查水源位置和通风。为延长背漆寿命，应避免让镜边长期直接受到持续水喷淋。"},{q:"安装时一定要在墙上打孔吗？",a:"方式取决于镜子重量和墙体状况。铝槽或机械固定件能提供可靠支撑；施工前会检查可能隐藏的水管和电线。"},{q:"墙镜安装多少钱？",a:"价格从RM320起。实际报价取决于尺寸、裁切数量、磨边、运输条件及墙面是否需预处理。"}],metaTitle:"墙面镜子安装服务 | RM320起",metaDesc:"墙镜、穿衣镜与健身镜安装。5–6mm镀银镜、暗藏铝槽及安全固定。RM320起，按墙面尺寸定制。"}
   },
   "glass-aluminium/glass-partition": {
     ms: {
@@ -5495,7 +5495,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama masa dari ukuran ke pemasangan?", a: "Kaca tempered tidak boleh dipotong selepas proses tempering, jadi ia difabrikasi mengikut ukuran akhir. Tempoh fabrikasi bergantung pada saiz tempahan dan jenis kaca, dan tarikh pemasangan disahkan semasa sebut harga." },
         { q: "Berapakah harga partition kaca?", a: "Partition disebut harga selepas ukuran kerana harga bergantung pada keluasan kaca, ketebalan, jenis kaca, bilangan pintu, perkakasan pilihan, kemasan bingkai dan akses ke lokasi pemasangan." },
       ],
-      metaTitle: "Partition Kaca Rumah & Pejabat KL | Atas Sebut Harga",
+      metaTitle: "Partition Kaca Rumah & Pejabat | Atas Sebut Harga",
       metaDesc: "Partition kaca tempered 10mm & 12mm di KL & Selangor. Frameless atau bingkai aluminium, kaca jernih, frosted atau tinted. Jaminan kedap 12 bulan.",
     },
     zh: {
@@ -5553,7 +5553,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Ketebalan kaca apa yang sesuai untuk balkoni?", a: "Kaca tempered 10mm atau 12mm lazimnya digunakan untuk panel balkoni yang besar dan terdedah kepada angin, manakala 8mm memadai untuk bukaan yang lebih kecil dan terlindung. Kami mencadangkan ketebalan selepas mengukur bukaan dan menilai pendedahan." },
         { q: "Berapakah kos pintu kaca gelangsar?", a: "Kos disebut harga selepas ukuran kerana ia bergantung pada saiz bukaan, bilangan panel, ketebalan kaca, sistem bingkai, jenis kunci, tingkat unit dan kesukaran mengangkat panel ke lokasi." },
       ],
-      metaTitle: "Pintu Kaca Gelangsar KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Pintu Kaca Gelangsar | Atas Sebut Harga",
       metaDesc: "Pintu kaca gelangsar aluminium di KL & Selangor. Kaca tempered 8–12mm, trek bergred berat, roller bearing dan pengedapan. Jaminan kedap 12 bulan.",
     },
     zh: {
@@ -5611,7 +5611,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah tingkap casement dipasang bersama grill?", a: "Boleh, tetapi grill perlu dipasang di dalam dengan ruang bebas yang mencukupi supaya daun casement dapat terbuka penuh. Kami mengambil kira ruang ini semasa ukuran supaya kedua-duanya berfungsi bersama." },
         { q: "Berapakah kos tingkap casement aluminium?", a: "Kos disebut harga selepas ukuran kerana ia bergantung pada saiz dan bilangan panel, jenis kaca, profil bingkai, perkakasan pilihan, tingkat unit dan keperluan tampalan dinding." },
       ],
-      metaTitle: "Tingkap Casement Aluminium KL | Atas Sebut Harga",
+      metaTitle: "Tingkap Casement Aluminium | Atas Sebut Harga",
       metaDesc: "Tingkap casement aluminium di KL & Selangor. Engsel gred marin, gasket EPDM, handle multi-point dan ujian air. Jaminan kedap 12 bulan.",
     },
     zh: {
@@ -5669,7 +5669,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Perlukah handrail di bahagian atas kaca?", a: "Handrail atas tidak semestinya diperlukan pada semua pemasangan, tetapi ia melindungi tepi kaca dan memberi pegangan yang lebih selesa di tangga. Kami membincangkan pilihan ini bersama anda semasa lawatan tapak." },
         { q: "Berapakah kos balustrade kaca?", a: "Kos disebut harga selepas lawatan kerana ia bergantung pada panjang railing, ketinggian panel, jenis dan ketebalan kaca, sistem sokongan, keperluan handrail dan keadaan struktur di tapak." },
       ],
-      metaTitle: "Railing & Balustrade Kaca KL & Selangor | Sebut Harga",
+      metaTitle: "Railing & Balustrade Kaca | Sebut Harga",
       metaDesc: "Balustrade kaca tempered 12mm untuk tangga dan balkoni di KL & Selangor. Spigot SS304, angkur kimia dan channel base tersembunyi.",
     },
     zh: {
@@ -5727,7 +5727,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah cladding ACP kalis air?", a: "Sistem ACP direka sebagai skrin hujan — sambungan yang dikedap dan flashing mengalihkan air keluar. Ia bukan pengganti kerja kalis air pada dinding yang sudah bocor; masalah kebocoran sedia ada perlu dibaiki sebelum panel dipasang." },
         { q: "Berapakah kos kerja cladding ACP?", a: "Kos disebut harga selepas ukuran kerana ia bergantung pada keluasan, jenis dan kemasan panel, kerumitan rangka, ketinggian kerja serta keperluan perancah atau akses khas." },
       ],
-      metaTitle: "Cladding Panel Komposit Aluminium ACP KL | Sebut Harga",
+      metaTitle: "Cladding Panel Komposit Aluminium ACP | Sebut Harga",
       metaDesc: "Kerja cladding ACP untuk fasad kedai dan dinding ciri di KL & Selangor. Rangka aluminium, panel PVDF dan sambungan dikedap kemas.",
     },
     zh: {
@@ -5785,7 +5785,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa cepat kaca boleh diganti?", a: "Kaca float jernih dalam ketebalan biasa sering tersedia dengan cepat, manakala kaca tempered, tinted atau bersaiz besar memerlukan masa fabrikasi. Kami boleh menutup bukaan sementara supaya rumah selamat sementara menunggu." },
         { q: "Berapakah kos menggantikan kaca pecah?", a: "Kos disebut harga selepas ukuran kerana ia bergantung pada saiz panel, ketebalan dan jenis kaca, lokasi serta ketinggian pemasangan, dan sama ada penutupan sementara diperlukan." },
       ],
-      metaTitle: "Pembaikan Kaca Pecah & Reglazing KL | Atas Sebut Harga",
+      metaTitle: "Pembaikan Kaca Pecah & Reglazing | Atas Sebut Harga",
       metaDesc: "Ganti kaca pecah pada tingkap, pintu dan almari di KL & Selangor. Pembuangan serpihan selamat, kaca tempered dan pengedapan semula.",
     },
     zh: {
@@ -5823,7 +5823,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
   "door/solid-timber-door-installation": {
     ms: {
       name: "Pemasangan Pintu Kayu Pepejal",
-      tagline: "Pintu meranti atau chengal pepejal dengan bingkai meranti, 3 engsel SS304, architrave mitre dan set kunci mortice — diukur tepat dan dipasang kemas. Dari RM 550.",
+      tagline: "Pintu meranti atau chengal pepejal dengan bingkai meranti, 3 engsel SS304, architrave mitre dan set kunci mortice — diukur tepat dan dipasang kemas. Dari RM 680.",
       description: "Pintu kayu pepejal ialah pilihan premium untuk pintu utama dan bilik tidur yang mahukan rasa kukuh, kedap bunyi dan tahan lama. KL Servis Rumah membekalkan dan memasang pintu meranti, chengal atau oak pepejal dengan bingkai meranti yang diukur tepat mengikut bukaan sedia ada — termasuk tinggi, lebar, kedalaman bingkai dan arah ayunan. Setiap set dipasang dengan tiga engsel bebola SS304 keluli tahan karat, architrave MDF atau kayu pepejal dengan sudut mitre, serta set kunci mortice asas. Jurang seragam dijaga (3–4mm atas dan sisi, 5–8mm bawah) dan pintu diuji hayun serta latch sebelum serahan. Pintu pepejal lebih berat dan kedap bunyi, boleh diampelas dan dicat semula berkali-kali, tetapi lebih sensitif terhadap kelembapan tropika berbanding pintu laminate. Bingkai dan pintu baharu ditempah mengikut ukuran dengan tempoh 14–21 hari; pintu lama ditanggalkan dengan rapi sebagai sebahagian pemasangan.",
       highlights: [
         "Pintu meranti, chengal atau oak pepejal dengan bingkai meranti berukuran tepat",
@@ -5840,17 +5840,17 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "05", title: "Architrave & Kemasan", desc: "Architrave dipasang dengan sudut mitre, dikedap dan sedia untuk cat; pintu diuji hayun, tutup dan latch berulang kali sebelum serahan." },
       ],
       faqs: [
-        { q: "Berapa harga pintu kayu pepejal termasuk pemasangan?", a: "Harga bermula dari RM550 untuk satu daun pintu meranti atau chengal dengan bingkai meranti, 3 engsel SS304, architrave dan set kunci mortice asas. Harga akhir bergantung pada spesies kayu, saiz, jenis architrave dan sama ada bingkai baharu diperlukan. Kami berikan sebut harga terperinci selepas ukuran tapak." },
+        { q: "Berapa harga pintu kayu pepejal termasuk pemasangan?", a: "Harga bermula dari RM680 untuk satu daun pintu meranti atau chengal dengan bingkai meranti, 3 engsel SS304, architrave dan set kunci mortice asas. Harga akhir bergantung pada spesies kayu, saiz, jenis architrave dan sama ada bingkai baharu diperlukan. Kami berikan sebut harga terperinci selepas ukuran tapak." },
         { q: "Pintu kayu pepejal atau laminate — mana lebih sesuai untuk rumah saya?", a: "Pintu kayu pepejal lebih berat, lebih kedap bunyi dan mempunyai rasa premium — sesuai untuk pintu utama dan bilik tidur. Ia boleh diampelas dan dicat semula tetapi lebih sensitif kepada kelembapan. Pintu laminate lebih ringan, lebih stabil dalam cuaca lembap dan lebih jimat (dari RM250), sesuai untuk bilik air, dapur dan unit sewa." },
         { q: "Berapa lama masa tunggu untuk pintu kayu pepejal?", a: "Pintu kayu pepejal kustom biasanya mengambil 14–21 hari dari tempahan ke pemasangan, termasuk fabrikasi dan penghantaran. Pintu laminate dan engineered lebih cepat (3–7 hari) jika itu pilihan anda." },
         { q: "Boleh saya kekalkan bingkai sedia ada dan hanya ganti pintu?", a: "Ya, jika bingkai masih segi empat, kukuh dan saiznya betul. Kami akan mengukur bingkai sedia ada dan mendapatkan pintu baharu agar muat dengan jurang sekata; ini menjimatkan kos bingkai dan mengurangkan habuk kerja." },
       ],
-      metaTitle: "Pemasangan Pintu Kayu Pepejal KL & Selangor | Dari RM550",
-      metaDesc: "Bekal & pasang pintu kayu pepejal meranti atau chengal di KL & Selangor. Bingkai meranti, 3 engsel SS304, architrave mitre, jurang sekata, ujian hayun. Jaminan 12 bulan. Dari RM550.",
+      metaTitle: "Pemasangan Pintu Kayu Pepejal | Dari RM680",
+ metaDesc: "Bekal & pasang pintu kayu pepejal meranti atau chengal. Bingkai meranti, 3 engsel SS304, architrave mitre, jurang sekata, ujian hayun. Jaminan 12 bulan. Dari RM680.",
     },
     zh: {
       name: "实木门安装",
-      tagline: "采用 meranti/chengal 实木门配 meranti 门框、3 个 SS304 不锈钢滚珠铰链、斜拼门套与执手锁——精确测量，规范安装。从 RM 550 起。",
+      tagline: "采用 meranti/chengal 实木门配 meranti 门框、3 个 SS304 不锈钢滚珠铰链、斜拼门套与执手锁——精确测量，规范安装。从 RM 680 起。",
       description: "实木门是入户门与卧室门的优质之选，手感厚重、隔音好且耐用。KL Servis Rumah 按现场门洞真实尺寸供应、安装 meranti、chengal 或橡木实木门，配套 meranti 门框——测量高度、宽度、框深与开门方向。整套配置包含 3 个 SS304 不锈钢滚珠铰链、MDF 或实木斜拼门套与基础执手锁。安装时控制均匀缝隙（顶部与两侧 3–4mm，底部 5–8mm），并做开关与锁舌测试。实木门可多次打磨重漆，使用寿命长，但在马来西亚潮湿环境下比防火板门更易受潮膨胀。实木门与新门框定制周期 14–21 天，旧门拆除包含在更换项目中。",
       highlights: [
         "meranti/chengal/橡木实木门配精确测量的 meranti 门框",
@@ -5867,20 +5867,20 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "05", title: "门套与收尾", desc: "斜拼门套封边待上漆，反复开关测试，确认顺滑可靠后交付。" },
       ],
       faqs: [
-        { q: "实木门含安装多少钱？", a: "每扇实木门从 RM550 起，包含 meranti/chengal 实木门扇、meranti 门框、3 个 SS304 铰链、斜拼门套与基础执手锁。最终价格取决于木种、尺寸、门套类型及是否需要新门框，现场测量后提供逐项报价。" },
-        { q: "实木门和防火板门该怎么选？", a: "实木门更重、隔音更好、质感高级，适合大门与卧室，且可多次打磨重漆，但对潮湿更敏感。防火板门更轻、在马来西亚潮湿气候下尺寸更稳定、价格更实惠（RM250 起），适合浴室、厨房与出租房。" },
+        { q: "实木门含安装多少钱？", a: "每扇实木门从 RM680 起，包含 meranti/chengal 实木门扇、meranti 门框、3 个 SS304 铰链、斜拼门套与基础执手锁。最终价格取决于木种、尺寸、门套类型及是否需要新门框，现场测量后提供逐项报价。" },
+ { q: "实木门和防火板门该怎么选？", a: "实木门更重、隔音更好、质感高级，适合大门与卧室，且可多次打磨重漆，但对潮湿更敏感。防火板门更轻、潮湿气候下尺寸更稳定、价格更实惠（RM250 起），适合浴室、厨房与出租房。" },
         { q: "实木门定制需要多久？", a: "实木门定制通常需 14–21 天，含工厂制作与运输。防火板与工程门更快，3–7 天即可到货安装。" },
         { q: "可以保留现有门框只换门扇吗？", a: "大多数情况下可以。只要门框方正牢固、尺寸合适，就能在现有门框上挂新门，省去换框费用，现场灰尘也更少。我们会测量现有门框并配好尺寸的新门。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪实木门安装 | RM550起",
-      metaDesc: "吉隆坡与雪兰莪 meranti/chengal 实木门供应安装。meranti 门框、3 个 SS304 铰链、斜拼门套，缝隙均匀并通过开关测试。12 个月保修，RM550 起。",
+      metaTitle: "实木门安装 | RM680起",
+ metaDesc: "meranti/chengal 实木门供应安装。meranti 门框、3 个 SS304 铰链、斜拼门套，缝隙均匀并通过开关测试。12 个月保修，RM680 起。",
     },
   },
   "door/laminate-door-installation": {
     ms: {
       name: "Pemasangan Pintu Laminate",
       tagline: "Pintu engineered kulit HDF dengan kemasan laminate licin untuk rupa moden yang ringan, stabil dan mesra bajet. Dari RM 250.",
-      description: "Pintu laminate ialah pilihan ekonomi untuk kediaman moden, bilik air, dapur dan unit sewa yang memerlukan pintu ringan dan stabil dalam kelembapan tropika. KL Servis Rumah membekalkan pintu engineered dengan kulit HDF dan kemasan laminate licin yang tersedia dalam pelbagai warna dan tekstur kayu moden. Berbanding kayu pepejal, pintu laminate lebih ringan, lebih stabil dimensi dan tidak mudah kembang — penyelenggaraan mudah dan harga lebih rendah (dari RM250). Setiap pemasangan termasuk ukuran tepat, penggantungan pada engsel SS304, penjajaran dengan jurang sekata, dan pemasangan set kunci. Bingkai sedia ada boleh dikekalkan jika masih segi empat dan kukuh. Pintu sedia dalam 3–7 hari, sesuai untuk penggantian pantas dan projek sewa.",
+ description: "Pintu laminate ialah pilihan ekonomi untuk kediaman moden, bilik air, dapur dan unit sewa yang memerlukan pintu ringan dan stabil dalam kelembapan tropika. KL Servis Rumah membekalkan pintu engineered dengan kulit HDF dan kemasan laminate licin yang tersedia dalam pelbagai warna dan tekstur kayu moden. Berbanding kayu pepejal, pintu laminate lebih ringan, lebih stabil dimensi dan tidak mudah kembang — penyelenggaraan mudah dan harga lebih rendah (dari RM250). Setiap pemasangan termasuk ukuran tepat, penggantungan pada engsel SS304, penjajaran dengan jurang sekata, dan pemasangan set kunci. Bingkai sedia ada boleh dikekalkan jika masih segi empat dan kukuh. Pintu sedia dalam 3–7 hari, sesuai untuk penggantian pantas dan projek sewa.",
       highlights: [
         "Kulit HDF engineered dengan kemasan laminate licin dalam pelbagai warna moden",
         "Lebih ringan dan lebih stabil dalam kelembapan tropika berbanding kayu pepejal",
@@ -5901,13 +5901,13 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama masa untuk mendapatkan pintu laminate?", a: "Pintu laminate biasanya sedia dalam 3–7 hari dari tempahan, jauh lebih cepat daripada pintu kayu pepejal (14–21 hari). Ini menjadikannya pilihan baik untuk penggantian segera dan unit sewa yang perlu disiapkan cepat." },
         { q: "Boleh saya pilih warna dan tekstur laminate?", a: "Ya. Terdapat pelbagai pilihan warna solid, tekstur kayu dan corak moden. Kami membawa katalog fizikal semasa ukuran supaya anda dapat melihat dan memilih kemasan yang sepadan dengan interior rumah anda." },
       ],
-      metaTitle: "Pemasangan Pintu Laminate KL & Selangor | Dari RM250",
-      metaDesc: "Bekal & pasang pintu laminate HDF engineered di KL & Selangor. Rupa moden, ringan dan stabil untuk bilik air, dapur dan sewa. Dari RM250, 3–7 hari siap, jaminan 12 bulan.",
+      metaTitle: "Pemasangan Pintu Laminate | Dari RM250",
+ metaDesc: "Bekal & pasang pintu laminate HDF engineered. Rupa moden, ringan dan stabil untuk bilik air, dapur dan sewa. Dari RM250, 3–7 hari siap, jaminan 12 bulan.",
     },
     zh: {
       name: "防火板门安装",
       tagline: "HDF 贴面防火板门，表面光滑，款式现代，轻盈稳定且经济实惠。从 RM 250 起。",
-      description: "防火板门是现代住宅、浴室、厨房与出租单位的经济之选，需要在马来西亚潮湿气候下保持轻盈与尺寸稳定。KL Servis Rumah 供应 HDF 贴面工程门，防火板饰面光滑，提供多种现代颜色与木纹可选。相比实木门，防火板门更轻、尺寸更稳定、不易膨胀——易于打理且价格更低（从 RM250 起）。每次安装均包含精确测量、以 SS304 铰链悬挂、均匀缝隙调校与锁具安装。现有门框方正牢固可保留使用。门扇 3–7 天到货，适合快速更换与出租房项目。",
+ description: "防火板门是现代住宅、浴室、厨房与出租单位的经济之选，需要潮湿气候下保持轻盈与尺寸稳定。 KL Servis Rumah 供应 HDF 贴面工程门，防火板饰面光滑，提供多种现代颜色与木纹可选。相比实木门，防火板门更轻、尺寸更稳定、不易膨胀——易于打理且价格更低（从 RM250 起）。每次安装均包含精确测量、以 SS304 铰链悬挂、均匀缝隙调校与锁具安装。现有门框方正牢固可保留使用。门扇 3–7 天到货，适合快速更换与出租房项目。",
       highlights: [
         "HDF 贴面工程门，防火板饰面光滑，多种现代颜色可选",
         "比实木门更轻、更稳定，适合潮湿气候",
@@ -5928,8 +5928,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "多久可以到货安装？", a: "防火板门通常 3–7 天到货，远快于实木门 14–21 天的周期，适合急需更换与出租房快速周转。" },
         { q: "可以选颜色和纹理吗？", a: "可以，提供多种纯色、木纹与现代花色。量尺时会携带实体色卡，方便您挑选与室内搭配的饰面。" },
       ],
-      metaTitle: "吉隆坡防火板门安装 | RM250起",
-      metaDesc: "吉隆坡与雪兰莪 HDF 贴面防火板门供应安装。款式现代、轻盈稳定，适合浴室、厨房与出租房。从 RM250 起，3–7 天到货，12 个月保修。",
+      metaTitle: "防火板门安装 | RM250起",
+ metaDesc: "HDF 贴面防火板门供应安装。款式现代、轻盈稳定，适合浴室、厨房与出租房。从 RM250 起，3–7 天到货，12 个月保修。",
     },
   },
   "door/door-planing-and-adjustment": {
@@ -5955,10 +5955,10 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Mengapa pintu saya tiba-tiba menggesel lantai?", a: "Punca paling biasa ialah pengembangan kayu akibat kelembapan tropika — pintu menyerap lembapan dan mengembang, terutamanya di bilik mandi dan dapur. Punca lain termasuk engsel longgar (pintu melendut), frame rumah mendap, atau lantai baharu yang meninggikan aras. Kami menilai punca dan sama ada mengetam, menggantung semula dengan skru panjang, atau menggantikan pintu jika kembang terlalu teruk." },
         { q: "Berapa harga untuk ketam dan laras pintu?", a: "Harga bermula dari RM120 setiap pintu untuk kerja ketam, gantung semula dan laras kunci pada bingkai sedia ada. Jika engsel perlu diganti atau pintu perlu ditanggalkan sepenuhnya, kos akan dinyatakan dalam sebut harga selepas pemeriksaan." },
         { q: "Adakah habuk banyak semasa mengetam pintu?", a: "Kami menggunakan planer dengan vakum dan menutup kawasan lantai serta perabot dengan kain plastik. Habuk dikawal dan kawasan dibersihkan selepas kerja; kebanyakan rumah boleh didiami seperti biasa sebaik siap." },
-        { q: "Bila ketam tidak lagi sesuai dan pintu perlu diganti?", a: "Jika pintu telah kembang melebihi 8–10mm, retak panjang, melengkung teruk atau MDF telah mengembang akibat air, ketam sahaja tidak akan tahan lama. Kami akan tunjukkan keadaan pintu dan cadangkan penggantian laminate (dari RM250) atau kayu pepejal (dari RM550) dengan jujur." },
+        { q: "Bila ketam tidak lagi sesuai dan pintu perlu diganti?", a: "Jika pintu telah kembang melebihi 8–10mm, retak panjang, melengkung teruk atau MDF telah mengembang akibat air, ketam sahaja tidak akan tahan lama. Kami akan tunjukkan keadaan pintu dan cadangkan penggantian laminate (dari RM250) atau kayu pepejal (dari RM680) dengan jujur." },
       ],
-      metaTitle: "Ketam & Pelarasan Pintu KL & Selangor | Dari RM120",
-      metaDesc: "Ketam pintu menggesel lantai atau bingkai di KL & Selangor. Ketam elektrik, gantung semula engsel, laras kunci. Siap 30–60 minit/pintu. Dari RM120.",
+      metaTitle: "Ketam & Pelarasan Pintu | Dari RM120",
+ metaDesc: "Ketam pintu menggesel lantai atau bingkai. Ketam elektrik, gantung semula engsel, laras kunci. Siap 30–60 minit/pintu. Dari RM120.",
     },
     zh: {
       name: "门刨修与调校",
@@ -5982,17 +5982,17 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "为什么门突然刮地？", a: "最常见是热带潮湿致木门吸潮膨胀，浴室与厨房门尤为明显。其他原因包括铰链松动致门扇下垂、房屋沉降或新铺地面抬高。我们会现场判断，视情况刨门、用长螺丝重挂铰链，或在膨胀严重时建议整门更换。" },
         { q: "刨门与调校多少钱？", a: "每扇门从 RM120 起，包含在现有门框上的刨削、重挂与锁具调校。如需更换铰链或整门拆卸，现场检查后会在报价中另列。" },
         { q: "刨门时会产生很多粉尘吗？", a: "我们使用带吸尘的电动刨，并用塑料布遮盖地面与家具，粉尘可控，完工后会清理现场，多数家庭可立即正常居住。" },
-        { q: "什么情况刨门已不合适、需要换门？", a: "若门已膨胀超过 8–10mm、出现长裂纹、严重翘曲或 MDF 因进水已发胀，单靠刨削无法持久。我们会展示门扇状况，并如实建议更换防火板门（RM250 起）或实木门（RM550 起）。" },
+        { q: "什么情况刨门已不合适、需要换门？", a: "若门已膨胀超过 8–10mm、出现长裂纹、严重翘曲或 MDF 因进水已发胀，单靠刨削无法持久。我们会展示门扇状况，并如实建议更换防火板门（RM250 起）或实木门（RM680 起）。" },
       ],
-      metaTitle: "吉隆坡门刨修与调校 | RM120起",
-      metaDesc: "吉隆坡与雪兰莪门刮地卡框刨修。电动刨削、铰链重挂、锁具调校，30–60 分钟/扇。从 RM120 起，即日可完成。",
+      metaTitle: "门刨修与调校 | RM120起",
+ metaDesc: "门刮地卡框刨修。电动刨削、铰链重挂、锁具调校，30–60 分钟/扇。从 RM120 起，即日可完成。",
     },
   },
   "door/fire-rated-door-installation": {
     ms: {
       name: "Pemasangan Pintu Tahan Api",
       tagline: "Pintu tahan api bertauliah 1 jam atau 2 jam dengan pengedap intumescent dan penutup sendiri untuk pematuhan peraturan bangunan. Dari RM 950.",
-      description: "Pintu tahan api ialah sistem pintu dan bingkai bertauliah yang diuji untuk menahan api bagi tempoh tertentu — lazimnya 1 jam atau 2 jam — dan dikehendaki oleh peraturan bangunan Malaysia untuk pintu dapur di sesetengah kondominium, pintu ke tangga kecemasan, dan premis komersial tertentu. KL Servis Rumah membekalkan dan memasang pintu tahan api daripada jenama bertauliah termasuk Sanitor, Felicia dan pengeluar tempatan yang diperakui, lengkap dengan pengedap intumescent yang mengembang apabila terkena haba, engsel keluli tahan api, dan peranti penutup sendiri. Setiap pemasangan termasuk ukuran bukaan, pengesahan rating yang diperlukan, pemasangan bingkai tahan api dengan kedapan yang betul, dan ujian tutup-sendiri sebelum serahan. Harga bermula dari RM950 setiap pintu termasuk bingkai dan aksesori asas; tempoh 14–21 hari untuk pintu kustom.",
+ description: "Pintu tahan api ialah sistem pintu dan bingkai bertauliah yang diuji untuk menahan api bagi tempoh tertentu — lazimnya 1 jam atau 2 jam — dan dikehendaki oleh peraturan bangunan untuk pintu dapur di sesetengah kondominium, pintu ke tangga kecemasan, dan premis komersial tertentu. KL Servis Rumah membekalkan dan memasang pintu tahan api daripada jenama bertauliah termasuk Sanitor, Felicia dan pengeluar tempatan yang diperakui, lengkap dengan pengedap intumescent yang mengembang apabila terkena haba, engsel keluli tahan api, dan peranti penutup sendiri. Setiap pemasangan termasuk ukuran bukaan, pengesahan rating yang diperlukan, pemasangan bingkai tahan api dengan kedapan yang betul, dan ujian tutup-sendiri sebelum serahan. Harga bermula dari RM950 setiap pintu termasuk bingkai dan aksesori asas; tempoh 14–21 hari untuk pintu kustom.",
       highlights: [
         "Pintu bertauliah 1 jam atau 2 jam dengan sijil pengeluar dan label rating",
         "Pengedap intumescent yang mengembang tutup celah apabila terdedah haba/api",
@@ -6013,13 +6013,13 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Apakah beza pintu 1 jam dan 2 jam?", a: "Pintu 1 jam diuji untuk menahan api dan asap selama 60 minit, pintu 2 jam selama 120 minit. Pilihan bergantung pada lokasi — pintu dapur kondominium biasanya 1 jam, manakala pintu tangga kecemasan dan laluan bomba sering memerlukan 2 jam mengikut pelan kelulusan bangunan." },
         { q: "Bolehkah pintu tahan api dipasang di kondominium sedia ada?", a: "Ya. Kami mengukur bukaan sedia ada, memilih pintu yang bertauliah agar muat, dan memasang bingkai tahan api dengan kemasan yang kemas. Kami juga mengurus peranti penutup sendiri supaya pintu sentiasa tertutup rapat seperti yang dikehendaki peraturan." },
       ],
-      metaTitle: "Pemasangan Pintu Tahan Api KL & Selangor | Dari RM950",
-      metaDesc: "Bekal & pasang pintu tahan api 1 jam/2 jam bertauliah di KL & Selangor. Jenama Sanitor/Felicia, pengedap intumescent, penutup sendiri. Dari RM950, jaminan 12 bulan.",
+      metaTitle: "Pemasangan Pintu Tahan Api | Dari RM950",
+ metaDesc: "Bekal & pasang pintu tahan api 1 jam/2 jam bertauliah. Jenama Sanitor/Felicia, pengedap intumescent, penutup sendiri. Dari RM950, jaminan 12 bulan.",
     },
     zh: {
       name: "防火门安装",
       tagline: "经认证的 1 小时或 2 小时防火门，配膨胀密封条与闭门器，符合建筑法规。从 RM 950 起。",
-      description: "防火门是经测试可在规定时间内耐火的认证门与门框系统——通常为 1 小时或 2 小时——马来西亚建筑法规要求部分公寓的厨房门、所有通往消防疏散楼梯的门以及特定商业场所必须安装。KL Servis Rumah 供应并安装 Sanitor、Felicia 及本地认证厂商的防火门，配遇热膨胀的膨胀密封条、防火钢铰链与闭门器。每次安装均含门洞测量、所需耐火等级确认、防火门框规范安装与闭门测试。价格从每扇 RM950 起含门框与基础配件，定制门周期 14–21 天。",
+ description: "防火门是经测试可在规定时间内耐火的认证门与门框系统——通常为 1 小时或 2 小时——建筑法规要求部分公寓的厨房门、所有通往消防疏散楼梯的门以及特定商业场所必须安装。 KL Servis Rumah 供应并安装 Sanitor、Felicia 及本地认证厂商的防火门，配遇热膨胀的膨胀密封条、防火钢铰链与闭门器。每次安装均含门洞测量、所需耐火等级确认、防火门框规范安装与闭门测试。价格从每扇 RM950 起含门框与基础配件，定制门周期 14–21 天。",
       highlights: [
         "1 小时或 2 小时认证防火门，附制造商证书与等级标签",
         "遇热膨胀的膨胀密封条，封堵缝隙阻隔烟火",
@@ -6040,8 +6040,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "1 小时和 2 小时防火门有什么区别？", a: "1 小时门经测试可阻隔火焰与烟气 60 分钟，2 小时门为 120 分钟。选择取决于位置——公寓厨房门通常 1 小时，疏散楼梯与消防通道常需 2 小时，以建筑批复图纸为准。" },
         { q: "现有公寓可以加装防火门吗？", a: "可以。我们测量现有门洞，选配合适的认证防火门，并规范安装防火门框，做好收口。闭门器会调试至按规范始终保持常闭。" },
       ],
-      metaTitle: "吉隆坡防火门安装 | RM950起",
-      metaDesc: "吉隆坡与雪兰莪 1 小时/2 小时认证防火门供应安装。Sanitor/Felicia 品牌，膨胀密封条、闭门器。从 RM950 起，12 个月保修。",
+      metaTitle: "防火门安装 | RM950起",
+ metaDesc: "1 小时/2 小时认证防火门供应安装。Sanitor/Felicia 品牌，膨胀密封条、闭门器。从 RM950 起，12 个月保修。",
     },
   },
   "door/door-replacement": {
@@ -6070,7 +6070,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah saya guna semula set kunci lama?", a: "Boleh jika set kunci masih berfungsi lancar dan saiz mortise pintu baharu sepadan. Kami memindahkan dan melaraskannya. Jika kunci sudah longgar atau berkarat, kami cadangkan set kunci baharu supaya latch dan strike plate sejajar dengan betul." },
         { q: "Berapa lama kerja penggantian mengambil masa?", a: "Pemasangan di tapak biasanya siap dalam beberapa jam untuk satu pintu apabila stok sudah tiba. Masa keseluruhan bergantung pada tempoh tempahan pintu — laminate lebih cepat, kayu pepejal kustom mengambil masa lebih lama." },
       ],
-      metaTitle: "Penggantian Pintu KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Penggantian Pintu | Atas Sebut Harga",
       metaDesc: "Tukar daun pintu pada bingkai sedia ada di KL & Selangor. Pintu laminate, kayu pepejal atau kalis lembapan, engsel dan set kunci dilaras. Jaminan 12 bulan.",
     },
     zh: {
@@ -6128,7 +6128,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah dinding perlu diketuk semasa menukar bingkai?", a: "Dalam kebanyakan kes tidak. Bingkai boleh ditanggalkan dengan memotong pengikat dan mengeluarkan bingkai lama; hanya sedikit plaster di sekeliling mungkin terjejas dan akan ditampal semula sebelum architrave dipasang." },
         { q: "Berapakah kos pembaikan bingkai pintu?", a: "Kos disebut harga selepas pemeriksaan kerana ia bergantung pada tahap reput, jenis bingkai yang dipilih, sama ada architrave baharu diperlukan dan kerja tampalan dinding. Kami memberi sebut harga terperinci sebelum memulakan kerja." },
       ],
-      metaTitle: "Pembaikan Bingkai Pintu KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Pembaikan Bingkai Pintu | Atas Sebut Harga",
       metaDesc: "Baiki atau ganti bingkai pintu reput dan senget di KL & Selangor. Bingkai meranti atau PVC, architrave mitre, pintu dilaras semula. Jaminan kerja 12 bulan.",
     },
     zh: {
@@ -6186,7 +6186,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah pintu ditempah untuk bukaan bukan standard?", a: "Boleh. Set pintu PVC dan aluminium dipotong mengikut ukuran bukaan sebenar, termasuk bukaan lama yang lebih rendah atau lebih sempit daripada saiz standard hari ini. Ukuran diambil di tapak sebelum tempahan." },
         { q: "Berapakah kos menukar pintu bilik air?", a: "Kerja ini disebut harga selepas ukuran kerana ia bergantung pada saiz bukaan, jenis pintu, keperluan ventilasi, keadaan bingkai lama dan sama ada kerja tampalan dinding diperlukan. Sebut harga terperinci diberi sebelum kerja." },
       ],
-      metaTitle: "Pintu PVC Bilik Mandi & Dapur KL | Atas Sebut Harga",
+      metaTitle: "Pintu PVC Bilik Mandi & Dapur | Atas Sebut Harga",
       metaDesc: "Ganti pintu bilik air reput dengan set pintu PVC atau aluminium kalis lembapan di KL & Selangor. Ukuran tersuai, engsel, kunci tandas dan pengedapan silikon.",
     },
     zh: {
@@ -6244,7 +6244,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah pintu gelangsar dipasang di kondominium?", a: "Boleh. Kami kerap memasang pintu gelangsar dan bi-fold di kondominium, mengikut waktu kerja yang dibenarkan pengurusan, menggunakan perlindungan lif dan menguruskan pelupusan serpihan mengikut peraturan bangunan." },
         { q: "Berapakah kos pemasangan pintu gelangsar?", a: "Kos disebut harga selepas ukuran kerana ia bergantung pada saiz bukaan, bilangan daun, jenis daun pintu, sistem trek, keperluan kerja struktur dan sama ada perkakasan tutup lembut dipilih." },
       ],
-      metaTitle: "Pemasangan Pintu Gelangsar & Bi-Fold KL | Atas Sebut Harga",
+      metaTitle: "Pemasangan Pintu Gelangsar & Bi-Fold | Atas Sebut Harga",
       metaDesc: "Pintu gelangsar, pocket dan bi-fold di KL & Selangor. Trek top-hung, roller kalis haus, pemandu lantai dan pilihan tutup lembut. Sebut harga selepas ukuran.",
     },
     zh: {
@@ -6302,7 +6302,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana menghalang air hujan masuk di bawah pintu?", a: "Kami mengekalkan jurang bawah yang betul, mengemas bahagian ambang dan boleh memasang pengedap bawah pintu atau ambang drop-down. Untuk pintu yang sangat terdedah, kanopi atau awning tambahan memberi perlindungan yang jauh lebih baik." },
         { q: "Berapa harga pemasangan pintu utama?", a: "Harga disebut selepas ukuran kerana ia bergantung pada jenis dan saiz pintu, bahan bingkai, set kunci pilihan, keperluan menukar bingkai dan kerja kemasan sekeliling. Sebut harga terperinci diberikan sebelum tempahan." },
       ],
-      metaTitle: "Pemasangan Pintu Utama KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Pemasangan Pintu Utama | Atas Sebut Harga",
       metaDesc: "Pasang pintu utama di KL & Selangor. Engsel SS304 skru panjang, strike plate diperkukuh, persediaan kunci digital dan pengedapan ambang. Jaminan 12 bulan.",
     },
     zh: {
@@ -6360,7 +6360,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah pengedap dipasang pada pintu sedia ada?", a: "Boleh. Pengedap pinggir, berus bawah pintu dan ambang drop-down direka untuk dipasang pada pintu sedia ada dan sangat membantu mengurangkan bunyi, habuk serta tempias di bawah pintu utama dan pintu bilik." },
         { q: "Berapakah kos memasang door closer?", a: "Kos disebut harga selepas semakan kerana ia bergantung pada jenis dan jenama perkakasan, berat pintu, bilangan pintu dan sama ada engsel atau strike plate turut perlu ditukar." },
       ],
-      metaTitle: "Pemasangan Door Closer & Perkakasan Pintu KL | Sebut Harga",
+      metaTitle: "Pemasangan Door Closer & Perkakasan Pintu | Sebut Harga",
       metaDesc: "Pasang door closer, floor spring, penahan pintu, pengedap dan ambang drop-down di KL & Selangor. Kelajuan tutup ditala. Jaminan perkakasan 12 bulan.",
     },
     zh: {
@@ -6419,8 +6419,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah anda bekerja pada bumbung curam atau dua tingkat?", a: "Ya. Pasukan kami terlatih untuk kerja di ketinggian dan menggunakan perlindungan jatuh penuh, perlindungan tepi perimeter dan platform akses. Kami membawa insurans Pampasan Pekerja dan Liabiliti Awam." },
         { q: "Perlukah saya menggantikan seluruh bumbung atau hanya membaiki kebocoran?", a: "Jika bocor hanya pada satu kawasan, jubin sekeliling masih baik dan kalis air sedia ada di bawah 10 tahun, pembaikan bersasar biasanya mencukupi. Jika terdapat pelbagai titik bocor, kerosakan rabung meluas atau membran melebihi 15 tahun, kami akan mengesyorkan pembaikan menyeluruh dengan sebut harga yang jujur." },
       ],
-      metaTitle: "Diagnosis & Pembaikan Bocor Bumbung KL & Selangor | Dari RM380",
-      metaDesc: "Kesan punca bocor bumbung dengan pengimejan terma di KL & Selangor. Baiki jubin, flashing atau membran secara bersasar. Laporan bertulis, jaminan kerja. Dari RM380.",
+      metaTitle: "Diagnosis & Pembaikan Bocor Bumbung | Dari RM380",
+ metaDesc: "Kesan punca bocor bumbung dengan pengimejan terma. Baiki jubin, flashing atau membran secara bersasar. Laporan bertulis, jaminan kerja. Dari RM380.",
     },
     zh: {
       name: "屋顶漏水诊断与修复",
@@ -6446,8 +6446,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "能在陡坡或双层屋顶上安全作业吗？", a: "能。我们的团队经过高空作业培训，使用全面坠落防护、全周边边缘保护及进出平台，并持有劳工赔偿与公众责任保险。" },
         { q: "需要换整片屋顶还是只修漏水？", a: "若漏水局限一处、周围瓦片完好、现有防水层使用不足 10 年，局部维修通常足够。若有多处漏水、屋脊大面积损坏或防水层超 15 年，我们会诚实建议大面积翻修并提供报价。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪屋顶漏水诊断与修复 | RM380起",
-      metaDesc: "吉隆坡与雪兰莪热成像屋顶漏水检测。针对性更换瓦片、泛水板或防水层。书面报告，保修。从RM380起。",
+      metaTitle: "屋顶漏水诊断与修复 | RM380起",
+ metaDesc: "热成像屋顶漏水检测。针对性更换瓦片、泛水板或防水层。书面报告，保修。从RM380起。",
     },
   },
   "roof-repair/ridge-re-bedding-and-re-pointing": {
@@ -6475,8 +6475,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa harga untuk re-bedding dan re-pointing rabung?", a: "Harga bermula dari RM22 setiap kaki linier, termasuk penanggalan mortar lama, re-bedding, re-pointing dan pembersihan. Panjang rabung diukur semasa pemeriksaan. Sebut harga terperinci diberikan sebelum kerja." },
         { q: "Berapa lama kerja ini mengambil masa?", a: "Kerja rabung untuk rumah teres biasa (20–30 kaki linier rabung) biasanya mengambil masa 1–2 hari, bergantung pada cuaca dan akses bumbung." },
       ],
-      metaTitle: "Re-Bedding & Re-Pointing Rabung KL & Selangor | Dari RM22/kaki linier",
-      metaDesc: "Ganti mortar rabung longgar dengan mortar polimer fleksibel di KL & Selangor. Tahan retak, tahan cuaca tropika, jaminan kerja. Dari RM22/kaki linier.",
+      metaTitle: "Re-Bedding & Re-Pointing Rabung | Dari RM22/kaki linier",
+ metaDesc: "Ganti mortar rabung longgar dengan mortar polimer fleksibel. Tahan retak, tahan cuaca tropika, jaminan kerja. Dari RM22/kaki linier.",
     },
     zh: {
       name: "屋脊重新垫底与勾缝",
@@ -6502,8 +6502,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "屋脊 re-bedding 和 re-pointing 多少钱？", a: "从 RM22 每延英尺起，含旧砂浆清除、re-bedding、re-pointing 和清洁。屋脊长度在检查时测量，施工前提供逐项报价。" },
         { q: "施工需要多长时间？", a: "标准排屋（20–30 延英尺屋脊）通常需 1–2 天，具体取决于天气与屋顶通行条件。" },
       ],
-      metaTitle: "吉隆坡屋脊重新垫底与勾缝 | RM22/延英尺起",
-      metaDesc: "吉隆坡与雪兰莪屋脊砂浆更换为柔性聚合物砂浆。抗裂、耐热带气候，工作保修。从RM22/延英尺起。",
+      metaTitle: "屋脊重新垫底与勾缝 | RM22/延英尺起",
+ metaDesc: "屋脊砂浆更换为柔性聚合物砂浆。抗裂、耐热带气候，工作保修。从RM22/延英尺起。",
     },
   },
   "roof-repair/gutter-cleaning-and-realignment": {
@@ -6531,8 +6531,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa harga untuk membersihkan dan menjajarkan semula longkang?", a: "Harga bermula dari RM320 untuk rumah teres standard. Harga berbeza mengikut panjang longkang, ketinggian rumah (satu atau dua tingkat) dan tahap pembersihan yang diperlukan. Sebut harga diberikan selepas pemeriksaan." },
         { q: "Adakah anda membersihkan paip turun yang tersumbat?", a: "Ya. Kami membersihkan paip turun secara manual dari atas dan, jika tersumbat teruk, menggunakan alat snaking atau tekanan air untuk membersihkan sepenuhnya. Paip turun yang rosak akan dilaporkan untuk tindakan lanjut." },
       ],
-      metaTitle: "Pembersihan & Penjajaran Semula Longkang KL | Dari RM320",
-      metaDesc: "Bersihkan daun & serpihan dari longkang, selaraskan semula kecerunan, kedapkan sambungan bocor di KL & Selangor. Ujian aliran dan pembersihan tapak. Dari RM320.",
+      metaTitle: "Pembersihan & Penjajaran Semula Longkang | Dari RM320",
+ metaDesc: "Bersihkan daun & serpihan dari longkang, selaraskan semula kecerunan, kedapkan sambungan bocor. Ujian aliran dan pembersihan tapak. Dari RM320.",
     },
     zh: {
       name: "檐沟清理与重新调校",
@@ -6558,14 +6558,14 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "清理与调校檐沟多少钱？", a: "标准排屋从 RM320 起，价格因檐沟长度、房屋层数（单层/双层）及所需清理程度而异。检查后提供报价。" },
         { q: "你们疏通堵塞的落水管吗？", a: "疏通。我们从上方手工清理落水管；堵塞严重时使用通管器或水压冲洗。损坏的落水管会报告并建议后续处理。" },
       ],
-      metaTitle: "吉隆坡檐沟清理与调校 | RM320起",
-      metaDesc: "吉隆坡与雪兰莪檐沟树叶杂物清理、坡度调校、接头密封。水流测试与现场打扫。从RM320起。",
+      metaTitle: "檐沟清理与调校 | RM320起",
+ metaDesc: "清理檐沟树叶杂物、调校坡度并密封接头，完成水流测试与现场清理，帮助减少雨水溢流和墙面受潮。从 RM 320 起。",
     },
   },
   "roof-repair/full-torch-on-membrane-waterproofing": {
     ms: {
       name: "Kalis Air Membran Torch-On Penuh",
-      tagline: "Sistem membran bitumen dua lapisan sapuan obor dengan jaminan pengeluar 10 tahun untuk bumbung konkrit rata. Dari RM 26 / kaki persegi.",
+      tagline: "Sistem membran bitumen dua lapisan sapuan obor dengan jaminan pengeluar 10 tahun untuk bumbung konkrit rata. RM 10–20 / kaki persegi.",
       description: "Bumbung konkrit rata memerlukan sistem kalis air yang berbeza daripada bumbung bercerun — air bertakung memberi tekanan berterusan pada membran. Kami memasang sistem membran bitumen terubah suai (APP atau SBS) dua lapisan yang disapu dengan obor: lapisan asas 3mm diikuti lapisan penutup 4mm dengan permukaan mineral atau aluminium untuk perlindungan UV. Sebelum pemasangan, substrat konkrit dibersihkan, retakan diisi dan primer bitumen disapu untuk lekatan maksimum. Membran dipasang dengan pertindihan 100mm pada semua sambungan, dan flashing dibentuk pada semua penembusan bumbung (paip bolong, pemanas air, penghawa dingin). Sistem ini disertakan jaminan bahan 15 tahun dari pengeluar dan jaminan kerja 10 tahun dari kami. Ujian kolam air 48 jam dijalankan sebelum serahan.",
       highlights: [
         "Membran APP/SBS dua lapisan (3mm + 4mm) dengan permukaan mineral atau aluminium",
@@ -6584,15 +6584,15 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       faqs: [
         { q: "Apakah beza antara membran APP dan SBS?", a: "APP (Atactic Polypropylene) ialah membran plastomerik yang lebih tahan UV dan sesuai untuk bumbung terdedah di iklim panas seperti Malaysia. SBS (Styrene-Butadiene-Styrene) ialah membran elastomerik yang lebih fleksibel pada suhu rendah. Di Malaysia, kami biasanya mengesyorkan APP kerana rintangan UV yang lebih baik." },
         { q: "Berapa lama membran torch-on bertahan di Malaysia?", a: "Sistem dua lapisan yang dipasang dengan betul dengan permukaan mineral atau aluminium boleh bertahan 15–20 tahun. Pengeluar memberikan jaminan bahan 15 tahun. Penyelenggaraan berkala (pemeriksaan setiap 2 tahun) disyorkan untuk memanjangkan jangka hayat." },
-        { q: "Berapa harga untuk kalis air bumbung rata dengan membran torch-on?", a: "Harga bermula dari RM26 setiap kaki persegi untuk sistem dua lapisan penuh, termasuk persediaan substrat, primer, membran, flashing, dan ujian kolam. Keluasan diukur semasa pemeriksaan. Sebut harga terperinci diberikan sebelum kerja." },
+        { q: "Berapa harga untuk kalis air bumbung rata dengan membran torch-on?", a: "Harga: RM10–20 setiap kaki persegi untuk sistem dua lapisan penuh, termasuk persediaan substrat, primer, membran, flashing, dan ujian kolam. Keluasan diukur semasa pemeriksaan. Sebut harga terperinci diberikan sebelum kerja." },
         { q: "Berapa lama kerja pemasangan mengambil masa?", a: "Bumbung rata rumah teres biasa (200–400 kaki persegi) mengambil masa 2–4 hari, termasuk persediaan, pemasangan membran dan ujian kolam 48 jam. Bumbung yang lebih besar mengambil masa yang lebih lama." },
       ],
-      metaTitle: "Kalis Air Membran Torch-On KL | Dari RM26/kaki persegi",
-      metaDesc: "Sistem membran bitumen torch-on dua lapisan untuk bumbung konkrit rata di KL & Selangor. Jaminan bahan 15 tahun, jaminan kerja 10 tahun. Dari RM26/kaki persegi.",
+      metaTitle: "Kalis Air Membran Torch-On | RM10–20/kaki persegi",
+ metaDesc: "Sistem membran bitumen torch-on dua lapisan untuk bumbung konkrit rata. Jaminan bahan 15 tahun, jaminan kerja 10 tahun. RM10–20/kaki persegi.",
     },
     zh: {
       name: "满铺热熔防水卷材",
-      tagline: "双层热熔改性沥青卷材系统，制造商10年质保，适用于平屋顶混凝土屋面。从 RM 26 / 平方英尺起。",
+      tagline: "双层热熔改性沥青卷材系统，适用于平屋顶混凝土屋面。每平方英尺 RM 10–20。",
       description: "平屋顶混凝土屋面需要不同于坡屋顶的防水系统——积水对卷材产生持续压力。我们安装双层热熔改性沥青卷材系统（APP 或 SBS）：先铺 3mm 底层，再铺 4mm 带矿物颗粒或铝箔保护层的面层以抵御紫外线。施工前，混凝土基层经清洁、裂缝填补并涂刷沥青底漆以实现最大附着力。所有接缝搭接 100mm，并在所有屋面穿出物（通风管、热水器、空调）周围制作泛水。系统附带制造商 15 年材料质保与我们 10 年工艺保修。交付前进行 48 小时蓄水测试。",
       highlights: [
         "双层 APP/SBS 卷材（3mm + 4mm），带矿物或铝箔面层",
@@ -6611,11 +6611,11 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       faqs: [
         { q: "APP 和 SBS 卷材有什么区别？", a: "APP（无规聚丙烯）为塑性体卷材，抗紫外线更优，适合马来西亚等炎热气候下的暴露屋面。SBS（苯乙烯-丁二烯-苯乙烯）为弹性体卷材，低温下更柔韧。在马来西亚，我们通常推荐 APP，因其紫外线耐受性更好。" },
         { q: "热熔卷材在马来西亚能用多久？", a: "带矿物或铝箔面层、正确施工的双层系统可使用 15–20 年。制造商提供 15 年材料质保。建议每 2 年定期检查维护以延长寿命。" },
-        { q: "平屋顶热熔防水多少钱？", a: "从 RM26 每平方英尺起，含基层处理、底漆、卷材、泛水与蓄水测试的完整双层系统。面积在现场测量，施工前提供逐项报价。" },
+        { q: "平屋顶热熔防水多少钱？", a: "完整双层系统（含基层处理、底漆、卷材、泛水与蓄水测试）：每平方英尺 RM10–20。面积在现场测量，施工前提供逐项报价。" },
         { q: "安装需要多长时间？", a: "标准排屋平屋顶（200–400 平方英尺）约需 2–4 天，含基层处理、卷材铺贴与 48 小时蓄水测试。面积越大工期越长。" },
       ],
-      metaTitle: "吉隆坡热熔防水卷材 | RM26/平方英尺起",
-      metaDesc: "吉隆坡与雪兰莪平屋顶双层热熔沥青卷材防水系统。制造商15年材料质保、10年工艺保修。从RM26/平方英尺起。",
+      metaTitle: "热熔防水卷材 | RM10–20/平方英尺",
+ metaDesc: "平屋顶双层热熔沥青卷材防水系统。制造商15年材料质保、10年工艺保修。从RM10–20/平方英尺。",
     },
   },
 
@@ -6623,7 +6623,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
   "ceiling-fan/new-ceiling-fan-installation": {
     ms: {
       name: "Pemasangan Kipas Siling Baharu",
-      tagline: "Pemasangan kipas siling baharu yang kukuh pada papak konkrit atau siling plaster dengan cangkuk keselamatan tugas berat, regulator dan pendawaian kemas. Dari RM 220.",
+      tagline: "Pemasangan kipas siling baharu yang kukuh pada papak konkrit atau siling plaster dengan cangkuk keselamatan tugas berat, regulator dan pendawaian kemas. Dari RM 320.",
       description: "Pemasangan kipas siling baharu memerlukan asas struktur yang benar-benar kukuh dan selamat untuk mengelakkan risiko getaran atau kipas terjatuh. KL Servis Rumah menyediakan perkhidmatan pemasangan kipas siling lengkap di seluruh Kuala Lumpur dan Selangor untuk rumah teres, kondominium, dan pejabat. Kami menambat cangkuk logam tugas berat terus ke dalam papak konkrit atau struktur kayu/GI yang diperkukuh di sebalik siling plaster — kami tidak sekali-kali bergantung pada papan gipsum sahaja. Juruelektrik kami menyambungkan pendawaian mengikut piawaian Suruhanjaya Tenaga (ST), memasang wayar keselamatan keluli (safety wire), memasang regulator suis atau penerima kawalan jauh, mengimbangi bilah kipas, dan menjalankan ujian ayunan kelajuan penuh 5 minit sebelum serahan.",
       highlights: [
         "Penambatan cangkuk kipas tugas berat ke papak konkrit atau kayu diperkukuh di siling plaster",
@@ -6641,16 +6641,16 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "Bolehkah kipas siling dipasang pada siling plaster rumah saya?", a: "Boleh dan sangat selamat jika dilakukan dengan betul. Kami tidak memasang cangkuk pada papan plaster nipis, sebaliknya memasang pendakap sokongan besi atau kayu yang ditambat terus ke rasuk konkrit atau rangka GI struktur bumbung di atas siling plaster." },
-        { q: "Berapakah kos pemasangan kipas siling baharu di KL dan Selangor?", a: "Kos pemasangan bermula dari RM220 bagi setiap unit kipas yang anda bekalkan pada poin elektrik sedia ada. Sekiranya memerlukan pembinaan poin pendawaian baharu atau pemasangan suis tambahan, juruelektrik kami akan memberikan sebut harga jelas terlebih dahulu." },
+ { q: "Berapakah kos pemasangan kipas siling baharu?", a: "Kos pemasangan bermula dari RM320 bagi setiap unit kipas yang anda bekalkan pada poin elektrik sedia ada. Sekiranya memerlukan pembinaan poin pendawaian baharu atau pemasangan suis tambahan, juruelektrik kami akan memberikan sebut harga jelas terlebih dahulu." },
         { q: "Adakah anda memasang wayar keselamatan (safety wire)?", a: "Ya, pemasangan wayar keselamatan keluli adalah prosedur wajib untuk semua kerja pemasangan kipas kami. Wayar ini memegang motor kipas terus ke cangkuk utama sekiranya rod gantung atau skru mengalami kegagalan mekanikal." },
         { q: "Berapa lamakah masa yang diambil untuk memasang satu unit kipas baharu?", a: "Pemasangan kipas baharu pada poin sedia ada dengan cangkuk biasanya mengambil masa sekitar 45 hingga 60 minit. Sekiranya melibatkan kerja tebuk siling plaster atau pendawaian baharu, ia mengambil masa sekitar 1.5 hingga 2 jam setiap unit." },
       ],
-      metaTitle: "Pemasangan Kipas Siling Baharu KL & Selangor | Dari RM220",
-      metaDesc: "Perkhidmatan pasang kipas siling baharu di KL & Selangor. Pemasangan cangkuk kukuh konkrit & siling plaster, wayar keselamatan, regulator & ujian ayunan. Dari RM220.",
+      metaTitle: "Pemasangan Kipas Siling Baharu | Dari RM320",
+ metaDesc: "Perkhidmatan pasang kipas siling baharu. Pemasangan cangkuk kukuh konkrit & siling plaster, wayar keselamatan, regulator & ujian ayunan. Dari RM320.",
     },
     zh: {
       name: "新吊扇安装",
-      tagline: "在混凝土或石膏天花板上安装新吊扇，配备重型安全吊钩、调速器接线与无晃动平衡测试。从 RM 220 起。",
+      tagline: "在混凝土或石膏天花板上安装新吊扇，配备重型安全吊钩、调速器接线与无晃动平衡测试。从 RM 320 起。",
       description: "新吊扇安装需要绝对稳固的结构基础与规范的电气连接，以彻底杜绝吊扇运转晃动或坠落的安全隐患。KL Servis Rumah 为吉隆坡与雪兰莪的有地住宅、公寓及办公室提供专业的新吊扇安装服务。我们的持证电工将重型金属吊钩直接锚固在混凝土楼板或石膏吊顶上方的加固木龙骨/GI金属支架上，绝不单独固定在脆弱的石膏板上。所有安装均遵循马来西亚能源委员会（Suruhanjaya Tenaga）电气标准，规范连接地线与专用防坠安全钢丝绳，配置调速开关或遥控模块，校准扇叶平衡，并在交付前进行 5 分钟全速摆动测试。",
       highlights: [
         "重型金属吊钩牢固锚固至混凝土楼板或加固石膏吊顶龙骨",
@@ -6668,12 +6668,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "石膏板天花板可以安全安装新吊扇吗？", a: "完全可以，但必须采取正确的结构加固措施。我们绝不直接固定在石膏板上，而是在吊顶内部找到水泥梁或铺设加固角钢与木横梁，将吊扇重量和运转离心力全部传递给主结构。" },
-        { q: "在吉隆坡和雪兰莪安装一台新吊扇费用是多少？", a: "客户自带吊扇且天花板已有电源点的标准安装费用从 RM220 起。如果现场需要新开电源回路、加装墙壁调速开关或开孔加固吊顶，电工会在施工前提供透明的明细报价。" },
+ { q: "安装一台新吊扇费用是多少？", a: "客户自带吊扇且天花板已有电源点的标准安装费用从 RM320 起。如果现场需要新开电源回路、加装墙壁调速开关或开孔加固吊顶，电工会在施工前提供透明的明细报价。" },
         { q: "安装时会配置安全钢丝绳（Safety Wire）吗？", a: "是的，安装防坠安全钢丝绳是我们所有吊扇作业的强制安全标准。即使未来轴承或吊杆连接件老化，安全绳也能牢牢挂住整台吊扇，确保家人安全。" },
         { q: "安装一台新吊扇通常需要多长时间？", a: "已有电源点和吊钩的标准安装通常需要 45 至 60 分钟；如果包含石膏吊顶内部加固或新电线拉设，每台吊扇约需 1.5 至 2 小时。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪新吊扇安装 | RM220起",
-      metaDesc: "吉隆坡与雪兰莪专业新吊扇安装服务。混凝土及石膏天花板牢固锚固、防坠安全绳、调速器接线与动平衡测试。从RM220起。",
+      metaTitle: "新吊扇安装 | RM320起",
+ metaDesc: "专业新吊扇安装服务。混凝土及石膏天花板牢固锚固、防坠安全绳、调速器接线与动平衡测试。从RM320起。",
     },
   },
   "ceiling-fan/ceiling-fan-replacement": {
@@ -6701,8 +6701,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Kipas lama saya guna regulator dinding, bolehkah saya tukar kepada kipas kawalan jauh (remote)?", a: "Boleh. Kami boleh memintas regulator dinding lama menjadi suis on/off biasa dan memasang modul penerima kawalan jauh di bahagian penutup atas kipas siling baharu anda." },
         { q: "Berapa lamakah masa yang diambil untuk menukar satu unit kipas siling?", a: "Kerja penggantian satu unit kipas siling standard biasanya mengambil masa antara 30 hingga 45 minit sahaja." },
       ],
-      metaTitle: "Penggantian Kipas Siling KL & Selangor | Dari RM250",
-      metaDesc: "Tukar kipas siling lama rosak atau bising di KL & Selangor. Penanggalan selamat, semakan cangkuk, pemasangan kipas baharu & pelupusan unit lama. Dari RM250.",
+      metaTitle: "Penggantian Kipas Siling | Dari RM250",
+ metaDesc: "Tukar kipas siling lama rosak atau bising. Penanggalan selamat, semakan cangkuk, pemasangan kipas baharu & pelupusan unit lama. Dari RM250.",
     },
     zh: {
       name: "吊扇更换",
@@ -6728,8 +6728,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "原来的墙壁旋钮调速器换成遥控吊扇需要改线路吗？", a: "不需要大改线路。电工会将墙壁调速器旁路改装为普通的电源总开关，将遥控接收模块隐藏安装在吊扇顶罩内，通过无线遥控器实现多档风速与定时控制。" },
         { q: "更换一台吊扇需要多长时间？", a: "一台标准吊扇的拆旧换新作业通常在 30 至 45 分钟内即可顺利完成。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪吊扇更换服务 | RM250起",
-      metaDesc: "吉隆坡与雪兰莪旧吊扇拆卸与换新服务。安全拆旧机、检查吊钩、安装静音新吊扇与旧机清运。从RM250起。",
+      metaTitle: "吊扇更换服务 | RM250起",
+ metaDesc: "旧吊扇拆卸与换新服务。安全拆旧机、检查吊钩、安装静音新吊扇与旧机清运。从RM250起。",
     },
   },
   "ceiling-fan/dc-motor-smart-fan-install": {
@@ -6757,8 +6757,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah anda membantu menyambungkan kipas ke Wi-Fi rumah saya?", a: "Ya. Bagi model kipas pintar yang menyokong Wi-Fi (seperti model Tuya atau Smart Life), juruelektrik kami akan membantu memadankan peranti ke rangkaian Wi-Fi 2.4GHz kediaman anda dan menguji kawalan daripada telefon pintar anda." },
         { q: "Adakah pemasangan kipas DC disertakan jaminan kerja?", a: "Ya, KL Servis Rumah menyediakan jaminan kerja pemasangan dan pendawaian selama 12 bulan, selain jaminan perkakasan motor yang diberikan oleh pengeluar kipas." },
       ],
-      metaTitle: "Pemasangan Kipas Pintar Motor DC KL | Dari RM320",
-      metaDesc: "Pasang kipas motor DC inverter pintar di KL & Selangor. Jimat elektrik, kawalan jauh RF & integrasi Wi-Fi app telefon. KDK, Panasonic, Fanco, Alpha. Dari RM320.",
+      metaTitle: "Pemasangan Kipas Pintar Motor DC | Dari RM320",
+ metaDesc: "Pasang kipas motor DC inverter pintar. Jimat elektrik, kawalan jauh RF & integrasi Wi-Fi app telefon. KDK, Panasonic, Fanco, Alpha. Dari RM320.",
     },
     zh: {
       name: "直流电机智能吊扇安装",
@@ -6784,14 +6784,14 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "师傅会帮我把智能吊扇连接到手机 App 吗？", a: "会的。对于带 Wi-Fi 智能功能的型号（如涂鸦 Tuya / Smart Life 协议），师傅在安装完成后会指导并协助您将吊扇接入家中的 2.4GHz Wi-Fi 网络并完成控制测试。" },
         { q: "安装直流智能吊扇有提供施工保修吗？", a: "有的。KL Servis Rumah 为所有安装作业提供 12 个月的工艺与接线质量保修，厂家亦提供相应的电机保修支持。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪直流电机智能吊扇安装 | RM320起",
-      metaDesc: "吉隆坡与雪兰莪专业安装 DC 直流变频智能吊扇。节能静音、手机 App 与遥控联动。KDK、Panasonic、Fanco、Alpha 安装。从RM320起。",
+      metaTitle: "直流电机智能吊扇安装 | RM320起",
+ metaDesc: "专业安装 DC 直流变频智能吊扇。节能静音、手机 App 与遥控联动。KDK、Panasonic、Fanco、Alpha 安装。从RM320起。",
     },
   },
   "ceiling-fan/industrial-shoplot-fan-install": {
     ms: {
       name: "Pemasangan Kipas Industri / Lot Kedai",
-      tagline: "Pemasangan kipas siling industri 60 inci dan komersial CFM tinggi untuk lot kedai, gudang, gimnasium, dan restoran di KL & Selangor. Dari RM 420.",
+ tagline: "Pemasangan kipas siling industri 60 inci dan komersial CFM tinggi untuk lot kedai, gudang, gimnasium, dan restoran. Dari RM 420.",
       description: "Ruang komersial seperti lot kedai, restoran terbuka, gimnasium, bengkel, dan gudang memerlukan sirkulasi udara berkeupayaan tinggi (High CFM) untuk memastikan keselesaan pelanggan dan kakitangan. KL Servis Rumah menyediakan perkhidmatan pemasangan kipas siling industri bersaiz 56 hingga 60 inci ke atas dengan piawaian keselamatan industri yang ketat. Pasukan kami berpengalaman dalam pemasangan pada siling tinggi dan struktur kompleks, termasuk penambatan pendakap keluli tugas berat pada rasuk keluli (I-beam/C-channel) atau papak konkrit bertetulang. Kami menggunakan kelengkapan tangga dan perancah (scaffolding) yang selamat, memasang pendawaian fasa tunggal atau 3-fasa dengan saluran konduit GI/logam, menyambungkan regulator tugas berat komersial, dan memasang wayar keselamatan berganda untuk perlindungan maksima.",
       highlights: [
         "Pakar pemasangan kipas siling industri 56-60+ inci bilah logam untuk aliran udara maksimum",
@@ -6813,12 +6813,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapakah harga pemasangan kipas siling industri di lot kedai atau restoran?", a: "Harga pemasangan bermula dari RM420 bagi setiap unit kipas industri standard. Kos mungkin berbeza bergantung pada ketinggian siling, keperluan perancah, panjang rod gantung tambahan (drop down rod), dan kerja konduit elektrik." },
         { q: "Adakah anda memasang suis regulator industri berasingan?", a: "Ya, kami memasang regulator kelajuan komersial tugas berat yang mampu menampung arus berterusan kipas industri bagi memastikan ketahanan jangka panjang tanpa masalah suis panas atau terbakar." },
       ],
-      metaTitle: "Pemasangan Kipas Industri & Lot Kedai KL | Dari RM420",
-      metaDesc: "Pasang kipas siling industri 60 inci di lot kedai, gudang, restoran & gim KL & Selangor. Pemasangan siling tinggi, pendakap I-beam & konduit GI. Dari RM420.",
+      metaTitle: "Pemasangan Kipas Industri & Lot Kedai | Dari RM420",
+ metaDesc: "Pasang kipas siling industri 60 inci di lot kedai, gudang, restoran & gim. Pemasangan siling tinggi, pendakap I-beam & konduit GI. Dari RM420.",
     },
     zh: {
       name: "工业 / 店铺吊扇安装",
-      tagline: "为吉隆坡与雪兰莪的店铺、餐厅、仓库、健身房及高挑空商业空间专业安装 60 英寸大风量工业吊扇。从 RM 420 起。",
+ tagline: "为的店铺、餐厅、仓库、健身房及高挑空商业空间专业安装 60 英寸大风量工业吊扇。从 RM 420 起。",
       description: "商业店铺、开放式餐饮餐厅、健身房、汽修厂及工厂仓库等大面积空间，需要高风量（High CFM）的大尺寸工业吊扇以实现强劲空气对流与降温排热。KL Servis Rumah 提供 56 至 60 英寸以上大规格金属叶片工业吊扇的专业高空安全安装服务。我们的工程团队熟练掌握高挑空挑高天花板作业规程，使用专业移动脚手架，将重型钢制结构支架牢固夹紧在建筑工字钢梁（I-Beam/C-Channel）或混凝土受力结构上。全线采用镀锌金属电线管（GI Conduit）进行商业级防刮阻燃布线，配置重型工业无级/档位调速器与双重安全防坠钢丝绳，确保全天候高负荷安全运行。",
       highlights: [
         "专注安装 56-60+ 英寸大风量金属叶片工业吊扇与商业送风系统",
@@ -6840,8 +6840,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "安装一台商用或工业吊扇收费是多少？", a: "标准工业吊扇安装费用从 RM420 起。具体费用根据天花板作业高度、是否需要搭设高空脚手架、加长下垂吊杆（Drop Down Rod）长度及金属管布线距离综合评估给出透明明细报价。" },
         { q: "工业吊扇需要专门配大功率调速器吗？", a: "是的。工业吊扇电机功率与启动电流较大，我们统一配置重型商用调速器，有效防止家用小型调速器因长时间大电流负载而发热、击穿或烧损。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪工业及店铺吊扇安装 | RM420起",
-      metaDesc: "吉隆坡与雪兰莪商用店铺、餐厅与仓库 60 英寸工业吊扇安装。挑高天花板脚手架作业、工字钢专用夹具与 GI 金属管布线。从RM420起。",
+      metaTitle: "工业及店铺吊扇安装 | RM420起",
+ metaDesc: "商用店铺、餐厅与仓库 60 英寸工业吊扇安装。挑高天花板脚手架作业、工字钢专用夹具与 GI 金属管布线。从RM420起。",
     },
   },
 
@@ -6872,8 +6872,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah downlight dipasang pada siling konkrit tanpa rongga?", a: "Untuk siling konkrit tanpa rongga, downlight terbenam tidak boleh dipasang tanpa membina kotak gipsum, L-box atau menurunkan sebahagian siling. Alternatifnya kami mengesyorkan downlight jenis surface-mounted atau lampu track yang tidak memerlukan kedalaman rongga." },
         { q: "Suhu warna manakah yang sesuai untuk rumah di Malaysia?", a: "Untuk ruang tamu dan bilik tidur, 3000K (putih hangat) memberikan suasana yang selesa. Untuk dapur, bilik mandi dan bilik belajar, 4000K (putih neutral) memudahkan kerja. Kami biasanya mengelakkan 6500K di ruang kediaman kerana ia terasa terlalu klinikal." },
       ],
-      metaTitle: "Pemasangan Downlight LED KL & Selangor | Dari RM120/titik",
-      metaDesc: "Pasang titik downlight LED baharu di KL & Selangor. Juruelektrik berlesen ST, pemotongan tepat 75–90mm, lekapan COB Philips/Osram & pengiraan lux percuma. Dari RM120/titik.",
+      metaTitle: "Pemasangan Downlight LED | Dari RM120/titik",
+ metaDesc: "Pasang titik downlight LED baharu. Juruelektrik berlesen ST, pemotongan tepat 75–90mm, lekapan COB Philips/Osram & pengiraan lux percuma. Dari RM120/titik.",
     },
     zh: {
       name: "LED 筒灯安装",
@@ -6900,8 +6900,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "没有吊顶空腔的混凝土天花能装嵌入式筒灯吗？", a: "混凝土楼板无吊顶空腔时无法直接嵌装筒灯，需要另做石膏灯槽、L 型灯箱或局部降低吊顶。若不想动吊顶，我们建议改用明装式筒灯或轨道射灯，无需预留安装深度。" },
         { q: "马来西亚家居适合选什么色温？", a: "客厅与卧室建议使用 3000K 暖白光，营造温馨放松的氛围；厨房、浴室与书房建议 4000K 中性白光，作业视野更清晰。住宅空间一般不推荐 6500K 冷白光，观感偏冷硬。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪 LED 筒灯安装 | RM120/点位起",
-      metaDesc: "吉隆坡与雪兰莪新增 LED 筒灯点位安装。ST 持牌电工、75–90mm 精准开孔、Philips/Osram COB 灯具与免费照度计算。从RM120/点位起。",
+      metaTitle: "LED 筒灯安装 | RM120/点位起",
+ metaDesc: "新增 LED 筒灯点位安装。ST 持牌电工、75–90mm 精准开孔、Philips/Osram COB 灯具与免费照度计算。从RM120/点位起。",
     },
   },
   "lighting/pendant-and-chandelier-install": {
@@ -6930,8 +6930,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah anda memasang chandelier di ruang tamu berkembar (double volume)?", a: "Boleh. Untuk void berkembar dan void tangga, kami membawa tangga tinggi atau perancah bersama peralatan keselamatan bekerja di tempat tinggi. Chandelier besar dipasang secara berperingkat — rangka dahulu, kristal kemudian — untuk keselamatan dan kemasan." },
         { q: "Adakah kabel keselamatan benar-benar diperlukan?", a: "Untuk lekapan berat, ya. Kabel keselamatan keluli ialah perlindungan sekunder yang menahan lekapan sekiranya sambungan utama longgar atau gagal. Kami memasangnya sebagai amalan standard untuk semua chandelier dan pendant berat." },
       ],
-      metaTitle: "Pemasangan Pendant & Chandelier KL & Selangor | Dari RM180",
-      metaDesc: "Pasang lampu pendant dan chandelier berat di KL & Selangor. Penambatan dynabolt/penguat GI, kabel keselamatan keluli & pemasangan ruang berkembar. Dari RM180.",
+      metaTitle: "Pemasangan Pendant & Chandelier | Dari RM180",
+ metaDesc: "Pasang lampu pendant dan chandelier berat. Penambatan dynabolt/penguat GI, kabel keselamatan keluli & pemasangan ruang berkembar. Dari RM180.",
     },
     zh: {
       name: "吊灯与枝形吊灯安装",
@@ -6958,8 +6958,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "挑空客厅的大型水晶吊灯你们能安装吗？", a: "可以。针对挑空客厅与楼梯井，我们会自备高梯或移动脚手架并配戴高空作业安全带。大型水晶灯采取分步安装——先固定灯体主架，稳固后再逐颗挂装水晶，兼顾安全与成品效果。" },
         { q: "防坠钢丝绳是否真的有必要？", a: "对重型灯具而言非常必要。防坠钢丝绳属于二次保护，一旦主吊点松动或失效，仍能拉住灯体防止坠落伤人。我们将其列为所有枝形吊灯与重型吊灯的标准施工工序。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪吊灯与水晶吊灯安装 | RM180起",
-      metaDesc: "吉隆坡与雪兰莪重型吊灯与水晶枝形吊灯安装。膨胀螺栓 / 方通加固、钢丝防坠绳与挑空高空作业。从RM180起。",
+      metaTitle: "吊灯与水晶吊灯安装 | RM180起",
+ metaDesc: "重型吊灯与水晶枝形吊灯安装。膨胀螺栓 / 方通加固、钢丝防坠绳与挑空高空作业。从RM180起。",
     },
   },
   "lighting/cove-and-strip-led-installation": {
@@ -6988,8 +6988,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana jika pemacu rosak selepas siling siap dicat?", a: "Kami sentiasa meletakkan pemacu di kedudukan yang boleh diakses melalui panel servis atau hujung cove yang terbuka. Ini bermakna pemacu boleh diganti pada masa depan tanpa memecahkan atau mengecat semula siling anda." },
         { q: "Bolehkah cove LED dipasang dengan pemalap atau tukar warna?", a: "Boleh. Kami memasang jalur dwi-warna yang boleh ditukar antara cahaya hangat 3000K dan neutral 4000K, serta modul pemalap yang serasi. Untuk kediaman premium, kami juga menyokong kawalan pintar melalui Tuya atau protokol DALI." },
       ],
-      metaTitle: "Pemasangan LED Cove & Jalur KL & Selangor | Dari RM22/kaki",
-      metaDesc: "Pasang jalur LED cove & L-box tersembunyi di KL & Selangor. Profil aluminium heatsink, pemacu boleh diservis, suntikan kuasa & pilihan pemalap. Dari RM22/kaki.",
+      metaTitle: "Pemasangan LED Cove & Jalur | Dari RM22/kaki",
+ metaDesc: "Pasang jalur LED cove & L-box tersembunyi. Profil aluminium heatsink, pemacu boleh diservis, suntikan kuasa & pilihan pemalap. Dari RM22/kaki.",
     },
     zh: {
       name: "灯槽与 LED 灯带安装",
@@ -7016,8 +7016,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "吊顶封好上漆后驱动器坏了怎么办？", a: "我们始终把驱动器安装在检修口或灯槽开口端等可触及位置，日后更换驱动器无需破坏天花板批荡，也不必重新刷漆，维护成本极低。" },
         { q: "灯槽灯带可以做调光或切换色温吗？", a: "可以。我们可安装暖光 3000K 与中性白 4000K 双色温灯带并配套调光模块。高端住宅还支持接入涂鸦 Tuya 智能系统或 DALI 专业调光协议进行场景控制。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪灯槽 LED 灯带安装 | RM22/英尺起",
-      metaDesc: "吉隆坡与雪兰莪灯槽与 L 型灯箱暗藏 LED 灯带安装。铝型材散热、驱动器可检修、中段补电与调光方案。从RM22/英尺起。",
+      metaTitle: "灯槽 LED 灯带安装 | RM22/英尺起",
+ metaDesc: "灯槽与 L 型灯箱暗藏 LED 灯带安装。铝型材散热、驱动器可检修、中段补电与调光方案。从RM22/英尺起。",
     },
   },
   "lighting/smart-lighting-and-dimmer-retrofit": {
@@ -7046,8 +7046,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Mengapa lampu LED saya berkelip atau berdengung apabila dimalapkan?", a: "Ini hampir selalunya masalah keserasian antara pemalap dan pemacu LED. Kami mengesahkan jenis pemalap fasa yang betul (leading-edge atau trailing-edge) dan memastikan jumlah beban berada dalam julat minimum-maksimum pemalap tersebut." },
         { q: "Platform rumah pintar manakah yang anda sokong?", a: "Kami memasang dan memadankan peranti untuk Google Home, Amazon Alexa, Apple Home dan aplikasi Tuya atau Smart Life. Untuk kediaman premium dan projek komersial, kami juga mengendalikan pemalapan DALI, 0–10V dan KNX." },
       ],
-      metaTitle: "Retrofit Pencahayaan Pintar & Malap KL | Dari RM250/titik",
-      metaDesc: "Pasang suis pintar & pemalap di KL & Selangor tanpa memecah dinding. Semakan wayar neutral, keserasian pemacu LED & pemadanan Google Home/Alexa. Dari RM250/titik.",
+      metaTitle: "Retrofit Pencahayaan Pintar & Malap | Dari RM250/titik",
+ metaDesc: "Pasang suis pintar & pemalap di tanpa memecah dinding. Semakan wayar neutral, keserasian pemacu LED & pemadanan Google Home/Alexa. Dari RM250/titik.",
     },
     zh: {
       name: "智能照明与调光改造",
@@ -7074,8 +7074,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "为什么 LED 灯调光时会频闪或有嗡嗡声？", a: "这几乎都是调光器与 LED 驱动器不匹配所致。我们会确认应使用前沿（Leading-Edge）还是后沿（Trailing-Edge）调光器，并核算回路负载是否落在调光器的最小与最大功率区间内。" },
         { q: "你们支持哪些智能家居平台？", a: "我们支持 Google Home、Amazon Alexa、Apple Home 以及涂鸦 Tuya / Smart Life App 的安装与配对。针对高端住宅与商业项目，我们同时承接 DALI、0–10V 与 KNX 专业调光系统。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪智能照明与调光改造 | RM250/点位起",
-      metaDesc: "吉隆坡与雪兰莪智能开关与调光器改造，无需开墙布线。零线检测、LED 驱动兼容核对与 Google Home/Alexa 配对。从RM250/点位起。",
+      metaTitle: "智能照明与调光改造 | RM250/点位起",
+ metaDesc: "智能开关与调光器改造，无需开墙布线。零线检测、LED 驱动兼容核对与 Google Home/Alexa 配对。从RM250/点位起。",
     },
   },
 
@@ -7083,7 +7083,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
   "skim-coat/wall-skim-coating": {
     ms: {
       name: "Skim Coat Dinding",
-      tagline: "Perataan penuh dinding berplaster atau bercat lama dengan dua lapisan skim coat untuk kemasan licin kaca yang sedia dicat. Dari RM 5 / kaki persegi.",
+      tagline: "Perataan penuh dinding berplaster atau bercat lama dengan dua lapisan skim coat untuk kemasan licin kaca yang sedia dicat. Dari RM 7 / kaki persegi.",
       description:
         "Skim coat dinding bukan sekadar menampal lubang secara setempat. Kami memeriksa seluruh permukaan, mengikis cat atau plaster yang longgar dan menyapu primer pengikat sebelum meratakan dinding dengan dua hingga tiga lapisan nipis sebatian diubah suai polimer daripada Knauf, Gyproc atau Mapei. Setiap lapisan diratakan dengan trowel dan diamplas selepas kering supaya alur plaster, tampalan lama, lubang jarum dan kilauan tidak sekata tidak kelihatan melalui cat. Pemeriksaan lampu sisi terakhir memastikan dinding benar-benar rata dan sedia menerima primer serta cat Nippon, Dulux, Jotun atau sistem cat premium lain.",
       highlights: [
@@ -7106,12 +7106,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa tebal lapisan skim coat dinding?", a: "Ketebalan biasa ialah kira-kira 1 hingga 3 mm secara keseluruhan. Dinding yang sangat senget atau mempunyai rongga dalam memerlukan kerja plaster pembetulan dahulu kerana skim coat tidak direka untuk membina lapisan tebal." },
         { q: "Bilakah dinding boleh dicat selepas skim coat?", a: "Setiap lapisan biasanya memerlukan 4 hingga 6 jam sebelum kerja seterusnya, dan lapisan akhir perlu dibiarkan sekurang-kurangnya 24 jam sebelum primer serta cat dalam keadaan kelembapan Malaysia yang biasa." },
       ],
-      metaTitle: "Skim Coat Dinding KL & Selangor | Dari RM5/kaki²",
-      metaDesc: "Skim coat dinding dua lapisan di KL & Selangor. Primer pengikat, sebatian Knauf/Gyproc/Mapei, pengamplasan penuh dan kemasan licin sedia dicat. Dari RM5/kaki².",
+      metaTitle: "Skim Coat Dinding | Dari RM7/kaki²",
+ metaDesc: "Skim coat dinding dua lapisan. Primer pengikat, sebatian Knauf/Gyproc/Mapei, pengamplasan penuh dan kemasan licin sedia dicat. Dari RM7/kaki².",
     },
     zh: {
       name: "墙面批灰找平",
-      tagline: "为新抹灰或旧漆墙面进行两道全墙批灰找平，交付玻璃般平滑、可直接进入底漆与油漆工序的基层。从 RM 5 / 平方英尺起。",
+      tagline: "为新抹灰或旧漆墙面进行两道全墙批灰找平，交付玻璃般平滑、可直接进入底漆与油漆工序的基层。从 RM 7 / 平方英尺起。",
       description:
         "墙面批灰（skim coat）并不是只把钉孔局部补平。我们会先检查整面墙，铲除松动旧漆和粉化灰层，再涂界面剂增强粘结，然后使用 Knauf、Gyproc 或 Mapei 聚合物改性腻子薄批两至三道。每一道干燥后以长杆砂磨修平，让原有抹刀纹、旧补丁、针孔和高低差不会透过新漆显现。最后用侧光逐面检查平整度，确认墙面适合立邦、多乐士、佐敦以及其他高端油漆系统。",
       highlights: [
@@ -7134,8 +7134,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "墙面批灰通常有多厚？", a: "完成后的总厚度通常约 1 至 3 毫米。墙体明显倾斜或有很深凹坑时，应先做抹灰修正；批灰材料不适合一次堆得过厚。" },
         { q: "批灰后多久才能上漆？", a: "每一道在马来西亚一般湿度下通常要干燥 4 至 6 小时才能继续施工，最后一道完成后至少等待 24 小时，再上底漆和面漆。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪墙面批灰找平 | RM5/平方英尺起",
-      metaDesc: "吉隆坡与雪兰莪两道墙面批灰。界面剂、Knauf/Gyproc/Mapei 聚合物材料、全墙砂磨与侧光验收，交付平滑可上漆基层。RM5/平方英尺起。",
+      metaTitle: "墙面批灰找平 | RM7/平方英尺起",
+ metaDesc: "两道墙面批灰。界面剂、Knauf/Gyproc/Mapei 聚合物材料、全墙砂磨与侧光验收，交付平滑可上漆基层。RM7/平方英尺起。",
     },
   },
   "skim-coat/ceiling-skim-coating": {
@@ -7164,8 +7164,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah kerja skim coat siling menghasilkan banyak habuk?", a: "Pengamplasan tetap menghasilkan habuk halus, jadi kami menutup lantai dan perabot, mengasingkan kawasan kerja serta menggunakan pole sander dan penyedut vakum sebelum pembersihan akhir." },
         { q: "Berapa lama masa untuk skim semula siling sebuah bilik?", a: "Kebanyakan bilik standard memerlukan satu hingga dua hari termasuk masa kering antara lapisan. Siling luas atau yang mempunyai banyak sambungan dan tampalan mungkin mengambil masa lebih lama." },
       ],
-      metaTitle: "Skim Coat Siling KL & Selangor | Dari RM6/kaki²",
-      metaDesc: "Skim semula siling plaster di KL & Selangor. Semakan kebocoran, primer pengikat, dua lapisan polimer, pole sanding dan pemeriksaan lampu sisi. Dari RM6/kaki².",
+      metaTitle: "Skim Coat Siling | Dari RM6/kaki²",
+ metaDesc: "Skim semula siling plaster. Semakan kebocoran, primer pengikat, dua lapisan polimer, pole sanding dan pemeriksaan lampu sisi. Dari RM6/kaki².",
     },
     zh: {
       name: "天花批灰找平",
@@ -7192,8 +7192,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "天花批灰会产生很多灰尘吗？", a: "砂磨必然会产生细粉尘，因此我们会遮盖地板和家具、隔离施工区，并使用长杆砂磨工具；完工后再用吸尘设备全面清理。" },
         { q: "一间房的天花重新批灰要多久？", a: "标准房间一般需要一至两天，包括两道之间的干燥时间。面积较大，或接缝和旧补丁很多的天花，施工时间会相应增加。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪天花批灰找平 | RM6/平方英尺起",
-      metaDesc: "吉隆坡与雪兰莪旧石膏天花重新批灰。先查漏水，再做界面剂、两道聚合物批灰、长杆砂磨与侧光验收。RM6/平方英尺起。",
+      metaTitle: "天花批灰找平 | RM6/平方英尺起",
+ metaDesc: "旧石膏天花重新批灰。先查漏水，再做界面剂、两道聚合物批灰、长杆砂磨与侧光验收。RM6/平方英尺起。",
     },
   },
   "skim-coat/crack-and-joint-repair": {
@@ -7222,8 +7222,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah warna cat akan terus sepadan selepas pembaikan retak?", a: "Primer dan cat diperlukan selepas skim mengering. Padanan setempat boleh dibuat jika kod dan keadaan cat lama sesuai, tetapi cat yang telah pudar mungkin memerlukan pengecatan semula seluruh bidang dinding untuk hasil sekata." },
         { q: "Berapa lama pembaikan retak perlu kering sebelum dicat?", a: "Masa bergantung pada kedalaman pengisi dan kelembapan, tetapi lapisan skim akhir biasanya perlu sekurang-kurangnya 24 jam sebelum primer. Kami hanya menyerahkan permukaan selepas bahan kukuh dan kering." },
       ],
-      metaTitle: "Pembaikan Retak & Sendi KL | Dari RM22/kaki linear",
-      metaDesc: "Pembaikan retak dinding dan sendi siling di KL & Selangor. Diagnosis, alur-V, pengisi akrilik fleksibel, mesh gentian kaca dan skim rata. Dari RM22/kaki linear.",
+      metaTitle: "Pembaikan Retak & Sendi | Dari RM22/kaki linear",
+ metaDesc: "Pembaikan retak dinding dan sendi siling. Diagnosis, alur-V, pengisi akrilik fleksibel, mesh gentian kaca dan skim rata. Dari RM22/kaki linear.",
     },
     zh: {
       name: "裂缝与接缝修补",
@@ -7250,8 +7250,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "裂缝修补后油漆颜色会完全一样吗？", a: "批灰干透后仍需底漆和面漆。若有原色号且旧漆状态良好，可以局部配色；已经褪色的墙面通常要整幅重涂，颜色和光泽才会均匀。" },
         { q: "裂缝修补后多久可以上漆？", a: "时间取决于填料深度和现场湿度，但最后一道批灰一般至少等待 24 小时才上底漆。材料未牢固干透前不会交付油漆工序。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪裂缝接缝修补 | RM22/延尺起",
-      metaDesc: "吉隆坡与雪兰莪墙面裂缝及天花接缝修补。先诊断，再做V形开槽、弹性丙烯酸填缝、玻纤网格加固与批灰找平。RM22/延尺起。",
+      metaTitle: "裂缝接缝修补 | RM22/延尺起",
+ metaDesc: "墙面裂缝及天花接缝修补。先诊断，再做V形开槽、弹性丙烯酸填缝、玻纤网格加固与批灰找平。RM22/延尺起。",
     },
   },
   "skim-coat/full-condo-re-skim-package": {
@@ -7259,7 +7259,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       name: "Pakej Skim Semula Kondominium Penuh",
       tagline: "Perataan semula semua dinding unit kondominium 1,000 kaki persegi secara berzon, dengan perlindungan dalaman dan kemasan sedia dicat. Dari RM 4,200.",
       description:
-        "Pakej skim semula kondominium penuh direka untuk unit lama yang mempunyai tekstur tidak sekata, banyak tampalan atau lapisan cat terdahulu yang menonjol di seluruh rumah. Harga rujukan bermula RM 4,200 untuk unit sekitar 1,000 kaki persegi, tertakluk pada keluasan permukaan sebenar, ketinggian, keadaan cat dan jumlah pembaikan retak. Kami melindungi lantai, kabinet dan kelengkapan, bekerja mengikut zon, mengikis bahan longgar serta menyapu primer pengikat sebelum dua lapisan skim polimer dan pengamplasan penuh. Krew biasa menyiapkan unit standard dalam 2 hingga 4 hari dan menyerahkan permukaan yang diperiksa dengan lampu sisi, sedia untuk primer serta pengecatan berasingan.",
+ "Pakej skim semula kondominium penuh direka untuk unit lama yang mempunyai tekstur tidak sekata, banyak tampalan atau lapisan cat terdahulu yang menonjol di seluruh rumah. Harga rujukan bermula RM 4,200 untuk unit sekitar 1,000 kaki persegi, tertauk pada keluasan permukaan sebenar, ketinggian, keadaan cat dan jumlah pembaikan retak. Kami melindungi lantai, kabinet dan kelengkapan, bekerja mengikut zon, mengikis bahan longgar serta menyapu primer pengikat sebelum dua lapisan skim polimer dan pengamplasan penuh. Krew biasa menyiapkan unit standard dalam 2 hingga 4 hari dan menyerahkan permukaan yang diperiksa dengan lampu sisi, sedia untuk primer serta pengecatan berasingan.",
       highlights: [
         "Harga permulaan RM 4,200 untuk unit kira-kira 1,000 kaki persegi berdasarkan keadaan tapak",
         "Perlindungan lantai, kabinet, pintu, suis dan kelengkapan sebelum kerja bermula",
@@ -7280,8 +7280,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah penghuni tinggal di unit semasa kerja dijalankan?", a: "Boleh bagi sesetengah susun atur jika kerja dibuat mengikut zon, tetapi pengamplasan menghasilkan habuk halus dan bilik perlu dikosongkan bergilir. Untuk kerja paling cepat dan bersih, unit kosong sangat digalakkan." },
         { q: "Mengapa tempoh pakej dinyatakan 2 hingga 4 hari?", a: "Tempoh itu ialah kebiasaan bagi unit standard dan memberi masa kering 4 hingga 6 jam antara lapisan. Kelembapan tinggi, permukaan rosak, akses JMB yang terhad atau pembaikan retak tambahan boleh memanjangkan jadual." },
       ],
-      metaTitle: "Pakej Skim Semula Kondominium KL | Dari RM4,200",
-      metaDesc: "Skim semula semua dinding kondominium di KL & Selangor. Perlindungan dalaman, primer pengikat, dua lapisan, pengamplasan dan serahan sedia dicat. 1,000 kaki² dari RM4,200.",
+      metaTitle: "Pakej Skim Semula Kondominium | Dari RM4,200",
+ metaDesc: "Skim semula semua dinding kondominium. Perlindungan dalaman, primer pengikat, dua lapisan, pengamplasan dan serahan sedia dicat. 1,000 kaki² dari RM4,200.",
     },
     zh: {
       name: "全屋公寓重新批灰配套",
@@ -7308,8 +7308,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "施工期间还可以住在公寓里吗？", a: "部分户型可以分区轮流腾空，但砂磨会产生细粉尘，每个施工房间必须清空并隔离。若希望工期最短、清洁最彻底，仍建议在空置单位施工。" },
         { q: "为什么标准工期是 2 至 4 天？", a: "这个时间适用于一般单位，也包含每道 4 至 6 小时的正常干燥时间。湿度高、基层损坏、JMB 限制作业时段或额外裂缝修复都会延长工期。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪公寓全屋重新批灰 | RM4,200起",
-      metaDesc: "吉隆坡与雪兰莪公寓全屋重新批灰。室内遮盖、界面剂、两道聚合物批灰、全墙砂磨及侧光验收。约1,000平方英尺单位从RM4,200起。",
+      metaTitle: "公寓全屋重新批灰 | RM4,200起",
+ metaDesc: "公寓全屋重新批灰。室内遮盖、界面剂、两道聚合物批灰、全墙砂磨及侧光验收。约1,000平方英尺单位从RM4,200起。",
     },
   },
 
@@ -7340,8 +7340,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama pemasangan kunci pintar mengambil masa?", a: "Penggantian pada potongan pintu yang sepadan biasanya mengambil 30 hingga 60 minit. Pemasangan baharu yang memerlukan potongan mortice mengambil kira-kira 1.5 hingga 2 jam termasuk ujian dan pendaftaran pengguna." },
         { q: "Adakah tetapan aplikasi dan cap jari termasuk dalam pemasangan?", a: "Ya. Kami memasangkan aplikasi yang serasi, mendaftarkan PIN, cap jari atau pengguna mengikut model, menguji akses dan menerangkan cara menambah atau membuang pengguna semasa serahan." },
       ],
-      metaTitle: "Pemasangan Kunci Pintar KL & Selangor | Dari RM420",
-      metaDesc: "Pemasangan kunci pintar Samsung, Yale, Igloohome, Solity, Hafele dan Philips di KL & Selangor. Penilaian pintu, aplikasi, PIN/cap jari dan jaminan. Dari RM420.",
+      metaTitle: "Pemasangan Kunci Pintar | Dari RM420",
+ metaDesc: "Pemasangan kunci pintar Samsung, Yale, Igloohome, Solity, Hafele dan Philips. Penilaian pintu, aplikasi, PIN/cap jari dan jaminan. Dari RM420.",
     },
     zh: {
       name: "智能锁安装",
@@ -7368,8 +7368,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "安装智能锁需要多长时间？", a: "如果新锁与现有开孔相同，通常需要30至60分钟。若是全新安装并需重新开锁体孔，大约需要1.5至2小时，包含测试和用户登记。" },
         { q: "应用配对和指纹登记包括在安装内吗？", a: "包括。我们会配对兼容应用，按型号登记密码、指纹或用户，测试权限，并在交接时说明如何添加或删除用户。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪智能锁安装 | RM420起",
-      metaDesc: "吉隆坡与雪兰莪安装 Samsung、Yale、Igloohome、Solity、Hafele 与 Philips 智能锁。检查门体、应用配对、密码/指纹登记与保修。RM420起。",
+      metaTitle: "智能锁安装 | RM420起",
+ metaDesc: "安装 Samsung、Yale、Igloohome、Solity、Hafele 与 Philips 智能锁。检查门体、应用配对、密码/指纹登记与保修。RM420起。",
     },
   },
   "locksmith/mortice-deadbolt-lock-replacement": {
@@ -7398,8 +7398,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa kunci yang disertakan?", a: "Pakej penggantian mortice atau deadbolt yang diterbitkan termasuk tiga kunci baharu. Bilangan tambahan atau sistem kunci lain boleh dibincangkan dalam sebut harga." },
         { q: "Bolehkah bingkai pintu dibuat lebih tahan pecah masuk?", a: "Ya. Selepas menilai keadaan bingkai, kami boleh mencadangkan skru keselamatan 3 inci dan plat strike yang diperkuat supaya daya kunci dipindahkan dengan lebih baik ke bingkai." },
       ],
-      metaTitle: "Penggantian Kunci Mortice & Deadbolt KL | Dari RM220",
-      metaDesc: "Ganti kunci mortice atau deadbolt di KL & Selangor dengan Yale, Imperial atau Hafele. Ukur pintu, 3 kunci baharu, ujian jajaran dan pengukuhan strike. Dari RM220.",
+      metaTitle: "Penggantian Kunci Mortice & Deadbolt | Dari RM220",
+ metaDesc: "Ganti kunci mortice atau deadbolt dengan Yale, Imperial atau Hafele. Ukur pintu, 3 kunci baharu, ujian jajaran dan pengukuhan strike. Dari RM220.",
     },
     zh: {
       name: "插芯锁与死锁更换",
@@ -7426,8 +7426,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "更换配套包括几把钥匙？", a: "已公布的插芯锁或死锁更换配套包括三把新钥匙。若需要更多钥匙或其他钥匙系统，可以在报价时另外讨论。" },
         { q: "可以加强门框的防撬能力吗？", a: "可以。检查门框后，我们可建议使用3英寸安全螺丝和加固扣板，让锁具受力更好地传递到门框结构。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪插芯锁死锁更换 | RM220起",
-      metaDesc: "吉隆坡与雪兰莪更换 Yale、Imperial 或 Hafele 插芯锁与死锁。测量门体、三把新钥匙、校准测试及门框加固建议。RM220起。",
+      metaTitle: "插芯锁死锁更换 | RM220起",
+ metaDesc: "更换 Yale、Imperial 或 Hafele 插芯锁与死锁。测量门体、三把新钥匙、校准测试及门框加固建议。RM220起。",
     },
   },
   "locksmith/key-cutting-and-re-keying": {
@@ -7456,8 +7456,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah re-key sesuai selepas berpindah ke rumah baharu?", a: "Ya. Re-key ialah pilihan praktikal apabila anda mahu menghentikan akses pemegang kunci lama tanpa membayar penggantian seluruh lockset, selagi silinder masih boleh digunakan." },
         { q: "Berapakah harga pemotongan kunci dan re-key?", a: "Harga diterbitkan bermula RM30 untuk kerja pemotongan atau re-key asas. Sebut harga sebenar bergantung pada jenis silinder, bilangan kunci dan keadaan perkakasan di tapak." },
       ],
-      metaTitle: "Pemotongan Kunci & Re-Key KL | Dari RM30",
-      metaDesc: "Potong kunci tambahan atau re-key silinder di KL & Selangor supaya kunci lama tidak berfungsi. Sesuai selepas pindah rumah atau hilang kunci. Dari RM30.",
+      metaTitle: "Pemotongan Kunci & Re-Key | Dari RM30",
+ metaDesc: "Potong kunci tambahan atau re-key silinder di supaya kunci lama tidak berfungsi. Sesuai selepas pindah rumah atau hilang kunci. Dari RM30.",
     },
     zh: {
       name: "配钥匙与锁芯重配",
@@ -7484,8 +7484,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "搬进新家后适合做锁芯重配吗？", a: "适合。如果不希望旧钥匙持有人继续开门，且现有锁芯仍可使用，重配通常比更换整套门锁更经济实用。" },
         { q: "配钥匙和锁芯重配的价格是多少？", a: "已公布的基础配钥匙或重配服务起价为RM30。实际报价会按锁芯类型、钥匙数量和现场五金状况确定。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪配钥匙锁芯重配 | RM30起",
-      metaDesc: "吉隆坡与雪兰莪配制备用钥匙或重新排列锁芯，让旧钥匙失效。适合搬家与钥匙遗失，无需更换整套门锁。RM30起。",
+      metaTitle: "配钥匙锁芯重配 | RM30起",
+ metaDesc: "配制备用钥匙或重新排列锁芯，让旧钥匙失效。适合搬家与钥匙遗失，无需更换整套门锁。RM30起。",
     },
   },
   "locksmith/emergency-lockout-landed-house": {
@@ -7514,8 +7514,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah anda membantu jika saya tinggal di kondominium?", a: "Ya, tetapi pejabat pengurusan biasanya mempunyai kunci induk atau prosedur akses sendiri. Kami boleh menyelaras dengan pengurusan; jika perlu, kami akan membantu selepas akses rasmi diberikan." },
         { q: "Apa berlaku jika kunci rosak selepas pintu dibuka?", a: "Kami akan memeriksa punca dan menerangkan pilihan pelarasan, re-key atau penggantian sebelum kerja tambahan dibuat. Kos akhir disahkan selepas keadaan kunci dan pintu diketahui." },
       ],
-      metaTitle: "Kecemasan Pintu Terkunci KL & Selangor | Dari RM180",
-      metaDesc: "Kemasukan kecemasan tanpa merosakkan untuk rumah landed di KL & Selangor. Pengesahan pemilikan, bantuan hari sama tertakluk ketersediaan dan pilihan pembaikan. Dari RM180.",
+      metaTitle: "Kecemasan Pintu Terkunci | Dari RM180",
+ metaDesc: "Kemasukan kecemasan tanpa merosakkan untuk rumah landed. Pengesahan pemilikan, bantuan hari sama tertauk ketersediaan dan pilihan pembaikan. Dari RM180.",
     },
     zh: {
       name: "有地住宅紧急开锁",
@@ -7542,8 +7542,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "公寓被锁在门外也可以协助吗？", a: "可以，但公寓管理处通常有总钥匙或自己的开门流程。我们可以先与管理处协调，并在获得正式通行后继续提供协助。" },
         { q: "如果开门后发现锁已经损坏怎么办？", a: "我们会检查原因，并在进行额外工作前说明调校、锁芯重配或更换选项。最终费用会在确认门锁和门体状况后再确定。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪紧急开锁 | RM180起",
-      metaDesc: "吉隆坡与雪兰莪有地住宅非破坏性紧急开锁。核实房屋权限，当天支援视供应情况而定，并提供后续维修选择。RM180起。",
+      metaTitle: "住宅紧急开锁服务 | RM180起",
+ metaDesc: "有地住宅非破坏性紧急开锁。核实房屋权限，当天支援视供应情况而定，并提供后续维修选择。RM180起。",
     },
   },
 
@@ -7551,7 +7551,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
   "autogate/single-swing-autogate": {
     ms: {
       name: "Autogate Hayun Tunggal",
-      tagline: "Pemasangan motor autogate hayun satu daun berkualiti tinggi untuk rumah teres dan kediaman landed di KL & Selangor. Dari RM 2,200.",
+ tagline: "Pemasangan motor autogate hayun satu daun berkualiti tinggi untuk rumah teres dan kediaman landed. Dari RM 2,200.",
       description:
         "Sistem autogate hayun tunggal direka khas untuk pagar satu daun yang paling biasa digunakan pada rumah teres dan kediaman landed di Lembah Klang. Kami membekalkan dan memasang sistem motor lengan tahan lasak (seperti Autogate 2000, BFT, CAME, NICE dan jenama tempatan terpilih) lengkap dengan kurungan pelekap tiang konkrit kukuh, panel kawalan kalis cuaca dengan perlindungan kilat, sensor keselamatan inframerah anti-himpit dan 2 hingga 4 alat kawalan jauh. Setiap pemasangan disertakan kunci pelepas manual untuk membuka pintu semasa ketiadaan elektrik, serta pilihan bateri sandar sandaran. Pemasangan dilakukan dengan pendawaian konduit luaran berkadar IP dan disokong jaminan motor serta kerja selama 12 bulan.",
       highlights: [
@@ -7574,12 +7574,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana cara membuka pagar jika bekalan elektrik terputus?", a: "Setiap motor autogate dilengkapi kunci pelepas manual mekanikal supaya anda boleh membuka pagar secara manual dari dalam rumah. Anda juga boleh memilih pakej dengan bateri sandar tambahan." },
         { q: "Apakah tempoh jaminan untuk pemasangan autogate?", a: "Semua pemasangan autogate didatangkan dengan jaminan bertulis 12 bulan merangkumi motor, papan kawalan dan mutu kerja pemasangan oleh juruteknik kami." },
       ],
-      metaTitle: "Pemasangan Autogate Hayun Tunggal KL | Dari RM 2,200",
-      metaDesc: "Pemasangan autogate hayun satu daun di KL & Selangor. Autogate 2000, BFT, CAME, sensor keselamatan, 2-4 remote, kunci manual & jaminan 12 bulan. Dari RM2,200.",
+      metaTitle: "Pemasangan Autogate Hayun Tunggal | Dari RM 2,200",
+ metaDesc: "Pemasangan autogate hayun satu daun. Autogate 2000, BFT, CAME, sensor keselamatan, 2-4 remote, kunci manual & jaminan 12 bulan. Dari RM2,200.",
     },
     zh: {
       name: "单开平开电动门",
-      tagline: "为吉隆坡与雪兰莪排屋及有地住宅提供专业单扇平开电动门安装与供应，电机稳定耐用，从 RM 2,200 起。",
+ tagline: "为排屋及有地住宅提供专业单扇平开电动门安装与供应，电机稳定耐用，从 RM 2,200 起。",
       description:
         "单开平开电动门是吉隆坡与雪兰莪排屋及独立/半独立式住宅最常见的电动门类型之一。我们供应并安装高品质臂式平开电机系统（如 Autogate 2000、BFT、CAME、NICE 及本地优质电机），配备坚固的柱体安装支架、防雨防雷控制箱、防夹红外安全传感器以及 2 至 4 个遥控器。每套系统均包含停电时可由内侧手动解锁的机械离合钥匙，亦可选配备用电池。户外电线均穿入 IP 防护等级防水线管敷设，享有 12 个月电机与施工质保。",
       highlights: [
@@ -7602,15 +7602,15 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "停电时电动门如何开启？", a: "所有电机均配备专用手动离合钥匙，停电时只需在电机上旋开离合即可手动推开大门；您也可以选配 12V/24V 备用蓄电池以便停电时持续供电。" },
         { q: "电动门安装提供多久保修？", a: "我们提供 12 个月的电机与安装工艺书面保修期。保修期内如发生非人为故障，技师将上门检修与更换部件。" },
       ],
-      metaTitle: "吉隆坡单开平开电动门安装 | RM2,200起",
-      metaDesc: "吉隆坡与雪兰莪单开平开电动门供应与安装。Autogate 2000、BFT、CAME耐用电机，红外防夹传感器，遥控器与停电手动释放，12个月保修。RM2,200起。",
+      metaTitle: "单开平开电动门安装 | RM2,200起",
+ metaDesc: "单开平开电动门供应与安装。Autogate 2000、BFT、CAME耐用电机，红外防夹传感器，遥控器与停电手动释放，12个月保修。RM2,200起。",
     },
   },
 
   "autogate/double-swing-autogate": {
     ms: {
       name: "Autogate Hayun Berkembar",
-      tagline: "Pemasangan sistem autogate dwi-motor untuk pintu pagar dua daun di KL & Selangor. Operasi lancar, selamat dan segerak dari RM 3,200.",
+ tagline: "Pemasangan sistem autogate dwi-motor untuk pintu pagar dua daun. Operasi lancar, selamat dan segerak dari RM 3,200.",
       description:
         "Sistem autogate hayun berkembar merupakan penyelesaian ideal untuk kediaman dengan laluan masuk lebar seperti rumah teres dua lot kereta, semi-D dan banglo di sekitar Kuala Lumpur serta Selangor. Sistem ini menggunakan sepasang motor lengan elektrik yang diselaraskan melalui papan kawalan pintar dengan fungsi selang masa (delay) boleh laras bagi memastikan kedua-dua daun pagar membuka dan menutup mengikut urutan yang betul tanpa berlanggar. Pakej lengkap merangkumi dua unit motor lengan, kotak kawalan kalis air dengan perlindungan kilat, dua set sensor keselamatan inframerah, hentian lantai tengah, 2 hingga 4 alat kawalan jauh serta kunci manual untuk setiap motor. Disokong jaminan motor dan pemasangan selama 12 bulan.",
       highlights: [
@@ -7633,12 +7633,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah saya membuka satu daun sahaja jika menunggang motosikal?", a: "Ya. Kebanyakan sistem papan kawalan kami menyokong fungsi 'pedestrian mode' atau buka satu daun melalui butang berasingan pada alat kawalan jauh anda." },
         { q: "Apakah penyelenggaraan yang perlu dilakukan untuk autogate berkembar?", a: "Kami mengesyorkan pelinciran engsel dan sendi motor setiap 6 bulan serta memastikan tiada tumbuhan atau halangan menyekat sensor keselamatan dan hentian lantai." },
       ],
-      metaTitle: "Pemasangan Autogate Hayun Berkembar KL | Dari RM 3,200",
-      metaDesc: "Sistem autogate hayun dua daun dwi-motor di KL & Selangor. Papan pintar segerak, sensor keselamatan, 2-4 remote, kunci manual & jaminan 12 bulan. Dari RM3,200.",
+      metaTitle: "Pemasangan Autogate Hayun Berkembar | Dari RM 3,200",
+ metaDesc: "Sistem autogate hayun dua daun dwi-motor. Papan pintar segerak, sensor keselamatan, 2-4 remote, kunci manual & jaminan 12 bulan. Dari RM3,200.",
     },
     zh: {
       name: "双开平开电动门",
-      tagline: "为吉隆坡与雪兰莪双车位排屋、半独立及独立洋房安装双电机同步平开电动门，平稳静音，从 RM 3,200 起。",
+ tagline: "为双车位排屋、半独立及独立洋房安装双电机同步平开电动门，平稳静音，从 RM 3,200 起。",
       description:
         "双开平开电动门是宽门洞住宅（如双车位排屋、半独立式洋房和独栋别墅）的理想自动化方案。系统采用双臂电动电机，由智能微电脑控制板统一协调驱动，具备可调延时开合功能，确保带压条或天地锁的左右门扇按正确顺序先后闭合，避免相互碰撞或卡门。标准配置包含两套重型平开电机臂、防雨防雷主控箱、双侧红外线防夹感应光电探头、地面中位止动器、2 至 4 个无线遥控器以及双侧应急手动释放钥匙。施工由专业技师严格遵循电气安全标准完成，享有 12 个月全套质保。",
       highlights: [
@@ -7661,15 +7661,15 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "骑摩托车或步行时可以只开一边门吗？", a: "可以。我们的控制板均支持单扇通行模式（Pedestrian Mode），遥控器上的副按键可单独操控单侧门扇开启，无需每次全开。" },
         { q: "双开电动门需要怎样的日常维护？", a: "建议每半年为门铰链和电机关节加注润滑油，并定期清理地面中间止动挡块及红外传感器表面的灰尘树叶，保持感应灵敏。" },
       ],
-      metaTitle: "吉隆坡双开平开电动门安装 | RM3,200起",
-      metaDesc: "吉隆坡与雪兰莪双开平开电动门系统安装。双电机智能同步、延时防撞、红外防夹、遥控器与停电手动离合，12个月保修。RM3,200起。",
+      metaTitle: "双开平开电动门安装 | RM3,200起",
+ metaDesc: "双开平开电动门系统安装。双电机智能同步、延时防撞、红外防夹、遥控器与停电手动离合，12个月保修。RM3,200起。",
     },
   },
 
   "autogate/sliding-autogate": {
     ms: {
       name: "Autogate Gelangsar",
-      tagline: "Pemasangan sistem autogate gelangsar (sliding) dengan motor gear rack-and-pinion berkuasa tinggi di KL & Selangor. Dari RM 3,800.",
+ tagline: "Pemasangan sistem autogate gelangsar (sliding) dengan motor gear rack-and-pinion berkuasa tinggi. Dari RM 3,800.",
       description:
         "Sistem autogate gelangsar merupakan pilihan terbaik untuk kediaman dengan laluan kereta sempit, cerun curam atau kawasan di mana pagar hayun akan memakan ruang meletak kereta. Kami memasang motor gelangsar tugas berat berasaskan transmisi gear rak dan pinan keluli bergalvani (seperti Autogate 2000, BFT, CAME, NICE dan jenama tempatan terbukti) yang mampu menggerakkan pagar seberat 400kg hingga 1,500kg dengan lancar. Pemasangan merangkumi asas tapak konkrit motor, rel trek tanah beraras rapi, roda keluli bawah, roda pemandu atas nilon, suis had magnetik/mekanikal, sensor keselamatan inframerah anti-himpit dan 2 hingga 4 alat kawalan jauh. Semua unit dilengkapi kunci pelepas klac manual untuk kegunaan semasa tiada elektrik serta jaminan rasmi 12 bulan.",
       highlights: [
@@ -7692,12 +7692,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah autogate gelangsar berfungsi jika terdapat pasir atau batu di atas trek?", a: "Trek tanah perlu sentiasa bersih daripada batu kerikil atau daun tebal agar roda tidak tersangkut. Kami menggunakan roda bearing keluli beralur dan mengesyorkan pembersihan berkala pada trek pagar." },
         { q: "Bagaimana cara membuka pagar gelangsar jika tiada elektrik?", a: "Setiap motor gelangsar mempunyai kunci klac manual (manual release key). Anda hanya perlu memusingkan kunci tersebut pada badan motor untuk melepaskan gear dan menolak pagar dengan tangan." },
       ],
-      metaTitle: "Pemasangan Autogate Gelangsar KL | Dari RM 3,800",
-      metaDesc: "Pemasangan sistem autogate gelangsar (sliding) di KL & Selangor. Motor gear rack-and-pinion Autogate 2000, BFT, CAME, sensor keselamatan & jaminan 12 bulan. Dari RM3,800.",
+      metaTitle: "Pemasangan Autogate Gelangsar | Dari RM 3,800",
+ metaDesc: "Pemasangan sistem autogate gelangsar (sliding). Motor gear rack-and-pinion Autogate 2000, BFT, CAME, sensor keselamatan & jaminan 12 bulan. Dari RM3,800.",
     },
     zh: {
       name: "推拉电动门",
-      tagline: "为吉隆坡与雪兰莪排屋及厂房提供齿轮齿条驱动重型推拉电动门安装，节省车道空间，从 RM 3,800 起。",
+ tagline: "为排屋及厂房提供齿轮齿条驱动重型推拉电动门安装，节省车道空间，从 RM 3,800 起。",
       description:
         "推拉电动门（Sliding Autogate）是车位纵深较浅、车道带有坡度或平开门会占用停车空间时的最佳解决方案。大门沿围墙侧边轨道平移滑行，完全不侵占停车区域。我们供应并安装高负荷齿轮齿条驱动推拉电机（如 Autogate 2000、BFT、CAME、NICE 及本地知名重型电机），单机承重可达 400kg 至 1,500kg。服务包含加固水泥电机地基浇筑、镀锌钢齿条精密固定、水平地轨调校、上部尼龙导向轮加固、磁感应/机械限位开关校准、对射红外防夹探头以及 2 至 4 个无线遥控器。每台电机均配备停电齿轮脱扣钥匙，享受 12 个月整机与工程质保。",
       highlights: [
@@ -7720,17 +7720,17 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "地轨上有沙石或杂物会不会导致电动门卡住？", a: "较大的碎石可能会阻挡滚轮。我们使用带防脱凹槽的重型轴承钢轮，并建议业主定期用扫帚或高压水枪清理地轨槽内的泥沙杂草，保持滑道畅通。" },
         { q: "停电时推拉电动门怎么手动推开？", a: "推拉电机机身侧面设有专用机械离合锁孔。插入专用钥匙旋转半圈即可脱开传动齿轮，随后即可用手轻松推动大门。" },
       ],
-      metaTitle: "吉隆坡推拉电动门安装 | RM3,800起",
-      metaDesc: "吉隆坡与雪兰莪齿轮齿条推拉电动门安装。Autogate 2000、BFT、CAME重型电机，水泥基座，红外防夹，遥控器与停电手动释放，12个月保修。RM3,800起。",
+      metaTitle: "推拉电动门安装 | RM3,800起",
+ metaDesc: "齿轮齿条推拉电动门安装。Autogate 2000、BFT、CAME重型电机，水泥基座，红外防夹，遥控器与停电手动释放，12个月保修。RM3,800起。",
     },
   },
 
   "autogate/autogate-motor-replacement-and-service": {
     ms: {
       name: "Penggantian & Servis Motor Autogate",
-      tagline: "Servis pembaikan, penggantian motor rosak, papan kawalan dan bateri sandar untuk autogate di KL & Selangor. Dari RM 950.",
+ tagline: "Servis pembaikan, penggantian motor rosak, papan kawalan dan bateri sandar untuk autogate. Dari RM 950.",
       description:
-        "Sekiranya autogate anda mengeluarkan bunyi bising, bergerak perlahan, tidak dapat ditutup rapat, atau motor langsung tidak bertindak balas terhadap remote, juruteknik kami menyediakan perkhidmatan diagnosis dan pembaikan komprehensif di seluruh KL dan Selangor. Kami membaiki dan menggantikan pelbagai jenis motor autogate termasuk sistem hayun (arm & underground), gelangsar (sliding) dan lipat daripada jenama seperti Autogate 2000, BFT, CAME, NICE, FAAC, Celmer, DC Moto dan jenama tempatan. Perkhidmatan merangkumi penggantian unit motor baharu, penukaran papan litar elektronik (PCB), penggantian kapasitor, pengaturcaraan penerima remote baharu, penjajaran trek dan engsel, pemasangan bateri sandar (RM350–500) serta servis pencegahan berkala 6 bulan (RM180). Semua penggantian motor baharu disokong jaminan 12 bulan.",
+ "Sekiranya autogate anda mengeluarkan bunyi bising, bergerak perlahan, tidak dapat ditutup rapat, atau motor langsung tidak bertindak balas terhadap remote, juruteknik kami menyediakan perkhidmatan diagnosis dan pembaikan komprehensif di seluruh kawasan. Kami membaiki dan menggantikan pelbagai jenis motor autogate termasuk sistem hayun (arm & underground), gelangsar (sliding) dan lipat daripada jenama seperti Autogate 2000, BFT, CAME, NICE, FAAC, Celmer, DC Moto dan jenama tempatan. Perkhidmatan merangkumi penggantian unit motor baharu, penukaran papan litar elektronik (PCB), penggantian kapasitor, pengaturcaraan penerima remote baharu, penjajaran trek dan engsel, pemasangan bateri sandar (RM350–500) serta servis pencegahan berkala 6 bulan (RM180). Semua penggantian motor baharu disokong jaminan 12 bulan.",
       highlights: [
         "Penggantian motor autogate rosak untuk jenis hayun, gelangsar dan lipat dari RM950",
         "Diagnosis tepat di tapak untuk papan litar (PCB), kapasitor, transformer dan sensor",
@@ -7751,14 +7751,14 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Apakah punca autogate tiba-tiba tidak boleh dibuka atau ditutup?", a: "Punca biasa termasuk kapasitor motor terbakar, papan litar rosak akibat sambaran kilat atau serangga, bateri remote lemah, atau sensor keselamatan inframerah terhalang/terputus." },
         { q: "Adakah anda menyediakan bateri sandar untuk gangguan elektrik?", a: "Ya. Kami membekal dan memasang set bateri sandar (biasanya RM 350–500) yang membolehkan autogate anda terus beroperasi selama 8 hingga 24 jam semasa bekalan elektrik terputus." },
       ],
-      metaTitle: "Servis & Ganti Motor Autogate KL | Dari RM 950",
-      metaDesc: "Pembaikan dan penggantian motor autogate di KL & Selangor. Autogate 2000, BFT, CAME, gantian papan PCB, bateri sandar & servis penyelenggaraan. Dari RM950.",
+      metaTitle: "Servis & Ganti Motor Autogate | Dari RM 950",
+ metaDesc: "Pembaikan dan penggantian motor autogate. Autogate 2000, BFT, CAME, gantian papan PCB, bateri sandar & servis penyelenggaraan. Dari RM950.",
     },
     zh: {
       name: "电动门电机更换与保养",
-      tagline: "吉隆坡与雪兰莪电动门故障排查、损坏电机更换、控制主板维修与备用电池安装，从 RM 950 起。",
+ tagline: "电动门故障排查、损坏电机更换、控制主板维修与备用电池安装，从 RM 950 起。",
       description:
-        "当您的电动门出现异响、运转无力、无法完全关紧、遥控失灵或电机完全不运转时，我们的专业技师团队在吉隆坡与雪兰莪提供迅速上门诊断与维修服务。我们熟悉市场上各类平开（臂式与地埋式）、推拉（Sliding）及折叠式电动门，支持 Autogate 2000、BFT、CAME、NICE、FAAC、Celmer、DC Moto 等主流及本地品牌。服务涵盖故障电机整体更换、微电脑主板（PCB）维修更换、启动电容更换、遥控接收模块配对、轨道与铰链调校润滑、停电备用电池加装（RM350–500）以及半年定期预防性维护（RM180）。所有新更换的电机均享有 12 个月官方保修。",
+ "当您的电动门出现异响、运转无力、无法完全关紧、遥控失灵或电机完全不运转时，我们的专业技师团队提供迅速上门诊断与维修服务。我们熟悉市场上各类平开（臂式与地埋式）、推拉（Sliding）及折叠式电动门，支持 Autogate 2000、BFT、CAME、NICE、FAAC、Celmer、DC Moto 等主流及本地品牌。服务涵盖故障电机整体更换、微电脑主板（PCB）维修更换、启动电容更换、遥控接收模块配对、轨道与铰链调校润滑、停电备用电池加装（RM350–500）以及半年定期预防性维护（RM180）。所有新更换的电机均享有 12 个月官方保修。",
       highlights: [
         "平开、推拉与折叠电动门故障电机更换，起价仅需 RM950",
         "精准排查控制主板、启动电容、防雷变压器、红外电眼及遥控接收故障",
@@ -7779,15 +7779,15 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "电动门突然完全没有反应通常是什么原因？", a: "常见原因包括雷击导致主板保险丝或芯片烧毁、电机启动电容击穿老化、红外传感器线路被壁虎或蚂蚁短路、或者遥控器电池耗尽。技师上门后可迅速测出原因。" },
         { q: "你们可以加装停电备用电池吗？", a: "可以。我们提供专用的 12V/24V 备用蓄电池安装服务（通常费用为 RM 350–500），在外部停电时可保障电动门继续正常开关 8 到 24 小时。" },
       ],
-      metaTitle: "吉隆坡电动门电机更换与保养 | RM950起",
-      metaDesc: "吉隆坡与雪兰莪电动门维修与电机更换。Autogate 2000、BFT、CAME主板电容维修、备用电池加装与保养，12个月保修。RM950起。",
+      metaTitle: "电动门电机更换与保养 | RM950起",
+ metaDesc: "电动门维修与电机更换。Autogate 2000、BFT、CAME主板电容维修、备用电池加装与保养，12个月保修。RM950起。",
     },
   },
 
   "welding/custom-window-grille": {
     ms: {
       name: "Grille Tingkap Kustom",
-      tagline: "Fabrikasi dan pemasangan grille tingkap besi keselamatan kustom di KL & Selangor, kemasan powder-coated tahan karat, dari RM 42/kaki persegi.",
+ tagline: "Fabrikasi dan pemasangan grille tingkap besi keselamatan kustom dengan kemasan powder-coated tahan karat, dari RM 42/kaki persegi.",
       description:
         "Grille tingkap bukan sahaja berfungsi sebagai benteng keselamatan utama daripada pencerobohan, malah menambah nilai estetik fasad dan ruang dalaman kediaman anda. KL Servis Rumah menyediakan perkhidmatan fabrikasi dan pemasangan grille tingkap kustom untuk rumah teres, banglo, semi-D serta unit komersial di sekitar Lembah Klang. Kami menggunakan keluli lembut (mild steel) berkualiti tinggi, besi tempa (wrought iron) atau keluli tahan karat (stainless steel 304). Setiap unit direka mengikut ukuran tepat tingkap anda, disalut dengan primer anti-karat zink fosfat dan dibakar dalam ketuhar powder coating 200°C untuk ketahanan cuaca melebihi 10 tahun tanpa karat. Pelbagai pilihan reka bentuk disediakan daripada gaya geometri moden, minimalis bergaris lurus, hingga motif klasik besi tempa, lengkap dengan pintu kecemasan berengsel untuk laluan keluar kebakaran.",
       highlights: [
@@ -7810,12 +7810,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah grille tingkap dipasang pintu kecemasan untuk laluan kebakaran?", a: "Ya, sangat digalakkan terutama untuk bilik tidur tingkat atas. Kami menyediakan pilihan 'emergency escape hatch' berengsel yang boleh dikunci menggunakan mangga atau selak keselamatan dari dalam rumah." },
         { q: "Adakah warna grille boleh dipadankan dengan bingkai tingkap aluminium?", a: "Ya. Kami menawarkan pelbagai pilihan warna powder coat standard seperti hitam matte, kelabu gelap, putih, gangsa atau perak anodised untuk dipadankan secara harmoni dengan bingkai tingkap anda." },
       ],
-      metaTitle: "Pemasangan Grille Tingkap Kustom KL | Dari RM 42/kps",
-      metaDesc: "Fabrikasi dan pemasangan grille tingkap keselamatan kustom di KL & Selangor. Keluli lembut & wrought iron, kemasan powder-coated tahan karat, jaminan 12 bulan. Dari RM42/kps.",
+      metaTitle: "Pemasangan Grille Tingkap Kustom | Dari RM 42/kps",
+ metaDesc: "Fabrikasi dan pemasangan grille tingkap keselamatan kustom. Keluli lembut & wrought iron, kemasan powder-coated tahan karat, jaminan 12 bulan. Dari RM42/kps.",
     },
     zh: {
       name: "定制窗户防护格栅",
-      tagline: "吉隆坡与雪兰莪定制防盗窗花制作与安装，高温粉末喷涂防锈耐候，从 RM 42/平方英尺起。",
+ tagline: "定制防盗窗花制作与安装，高温粉末喷涂防锈耐候，从 RM 42/平方英尺起。",
       description:
         "窗户防盗花格（Window Grilles）是马来西亚有地住宅与低楼层公寓保障居家安全的第一道防线。KL Servis Rumah 为吉隆坡与雪兰莪业主提供高品质定制窗花制作与安装服务。我们选用国标加厚低碳钢管（Mild Steel）、艺术锻铁（Wrought Iron）及 304 不锈钢材质，按窗洞实际尺寸毫米级精确下料。所有铁艺构件均经过酸洗磷化除锈打底，再进入 200°C 高温烤炉进行静电粉末喷涂（Powder Coating），具备长达 10 年以上的抗紫外线、耐酸雨和防生锈性能。提供现代极简几何格栅、细条横竖防盗条、欧式经典铁艺等多种流行款式，并可按消防安全规范加装带暗锁的逃生应急小门。",
       highlights: [
@@ -7838,15 +7838,15 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "楼上卧室窗花可以做逃生门吗？", a: "非常建议加装。我们可在窗花内侧设计带合页铰链和隐蔽挂锁耳的消防应急逃生门，平时上锁防盗，紧急情况下屋内人员可迅速开锁逃生。" },
         { q: "窗花颜色能和家里的铝合金窗框保持一致吗？", a: "可以。我们提供丰富的常用色卡选择，包括哑光黑、深灰色（Dark Grey）、雪花白、古铜色及香槟色等，可与绝大多数铝合金门窗完美配色。" },
       ],
-      metaTitle: "吉隆坡定制防盗窗花安装 | RM42/方尺起",
-      metaDesc: "吉隆坡与雪兰莪定制低碳钢与锻铁防盗窗花制作与安装。高温粉末喷涂防锈、逃生应急门配置、12个月保修。从RM42/平方英尺起。",
+      metaTitle: "定制防盗窗花安装 | RM42/方尺起",
+ metaDesc: "定制低碳钢与锻铁防盗窗花制作与安装。高温粉末喷涂防锈、逃生应急门配置、12个月保修。从RM42/平方英尺起。",
     },
   },
 
   "welding/main-gate-fabrication": {
     ms: {
       name: "Fabrikasi Pagar Utama",
-      tagline: "Fabrikasi pagar utama rumah kustom di KL & Selangor, keluli bergalvanis celup panas & powder coat, sedia untuk autogate, dari RM 2,800.",
+ tagline: "Fabrikasi pagar utama rumah kustom daripada keluli bergalvanis celup panas dengan powder coat, sedia untuk autogate, dari RM 2,800.",
       description:
         "Pagar utama kediaman anda mencerminkan identiti serta keselamatan pintu masuk rumah. KL Servis Rumah pakar dalam fabrikasi dan pemasangan pintu pagar utama kustom (main gate) untuk rumah teres, semi-D dan banglo di seluruh Kuala Lumpur dan Selangor. Kami membina pelbagai jenis struktur pagar termasuk pagar hayun (swing gate), pagar lipat bi-fold (folding gate), pagar gelangsar bertrek (sliding gate) dan sistem pagar lipat tanpa trek (trackless folding gate). Struktur utama dibina daripada tiub keluli berongga tebal tahan lasak atau keluli bergalvanis celup panas (hot-dip galvanised) yang kalis karat, disalut dengan kemasan powder coating gred seni bina. Pilihan kemasan isian merangkumi plat potongan laser moden (laser-cut steel), bilah aluminium corak kayu, panel komposit kayu plastik (WPC) atau kisi-kisi besi minimalis, siap serasi dengan motor autogate automatik.",
       highlights: [
@@ -7869,16 +7869,16 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Mengapa proses galvanis celup panas (hot-dip galvanising) sangat disyorkan?", a: "Di iklim tropika Malaysia yang lembap dan kerap hujan, galvanis celup panas melindungi besi dari dalam dan luar dengan lapisan zink lebur, menghalang karat sehingga 20 tahun." },
         { q: "Bolehkah pintu pagar baharu ini dipadankan terus dengan motor autogate?", a: "Ya. Kami mereka bentuk rangka pagar dengan pengukuhan plat tapak dan engsel bearing khas agar serasi dengan pelbagai jenis motor autogate seperti jenama DC Moto, Autogate 2000 atau BFT." },
       ],
-      metaTitle: "Fabrikasi Pagar Utama Rumah KL | Dari RM 2,800",
-      metaDesc: "Fabrikasi dan pemasangan pintu pagar utama kustom di KL & Selangor. Pagar hayun, lipat tanpa trek & sliding, galvanis kalis karat, jaminan 12 bulan. Dari RM2,800.",
+      metaTitle: "Fabrikasi Pagar Utama Rumah | Dari RM 2,800",
+ metaDesc: "Fabrikasi dan pemasangan pintu pagar utama kustom. Pagar hayun, lipat tanpa trek & sliding, galvanis kalis karat, jaminan 12 bulan. Dari RM2,800.",
     },
     zh: {
       name: "大门定制制作",
-      tagline: "吉隆坡与雪兰莪排屋及别墅定制电动铁艺大门，热浸镀锌防腐与高温烤漆，从 RM 2,800 起。",
+ tagline: "排屋及别墅定制电动铁艺大门，热浸镀锌防腐与高温烤漆，从 RM 2,800 起。",
       description:
         "庭院大门是住宅建筑的外观焦点与安全屏障。KL Servis Rumah 专注于为吉隆坡与雪兰莪的排屋、半独立洋房（Semi-D）及独立式别墅定制各类高品质铁艺大门（Main Gate）。我们熟练制作各类大门结构形式，包括双平开门（Swing Gate）、双折叠门（Bi-fold Gate）、侧推推拉门（Sliding Gate）以及当下最受欢迎的无轨折叠大门（Trackless Folding Gate）。大门主骨架采用国标加厚镀锌方钢，可做整体验收级热浸镀锌（Hot-Dip Galvanising）防腐处理，外层附着 200°C 建筑级静电粉末喷涂（Powder Coating）。面板可搭配精密激光切割艺术钢板、高分子木塑格栅（WPC）、木纹铝合金条或现代极简钢条，结构预埋电动门电机加强件，确保长久平顺运行。",
       highlights: [
-        "定制平开门、双折叠门、推拉门及无轨折叠门（Trackless Gate），从 RM2,800 起",
+ "定制平开门、双折叠门、推拉门及无轨折叠门（Tracess Gate），从 RM2,800 起",
         "可选热浸镀锌（Hot-Dip Galvanising）工艺，彻底隔绝湿气雨水，耐腐蚀达 20 年",
         "多样化装饰面板：数控激光雕刻镂空钢板、耐候仿木 WPC 塑木条及极简竖条格栅",
         "工厂 200°C 烘烤建筑级静电粉末喷涂，防刮耐磨、抗紫外线日晒不褪色",
@@ -7897,15 +7897,15 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "为什么做户外大门一定要做热浸镀锌（Hot-Dip Galvanising）？", a: "马来西亚常年高温多雨，空气湿度大。热浸镀锌是将钢材浸入 450°C 熔融锌液中，使钢材表面形成一层致密的锌铁合金保护层，即便经历数十年风吹雨淋也不会从内部锈蚀。" },
         { q: "新大门可以配合现有的电动门电机使用吗？", a: "可以。我们在制作大门时会根据您现有的或计划安装的电动马达型号（如 DC Moto、Autogate 2000 等）预留好电机拉臂安装点和加固受力板，确保电机受力均匀顺畅。" },
       ],
-      metaTitle: "吉隆坡庭院铁艺大门定制 | RM2,800起",
-      metaDesc: "吉隆坡与雪兰莪排屋与别墅定制电动大门。无轨折叠门、平开门、激光雕刻板、热浸镀锌防锈、12个月保修。从RM2,800起。",
+      metaTitle: "庭院铁艺大门定制 | RM2,800起",
+ metaDesc: "排屋与别墅定制电动大门。无轨折叠门、平开门、激光雕刻板、热浸镀锌防锈、12个月保修。从RM2,800起。",
     },
   },
 
   "welding/on-site-welding-repair": {
     ms: {
       name: "Pembaikan Kimpalan Di Tapak",
-      tagline: "Servis kimpalan kecemasan dan berjadual di tapak di KL & Selangor, membaiki engsel patah, pagar runtuh dan struktur besi, dari RM 280.",
+ tagline: "Servis kimpalan kecemasan dan berjadual di tapak untuk membaiki engsel patah, pagar runtuh dan struktur besi, dari RM 280.",
       description:
         "Kerosakan pada struktur logam seperti engsel pintu pagar yang patah, palang grille yang tercabut, railing balkoni yang longgar atau pendakap bumbung yang retak memerlukan tindakan pembaikan pantas demi keselamatan penghuni rumah. KL Servis Rumah menyediakan perkhidmatan kimpalan di tapak (on-site welding) dan pembaikan kecemasan di seluruh Kuala Lumpur dan Selangor. Juruteknik kimpal bertauliah kami membawa peralatan kimpalan mudah alih (mesin inverter MIG / MMA / TIG) terus ke premis kediaman, lot kedai atau bangunan industri anda. Kami membaiki besi lembut, keluli tahan karat dan aluminium, mengisar kawasan kimpalan lama yang berkarat, mengimpal semula dengan kekuatan penuh, memasang plat pengukuh tambahan sekiranya perlu, serta menyapu primer anti-karat zink dan cat sentuhan sepadan sebelum kerja diserahkan.",
       highlights: [
@@ -7928,16 +7928,16 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah saya perlu menyediakan punca elektrik khas untuk mesin kimpalan?", a: "Mesin kimpalan inverter mudah alih kami beroperasi menggunakan punca kuasa soket 13A atau 15A standard di rumah anda. Sekiranya tiada bekalan elektrik, sila maklumkan awal untuk kami menyediakan penjana kuasa mudah alih." },
         { q: "Bolehkah kimpalan di tapak membaiki bahagian besi yang sudah berkarat teruk?", a: "Sekiranya bahagian besi telah reput dimakan karat, kimpalan terus tidak akan kukuh. Juruteknik kami akan memotong bahagian reput tersebut dan mengimpal kepingan besi baharu sebagai pengganti sebelum menyapu lapisan anti-karat." },
       ],
-      metaTitle: "Servis Kimpalan Di Tapak KL & Selangor | Dari RM 280",
-      metaDesc: "Pembaikan kimpalan kecemasan & berjadual di tapak di KL & Selangor. Baiki engsel pagar patah, grille, railing & struktur besi, jaminan 12 bulan. Dari RM280.",
+      metaTitle: "Servis Kimpalan Di Tapak | Dari RM 280",
+ metaDesc: "Pembaikan kimpalan kecemasan & berjadual di tapak. Baiki engsel pagar patah, grille, railing & struktur besi, jaminan 12 bulan. Dari RM280.",
     },
     zh: {
       name: "现场焊接与紧急维修",
-      tagline: "吉隆坡与雪兰莪上门紧急与预约焊接维修，修复断裂铰链、倒塌大门及松动护栏，从 RM 280 起。",
+ tagline: "上门紧急与预约焊接维修，修复断裂铰链、倒塌大门及松动护栏，从 RM 280 起。",
       description:
         "庭院大门合页断裂脱落、防盗窗栅横条松动、阳台楼梯扶手摇晃、遮雨棚铁架焊缝开裂或车辆意外撞损大门等问题，不仅影响日常生活，更潜藏严重安全隐患。KL Servis Rumah 为吉隆坡与雪兰莪的有地住宅、店铺及厂房提供快速上门现场焊接维修服务（On-Site Welding Repair）。我们的专业持证焊工携带便携式逆变焊接机（MIG、TIG 及手工电弧焊设备）直达现场。服务涵盖低碳钢、不锈钢及铝合金材料修复，现场切除锈烂金属截面、打磨焊接坡口、满焊熔透并根据承重需求加焊加强筋板。修补完成后彻底打磨焊渣，补涂环氧富锌防锈底漆与同色面漆，迅速恢复金属结构的坚固与美观。",
       highlights: [
-        "吉隆坡与雪兰莪排屋、店铺与厂房上门紧急焊接抢修，起价仅需 RM280",
+ "排屋、店铺与厂房上门紧急焊接抢修，起价仅需 RM280",
         "便携式高性能逆变焊机，支持低碳钢、不锈钢及铝合金现场高强度熔接",
         "专业修复大门脱落合页、窗花防盗条断裂、楼梯栏杆松动及车棚支架开裂",
         "提供锈蚀局部截断补强、加装重型受力角码与承重加固钢板（Gusset Plate）",
@@ -7956,15 +7956,15 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "现场焊接需要家里提供特殊的工业电源吗？", a: "不需要。我们使用的便携式逆变焊机完全兼容马来西亚标准的家用 13A 或 15A 单相电源插座，施工安全不跳闸。若现场完全无电，请提前告知我们携带发电机。" },
         { q: "如果大门铁料已经锈穿烂掉了还能焊得住吗？", a: "直接在锈烂薄铁皮上焊接容易烧穿。技师会先用角磨机切除完全氧化酥脆的烂铁部分，补焊上一段同等规格的全新镀锌钢材，再进行整体牢固焊接并刷防锈漆。" },
       ],
-      metaTitle: "吉隆坡上门现场焊接维修 | RM280起",
-      metaDesc: "吉隆坡与雪兰莪上门现场焊接与紧急抢修。修复断裂大门合页、窗花、栏杆扶手与钢架，富锌防锈漆，12个月保修。从RM280起。",
+      metaTitle: "上门现场焊接维修 | RM280起",
+ metaDesc: "上门现场焊接与紧急抢修。修复断裂大门合页、窗花、栏杆扶手与钢架，富锌防锈漆，12个月保修。从RM280起。",
     },
   },
 
   "welding/staircase-stringer-fabrication": {
     ms: {
       name: "Fabrikasi Stringer Tangga",
-      tagline: "Fabrikasi struktur stringer tangga besi kustom di KL & Selangor, reka bentuk moden, kukuh & kemas, dari RM 420/kaki linier.",
+ tagline: "Fabrikasi struktur stringer tangga besi kustom dengan reka bentuk moden, kukuh & kemas, dari RM 420/kaki linier.",
       description:
         "Struktur tangga besi (steel staircase stringer) memberikan sentuhan seni bina moden kontemporari, industri atau minimalis yang sangat kukuh dan tahan lama untuk kediaman dua tingkat, unit mezanin, lot kedai mahupun pejabat komersial. KL Servis Rumah pakar dalam mereka bentuk, memfabrikasi dan memasang struktur stringer tangga keluli kustom di seluruh Kuala Lumpur dan Selangor. Kami membina pelbagai konfigurasi stringer termasuk sistem tulang belakang tunggal (mono central stringer), saluran keluli berkembar (double channel stringer), tangga terapung julur (cantilever floating stairs) dan tangga lingkaran (spiral stairs). Setiap rangka dibina menggunakan rasuk keluli berkualiti tinggi (C-channel, I-beam atau RHS tebal), dikimpal secara kukuh di bengkel kami, disalut primer anti-karat zink dan dipasang dengan bolt sauh kimia berketahanan tinggi pada papak konkrit. Kami turut menyediakan plat tapak untuk dipadankan dengan anak tangga kayu keras solid, kaca terbaja atau plat besi berpetak.",
       highlights: [
@@ -7987,12 +7987,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Apakah jenis bahan anak tangga yang boleh dipadankan dengan rangka keluli ini?", a: "Rangka keluli kami direka fleksibel untuk dipadankan dengan pelbagai kemasan anak tangga seperti kayu keras solid (Merbau, Teak, Nyatoh), konkrit pratuang, kaca terbaja berlapis (laminated tempered glass), atau plat besi berpetak (chequered plate)." },
         { q: "Berapa lamakah masa yang diambil untuk menyiapkan projek tangga besi kustom?", a: "Proses fabrikasi di bengkel kami mengambil masa kira-kira 10 hingga 14 hari bekerja selepas ukuran tapak disahkan. Pemasangan di tapak rumah anda biasanya hanya memerlukan 1 hingga 2 hari bekerja." },
       ],
-      metaTitle: "Fabrikasi Stringer Tangga Besi KL | Dari RM 420/kaki",
-      metaDesc: "Fabrikasi struktur stringer tangga keluli kustom di KL & Selangor. Mono stringer, tangga terapung, bolt kimia kukuh, jaminan 12 bulan. Dari RM420/kaki linier.",
+      metaTitle: "Fabrikasi Stringer Tangga Besi | Dari RM 420/kaki",
+ metaDesc: "Fabrikasi struktur stringer tangga keluli kustom. Mono stringer, tangga terapung, bolt kimia kukuh, jaminan 12 bulan. Dari RM420/kaki linier.",
     },
     zh: {
       name: "钢结构楼梯龙骨制作",
-      tagline: "吉隆坡与雪兰莪定制钢结构楼梯龙骨制作与安装，现代极简单梁与悬挑悬浮楼梯，从 RM 420/延英尺起。",
+ tagline: "定制钢结构楼梯龙骨制作与安装，现代极简单梁与悬挑悬浮楼梯，从 RM 420/延英尺起。",
       description:
         "钢结构楼梯（Steel Staircase Stringer）凭借轻盈通透的线条感、极强的承重稳定性以及现代极简工业风美学，广泛应用于复式公寓、阁楼夹层（Mezzanine）、排屋挑空区及商业展厅。KL Servis Rumah 专注于在吉隆坡与雪兰莪提供高精度钢结构楼梯龙骨设计、车间制作与现场安装服务。我们擅长打造各类主流钢梯结构，包括单脊中梁楼梯（Mono Stringer）、双侧槽钢楼梯（Double Channel Stringer）、无立柱悬挑悬浮楼梯（Floating Cantilever Staircase）以及弧形旋转钢梯（Spiral Stairs）。主梁选用国标重型工字钢、槽钢或大截面加厚矩形管（RHS），在车间经过精密数控下料与满焊加工，现场采用重型高强度化学锚栓（Chemical Anchor）与建筑混凝土梁板实现刚性锚固，并可按需配套实木踏板托板、钢化夹胶玻璃护栏或钢丝绳立柱。",
       highlights: [
@@ -8015,8 +8015,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "钢龙骨上可以搭配哪些材质的楼梯踏板？", a: "踏步托板预留标准安装孔位，可完美搭配各类实木踏板（如 Merbau 菠萝格、Teak 柚木、Nyatoh 橡木）、超白钢化夹胶玻璃、预制水磨石板或防滑花纹钢板。" },
         { q: "从下单到现场安装完成一般需要多长时间？", a: "现场精准复尺确认图纸后，工厂车间下料制作通常需要 10 至 14 个工作日。运抵现场后的吊装与固定作业通常仅需 1 至 2 个工作日即可高效完工。" },
       ],
-      metaTitle: "吉隆坡钢结构楼梯龙骨制作 | RM420/英尺起",
-      metaDesc: "吉隆坡与雪兰莪定制钢结构楼梯龙骨制作与安装。单脊中梁、悬挑悬浮楼梯、化学锚栓加固、12个月保修。从RM420/延英尺起。",
+      metaTitle: "钢结构楼梯龙骨制作 | RM420/英尺起",
+ metaDesc: "定制钢结构楼梯龙骨制作与安装。单脊中梁、悬挑悬浮楼梯、化学锚栓加固、12个月保修。从RM420/延英尺起。",
     },
   },
   "welding/iron-works": {
@@ -8045,7 +8045,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah kerja besi luaran akan cepat berkarat?", a: "Karat berlaku apabila permukaan tidak disediakan dengan betul. Kami membersihkan kerak kimpalan, menyapu primer kalis karat dan cat akhir. Untuk pendedahan yang sangat teruk, hot-dip galvanized atau kemasan tambahan boleh dibincangkan semasa sebut harga." },
         { q: "Berapakah kos kerja besi tersuai?", a: "Kos disebut harga selepas ukuran kerana ia bergantung pada berat bahan, kerumitan fabrikasi, kemasan cat, ketinggian pemasangan dan akses ke lokasi kerja." },
       ],
-      metaTitle: "Kerja Besi Tersuai KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Kerja Besi Tersuai | Atas Sebut Harga",
       metaDesc: "Kerja besi tersuai di KL & Selangor — rangka, bracket, penutup dan struktur kecil. Kimpalan dicanai, primer kalis karat. Jaminan kimpalan 12 bulan.",
     },
     zh: {
@@ -8103,7 +8103,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana grill boleh dibuka semasa kebakaran?", a: "Kami memasang panel boleh buka dengan mangga di bahagian dalam untuk bilik tidur dan laluan keluar utama. Kunci tersebut kekal di dalam supaya penghuni boleh keluar dengan cepat semasa kecemasan." },
         { q: "Berapakah kos grill logam?", a: "Kos disebut harga selepas ukuran kerana ia bergantung pada keluasan bukaan, jenis dan ketebalan profil, kerumitan corak, bilangan panel boleh buka serta kemasan cat." },
       ],
-      metaTitle: "Pemasangan Grill Logam Keselamatan KL | Sebut Harga",
+      metaTitle: "Pemasangan Grill Logam Keselamatan | Sebut Harga",
       metaDesc: "Grill logam ikut ukuran untuk tingkap dan pintu di KL & Selangor. Angkur ke bata atau konkrit, panel keluar kecemasan, cat kalis karat.",
     },
     zh: {
@@ -8161,7 +8161,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah kerja kimpalan boleh dibuat di rumah saya?", a: "Ya. Pembaikan pagar lazimnya dijalankan di tapak menggunakan set kimpalan mudah alih, dengan perlindungan pada lantai dan kawasan sekeliling untuk mengelakkan percikan mengenai permukaan lain." },
         { q: "Berapakah kos pembaikan pagar?", a: "Kos disebut harga selepas pemeriksaan kerana ia bergantung pada bilangan sambungan yang perlu dikimpal, perkakasan yang perlu diganti, tahap karat dan sama ada kerja cat semula diperlukan." },
       ],
-      metaTitle: "Pembaikan Pagar Logam & Kimpalan KL | Atas Sebut Harga",
+      metaTitle: "Pembaikan Pagar Logam & Kimpalan | Atas Sebut Harga",
       metaDesc: "Baiki pagar senget, engsel longgar dan roda haus di KL & Selangor. Kimpalan di tapak, penggantian trek, rawatan karat dan cat semula.",
     },
     zh: {
@@ -8219,7 +8219,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa ketinggian railing yang sesuai?", a: "Ketinggian dipilih supaya selesa dipegang dan selamat untuk kanak-kanak, dan bahagian balkoni lazimnya lebih tinggi berbanding pemegang tangga. Kami mencadangkan ketinggian yang sesuai mengikut lokasi semasa lawatan." },
         { q: "Berapakah kos railing stainless steel?", a: "Kos disebut harga selepas ukuran kerana ia bergantung pada panjang railing, saiz tiub, jenis pengisi, kemasan permukaan, kerumitan sudut tangga dan keadaan struktur pemasangan." },
       ],
-      metaTitle: "Fabrikasi Railing Stainless Steel KL | Atas Sebut Harga",
+      metaTitle: "Fabrikasi Railing Stainless Steel | Atas Sebut Harga",
       metaDesc: "Railing stainless steel SS304 untuk tangga dan balkoni di KL & Selangor. Kimpalan TIG digilap, plat tapak berangkur. Jaminan kimpalan 12 bulan.",
     },
     zh: {
@@ -8277,7 +8277,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah awning boleh dipasang pada dinding sedia ada?", a: "Boleh, jika dinding cukup kukuh untuk memikul beban. Kami memeriksa jenis dinding dan struktur di belakangnya, dan menambah tiang sokongan apabila dinding tidak sesuai memikul keseluruhan beban rangka." },
         { q: "Berapakah kos awning atau car porch?", a: "Kos disebut harga selepas lawatan kerana ia bergantung pada keluasan, bentang, saiz profil, jenis penutup, keperluan tiang dan tapak konkrit, serta akses ke lokasi pemasangan." },
       ],
-      metaTitle: "Fabrikasi Awning & Struktur Besi KL | Atas Sebut Harga",
+      metaTitle: "Fabrikasi Awning & Struktur Besi | Atas Sebut Harga",
       metaDesc: "Rangka besi awning dan car porch di KL & Selangor. Polycarbonate atau metal deck, kecerunan dirancang, primer kalis karat dan cat.",
     },
     zh: {
@@ -8335,7 +8335,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana jika pagar sudah berlubang kerana karat?", a: "Bahagian yang sudah berlubang atau terlalu nipis tidak boleh dipulihkan dengan cat sahaja. Kami memotong bahagian tersebut dan mengimpal profil baharu sebelum kerja cat, supaya struktur kembali kukuh." },
         { q: "Berapakah kos rawatan karat dan cat semula?", a: "Kos disebut harga selepas pemeriksaan kerana ia bergantung pada keluasan permukaan, tahap karat, keperluan penggantian bahagian, jenis cat dan ketinggian kerja." },
       ],
-      metaTitle: "Rawatan Karat & Cat Semula Pagar Besi KL | Sebut Harga",
+      metaTitle: "Rawatan Karat & Cat Semula Pagar Besi | Sebut Harga",
       metaDesc: "Rawatan karat dan cat semula pagar, grill dan struktur besi di KL & Selangor. Buang karat, primer kalis karat dan dua lapisan cat akhir.",
     },
     zh: {
@@ -8372,11 +8372,11 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
   "water-heater/instant-water-heater-installation": {
     ms: {
       name: "Pemasangan Pemanas Air Segera",
-      tagline: "Bekalan dan pemasangan pemanas mandi segera satu titik oleh juruteknik berlesen ST di KL & Selangor, lengkap dengan isolator & ujian tekanan, dari RM 250.",
+ tagline: "Bekalan dan pemasangan pemanas mandi segera satu titik oleh juruteknik berlesen ST, lengkap dengan isolator & ujian tekanan, dari RM 350.",
       description:
         "Pemanas air segera (instant water heater) merupakan pilihan paling popular untuk bilik mandi di kondominium dan rumah teres Malaysia kerana ia memanaskan air secara on-demand tanpa tangki simpanan, menjimatkan ruang dan tenaga. KL Servis Rumah menyediakan bekalan dan pemasangan pemanas mandi segera satu titik untuk jenama utama seperti Alpha, Faber, Rinnai, Joven, Panasonic dan Midea di seluruh Kuala Lumpur dan Selangor. Sebelum pemasangan, juruteknik kami mengesahkan tekanan air rumah anda (mesti melebihi 0.5 bar untuk pemanas segera), menilai kedudukan masuk paip dan jarak titik elektrik, serta mengesyorkan penarafan kW yang betul (3.5kW hingga 8.5kW). Setiap pemasangan dilakukan oleh wireman berdaftar ST dengan litar khusus 20A–32A, isolator dwi-kutub, penutup kalis air anti-percikan, kerja paip tembaga dan ujian tekanan serta ujian gelung bumi. Untuk unit kondominium, kami mengendalikan borang pengurusan dan menyediakan Sijil Penyiapan untuk rekod anda.",
       highlights: [
-        "Bekalan & pemasangan pemanas mandi segera satu titik jenama Alpha, Faber, Rinnai, Joven, Panasonic & Midea dari RM250",
+        "Bekalan & pemasangan pemanas mandi segera satu titik jenama Alpha, Faber, Rinnai, Joven, Panasonic & Midea dari RM350",
         "Pengesahan tekanan air >0.5 bar dan pengesyoran penarafan kW yang betul (3.5–8.5kW) sebelum kerja bermula",
         "Litar khusus 20A–32A dengan isolator dwi-kutub oleh wireman berdaftar ST serta ujian gelung bumi",
         "Pemasangan anti-percikan dengan penutup kalis air dan laluan paip tembaga yang kemas dan bersih",
@@ -8390,21 +8390,21 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "05", title: "Ujian & Serahan", desc: "Menguji tekanan dan suhu air, mendemonstrasikan fungsi pemanas, dan menyerahkan kad jaminan, manual serta Sijil Penyiapan." },
       ],
       faqs: [
-        { q: "Berapakah kos pemasangan pemanas air segera?", a: "Bekalan dan pemasangan pemanas mandi segera satu titik bermula dari RM 250, termasuk isolator dwi-kutub, penutup kalis air dan ujian tekanan. Kos sebenar bergantung pada jenama, penarafan kW, jarak paip dan keperluan naik taraf litar elektrik." },
+        { q: "Berapakah kos pemasangan pemanas air segera?", a: "Bekalan dan pemasangan pemanas mandi segera satu titik bermula dari RM 350, termasuk isolator dwi-kutub, penutup kalis air dan ujian tekanan. Kos sebenar bergantung pada jenama, penarafan kW, jarak paip dan keperluan naik taraf litar elektrik." },
         { q: "Bolehkah saya beli pemanas air sendiri dan anda pasang sahaja?", a: "Ya. Kami menerima pemasangan pemanas air yang anda beli sendiri, tetapi kami akan memeriksa dahulu kesesuaian penarafan kW dengan litar sedia ada dan ketebalan wayar sebelum memulakan kerja demi keselamatan." },
         { q: "Apakah keperluan elektrik untuk pemanas air segera?", a: "Pemanas air segera 3.5kW hingga 8.5kW memerlukan litar khusus 20A hingga 32A dengan isolator dwi-kutub. Wireman berdaftar ST kami memastikan saiz kabel betul dan menjalankan ujian gelung bumi sebelum mengaktifkan unit." },
         { q: "Adakah anda menyediakan Sijil Penyiapan untuk pemasangan di kondominium?", a: "Ya. Untuk unit kondominium dan hartanah bertingkat tinggi, kami mengendalikan borang pengurusan, menjadualkan waktu kerja, melindungi lif dan menyediakan Sijil Penyiapan (Certificate of Completion) untuk rekod anda." },
       ],
-      metaTitle: "Pemasangan Pemanas Air Segera KL | Dari RM 250",
-      metaDesc: "Bekalan & pemasangan pemanas mandi segera satu titik di KL & Selangor. Juruteknik berlesen ST, isolator dwi-kutub, penutup kalis air & ujian tekanan. Dari RM250.",
+      metaTitle: "Pemasangan Pemanas Air Segera | Dari RM 350",
+ metaDesc: "Bekalan & pemasangan pemanas mandi segera satu titik. Juruteknik berlesen ST, isolator dwi-kutub, penutup kalis air & ujian tekanan. Dari RM350.",
     },
     zh: {
       name: "即热式热水器安装",
-      tagline: "吉隆坡与雪兰莪单点即热式淋浴热水器供应与安装，由 ST 持牌技师施工，含隔离开关与压力测试，从 RM 250 起。",
+ tagline: "单点即热式淋浴热水器供应与安装，由 ST 持牌技师施工，含隔离开关与压力测试，从 RM 350 起。",
       description:
         "即热式热水器（Instant Water Heater）是马来西亚公寓与排屋浴室最受欢迎的选择——无需储水箱，即开即热、节省空间与电力。KL Servis Rumah 在吉隆坡与雪兰莪提供 Alpha、Faber、Rinnai、Joven、Panasonic、Midea 等主流品牌单点即热式淋浴热水器的供应与安装服务。安装前技师会先确认您家的进水压力（即热式热水器需高于 0.5 bar）、评估进水口位置与电源点距离，并推荐合适的功率（3.5kW 至 8.5kW）。每项安装均由 ST 注册电工完成专用 20A–32A 电路、双极隔离开关、防溅防水罩、铜管走管以及压力测试与接地环路测试。公寓单位我们代办管理处表格并提供完工证书，确保高层建筑合规。",
       highlights: [
-        "供应并安装 Alpha、Faber、Rinnai、Joven、Panasonic、Midea 等品牌单点即热式淋浴热水器，RM250 起",
+        "供应并安装 Alpha、Faber、Rinnai、Joven、Panasonic、Midea 等品牌单点即热式淋浴热水器，RM350 起",
         "施工前确认水压 >0.5bar 并推荐合适功率（3.5–8.5kW）与品牌",
         "由 ST 注册电工施工专用 20A–32A 电路与双极隔离开关，含接地环路测试",
         "防溅安装与防水罩保护，铜管走管整齐美观",
@@ -8418,20 +8418,20 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "05", title: "压力温度测试与交付", desc: "测试水压与出水温度、演示热水器操作，交付保修卡、说明书与完工证书。" },
       ],
       faqs: [
-        { q: "即热式热水器安装费用大概是多少？", a: "即热式淋浴热水器供应与安装起步价为 RM 250（含专用隔离开关与防溅防水罩安装）。最终费用视热水器品牌功率、水管接线距离以及是否需要升级现有电路而定。" },
+        { q: "即热式热水器安装费用大概是多少？", a: "即热式淋浴热水器供应与安装起步价为 RM 350（含专用隔离开关与防溅防水罩安装）。最终费用视热水器品牌功率、水管接线距离以及是否需要升级现有电路而定。" },
         { q: "家里水压太低可以装即热式热水器吗？", a: "即热式热水器一般要求进水压力高于 0.5 bar 才能正常启动与控温。若压力不足，技师会建议先加装增压水泵（Booster Pump）以确保稳定的淋浴体验。" },
         { q: "即热式热水器需要配多大的电源线路？", a: "视功率而定，一般 3.5kW 至 8.5kW 的即热式热水器需要专用 20A 至 32A 电路并配双极隔离开关。我们严格按 ST 布线规范施工并测试接地环路，确保安全。" },
         { q: "在公寓安装热水器需要经过管理处批准吗？", a: "一般需要。我们代办公寓管理处申报表格、协调作业时段并保护电梯，完工后提供 Certificate of Completion（完工证书）供您与管理处存档。" },
       ],
-      metaTitle: "吉隆坡即热式热水器安装 | RM250起",
-      metaDesc: "吉隆坡与雪兰莪 Alpha、Faber、Rinnai 单点即热式淋浴热水器供应与安装。ST 持牌电工、双极隔离开关、防溅安装、完工证书。从RM250起。",
+      metaTitle: "即热式热水器安装 | RM350起",
+ metaDesc: "Alpha、Faber、Rinnai 单点即热式淋浴热水器供应与安装。ST 持牌电工、双极隔离开关、防溅安装、完工证书。从RM350起。",
     },
   },
 
   "water-heater/storage-tank-heater-installation": {
     ms: {
       name: "Pemasangan Pemanas Tangki Simpanan",
-      tagline: "Pemasangan pemanas air tangki simpanan 15L–50L pelbagai titik untuk dapur & bilik air di KL & Selangor, lengkap dengan injap pelega tekanan, dari RM 420.",
+ tagline: "Pemasangan pemanas air tangki simpanan 15L–50L pelbagai titik untuk dapur & bilik air, lengkap dengan injap pelega tekanan, dari RM 420.",
       description:
         "Pemanas air tangki simpanan (storage water heater) menyediakan bekalan air panas kepada pelbagai titik dalam rumah — bilik air dan dapur — melalui tangki berpenebat yang dipanaskan terlebih dahulu dan dikekalkan pada suhu tetap. KL Servis Rumah pakar dalam bekalan dan pemasangan pemanas tangki simpanan 15L hingga 50L daripada jenama utama seperti Joven, Rheem dan Rinnai di seluruh Kuala Lumpur dan Selangor. Setiap pemasangan termasuk pelekap dinding pada bata pepejal atau konkrit menggunakan pendakap tahan karat, laluan paip tembaga ke titik bekalan, pemasangan injap pelega tekanan (pressure relief valve) pada tangki, sambungan termostat dan elemen pemanas, serta litar khusus 20A–32A dengan isolator dwi-kutip oleh wireman berdaftar ST. Kami turut menjalankan semakan rod anod dan memberi nasihat penjadualan nyahkerak setiap 12–18 bulan untuk memanjangkan jangka hayat tangki.",
       highlights: [
@@ -8454,12 +8454,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Mengapa injap pelega tekanan sangat penting pada tangki simpanan?", a: "Injap pelega tekanan (pressure/temperature relief valve) melepaskan tekanan berlebihan apabila air dalam tangki mengembang semasa dipanaskan. Tanpa injap ini, tekanan dalaman boleh meningkat dan menyebabkan kerosakan atau risiko letupan tangki. Ia wajib dipasang pada setiap pemasangan." },
         { q: "Berapa kerap perlu menyahkerak tangki simpanan?", a: "Di kawasan air liat Malaysia seperti sebahagian Klang dan Shah Alam, kami mengesyorkan nyahkerak setiap 12 hingga 18 bulan untuk membuang kerak kapur pada elemen pemanas dan memeriksa rod anod korban yang melindungi tangki daripada kakisan." },
       ],
-      metaTitle: "Pemasangan Pemanas Tangki Simpanan KL | Dari RM 420",
-      metaDesc: "Bekalan & pemasangan pemanas air tangki simpanan 15L–50L pelbagai titik di KL & Selangor. Injap pelega tekanan, ST-licensed wiring, jaminan 12 bulan. Dari RM420.",
+      metaTitle: "Pemasangan Pemanas Tangki Simpanan | Dari RM 420",
+ metaDesc: "Bekalan & pemasangan pemanas air tangki simpanan 15L–50L pelbagai titik. Injap pelega tekanan, ST-licensed wiring, jaminan 12 bulan. Dari RM420.",
     },
     zh: {
       name: "储水式热水器安装",
-      tagline: "吉隆坡与雪兰莪 15L–50L 多点储水式热水器供应与安装，供水至厨房与浴室，含泄压阀，从 RM 420 起。",
+ tagline: "15L–50L 多点储水式热水器供应与安装，供水至厨房与浴室，含泄压阀，从 RM 420 起。",
       description:
         "储水式热水器（Storage Water Heater）通过带保温层的储水箱提前加热并保持恒定温度，将热水稳定供应至家中多个出水点——浴室与厨房。KL Servis Rumah 专注于在吉隆坡与雪兰莪提供 Joven、Rheem、Rinnai 等主流品牌 15L 至 50L 储水式热水器的供应与安装。每项安装包含：使用防锈支架将热水器牢固固定在实心砖墙或混凝土墙上、布设通往各出水点的铜管、在储水箱安装泄压阀（Pressure Relief Valve）、连接温控器与加热元件，并由 ST 注册电工施工专用 20A–32A 电路与双极隔离开关。我们还会检查牺牲阳极棒，并建议在硬水地区每 12 至 18 个月进行一次除垢以延长水箱寿命。",
       highlights: [
@@ -8482,15 +8482,15 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "为什么储水式热水器必须安装泄压阀？", a: "泄压阀（Pressure Relief Valve）用于在水加热膨胀时释放水箱内多余压力，防止内部压力过高导致水箱损坏甚至爆炸风险。因此每台储水式热水器安装时都强制配备。" },
         { q: "储水式热水器多久需要除一次垢？", a: "在马来西亚硬水地区（如巴生、莎阿南部分地区），建议每 12 至 18 个月除垢一次，清除加热元件上的水垢，并检查保护水箱免受腐蚀的牺牲阳极棒。" },
       ],
-      metaTitle: "吉隆坡储水式热水器安装 | RM420起",
-      metaDesc: "吉隆坡与雪兰莪 Joven、Rheem、Rinnai 15L–50L 多点储水式热水器供应与安装。泄压阀、ST 持牌布线、阳极棒检查、12个月保修。从RM420起。",
+      metaTitle: "储水式热水器安装 | RM420起",
+ metaDesc: "Joven、Rheem、Rinnai 15L–50L 多点储水式热水器供应与安装。泄压阀、ST 持牌布线、阳极棒检查、12个月保修。从RM420起。",
     },
   },
 
   "water-heater/water-heater-repair-and-descaling": {
     ms: {
       name: "Pembaikan & Nyahkerak Pemanas Air",
-      tagline: "Servis diagnosis & pembaikan pemanas air yang bocor, RCCB trip, lambat panas atau berbunyi di KL & Selangor, termasuk nyahkerak, dari RM 180.",
+ tagline: "Servis diagnosis & pembaikan pemanas air yang bocor, RCCB trip, lambat panas atau berbunyi, termasuk nyahkerak, dari RM 180.",
       description:
         "Pemanas air yang bocor, kerap menyebabkan RCCB trip, lambat panas, mengeluarkan bunyi ketukan atau tidak panas langsung amat mengganggu keselesaan harian dan boleh menjadi risiko keselamatan elektrik. KL Servis Rumah menyediakan perkhidmatan diagnosis dan pembaikan pemanas air yang pantas di seluruh Kuala Lumpur dan Selangor. Juruteknik berlesen ST kami menggunakan penguji rintangan penebat (insulation resistance tester) untuk mengesan kebocoran arus ke bumi, memeriksa elemen pemanas, termostat, fius keselamatan dan rod anod, serta menjalankan nyahkerak pada tangki simpanan untuk membuang kerak kapur yang mengurangkan kecekapan. Kami turut mengesyorkan sama ada pembaikan atau penggantian berdasarkan usia dan keadaan unit, dan menyediakan penggantian kecemasan hari sama untuk pemanas yang bocor, berkilau atau tidak panas.",
       highlights: [
@@ -8513,12 +8513,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah pemanas air yang berbunyi ketukan dibaiki?", a: "Bunyi ketukan atau mendidih selalunya disebabkan oleh kerak kapur terkumpul pada elemen pemanas tangki simpanan. Proses nyahkerak akan membuang kerak tersebut dan biasanya memulihkan operasi yang senyap dan cekap." },
         { q: "Bilakah lebih baik menggantikan pemanas air daripada membaikinya?", a: "Jika unit sudah berusia lebih 8–10 tahun, elemen telah bocor teruk atau kerosakan berulang, penggantian biasanya lebih menjimatkan daripada pembaikan. Juruteknik kami akan memberi nasihat jujur berdasarkan pemeriksaan unit anda." },
       ],
-      metaTitle: "Pembaikan Pemanas Air KL & Selangor | Dari RM 180",
-      metaDesc: "Servis diagnosis & pembaikan pemanas air bocor, RCCB trip, lambat panas & berbunyi di KL & Selangor. Nyahkerak & semakan rod anod, penggantian hari sama. Dari RM180.",
+      metaTitle: "Pembaikan Pemanas Air | Dari RM 180",
+ metaDesc: "Servis diagnosis & pembaikan pemanas air bocor, RCCB trip, lambat panas & berbunyi. Nyahkerak & semakan rod anod, penggantian hari sama. Dari RM180.",
     },
     zh: {
       name: "热水器维修与除垢",
-      tagline: "吉隆坡与雪兰莪上门诊断与维修漏水、RCCB 跳闸、加热缓慢或异响的热水器，含除垢服务，从 RM 180 起。",
+ tagline: "上门诊断与维修漏水、RCCB 跳闸、加热缓慢或异响的热水器，含除垢服务，从 RM 180 起。",
       description:
         "热水器漏水、频繁导致 RCCB 跳闸、加热缓慢、发出敲击声甚至完全不加热，不仅影响日常生活，更可能构成电气安全隐患。KL Servis Rumah 在吉隆坡与雪兰莪提供快捷的热水器上门诊断与维修服务。我们 ST 持牌技师使用绝缘电阻测试仪检测漏电到地线的情况，全面检查加热元件、温控器、保险丝与牺牲阳极棒，并对储水式热水器进行除垢，清除降低加热效率的水垢。我们会根据机组的使用年限与状况，诚实地建议维修或更换，并为漏水、打火或不加热的机组提供当日紧急更换服务。",
       highlights: [
@@ -8541,15 +8541,15 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "热水器发出敲击或煮沸声能修好吗？", a: "这种异响通常由储水式水箱加热元件上堆积的水垢引起。进行除垢清除水垢后，一般即可恢复安静高效的运行状态。" },
         { q: "什么时候应该更换而不是维修热水器？", a: "当机组使用超过 8–10 年、加热元件严重漏水或故障反复出现时，更换通常比维修更经济。技师会依据对您机组的实际检查给出诚实建议。" },
       ],
-      metaTitle: "吉隆坡热水器维修与除垢 | RM180起",
-      metaDesc: "吉隆坡与雪兰莪上门维修漏水、RCCB 跳闸、加热缓慢与异响的热水器。除垢、阳极棒检查、当日紧急更换。从RM180起。",
+      metaTitle: "热水器维修与除垢 | RM180起",
+ metaDesc: "上门维修漏水、RCCB 跳闸、加热缓慢与异响的热水器。除垢、阳极棒检查、当日紧急更换。从RM180起。",
     },
   },
 
   "water-heater/heat-pump-water-heater-install": {
     ms: {
       name: "Pemasangan Pemanas Air Pam Haba",
-      tagline: "Pemasangan sistem pemanas air pam haba cekap tenaga untuk hartanah bertanah di KL & Selangor, dengan pelekap pemeluwap luar, dari RM 2,200.",
+ tagline: "Pemasangan sistem pemanas air pam haba cekap tenaga untuk hartanah bertanah, dengan pelekap pemeluwap luar, dari RM 2,200.",
       description:
         "Pemanas air pam haba (heat pump water heater) adalah penyelesaian paling cekap tenaga untuk bekalan air panas rumah Malaysia, mampu mengurangkan bil elektrik sehingga 70% berbanding pemanas elemen tradisional. Ia berfungsi dengan menyerap haba dari udara sekeliling dan memindahkannya ke tangki air melalui kitaran penyejukan, bukan dengan memanaskan air terus menggunakan elemen elektrik. KL Servis Rumah menyediakan bekalan dan pemasangan sistem pam haba daripada jenama seperti Mitsubishi Electric dan Daikin untuk rumah landed di Kuala Lumpur dan Selangor. Setiap pemasangan termasuk pelekap tangki simpanan, pemasangan pemeluwap (condenser) luar pada kedudukan yang sesuai, laluan paip tembaga penebat haba, sambungan elektrik khusus dengan isolator oleh wireman berdaftar ST, serta ujian COP dan suhu air. Sistem ini sangat sesuai untuk keluarga di rumah landed yang memerlukan air panas dengan kos operasi yang rendah.",
       highlights: [
@@ -8572,12 +8572,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah pam haba memerlukan ruang luar yang besar?", a: "Ya, sistem pam haba memerlukan ruang luar untuk pemeluwap (condenser) dengan pengudaraan yang baik. Ia paling sesuai untuk rumah landed seperti banglo, semi-D dan rumah teres dengan ruang belakang atau tepi rumah." },
         { q: "Berapa lamakah tempoh pemasangan sistem pam haba?", a: "Kebanyakan pemasangan pam haba disiapkan dalam 1 hingga 2 hari bekerja, termasuk pelekap tangki, pemeluwap luar, paip tembaga dan pendawaian elektrik. Masa sebenar bergantung pada kerumitan tapak." },
       ],
-      metaTitle: "Pemasangan Pemanas Air Pam Haba KL | Dari RM 2,200",
-      metaDesc: "Pemasangan sistem pemanas air pam haba cekap tenaga Mitsubishi Electric & Daikin untuk rumah landed di KL & Selangor. Jimat elektrik hingga 70%. Dari RM2,200.",
+      metaTitle: "Pemasangan Pemanas Air Pam Haba | Dari RM 2,200",
+ metaDesc: "Pemasangan sistem pemanas air pam haba cekap tenaga Mitsubishi Electric & Daikin untuk rumah landed. Jimat elektrik hingga 70%. Dari RM2,200.",
     },
     zh: {
       name: "热泵热水器安装",
-      tagline: "吉隆坡与雪兰莪有地住宅节能热泵热水系统供应与安装，含室外冷凝器挂装，从 RM 2,200 起。",
+ tagline: "有地住宅节能热泵热水系统供应与安装，含室外冷凝器挂装，从 RM 2,200 起。",
       description:
         "热泵热水器（Heat Pump Water Heater）是马来西亚家庭最节能的热水解决方案，相比传统电加热元件热水器可节省高达 70% 的电费。其原理是利用制冷循环从周围空气中吸收热量并传递给水箱中的水，而不是直接用电力加热。KL Servis Rumah 在吉隆坡与雪兰莪为有地住宅提供 Mitsubishi Electric 与 Daikin 等品牌热泵系统的供应与安装。每项安装包含储水箱的牢固固定、室外冷凝器（Condenser）在通风良好位置的挂装、带保温层的铜管走管、由 ST 注册电工施工的专用电路与隔离开关，以及 COP 与水温测试。该系统非常适合用水量大的有地家庭，长期运营成本显著更低。",
       highlights: [
@@ -8600,8 +8600,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "热泵系统需要很大的室外空间吗？", a: "是的，热泵系统需要良好的室外通风位置放置冷凝器，因此最适合独立别墅、半独立洋房及有后院或侧边空间的排屋等有地住宅。" },
         { q: "热泵系统的安装工期一般多久？", a: "大多数热泵安装可在 1 至 2 个工作日内完成，包括水箱与冷凝器固定、铜管布设和电气接线。具体时间视现场复杂程度而定。" },
       ],
-      metaTitle: "吉隆坡热泵热水器安装 | RM2,200起",
-      metaDesc: "吉隆坡与雪兰莪有地住宅节能热泵热水系统安装。Mitsubishi Electric、Daikin、省电高达70%、室外冷凝器、12个月保修。从RM2,200起。",
+      metaTitle: "热泵热水器安装 | RM2,200起",
+ metaDesc: "有地住宅节能热泵热水系统安装。Mitsubishi Electric、Daikin、省电高达70%、室外冷凝器、12个月保修。从RM2,200起。",
     },
   },
   /* ── HOUSE RENOVATION ─────────────────────────────────────────────────── */
@@ -8632,7 +8632,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Boleh saya tinggal di rumah semasa pengubahsuaian?", a: "Untuk skop separa seperti dapur atau bilik mandi sahaja, kami boleh mengasingkan kawasan kerja dengan penutup plastik supaya anda terus tinggal. Untuk pengubahsuaian penuh kami amat mengesyorkan rumah dikosongkan demi keselamatan, kawalan habuk dan penyiapan yang lebih pantas. Kami boleh mencadangkan apartmen servis berdekatan jika diperlukan." },
         { q: "Bagaimana jadual pembayaran berfungsi?", a: "Kami menggunakan jadual pembayaran berasaskan pencapaian: 10% tempahan, 20% selepas perobohan siap, 30% selepas kerja asas siap, 30% selepas pertukangan dan jubin siap, serta 10% pada serahan akhir. Tiada pesanan variasi tersembunyi — setiap perubahan disebut harga dan diluluskan oleh anda secara bertulis terlebih dahulu." },
       ],
-      metaTitle: "Pengubahsuaian Rumah Penuh KL & Selangor | Dari RM 22,000",
+      metaTitle: "Pengubahsuaian Rumah Penuh | Dari RM 22,000",
       metaDesc: "Pakej pengubahsuaian rumah turnkey di KL & Selangor. Satu pengurus projek, harga tetap, pembayaran berasaskan pencapaian, jaminan struktur 12 bulan. Tinjauan tapak percuma.",
     },
     zh: {
@@ -8661,7 +8661,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "翻新期间可以住在家里吗？", a: "局部翻新（仅厨房或浴室）可用塑料围挡隔离施工区，您可以继续居住。全屋翻新我们强烈建议腾空，以保证安全、控尘并加快进度。如需，我们可推荐附近酒店式公寓。" },
         { q: "付款如何安排？", a: "我们采用里程碑式付款：订金 10%、拆建完成 20%、隐蔽工程完成 30%、木作与瓷砖完成 30%、竣工验收 10%。所有变更先书面报价并经您书面批准，绝无隐藏增项。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪全屋翻新 | 从RM22,000起",
+      metaTitle: "全屋翻新 | 从RM22,000起",
       metaDesc: "吉隆坡与雪兰莪一站式全屋翻新服务。单一项目经理、固定价格、里程碑付款、12个月结构保修。免费现场勘查。",
     },
   },
@@ -8691,8 +8691,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah kerja kalis air termasuk dalam makeover bilik mandi?", a: "Ya. Kawasan basah seperti lantai pancuran dan dinding bersebelahan disapu membran kalis air sebelum jubin dipasang. Ini langkah wajib untuk mengelakkan kebocoran dan kerosakan struktur jangka panjang." },
         { q: "Boleh saya kekalkan kabinet sedia ada untuk menjimatkan kos?", a: "Boleh. Jika badan kabinet masih kukuh, kami menawarkan pilihan ganti pintu dan perkakasan sahaja, atau penyambungan kabinet modular baru pada bahagian sedia ada. Pilihan ini disebut harga secara berasingan." },
       ],
-      metaTitle: "Makeover Dapur & Bilik Mandi KL | Dari RM 10,000",
-      metaDesc: "Pengubahsuaian dapur dan bilik mandi di KL & Selangor. Perobohan, jubin semula, kalis air penuh, kabinet baharu dan kaunter kuarza. Dari RM10,000. Jaminan 12 bulan.",
+      metaTitle: "Makeover Dapur & Bilik Mandi | Dari RM 10,000",
+ metaDesc: "Pengubahsuaian dapur dan bilik mandi. Perobohan, jubin semula, kalis air penuh, kabinet baharu dan kaunter kuarza. Dari RM10,000. Jaminan 12 bulan.",
     },
     zh: {
       name: "厨房与浴室翻新",
@@ -8719,8 +8719,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "浴室翻新是否包含防水？", a: "是的。淋浴区地面与相邻墙面在铺砖前必须做防水膜处理，这是防止日后渗漏与结构损坏的必要工序。" },
         { q: "可以保留现有橱柜以节省费用吗？", a: "可以。若柜体仍然牢固，我们提供仅更换门板与五金的方案，或在现有基础上加装模块化橱柜，费用另行报价。" },
       ],
-      metaTitle: "吉隆坡厨房与浴室翻新 | 从RM10,000起",
-      metaDesc: "吉隆坡与雪兰莪厨房浴室改造。拆旧、重新铺砖、完整防水、新橱柜与石英石台面。从RM10,000起。12个月保修。",
+      metaTitle: "厨房与浴室翻新 | 从RM10,000起",
+ metaDesc: "厨房浴室改造。拆旧、重新铺砖、完整防水、新橱柜与石英石台面。从RM10,000起。12个月保修。",
     },
   },
   "house-renovation/condo-interior-refurbishment": {
@@ -8749,8 +8749,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana serpihan pembinaan dilupuskan?", a: "Serpihan dibungkus dan dibawa keluar mengikut jadual dan laluan yang ditetapkan pengurusan bangunan. Kos pelupusan dimasukkan dalam sebut harga supaya tiada denda atau kejutan." },
         { q: "Boleh saya tinggal di unit semasa pemulihan?", a: "Untuk pemulihan penuh kami amat mengesyorkan unit dikosongkan. Waktu kerja pengurusan biasanya 9 pagi hingga 6 petang Isnin hingga Sabtu, dan tinggal di unit semasa kerja menjejaskan keselamatan serta kelajuan projek." },
       ],
-      metaTitle: "Pemulihan Interior Kondominium KL | Dari RM 30,000",
-      metaDesc: "Pengubahsuaian kondominium penuh di KL & Selangor dengan pematuhan pengurusan bangunan: borang, lif, waktu kerja, pelupusan serpihan. Dari RM30,000. Jaminan 12 bulan.",
+      metaTitle: "Pemulihan Interior Kondominium | Dari RM 30,000",
+ metaDesc: "Pengubahsuaian kondominium penuh dengan pematuhan pengurusan bangunan: borang, lif, waktu kerja, pelupusan serpihan. Dari RM30,000. Jaminan 12 bulan.",
     },
     zh: {
       name: "公寓室内翻新",
@@ -8777,8 +8777,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "建筑垃圾如何清运？", a: "垃圾按管理处指定的路线与时间打包运出，清运费用已包含在报价内，不会产生罚款或意外费用。" },
         { q: "翻新期间可以住在单位里吗？", a: "全面翻新我们强烈建议腾空单位。管理处施工时段通常为周一至周六上午 9 点至下午 6 点，施工期间居住会影响安全与进度。" },
       ],
-      metaTitle: "吉隆坡公寓室内翻新 | 从RM30,000起",
-      metaDesc: "吉隆坡与雪兰莪公寓全面翻新，含管理处合规：表格、电梯、工时、垃圾清运。从RM30,000起。12个月保修。",
+      metaTitle: "公寓室内翻新 | 从RM30,000起",
+ metaDesc: "公寓全面翻新，含管理处合规：表格、电梯、工时、垃圾清运。从RM30,000起。12个月保修。",
     },
   },
   "house-renovation/commercial-shoplot-renovation": {
@@ -8860,7 +8860,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah skop separa lebih murah daripada penuh?", a: "Ya, kerana hanya kawasan tertentu terlibat. Anda membayar hanya untuk kawasan yang diubah suai, dengan sebut harga tetap tanpa variasi tersembunyi." },
         { q: "Boleh anda buat dapur dan bilik mandi sahaja?", a: "Boleh. Ini skop paling popular — dapur dan bilik mandi makeover dari RM 10,000, dengan kalis air, jubin, kabinet dan paip termasuk." }
       ],
-      metaTitle: "Pengubahsuaian Separa Rumah KL | Dapur & Bilik Mandi | Dari RM12k",
+      metaTitle: "Pengubahsuaian Separa Rumah | Dapur & Bilik Mandi | Dari RM12k",
       metaDesc: "Pengubahsuaian separa di KL & Selangor: dapur, bilik mandi, ruang tamu. Zon kerja diasingkan, pembersihan harian. Harga tetap, jaminan 12 bulan. Sebut harga WhatsApp."
     },
     zh: {
@@ -8881,14 +8881,14 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "局部比全屋便宜吗？", a: "是的，因为只涉及特定区域，您只需为改造区域付费，固定报价无隐藏增项。" },
         { q: "可以只做厨房和卫生间吗？", a: "可以，这是最热门的范围——厨卫改造从 RM 10,000 起，含防水、贴砖、橱柜与水管。" }
       ],
-      metaTitle: "吉隆坡局部房屋翻新 | 厨房与卫生间 | 从RM12k起",
+      metaTitle: "局部房屋翻新 | 厨房与卫生间 | 从RM12k起",
       metaDesc: "吉隆坡与雪兰莪局部翻新：厨房、卫生间、客厅。施工区隔离，每日清洁。固定报价，12个月保修。WhatsApp报价。"
     }
   },
   "house-renovation/terrace-house-renovation": {
     ms: {
       name: "Pengubahsuaian Rumah Teres",
-      tagline: "Makeover rumah teres hujung-ke-hujung: sambungan dapur, bilik mandi, lantai, siling, elektrik dan paip di KL & Selangor. Dari RM 22,000.",
+ tagline: "Makeover rumah teres hujung-ke-hujung: sambungan dapur, bilik mandi, lantai, siling, elektrik dan paip. Dari RM 22,000.",
       description: "Rumah teres adalah jenis hartanah paling biasa di KL & Selangor. Pengubahsuaian rumah teres kami merangkumi sambungan belakang atau sisi dapur, makeover dapur basah dan kering, pengubahsuaian bilik mandi dengan kalis air dan ujian kolam, penggantian lantai jubin atau SPC, siling plaster dengan L-box dan lampu tersembunyi, pendawaian elektrik semula dengan tambahan power point, dan pengecatan premium. Kami membantu panduan penyerahan pelan DBKL/MBSA untuk kerja sambungan dan menyediakan garis masa Gantt dengan foto kemajuan harian.",
       highlights: ["Pakej hujung-ke-hujung untuk rumah teres setingkat hingga dua setingkat", "Sambungan dapur belakang/sisi dengan panduan pelan DBKL/MBSA", "Dapur basah tugas berat untuk masakan kuali dengan floor trap dan pengudaraan kuat", "Bilik mandi dengan kalis air 3 lapisan dan ujian kolam 24–48 jam", "Lantai jubin atau SPC, siling plaster L-box, elektrik semula dan cat premium"],
       process: [
@@ -8899,17 +8899,17 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "05", title: "Cat & Serahan", desc: "Pengecatan premium, cucian akhir dan serahan dengan jaminan." }
       ],
       faqs: [
-        { q: "Berapa kos ubah suai rumah teres di KL?", a: "Rumah teres standard 1,500–2,000 kaki persegi biasanya dari RM 22,000 untuk makeover asas hingga RM 80,000+ untuk sambungan penuh dan kemasan premium. Sebut harga bergantung pada skop sambungan, jubin dan kabinet." },
+ { q: "Berapa kos ubah suai rumah teres di ?", a: "Rumah teres standard 1,500–2,000 kaki persegi biasanya dari RM 22,000 untuk makeover asas hingga RM 80,000+ untuk sambungan penuh dan kemasan premium. Sebut harga bergantung pada skop sambungan, jubin dan kabinet." },
         { q: "Adakah sambungan dapur memerlukan kelulusan DBKL/MBSA?", a: "Ya, sambungan belakang atau sisi yang melibatkan struktur atau bumbung memerlukan penyerahan pelan. Kami memberi panduan dokumen dan proses, tetapi kelulusan tertakluk kepada pihak berkuasa tempatan — kami tidak menjanjikan kelulusan." },
         { q: "Berapa lama pengubahsuaian rumah teres?", a: "Makeover tanpa sambungan 6–8 minggu, dengan sambungan 8–12 minggu, bergantung pada skop dan bekalan bahan." },
         { q: "Boleh saya tinggal semasa ubah suai?", a: "Untuk ubah suai penuh kami syorkan mengosongkan rumah untuk keselamatan dan kawalan habuk. Untuk separa, kami boleh asingkan zon kerja." }
       ],
-      metaTitle: "Pengubahsuaian Rumah Teres KL & Selangor | Dari RM22k",
+      metaTitle: "Pengubahsuaian Rumah Teres | Dari RM22k",
       metaDesc: "Pengubahsuaian rumah teres di KL & Selangor: sambungan dapur, bilik mandi, lantai, siling, elektrik. Panduan DBKL/MBSA, harga tetap, jaminan. Sebut harga WhatsApp.",
     },
     zh: {
       name: "排屋翻新",
-      tagline: "吉隆坡与雪兰莪排屋端到端改造：厨房扩建、卫生间、地板、天花、水电。从 RM 22,000 起。",
+ tagline: "排屋端到端改造：厨房扩建、卫生间、地板、天花、水电。从 RM 22,000 起。",
       description: "排屋是吉隆坡与雪兰莪最常见的房型。我们的排屋翻新涵盖后部或侧面厨房扩建、干湿厨房改造、带防水与蓄水测试的卫生间改造、瓷砖或SPC地板更换、带L-box与隐藏灯的石膏天花、重新布线与新增插座，以及优质油漆。我们为扩建工程提供DBKL/MBSA报批指引，并提供甘特图工期与每日进度照片。",
       highlights: ["单层至双层排屋的端到端套餐", "后/侧厨房扩建，含DBKL/MBSA报批指引", "适合爆炒的重型湿厨房，带地漏与强力通风", "卫生间3层防水与24–48小时蓄水测试", "瓷砖或SPC地板、L-box石膏天花、重新布线与优质油漆"],
       process: [
@@ -8920,12 +8920,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "05", title: "油漆与交付", desc: "优质油漆、最终清洁与带保修交付。" }
       ],
       faqs: [
-        { q: "吉隆坡排屋翻新费用多少？", a: "标准1,500–2,000平方英尺排屋基础改造从RM22,000起，含扩建与高端饰面的全面改造RM80,000+，具体取决于扩建范围、瓷砖与橱柜。" },
+ { q: "排屋翻新费用多少？", a: "标准1,500–2,000平方英尺排屋基础改造从RM22,000起，含扩建与高端饰面的全面改造RM80,000+，具体取决于扩建范围、瓷砖与橱柜。" },
         { q: "厨房扩建需要DBKL/MBSA批准吗？", a: "是的，涉及结构或屋顶的后部或侧面扩建需要图纸报批。我们提供文件与流程指引，但批准取决于地方政府——我们不承诺获批。" },
         { q: "排屋翻新需要多久？", a: "不含扩建的改造6–8周，含扩建8–12周，取决于范围与材料供应。" },
         { q: "翻新期间可以住在家里吗？", a: "全屋翻新我们建议搬出以确保安全与控尘。局部翻新可隔离施工区。" }
       ],
-      metaTitle: "吉隆坡与雪兰莪排屋翻新 | 从RM22k起",
+      metaTitle: "排屋翻新 | 从RM22k起",
       metaDesc: "吉隆坡与雪兰莪排屋翻新：厨房扩建、卫生间、地板、天花、水电。DBKL/MBSA指引，固定报价，保修。WhatsApp报价。",
     }
   },
@@ -9167,7 +9167,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Boleh saya terus tinggal di rumah?", a: "Ya, untuk kondominium kami asingkan dapur dengan plastik. Untuk rumah landed dengan pecah penuh, sediakan kawasan memasak sementara." },
         { q: "Adakah anda menyediakan kabinet dan countertop?", a: "Ya, kami bekal dan pasang kabinet custom dan countertop quartz/granit/sintered stone dengan ukuran tapak tepat." }
       ],
-      metaTitle: "Pengubahsuaian Dapur Penuh KL & Selangor | Dari RM8k",
+      metaTitle: "Pengubahsuaian Dapur Penuh | Dari RM8k",
       metaDesc: "Dapur penuh di KL & Selangor: pecah, jubin, kalis air, kabinet custom, countertop quartz, paip, elektrik. Harga tetap, 3D layout. WhatsApp sebut harga.",
     },
     zh: {
@@ -9188,7 +9188,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "翻新期间可以住在家里吗？", a: "可以，公寓厨房我们用塑料隔离。有地住宅全面拆除时需设临时烹饪区。" },
         { q: "你们提供橱柜和台面吗？", a: "提供，我们供应并安装定制橱柜与石英石/花岗岩/岩板台面，现场量尺精确贴合。" }
       ],
-      metaTitle: "吉隆坡全套厨房翻新 | 从RM8k起",
+      metaTitle: "全套厨房翻新 | 从RM8k起",
       metaDesc: "吉隆坡与雪兰莪全套厨房翻新：拆除、贴砖、防水、定制橱柜、石英石台面、水电。固定报价，3D布局。WhatsApp报价。",
     }
   },
@@ -9213,7 +9213,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Jubin apa terbaik untuk bilik mandi?", a: "Lantai: porselin anti-gelincir R10–R11 300x300mm. Dinding: seramik 300x600mm berkilat mudah bersih. Kawasan pancuran: mozek untuk cengkaman tambahan. Grout epoxy untuk anti-kulat." },
         { q: "Boleh buat tanpa pecah seluruh lantai?", a: "Untuk baiki bocor, ya — suntikan PU tanpa pecah. Untuk makeover penuh, pecah diperlukan untuk jubin baru." }
       ],
-      metaTitle: "Pengubahsuaian Bilik Mandi Penuh KL | Dari RM6k | Kalis Bocor",
+      metaTitle: "Pengubahsuaian Bilik Mandi Penuh | Dari RM6k | Kalis Bocor",
       metaDesc: "Bilik mandi penuh di KL & Selangor: pecah, kalis air dengan ujian kolam, jubin, paip, sanitari. Anti-bocor, anti-gelincir, anti-kulat. Harga tetap, WhatsApp.",
     },
     zh: {
@@ -9234,14 +9234,14 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "卫生间用什么瓷砖最好？", a: "地面：防滑瓷砖R10–R11 300x300mm。墙面：300x600mm亮面陶瓷易清洁。淋浴区：马赛克增加摩擦力。环氧美缝防霉。" },
         { q: "可以不砸砖翻新吗？", a: "漏水维修可以——免砸砖PU注浆。全面改造需拆除以铺新砖。" }
       ],
-      metaTitle: "吉隆坡全套卫生间翻新 | 从RM6k起 | 防漏",
+      metaTitle: "全套卫生间翻新 | 从RM6k起 | 防漏",
       metaDesc: "吉隆坡与雪兰莪全套卫生间翻新：拆除、防水与蓄水测试、贴砖、水管、洁具、天花。防漏、防滑、防霉。固定报价。WhatsApp报价。",
     }
   },
   "bathroom-renovation/bathroom-waterproofing": {
     ms: {
       name: "Kalis Air Bilik Mandi",
-      tagline: "Membran simen 3 lapisan dengan ujian kolam 24–48 jam dan jaminan untuk mengelakkan bocor ke tingkat bawah. Dari RM 1,200.",
+      tagline: "Membran simen 3 lapisan dengan ujian kolam 24–48 jam dan jaminan untuk mengelakkan bocor ke tingkat bawah. Dari RM 1,000.",
       description: "Kalis air bilik mandi adalah langkah paling kritikal dalam pengubahsuaian bilik mandi. Kami menyediakan sistem kalis air menyeluruh: penanggalan jubin lama hingga konkrit mentah, pembaikan retak dan fillet sudut, aplikasi membran simen 3 lapisan dengan tetulang di sudut dan penembusan paip, dan ujian kolam 24–48 jam sebelum jubin baru dipasang. Untuk kebocoran aktif tanpa mahu pecah jubin, kami menawarkan suntikan PU tekanan tinggi dari bawah slab. Semua kerja kalis air penuh membawa jaminan bertulis sehingga 5 tahun.",
       highlights: ["Membran simen 3 lapisan dengan tetulang sudut", "Ujian kolam 24–48 jam dengan banjir 2 inci air", "Pilihan tanpa pecah: suntikan PU tekanan tinggi", "Rawatan retak dan fillet sudut untuk elak titik lemah", "Jaminan bertulis sehingga 5 tahun terhadap bocor"],
       process: [
@@ -9256,12 +9256,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Apa itu ujian kolam?", a: "Kami tutup saliran, banjir lantai dengan air 2 inci selama 24–48 jam dan periksa siling di bawah untuk mengesahkan tiada pemindahan lembapan." },
         { q: "Bolehkah bocor dirawat tanpa pecah jubin?", a: "Ya, untuk kebocoran aktif kami tawarkan suntikan PU tekanan tinggi yang mengedap retakan dari bawah slab tanpa pecah jubin mewah." }
       ],
-      metaTitle: "Kalis Air Bilik Mandi KL & Selangor | Ujian Kolam | Dari RM1,200",
+      metaTitle: "Kalis Air Bilik Mandi | Ujian Kolam | Dari RM1,000",
       metaDesc: "Kalis air bilik mandi di KL & Selangor: membran 3 lapisan, ujian kolam 24–48 jam, jaminan 5 tahun. Pilihan tanpa pecah suntikan PU. Sebut harga percuma.",
     },
     zh: {
       name: "卫生间防水",
-      tagline: "3层水泥基防水膜配24–48小时蓄水测试与保修，防止漏水到楼下。从 RM 1,200 起。",
+      tagline: "3层水泥基防水膜配24–48小时蓄水测试与保修，防止漏水到楼下。从 RM 1,000 起。",
       description: "卫生间防水是卫生间翻新最关键的一步。我们提供全面防水系统：拆除旧砖至裸露混凝土、裂缝修补与阴阳角圆角处理、3层水泥基防水膜含角部与管道穿透处加强，以及铺新砖前24–48小时蓄水测试。对于不想砸砖的活动漏水，我们提供从板下方进行的高压PU注浆。所有全面防水工程享有最长5年书面保修。",
       highlights: ["3层水泥基防水膜含角部加强", "24–48小时蓄水测试，地面蓄2英寸水", "免砸砖选项：高压PU注浆", "裂缝修补与圆角处理防止薄弱点", "最长5年书面防漏保修"],
       process: [
@@ -9276,7 +9276,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "什么是蓄水测试？", a: "我们堵住排水口，地面蓄2英寸水24–48小时并检查下方天花确认无任何水分渗透。" },
         { q: "可以不砸砖修漏水吗？", a: "可以，对于活动漏水我们提供高压PU注浆，从板下方密封裂缝无需砸掉高级瓷砖。" }
       ],
-      metaTitle: "吉隆坡卫生间防水 | 蓄水测试 | 从RM1,200起",
+      metaTitle: "卫生间防水 | 蓄水测试 | 从RM1,000起",
       metaDesc: "吉隆坡与雪兰莪卫生间防水：3层防水膜，24–48小时蓄水测试，5年保修。免砸砖PU注浆可选。免费报价。",
     }
   },
@@ -9306,8 +9306,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah servis asas menghilangkan bau aircond?", a: "Ia membantu untuk bau ringan, tetapi bau kulat yang kuat biasanya memerlukan cucian kimia tekanan untuk membersihkan gegelung dan blower sepenuhnya." },
         { q: "Berapa lama servis asas mengambil masa?", a: "Sebuah unit dinding standard biasanya mengambil masa 30 hingga 45 minit, bergantung pada keadaan dan lokasi unit." },
       ],
-      metaTitle: "Servis Asas Aircond KL & Selangor — Dari RM 129",
-      metaDesc: "Servis asas aircond profesional di KL & Selangor. Pembersihan penapis, gegelung, semakan gas dan ujian penyejukan dari RM 129. Jaminan 1 bulan.",
+      metaTitle: "Servis Asas Aircond — Dari RM 129",
+ metaDesc: "Servis asas aircond profesional. Pembersihan penapis, gegelung, semakan gas dan ujian penyejukan dari RM 129. Jaminan 1 bulan.",
     },
     zh: {
       name: "空调基本保养",
@@ -9332,8 +9332,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "基本保养能去除异味吗？", a: "对轻微异味有帮助，但严重霉味通常需要高压化学清洗彻底清洁蒸发器和风轮。" },
         { q: "基本保养要多久？", a: "标准挂壁机通常 30–45 分钟，视机器状况和安装位置而定。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪空调基本保养 — 从 RM 129 起",
-      metaDesc: "吉隆坡与雪兰莪专业空调基本保养。滤网、蒸发器清洁、雪种检查与制冷测试从 RM 129 起。1 个月保修。",
+      metaTitle: "空调基本保养 — 从 RM 129 起",
+ metaDesc: "专业空调基本保养。滤网、蒸发器清洁、雪种检查与制冷测试从 RM 129 起。1 个月保修。",
     },
   },
   "aircon/chemical-wash": {
@@ -9360,8 +9360,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah cucian kimia selamat untuk unit saya?", a: "Ya, apabila dilakukan oleh juruteknik terlatih dengan larutan kimia yang sesuai. Kami melindungi kawasan sekitar untuk mengelakkan percikan." },
         { q: "Bolehkah cucian kimia menghentikan kebocoran air?", a: "Jika puncanya ialah gegelung kotor atau saliran tersumbat, ya. Kebocoran kronik yang serius mungkin memerlukan overhaul kimia." },
       ],
-      metaTitle: "Cucian Kimia Aircond KL & Selangor — Dari RM 156",
-      metaDesc: "Cucian kimia aircond tekanan di KL & Selangor. Bersihkan gegelung dan blower tanpa membuka unit dari RM 156. Hilangkan bau dan kotoran degil.",
+      metaTitle: "Cucian Kimia Aircond — Dari RM 156",
+ metaDesc: "Cucian kimia aircond tekanan. Bersihkan gegelung dan blower tanpa membuka unit dari RM 156. Hilangkan bau dan kotoran degil.",
     },
     zh: {
       name: "空调化学清洗",
@@ -9386,8 +9386,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "化学清洗对机器安全吗？", a: "由受过培训的技术员使用合适药水操作是安全的。我们会保护周围区域防止飞溅。" },
         { q: "化学清洗能止住漏水吗？", a: "如果原因是蒸发器脏或排水堵塞，可以。严重的慢性漏水可能需要化学大修。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪空调化学清洗 — 从 RM 156 起",
-      metaDesc: "吉隆坡与雪兰莪高压空调化学清洗。无需拆机即可清洁蒸发器和风轮，从 RM 156 起。去除异味和顽固污垢。",
+      metaTitle: "空调化学清洗 — 从 RM 156 起",
+ metaDesc: "高压空调化学清洗。无需拆机即可清洁蒸发器和风轮，从 RM 156 起。去除异味和顽固污垢。",
     },
   },
   "aircon/chemical-overhaul": {
@@ -9414,8 +9414,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bilakah saya perlu overhaul kimia?", a: "Apabila unit sentiasa bocor air, tidak diservis bertahun-tahun, atau cucian kimia biasa gagal memulihkan penyejukan." },
         { q: "Adakah overhaul lebih mahal daripada cucian kimia?", a: "Ya, kerana ia memerlukan lebih banyak masa dan tenaga kerja untuk membuka dan mencuci setiap bahagian unit secara mendalam." },
       ],
-      metaTitle: "Overhaul Kimia Aircond KL & Selangor — Dari RM 286",
-      metaDesc: "Overhaul kimia aircond di KL & Selangor. Unit dibuka sepenuhnya dan dicuci mendalam dari RM 286. Penyelesaian muktamad untuk kebocoran air.",
+      metaTitle: "Overhaul Kimia Aircond — Dari RM 286",
+ metaDesc: "Overhaul kimia aircond. Unit dibuka sepenuhnya dan dicuci mendalam dari RM 286. Penyelesaian muktamad untuk kebocoran air.",
     },
     zh: {
       name: "空调化学大修",
@@ -9440,8 +9440,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "什么时候需要化学大修？", a: "当机器持续漏水、多年未保养，或普通化学清洗无法恢复制冷时。" },
         { q: "大修比化学清洗贵吗？", a: "是的，因为需要更多时间和人工来拆解并逐件深度清洗。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪空调化学大修 — 从 RM 286 起",
-      metaDesc: "吉隆坡与雪兰莪空调化学大修。整机拆下深度清洗，从 RM 286 起。根治漏水的最终方案。",
+      metaTitle: "空调化学大修 — 从 RM 286 起",
+ metaDesc: "空调化学大修：整机拆下并深度清洗，从 RM 286 起。清洁蒸发器、风轮与排水部件，并完成运行测试。",
     },
   },
   "aircon/gas-top-up": {
@@ -9468,8 +9468,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Mengapa gas aircond saya sentiasa kurang?", a: "Jika gas kerap berkurang, terdapat kebocoran dalam sistem. Kebocoran mesti dikesan dan ditutup, jika tidak gas akan hilang semula." },
         { q: "Adakah pemeriksaan kebocoran dikenakan caj berasingan?", a: "Pemeriksaan kebocoran struktur bermula dari RM 114 dan disertakan sebagai sebahagian daripada perkhidmatan top-up gas kami." },
       ],
-      metaTitle: "Top-Up Gas Aircond KL & Selangor — RM 2.50/PSI",
-      metaDesc: "Top-up gas aircond di KL & Selangor. R22 RM 2.50/PSI, R410A dan R32 RM 3.00/PSI. Pemeriksaan kebocoran disertakan. Harga telus tanpa cas tersembunyi.",
+      metaTitle: "Top-Up Gas Aircond — RM 2.50/PSI",
+ metaDesc: "Top-up gas aircond. R22 RM 2.50/PSI, R410A dan R32 RM 3.00/PSI. Pemeriksaan kebocoran disertakan. Harga telus tanpa cas tersembunyi.",
     },
     zh: {
       name: "空调加雪种",
@@ -9494,8 +9494,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "为什么我的空调雪种总是少？", a: "如果雪种频繁减少，说明系统有泄漏。必须先找到并封堵泄漏，否则雪种会再次流失。" },
         { q: "检漏另收费吗？", a: "结构性检漏从 RM 114 起，已包含在我们的加雪种服务中。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪空调加雪种 — 每 PSI RM 2.50",
-      metaDesc: "吉隆坡与雪兰莪空调加雪种。R22 每 PSI RM 2.50，R410A 与 R32 每 PSI RM 3.00。含检漏，价格透明无隐藏收费。",
+      metaTitle: "空调加雪种 — 每 PSI RM 2.50",
+ metaDesc: "空调加雪种。R22 每 PSI RM 2.50，R410A 与 R32 每 PSI RM 3.00。含检漏，价格透明无隐藏收费。",
     },
   },
   "aircon/installation": {
@@ -9522,8 +9522,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Apa yang termasuk dalam pemasangan?", a: "Paip tembaga 7 kaki, penebat, pendawaian elektrik, paip saliran, braket, pentauliahan pam vakum dan ujian penyejukan." },
         { q: "Bolehkah anda pasang aircond di kondominium?", a: "Ya. Kami menyelaras dengan pengurusan kondominium untuk waktu kerja, tempahan lif dan pematuhan peraturan bangunan." },
       ],
-      metaTitle: "Pemasangan Aircond KL & Selangor — Dari RM 259",
-      metaDesc: "Pemasangan aircond profesional di KL & Selangor. Unit dinding dari RM 259, kaset siling dari RM 377. Pemasangan sahaja, unit tidak termasuk.",
+      metaTitle: "Pemasangan Aircond — Dari RM 259",
+ metaDesc: "Pemasangan aircond profesional. Unit dinding dari RM 259, kaset siling dari RM 377. Pemasangan sahaja, unit tidak termasuk.",
     },
     zh: {
       name: "空调安装",
@@ -9548,8 +9548,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "安装包含哪些内容？", a: "7 英尺铜管、保温棉、电线、排水管、支架、真空泵调试与制冷运行测试。" },
         { q: "能在公寓安装空调吗？", a: "可以。我们会与公寓管理处协调作业时间、电梯预约并遵守大楼规定。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪空调安装 — 从 RM 259 起",
-      metaDesc: "吉隆坡与雪兰莪专业空调安装。挂壁机从 RM 259 起、天花卡式从 RM 377 起。仅含安装，不含主机。",
+      metaTitle: "空调安装 — 从 RM 259 起",
+ metaDesc: "专业空调安装。挂壁机从 RM 259 起、天花卡式从 RM 377 起。仅含安装，不含主机。",
     },
   },
   "aircon/repair": {
@@ -9576,8 +9576,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah alat ganti anda bergaransi?", a: "Ya, semua alat ganti seperti kapasitor, motor dan papan PCB membawa jaminan 3 bulan." },
         { q: "Bolehkah anda membaiki semua jenama aircond?", a: "Ya, kami membaiki semua 20 jenama utama dalam model inverter dan bukan inverter." },
       ],
-      metaTitle: "Pembaikan Aircond KL & Selangor — Dari RM 114",
-      metaDesc: "Pembaikan aircond di KL & Selangor. Diagnosis dari RM 114, alat ganti dari RM 195 hingga RM 1,040. Jaminan 3 bulan alat ganti, 1 bulan kerja.",
+      metaTitle: "Pembaikan Aircond — Dari RM 114",
+ metaDesc: "Pembaikan aircond. Diagnosis dari RM 114, alat ganti dari RM 195 hingga RM 1,040. Jaminan 3 bulan alat ganti, 1 bulan kerja.",
     },
     zh: {
       name: "空调维修",
@@ -9602,8 +9602,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "你们的配件有保修吗？", a: "有，电容、电机、PCB 主板等配件均享有 3 个月保修。" },
         { q: "所有品牌的空调都能修吗？", a: "能，我们维修全部 20 个主流品牌的变频与非变频机型。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪空调维修 — 从 RM 114 起",
-      metaDesc: "吉隆坡与雪兰莪空调维修。诊断从 RM 114 起，配件从 RM 195 至 RM 1,040。配件 3 个月保修、工艺 1 个月保修。",
+      metaTitle: "空调维修 — 从 RM 114 起",
+ metaDesc: "空调维修。诊断从 RM 114 起，配件从 RM 195 至 RM 1,040。配件 3 个月保修、工艺 1 个月保修。",
     },
   },
   "aircon/ceiling-cassette": {
@@ -9630,8 +9630,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah anda servis kaset di pejabat dan kedai?", a: "Ya, kami servis kaset siling untuk pejabat, kedai runcit dan restoran, termasuk penjadualan selepas waktu kerja." },
         { q: "Mengapa kaset saya bocor air dari siling?", a: "Selalunya kerana pam saliran gagal atau apungan tersumbat. Kami memeriksa dan membaiki pam saliran untuk menghentikan kebocoran." },
       ],
-      metaTitle: "Servis Kaset Siling Aircond KL & Selangor — Dari RM 195",
-      metaDesc: "Servis kaset siling aircond komersial di KL & Selangor. Servis asas dari RM 195, cucian kimia dari RM 286, pemasangan dari RM 455.",
+      metaTitle: "Servis Kaset Siling Aircond — Dari RM 195",
+ metaDesc: "Servis kaset siling aircond komersial. Servis asas dari RM 195, cucian kimia dari RM 286, pemasangan dari RM 455.",
     },
     zh: {
       name: "天花卡式空调",
@@ -9656,8 +9656,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "你们保养办公室和商铺的卡式机吗？", a: "保养，我们为办公室、零售商铺和餐厅保养卡式机，包括下班后时段安排。" },
         { q: "为什么我的卡式机从天花板漏水？", a: "通常是排水泵故障或浮子开关堵塞。我们检查并维修排水泵以止住漏水。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪天花卡式空调保养 — 从 RM 195 起",
-      metaDesc: "吉隆坡与雪兰莪商用天花卡式空调保养。基本保养从 RM 195 起、化学清洗从 RM 286 起、安装从 RM 455 起。",
+      metaTitle: "天花卡式空调保养 — 从 RM 195 起",
+ metaDesc: "商用天花卡式空调保养。基本保养从 RM 195 起、化学清洗从 RM 286 起、安装从 RM 455 起。",
     },
   },
   "aircon/dismantling-and-relocation": {
@@ -9684,8 +9684,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah paip tembaga baru diperlukan?", a: "Bergantung pada jarak lokasi baharu. Tembaga tambahan melebihi 7 kaki dikenakan caj setiap kaki." },
         { q: "Berapa lama pindahan aircond mengambil masa?", a: "Pindahan berdekatan biasanya mengambil masa 2 hingga 3 jam, manakala pindahan lokasi berbeza bergantung pada jarak." },
       ],
-      metaTitle: "Pindah Aircond KL & Selangor — Dari RM 117",
-      metaDesc: "Pembongkaran dan pindahan aircond di KL & Selangor. Bongkar sahaja dari RM 117, pindahan berdekatan dari RM 325, lokasi berbeza dari RM 455.",
+      metaTitle: "Pindah Aircond — Dari RM 117",
+ metaDesc: "Pembongkaran dan pindahan aircond. Bongkar sahaja dari RM 117, pindahan berdekatan dari RM 325, lokasi berbeza dari RM 455.",
     },
     zh: {
       name: "空调拆除与搬迁",
@@ -9710,8 +9710,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "需要新的铜管吗？", a: "视新位置的距离而定。超过 7 英尺的铜管按每英尺另计。" },
         { q: "空调搬迁要多久？", a: "就近搬迁通常 2–3 小时，异地搬迁视距离而定。" },
       ],
-      metaTitle: "吉隆坡与雪兰莪空调搬迁 — 从 RM 117 起",
-      metaDesc: "吉隆坡与雪兰莪空调拆除与搬迁。仅拆除从 RM 117 起、就近搬迁从 RM 325 起、异地从 RM 455 起。",
+      metaTitle: "空调搬迁 — 从 RM 117 起",
+ metaDesc: "空调拆除与搬迁。仅拆除从 RM 117 起、就近搬迁从 RM 325 起、异地从 RM 455 起。",
     },
   },
 
@@ -9719,7 +9719,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
   "house-renovation/semi-d-renovation": {
     ms: {
       name: "Pengubahsuaian Rumah Semi-D",
-      tagline: "Pengubahsuaian Semi-D dengan modifikasi struktur, porch kereta, sambungan dapur dan kemasan interior menyeluruh di KL & Selangor. Dari RM 35,000.",
+ tagline: "Pengubahsuaian Semi-D dengan modifikasi struktur, porch kereta, sambungan dapur dan kemasan interior menyeluruh. Dari RM 35,000.",
       description:
         "Rumah Semi-D menawarkan ruang sisi dan belakang yang boleh dimanfaatkan sepenuhnya. Pakej pengubahsuaian Semi-D kami merangkumi modifikasi struktur seperti pembukaan dinding dan penyusunan semula ruang, pembinaan porch kereta, sambungan dapur belakang, serta kemasan interior penuh — jubin, siling plaster, kabinet dapur, kabinet bilik tidur, elektrik, paip dan pengecatan. Projek dikendalikan sebagai satu kontrak dengan jadual jelas, penyelarasan antara pasukan struktur, elektrik dan pertukangan, serta pemeriksaan bersama di setiap peringkat. Harga bermula dari RM 35,000 mengikut skop sebenar selepas tinjauan tapak.",
       highlights: [
@@ -9742,12 +9742,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah kami terus tinggal di rumah semasa kerja?", a: "Boleh untuk fasa kemasan, tetapi fasa perobohan dan struktur lebih sesuai dilakukan semasa rumah kosong kerana habuk dan bunyi bising. Kami boleh menyusun jadual berperingkat untuk memudahkan urusan anda." },
         { q: "Berapa lama projek pengubahsuaian Semi-D mengambil masa?", a: "Tempoh bergantung pada skop — projek dengan sambungan dan kerja struktur mengambil masa lebih lama daripada pengubahsuaian kemasan sahaja. Jadual terperinci diberikan bersama sebut harga." },
       ],
-      metaTitle: "Pengubahsuaian Rumah Semi-D KL & Selangor | Dari RM35k",
-      metaDesc: "Pengubahsuaian Semi-D di KL & Selangor: modifikasi struktur, porch kereta, sambungan dapur dan kemasan interior penuh. Dari RM 35,000. Sebut harga selepas tinjauan.",
+      metaTitle: "Pengubahsuaian Rumah Semi-D | Dari RM35k",
+ metaDesc: "Pengubahsuaian Semi-D : modifikasi struktur, porch kereta, sambungan dapur dan kemasan interior penuh. Dari RM 35,000. Sebut harga selepas tinjauan.",
     },
     zh: {
       name: "半独立式住宅翻新",
-      tagline: "吉隆坡与雪兰莪半独立式（Semi-D）住宅翻新：结构改动、车棚、厨房扩建与全面室内饰面。从 RM 35,000 起。",
+ tagline: "半独立式（Semi-D）住宅翻新：结构改动、车棚、厨房扩建与全面室内饰面。从 RM 35,000 起。",
       description:
         "半独立式住宅拥有可充分利用的侧面与后方空间。我们的Semi-D翻新方案涵盖结构改动（如开墙与空间重组）、车棚建造、后厨房扩建，以及全面室内饰面——瓷砖、石膏天花、厨柜、衣柜、水电与油漆。项目以单一合同管理，工期清晰，结构、机电与木工团队统一协调，并在每个阶段进行联合验收。价格从 RM 35,000 起，实地勘察后按实际工程量精确报价。",
       highlights: [
@@ -9770,15 +9770,15 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "施工期间可以继续住在里面吗？", a: "饰面阶段可以，但拆除与结构阶段因粉尘与噪音，较适合在空房状态下进行。我们可安排分阶段施工以减少影响。" },
         { q: "Semi-D翻新工期需要多久？", a: "视工程范围而定——含扩建与结构工程的项目比纯饰面翻新耗时更长。详细工期表会随报价一并提供。" },
       ],
-      metaTitle: "吉隆坡半独立式住宅翻新 | 从RM35k起",
-      metaDesc: "吉隆坡与雪兰莪Semi-D住宅翻新：结构改动、车棚、厨房扩建、全面室内饰面。从 RM 35,000 起。勘察后报价，WhatsApp咨询。",
+      metaTitle: "半独立式住宅翻新 | 从RM35k起",
+ metaDesc: "Semi-D住宅翻新：结构改动、车棚、厨房扩建、全面室内饰面。从 RM 35,000 起。勘察后报价，WhatsApp咨询。",
     }
   },
 
   "house-renovation/bungalow-renovation": {
     ms: {
       name: "Pengubahsuaian Banglo",
-      tagline: "Pemulihan penuh banglo di KL & Selangor merangkumi fasad, bumbung, ruang luar, interior dan naik taraf M&E. Dari RM 60,000.",
+ tagline: "Pemulihan penuh banglo di merangkumi fasad, bumbung, ruang luar, interior dan naik taraf M&E. Dari RM 60,000.",
       description:
         "Banglo memerlukan pendekatan pengubahsuaian menyeluruh kerana skopnya meliputi keseluruhan bangunan dan kawasan luar. Pakej pemulihan banglo kami merangkumi penjanaan semula fasad, kerja bumbung, pembangunan ruang luar seperti porch dan kawasan perkerasan, pengubahsuaian interior penuh untuk semua tingkat, serta naik taraf sistem M&E termasuk pendawaian, paip dan pencahayaan. Projek besar seperti ini dikendalikan dengan pelan induk berperingkat, kawalan bajet yang ketat dan laporan kemajuan berterusan supaya setiap fasa disiapkan mengikut jadual. Harga bermula dari RM 60,000 mengikut keluasan dan skop sebenar.",
       highlights: [
@@ -9801,12 +9801,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah projek dibahagi kepada fasa?", a: "Ya, banglo biasanya diubah suai secara berperingkat — contohnya fasad dan bumbung dahulu, diikuti tingkat bawah kemudian tingkat atas. Fasa menjadikan bajet lebih terkawal dan rumah boleh dihuni sebahagiannya." },
         { q: "Adakah naik taraf M&E termasuk dalam pakej?", a: "Ya, naik taraf pendawaian, paip dan pencahayaan boleh dimasukkan dalam pelan induk. Untuk banglo lama, kami mengesyorkan penilaian sistem sedia ada sebelum kerja kemasan bermula." },
       ],
-      metaTitle: "Pengubahsuaian Banglo KL & Selangor | Dari RM60k",
-      metaDesc: "Pemulihan penuh banglo di KL & Selangor: fasad, bumbung, ruang luar, interior dan naik taraf M&E. Dari RM 60,000. Pelan berperingkat. Sebut harga percuma.",
+      metaTitle: "Pengubahsuaian Banglo | Dari RM60k",
+ metaDesc: "Pemulihan penuh banglo : fasad, bumbung, ruang luar, interior dan naik taraf M&E. Dari RM 60,000. Pelan berperingkat. Sebut harga percuma.",
     },
     zh: {
       name: "独栋洋房翻新",
-      tagline: "吉隆坡与雪兰莪独栋洋房（Banglo）全面翻新：外立面、屋顶、户外空间、室内与机电升级。从 RM 60,000 起。",
+ tagline: "独栋洋房（Banglo）全面翻新：外立面、屋顶、户外空间、室内与机电升级。从 RM 60,000 起。",
       description:
         "独栋洋房的翻新范围覆盖整栋建筑与户外区域，需要整体性的方案。我们的洋房翻新方案包括外立面改造、屋顶工程、 porch 车棚与铺装等户外空间打造、全楼层室内翻新，以及电线、水管与照明等机电系统升级。此类大型项目以分阶段总控计划管理，预算严格把控，并持续汇报进度，确保每个阶段按期完成。价格从 RM 60,000 起，视实际面积与工程范围而定。",
       highlights: [
@@ -9829,15 +9829,15 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "项目可以分期进行吗？", a: "可以。洋房翻新通常分期实施——例如先做立面与屋顶，再楼下后楼上。分期让预算更可控，房屋也可部分居住。" },
         { q: "机电升级包含在方案内吗？", a: "可以纳入总控计划。对于老旧洋房，我们建议在饰面开工前先评估现有系统。" },
       ],
-      metaTitle: "吉隆坡独栋洋房翻新 | 从RM60k起",
-      metaDesc: "吉隆坡与雪兰莪洋房全面翻新：外立面、屋顶、户外、室内与机电升级。从 RM 60,000 起。分阶段施工，免费报价。",
+      metaTitle: "独栋洋房翻新 | 从RM60k起",
+ metaDesc: "洋房全面翻新：外立面、屋顶、户外、室内与机电升级。从 RM 60,000 起。分阶段施工，免费报价。",
     }
   },
 
   "house-renovation/apartment-renovation": {
     ms: {
       name: "Pengubahsuaian Apartmen",
-      tagline: "Pengubahsuaian interior apartmen dengan pematuhan JMB, kalis air, jubin dan pengecatan di KL & Selangor. Dari RM 18,000.",
+ tagline: "Pengubahsuaian interior apartmen dengan pematuhan JMB, kalis air, jubin dan pengecatan. Dari RM 18,000.",
       description:
         "Mengubah suai unit apartmen memerlukan pematuhan kepada peraturan pengurusan bangunan (JMB/MC) — borang kebenaran, deposit, waktu kerja dan laluan pelupusan serpihan. Pakej pengubahsuaian apartmen kami merangkumi pengurusan penyerahan kepada pengurusan, perlindungan lif dan koridor, kalis air bilik mandi sebelum kerja jubin, pemasangan jubin dan siling, kabinet dapur, kerja elektrik dan paip, serta pengecatan penuh. Semua kerja dijadualkan mengikut waktu yang dibenarkan pengurusan supaya jiran tidak terganggu. Harga bermula dari RM 18,000 mengikut keluasan unit dan skop yang dipilih.",
       highlights: [
@@ -9860,12 +9860,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah semua kerja bising boleh dilakukan?", a: "Kerja perobohan dan bising hanya dijalankan dalam waktu yang dibenarkan oleh pengurusan, biasanya hari bekerja. Kami merancang jadual mengikut had ini supaya projek tetap lancar." },
         { q: "Bolehkah susun atur paip bilik mandi diubah?", a: "Perubahan kedudukan paip boleh dilakukan bergantung pada struktur slab dan peraturan bangunan. Kami menilai kemungkinan semasa tinjauan sebelum memasukkannya dalam sebut harga." },
       ],
-      metaTitle: "Pengubahsuaian Apartmen KL & Selangor | Dari RM18k",
-      metaDesc: "Pengubahsuaian apartmen di KL & Selangor: pematuhan JMB, kalis air, jubin, kabinet dan pengecatan. Dari RM 18,000. Sebut harga percuma di WhatsApp.",
+      metaTitle: "Pengubahsuaian Apartmen | Dari RM18k",
+ metaDesc: "Pengubahsuaian apartmen : pematuhan JMB, kalis air, jubin, kabinet dan pengecatan. Dari RM 18,000. Sebut harga percuma di WhatsApp.",
     },
     zh: {
       name: "公寓单元翻新",
-      tagline: "吉隆坡与雪兰莪公寓单元室内翻新：JMB合规、防水、贴砖与油漆。从 RM 18,000 起。",
+ tagline: "公寓单元室内翻新：JMB合规、防水、贴砖与油漆。从 RM 18,000 起。",
       description:
         "公寓单元翻新必须遵守管理处（JMB/MC）规定——装修申请表、押金、施工时段与垃圾清运路线。我们的公寓翻新方案涵盖向管理处呈报审批、电梯与走廊保护、贴砖前的卫生间防水、瓷砖与天花安装、厨柜、水电工程以及全面油漆。所有工序按管理处允许的时段安排，避免打扰邻居。价格从 RM 18,000 起，视单元面积与所选范围而定。",
       highlights: [
@@ -9888,8 +9888,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "所有噪音工程都能做吗？", a: "拆除与噪音工程仅在管理处允许的时段进行（通常为工作日）。我们会按此限制编排进度，确保项目顺利。" },
         { q: "卫生间水管位置可以改吗？", a: "视楼板结构与管理处规定而定。勘察时我们会先评估可行性，再将其纳入报价。" },
       ],
-      metaTitle: "吉隆坡公寓翻新 | 从RM18k起",
-      metaDesc: "吉隆坡与雪兰莪公寓单元翻新：JMB合规、防水、贴砖、橱柜与油漆。从 RM 18,000 起。WhatsApp免费报价。",
+      metaTitle: "公寓翻新 | 从RM18k起",
+ metaDesc: "公寓单元翻新：JMB合规、防水、贴砖、橱柜与油漆。从 RM 18,000 起。WhatsApp免费报价。",
     }
   },
 
@@ -10038,8 +10038,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama proses penggantian jubin mengambil masa?", a: "Bagi bilik mandi atau dapur standard, kerja biasanya mengambil beberapa hari bekerja termasuk pemecahan, screed, kalis air dan pemasangan. Keluasan lebih besar memerlukan tempoh lebih panjang." },
         { q: "Adakah serpihan jubin dilupuskan oleh anda?", a: "Ya, pelupusan serpihan termasuk dalam sebut harga. Serpihan dikumpul setiap hari dan dibawa keluar mengikut kaedah pelupusan yang betul supaya rumah kekal selamat dan bersih." },
       ],
-      metaTitle: "Penggantian Jubin & Pemecahan Jubin KL | Dari RM18/sqft",
-      metaDesc: "Ganti jubin lama di KL & Selangor: pemecahan terkawal, screed, kalis air, jubin baru dan pelupusan serpihan. Dari RM 18/sq ft. Sebut harga percuma.",
+      metaTitle: "Penggantian Jubin & Pemecahan Jubin | Dari RM18/sqft",
+ metaDesc: "Ganti jubin lama : pemecahan terkawal, screed, kalis air, jubin baru dan pelupusan serpihan. Dari RM 18/sq ft. Sebut harga percuma.",
     },
     zh: {
       name: "地面瓷砖更换与拆除",
@@ -10066,17 +10066,17 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "换砖工期需要多久？", a: "标准卫生间或厨房通常需要几个工作日，包括拆除、找平、防水与铺贴。面积更大工期相应延长。" },
         { q: "瓷砖碎料由你们清运吗？", a: "是的，碎料清运已包含在报价内。碎料每日收集并按规定方式运出，保持家中安全整洁。" },
       ],
-      metaTitle: "吉隆坡换砖拆砖 | 从RM18/sqft起",
-      metaDesc: "吉隆坡与雪兰莪旧砖更换：受控拆除、找平、防水、新砖铺贴与碎料清运。从 RM 18/sq ft 起。免费报价。",
+      metaTitle: "换砖拆砖 | 从RM18/sqft起",
+ metaDesc: "旧砖更换：受控拆除、找平、防水、新砖铺贴与碎料清运。从 RM 18/sq ft 起。免费报价。",
     }
   },
 
   "tiling/porcelain-tiles-installation": {
     ms: {
       name: "Pemasangan Jubin Porselin",
-      tagline: "Jubin porselin homogen matte, berkilat, rupa kayu dan rupa batu dengan tepi rectified untuk jarak jisim halus. Dari RM 16 / sq ft.",
+      tagline: "Jubin porselin homogen matte, berkilat, rupa kayu dan rupa batu dengan tepi rectified untuk jarak jisim halus. Dari RM 18 / sq ft.",
       description:
-        "Jubin porselin homogen adalah pilihan popular untuk rumah Malaysia kerana tahap penyerapan air yang rendah dan ketahanan yang tinggi. Kami memasang jubin porselin dalam pelbagai kemasan — matte yang tidak licin, berkilat yang mewah, rupa kayu untuk suasana hangat dan rupa batu untuk kesan semula jadi. Jubin bertepi rectified membolehkan jarak jisim halus dan seragam untuk paparan moden yang kemas. Pemasangan merangkumi penyediaan permukaan, pemadanan corak antara keping, klip perata untuk jubin besar, serta grout warna sepadan. Harga bermula dari RM 16 / sq ft.",
+ "Jubin porselin homogen adalah pilihan popular untuk rumah kerana tahap penyerapan air yang rendah dan ketahanan yang tinggi. Kami memasang jubin porselin dalam pelbagai kemasan — matte yang tidak licin, berkilat yang mewah, rupa kayu untuk suasana hangat dan rupa batu untuk kesan semula jadi. Jubin bertepi rectified membolehkan jarak jisim halus dan seragam untuk paparan moden yang kemas. Pemasangan merangkumi penyediaan permukaan, pemadanan corak antara keping, ip perata untuk jubin besar, serta grout warna sepadan. Harga bermula dari RM 18 / sq ft.",
       highlights: [
         "Jubin porselin homogen dengan penyerapan air rendah",
         "Kemasan matte, berkilat, rupa kayu dan rupa batu",
@@ -10092,18 +10092,18 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "Apakah beza jubin porselin dan seramik?", a: "Jubin porselin dibakar pada suhu lebih tinggi menjadikannya lebih padat dengan penyerapan air lebih rendah — sesuai untuk kawasan basah dan lalu lintas tinggi. Jubin seramik lebih nipis dan sesuai untuk dinding serta kawasan kering." },
-        { q: "Berapa kos pemasangan jubin porselin?", a: "Harga pemasangan bermula dari RM 16 / sq ft. Harga jubin itu sendiri berbeza mengikut jenama dan kemasan yang anda pilih — kami boleh nasihatkan pilihan mengikut bajet." },
+        { q: "Berapa kos pemasangan jubin porselin?", a: "Harga pemasangan bermula dari RM 18 / sq ft. Harga jubin itu sendiri berbeza mengikut jenama dan kemasan yang anda pilih — kami boleh nasihatkan pilihan mengikut bajet." },
         { q: "Adakah jubin rupa kayu sesuai untuk bilik mandi?", a: "Jubin porselin rupa kayu dengan kemasan matte sesuai untuk bilik mandi kerana teksturnya memberikan cengkaman lebih baik berbanding permukaan berkilat. Kami cadangkan grout epoxy untuk kawasan basah." },
         { q: "Adakah jarak jisim halus mungkin dengan semua jubin?", a: "Jarak 1.5–2mm hanya sesuai untuk jubin bertepi rectified kerana tepinya lurus dan seragam. Jubin tepi biasa memerlukan jarak lebih lebar untuk menampung variasi saiz." },
       ],
-      metaTitle: "Pemasangan Jubin Porselin KL & Selangor | Dari RM16/sqft",
-      metaDesc: "Pasang jubin porselin homogen di KL & Selangor: matte, berkilat, rupa kayu, rupa batu, tepi rectified. Dari RM 16/sq ft. Sebut harga percuma.",
+      metaTitle: "Pemasangan Jubin Porselin | Dari RM 18/sqft",
+ metaDesc: "Pasang jubin porselin homogen : matte, berkilat, rupa kayu, rupa batu, tepi rectified. Dari RM 18/sq ft. Sebut harga percuma.",
     },
     zh: {
       name: "抛光砖铺贴",
-      tagline: "通体抛光砖，哑光、亮光、木纹与石纹饰面，倒角边可做窄缝铺贴。从 RM 16 / sq ft 起。",
+      tagline: "通体抛光砖，哑光、亮光、木纹与石纹饰面，倒角边可做窄缝铺贴。从 RM 18 / sq ft 起。",
       description:
-        "通体抛光砖因吸水率低、耐用性高，是马来西亚家庭的热门选择。我们铺贴多种饰面的抛光砖——防滑的哑光、气派的亮光、温馨的木纹以及自然的石纹。倒角边（rectified）瓷砖可实现细窄均匀的留缝，呈现整洁的现代效果。铺贴服务包括基层处理、逐片对纹、大规格瓷砖找平器使用，以及配色美缝。价格从 RM 16 / sq ft 起。",
+ "通体抛光砖因吸水率低、耐用性高，是家庭的热门选择。我们铺贴多种饰面的抛光砖——防滑的哑光、气派的亮光、温馨的木纹以及自然的石纹。倒角边（rectified）瓷砖可实现细窄均匀的留缝，呈现整洁的现代效果。铺贴服务包括基层处理、逐片对纹、大规格瓷砖找平器使用，以及配色美缝。价格从 RM 18 / sq ft 起。",
       highlights: [
         "通体抛光砖，吸水率低",
         "哑光、亮光、木纹与石纹饰面可选",
@@ -10119,21 +10119,21 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "抛光砖和陶瓷砖有什么区别？", a: "抛光砖烧制温度更高，更致密、吸水率更低——适合湿区与高人流区域。陶瓷砖较薄，适合墙面与干燥区域。" },
-        { q: "抛光砖铺贴要多少钱？", a: "铺贴价格从 RM 16 / sq ft 起。瓷砖本身的价格视品牌与饰面而定——我们可以按预算给出建议。" },
+        { q: "抛光砖铺贴要多少钱？", a: "铺贴价格从 RM 18 / sq ft 起。瓷砖本身的价格视品牌与饰面而定——我们可以按预算给出建议。" },
         { q: "木纹砖适合卫生间吗？", a: "哑光木纹抛光砖适合卫生间，比亮光面抓地力更好。湿区我们建议搭配环氧美缝。" },
         { q: "所有瓷砖都能窄缝铺贴吗？", a: "1.5–2mm 窄缝只适合倒角边瓷砖，因其边缘平直均匀。普通边瓷砖需留较宽缝以容忍尺寸误差。" },
       ],
-      metaTitle: "吉隆坡抛光砖铺贴 | 从RM16/sqft起",
-      metaDesc: "吉隆坡与雪兰莪通体抛光砖铺贴：哑光、亮光、木纹、石纹，倒角窄缝。从 RM 16/sq ft 起。免费报价。",
+      metaTitle: "抛光砖铺贴 | 从RM 18/sqft起",
+ metaDesc: "通体抛光砖铺贴：哑光、亮光、木纹、石纹，倒角窄缝。从 RM 18/sq ft 起。免费报价。",
     }
   },
 
   "tiling/ceramic-tiles-installation": {
     ms: {
       name: "Pemasangan Jubin Seramik",
-      tagline: "Jubin seramik dinding dan lantai untuk bilik mandi, dapur dan balkoni dengan grout sepadan warna. Dari RM 14 / sq ft.",
+      tagline: "Jubin seramik dinding dan lantai untuk bilik mandi, dapur dan balkoni dengan grout sepadan warna. Dari RM 18 / sq ft.",
       description:
-        "Jubin seramik kekal sebagai pilihan ekonomi dan serba boleh untuk dinding dan lantai rumah Malaysia. Kami memasang jubin seramik untuk bilik mandi, dapur, balkoni dan ruang basah lain dengan pemilihan pelekat dan grout yang sesuai — grout warna sepadan untuk paparan kemas, atau grout epoxy di kawasan yang kerap basah untuk ketahanan kotoran lebih baik. Pemasangan merangkumi penyediaan permukaan, aras dan cerun yang betul untuk saliran, pemotongan kemas di penjuru dan paip, serta silikon anti-kulat di sendi basah. Harga bermula dari RM 14 / sq ft.",
+ "Jubin seramik kekal sebagai pilihan ekonomi dan serba boleh untuk dinding dan lantai rumah. Kami memasang jubin seramik untuk bilik mandi, dapur, balkoni dan ruang basah lain dengan pemilihan pelekat dan grout yang sesuai — grout warna sepadan untuk paparan kemas, atau grout epoxy di kawasan yang kerap basah untuk ketahanan kotoran lebih baik. Pemasangan merangkumi penyediaan permukaan, aras dan cerun yang betul untuk saliran, pemotongan kemas di penjuru dan paip, serta silikon anti-kulat di sendi basah. Harga bermula dari RM 18 / sq ft.",
       highlights: [
         "Jubin seramik dinding dan lantai yang ekonomi dan serba boleh",
         "Grout sepadan warna atau grout epoxy untuk kawasan basah",
@@ -10148,19 +10148,19 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "Grout & Penamat", desc: "Grout disapu selepas pemendekan, diikuti silikon anti-kulat pada sendi basah dan pembersihan akhir." },
       ],
       faqs: [
-        { q: "Berapa kos pemasangan jubin seramik?", a: "Harga bermula dari RM 14 / sq ft untuk pemasangan. Kos keseluruhan bergantung pada keluasan, saiz jubin dan jenis grout yang dipilih." },
+        { q: "Berapa kos pemasangan jubin seramik?", a: "Harga bermula dari RM 18 / sq ft untuk pemasangan. Kos keseluruhan bergantung pada keluasan, saiz jubin dan jenis grout yang dipilih." },
         { q: "Adakah jubin seramik sesuai untuk lantai bilik mandi?", a: "Ya, dengan pemilihan kemasan bertekstur atau matte yang tidak licin apabila basah. Kami juga memastikan cerun lantai ke longkang cukup supaya air tidak bertakung." },
         { q: "Grout biasa atau epoxy lebih baik?", a: "Grout biasa ekonomi dan sesuai untuk kawasan kering. Grout epoxy lebih tahan kotoran dan air, jadi kami mengesyorkannya untuk bilik mandi dan dapur yang kerap basah." },
         { q: "Bolehkah jubin seramik dipasang di atas jubin lama?", a: "Pemasangan atas jubin lama kadangkala boleh dilakukan jika jubin lama masih melekat kukuh, tetapi ia menaikkan aras lantai. Pemecahan jubin lama memberikan hasil lebih kemas dan tahan lama." },
       ],
-      metaTitle: "Pemasangan Jubin Seramik KL & Selangor | Dari RM14/sqft",
-      metaDesc: "Pasang jubin seramik dinding dan lantai di KL & Selangor untuk bilik mandi, dapur dan balkoni. Dari RM 14/sq ft. Grout sepadan warna. Sebut harga percuma.",
+      metaTitle: "Pemasangan Jubin Seramik | Dari RM 18/sqft",
+ metaDesc: "Pasang jubin seramik dinding dan lantai untuk bilik mandi, dapur dan balkoni. Dari RM 18/sq ft. Grout sepadan warna. Sebut harga percuma.",
     },
     zh: {
       name: "陶瓷砖铺贴",
-      tagline: "浴室、厨房与阳台墙地陶瓷砖铺贴，配色美缝。从 RM 14 / sq ft 起。",
+      tagline: "浴室、厨房与阳台墙地陶瓷砖铺贴，配色美缝。从 RM 18 / sq ft 起。",
       description:
-        "陶瓷砖一直是马来西亚家庭墙面与地面经济实用的选择。我们为卫生间、厨房、阳台及其他湿区铺贴陶瓷砖，选用合适的粘结剂与美缝剂——配色美缝呈现整洁效果，常湿区域可用环氧美缝增强抗污性。铺贴包括基层处理、地面找平与排水坡度、转角与管道处的精细切割，以及湿缝处的防霉硅胶收口。价格从 RM 14 / sq ft 起。",
+ "陶瓷砖一直是家庭墙面与地面经济实用的选择。我们为卫生间、厨房、阳台及其他湿区铺贴陶瓷砖，选用合适的粘结剂与美缝剂——配色美缝呈现整洁效果，常湿区域可用环氧美缝增强抗污性。铺贴包括基层处理、地面找平与排水坡度、转角与管道处的精细切割，以及湿缝处的防霉硅胶收口。价格从 RM 18 / sq ft 起。",
       highlights: [
         "经济实用的墙地陶瓷砖",
         "配色美缝，湿区可选环氧美缝",
@@ -10175,13 +10175,13 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "美缝与收口", desc: "初凝后做美缝，湿缝打防霉硅胶，最后清理现场。" },
       ],
       faqs: [
-        { q: "陶瓷砖铺贴要多少钱？", a: "铺贴价格从 RM 14 / sq ft 起。总费用取决于面积、瓷砖尺寸与所选美缝类型。" },
+        { q: "陶瓷砖铺贴要多少钱？", a: "铺贴价格从 RM 18 / sq ft 起。总费用取决于面积、瓷砖尺寸与所选美缝类型。" },
         { q: "陶瓷砖适合卫生间地面吗？", a: "适合，选哑光或带纹理饰面，湿水不滑。我们同时确保地面坡度足够，水不积存。" },
         { q: "普通美缝和环氧美缝哪个好？", a: "普通美缝经济，适合干燥区域。环氧美缝更抗污防水，卫生间与厨房等常湿区域我们建议用环氧。" },
         { q: "可以直接在旧砖上铺贴吗？", a: "旧砖粘结牢固时有时可行，但会抬高地面标高。拆除旧砖铺贴效果更平整持久。" },
       ],
-      metaTitle: "吉隆坡陶瓷砖铺贴 | 从RM14/sqft起",
-      metaDesc: "吉隆坡与雪兰莪浴室、厨房、阳台墙地陶瓷砖铺贴，配色美缝。从 RM 14/sq ft 起。WhatsApp免费报价。",
+      metaTitle: "陶瓷砖铺贴 | 从RM 18/sqft起",
+ metaDesc: "浴室、厨房、阳台墙地陶瓷砖铺贴，配色美缝。从 RM 18/sq ft 起。WhatsApp免费报价。",
     }
   },
 
@@ -10210,8 +10210,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bagaimana mozek dipasang dengan rata?", a: "Mozek datang dalam sheet dengan backing mesh yang mengekalkan jarak antara keping. Dinding yang rata, pelekat yang betul dan pemadanan sheet demi sheet memastikan hasil akhir rata tanpa gelombang." },
         { q: "Bolehkah mozek digunakan di bilik mandi yang basah?", a: "Boleh — mozek kaca dan porselin tidak menyerap air. Untuk kawasan pancuran, kami pastikan grout dan silikon digunakan dengan teliti supaya air tidak menembusi sendi." },
       ],
-      metaTitle: "Pemasangan Jubin Mozek KL & Selangor | Dari RM22/sqft",
-      metaDesc: "Pasang mozek kaca, porselin dan batu di KL & Selangor untuk backsplash, niche pancuran dan dinding ciri. Dari RM 22/sq ft. Sebut harga percuma.",
+      metaTitle: "Pemasangan Jubin Mozek | Dari RM22/sqft",
+ metaDesc: "Pasang mozek kaca, porselin dan batu untuk backsplash, niche pancuran dan dinding ciri. Dari RM 22/sq ft. Sebut harga percuma.",
     },
     zh: {
       name: "马赛克瓷砖铺贴",
@@ -10237,8 +10237,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "马赛克怎样铺才平整？", a: "马赛克以网背成张出厂，颗粒间距固定。墙面平整、粘结剂合适加上逐张对纹，才能保证成品无波浪。" },
         { q: "马赛克能用在湿区卫生间吗？", a: "可以——玻璃与陶瓷马赛克不吸水。淋浴区我们会细致处理美缝与硅胶，确保水不从缝隙渗入。" },
       ],
-      metaTitle: "吉隆坡马赛克铺贴 | 从RM22/sqft起",
-      metaDesc: "吉隆坡与雪兰莪玻璃、陶瓷、石材马赛克铺贴：挡水板、淋浴壁龛、背景墙。从 RM 22/sq ft 起。免费报价。",
+      metaTitle: "马赛克铺贴 | 从RM22/sqft起",
+ metaDesc: "玻璃、陶瓷、石材马赛克铺贴：挡水板、淋浴壁龛、背景墙。从 RM 22/sq ft 起。免费报价。",
     }
   },
 
@@ -10267,8 +10267,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah kalis air diperlukan untuk dinding juga?", a: "Ya, kawasan pancuran dinding perlu dilapisi membran kerana air meresap melalui sendi jubin dan grout, bukan hanya lantai. Tinggi liputan bergantung pada reka bentuk bilik mandi anda." },
         { q: "Berapa lama kerja jubin dan kalis air bilik mandi?", a: "Termasuk masa pengeringan membran dan ujian kolam, sebuah bilik mandi standard biasanya mengambil kira-kira seminggu kerja. Kerja pecah jubin lama memanjangkan tempoh ini." },
       ],
-      metaTitle: "Jubin Bilik Mandi & Kalis Air KL | Dari RM18/sqft",
-      metaDesc: "Jubin bilik mandi dengan kalis air di KL & Selangor: membran 3 lapisan, ujian kolam 24 jam, cerun betul. Dari RM 18/sq ft. Sebut harga percuma.",
+      metaTitle: "Jubin Bilik Mandi & Kalis Air | Dari RM18/sqft",
+ metaDesc: "Jubin bilik mandi dengan kalis air : membran 3 lapisan, ujian kolam 24 jam, cerun betul. Dari RM 18/sq ft. Sebut harga percuma.",
     },
     zh: {
       name: "卫生间贴砖与防水",
@@ -10294,8 +10294,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "墙面也需要防水吗？", a: "需要。淋浴区墙面必须涂刷防水膜，因为水会透过砖缝与美缝渗入，不只是地面。覆盖高度视卫生间设计而定。" },
         { q: "卫生间防水贴砖工期多久？", a: "含防水膜干燥与蓄水测试，标准卫生间大约需一周。如需拆除旧砖，工期相应延长。" },
       ],
-      metaTitle: "吉隆坡卫生间贴砖防水 | 从RM18/sqft起",
-      metaDesc: "吉隆坡与雪兰莪卫生间贴砖防水：3层防水膜、24小时蓄水测试、正确坡度。从 RM 18/sq ft 起。免费报价。",
+      metaTitle: "卫生间贴砖防水 | 从RM18/sqft起",
+ metaDesc: "卫生间贴砖防水：3层防水膜、24小时蓄水测试、正确坡度。从 RM 18/sq ft 起。免费报价。",
     }
   },
 
@@ -10304,7 +10304,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       name: "Jubin Backsplash Dapur",
       tagline: "Backsplash dapur dengan jubin subway, mozek atau format besar dan seal silikon anti-kulat di semua sendi basah. Dari RM 18 / sq ft.",
       description:
-        "Backsplash melindungi dinding dapur daripada percikan minyak, sos dan air sambil memberikan identiti visual kepada ruang memasak. Kami memasang backsplash daripada jubin subway yang klasik, mozek yang ber tekstur atau jubin format besar yang minimum, dengan grout sepadan warna dan silikon anti-kulat di sendi yang kerap terkena air — di belakang singki dan berhampiran dapur. Pemasangan merangkumi pemotongan kemas di soket elektrik, penjuru dan tepi atas, serta pembersihan penuh selepas kerja. Harga bermula dari RM 18 / sq ft.",
+ "Backsplash melindungi dinding dapur daripada percikan minyak, sos dan air sambil memberikan identiti visual kepada ruang memasak. Kami memasang backsplash daripada jubin subway yang asik, mozek yang ber tekstur atau jubin format besar yang minimum, dengan grout sepadan warna dan silikon anti-kulat di sendi yang kerap terkena air — di belakang singki dan berhampiran dapur. Pemasangan merangkumi pemotongan kemas di soket elektrik, penjuru dan tepi atas, serta pembersihan penuh selepas kerja. Harga bermula dari RM 18 / sq ft.",
       highlights: [
         "Jubin subway, mozek atau format besar mengikut gaya dapur",
         "Grout sepadan warna untuk paparan yang kemas",
@@ -10324,8 +10324,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Apakah jubin paling mudah dibersihkan untuk backsplash?", a: "Jubin kaca dan jubin glossy dengan grout epoxy paling mudah disapu bersih daripada gris. Jubin matte dan bertekstur lebih sukar dibersihkan tetapi memberikan kesan yang berbeza." },
         { q: "Bolehkah backsplash dipasang tanpa merosakkan kabinet?", a: "Ya, kerja dilakukan dengan berhati-hati di sekeliling kabinet dan topeng pelindung digunakan. Jika kabinet belum dipasang, susunan kerja yang betul adalah backsplash dahulu atau selepas kabinet bawah mengikut kes." },
       ],
-      metaTitle: "Jubin Backsplash Dapur KL & Selangor | Dari RM18/sqft",
-      metaDesc: "Backsplash dapur di KL & Selangor: jubin subway, mozek atau format besar dengan grout sepadan dan silikon anti-kulat. Dari RM 18/sq ft. Sebut harga percuma.",
+      metaTitle: "Jubin Backsplash Dapur | Dari RM18/sqft",
+ metaDesc: "Backsplash dapur : jubin subway, mozek atau format besar dengan grout sepadan dan silikon anti-kulat. Dari RM 18/sq ft. Sebut harga percuma.",
     },
     zh: {
       name: "厨房挡水板贴砖",
@@ -10351,8 +10351,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "哪种挡水板砖最好清洁？", a: "亮光玻璃砖配环氧美缝最容易擦净油污。哑光与纹理砖较难清洁，但效果别有风味。" },
         { q: "贴挡水板会弄坏橱柜吗？", a: "不会，我们在橱柜周边小心施工并加保护膜。橱柜尚未安装时，正确的顺序是先贴挡水板或在地柜之后，视情况而定。" },
       ],
-      metaTitle: "吉隆坡厨房挡水板贴砖 | 从RM18/sqft起",
-      metaDesc: "吉隆坡与雪兰莪厨房挡水板贴砖：面包砖、马赛克或大板，配色美缝与防霉硅胶。从 RM 18/sq ft 起。免费报价。",
+      metaTitle: "厨房挡水板贴砖 | 从RM18/sqft起",
+ metaDesc: "厨房挡水板贴砖：面包砖、马赛克或大板，配色美缝与防霉硅胶。从 RM 18/sq ft 起。免费报价。",
     }
   },
 
@@ -10381,8 +10381,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama screed mengering sebelum jubin?", a: "Screed simen tradisional memerlukan masa pengeringan sebelum pemasangan jubin, manakala sebatian self-leveling mengering lebih cepat. Jadual sebenar diberikan mengikut produk yang digunakan dan kelembapan tapak." },
         { q: "Adakah self-leveling sesuai untuk semua lantai?", a: "Self-leveling sesuai untuk perbezaan aras kecil hingga sederhana dan sebagai persediaan untuk vinyl, SPC dan jubin. Untuk perbezaan besar atau cerun saliran, screed simen adalah pilihan yang tepat." },
       ],
-      metaTitle: "Pemerataan Lantai & Self-Leveling KL | Dari RM8/sqft",
-      metaDesc: "Ratakan lantai tidak rata di KL & Selangor: screed simen dan sebatian self-leveling sebelum jubin atau vinyl. Dari RM 8/sq ft. Sebut harga percuma.",
+      metaTitle: "Pemerataan Lantai & Self-Leveling | Dari RM8/sqft",
+ metaDesc: "Ratakan lantai tidak rata : screed simen dan sebatian self-leveling sebelum jubin atau vinyl. Dari RM 8/sq ft. Sebut harga percuma.",
     },
     zh: {
       name: "地面找平与自流平",
@@ -10408,8 +10408,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "找平层要干多久才能贴砖？", a: "传统水泥砂浆需养护干燥后才可铺砖，自流平干得更快。具体时间视所用产品与现场湿度而定，我们会给出明确工期。" },
         { q: "自流平适用于所有地面吗？", a: "自流平适合小到中等的高差校正，常作为 vinyl、SPC 与瓷砖的基层。高差大或需排水坡度时，水泥砂浆找平更合适。" },
       ],
-      metaTitle: "吉隆坡地面找平自流平 | 从RM8/sqft起",
-      metaDesc: "吉隆坡与雪兰莪地面找平：水泥砂浆找平与自流平，贴砖铺地板前的理想基层。从 RM 8/sq ft 起。免费报价。",
+      metaTitle: "地面找平自流平 | 从RM8/sqft起",
+ metaDesc: "地面找平：水泥砂浆找平与自流平，贴砖铺地板前的理想基层。从 RM 8/sq ft 起。免费报价。",
     }
   },
 
@@ -10417,9 +10417,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
   "plaster-ceiling/false-ceiling-installation": {
     ms: {
       name: "Pemasangan Siling Palsu",
-      tagline: "Siling palsu untuk rumah dan pejabat dengan rangka GI tahan karat dan papan tahan lembapan. Dari RM 10 / sq ft.",
+      tagline: "Siling palsu untuk rumah dan pejabat dengan rangka GI tahan karat dan papan tahan lembapan. Dari RM 14 / sq ft.",
       description:
-        "Siling palsu menyembunyikan pendawaian, paip dan saluran penghawa dingin di atas siling asal sambil menurunkan ketinggian visual ruang untuk keselesaan dan susun atur pencahayaan yang lebih baik. Kami memasang siling palsu untuk rumah dan pejabat menggunakan rangka besi tergalvani (GI) yang tahan karat dengan jarak penggantung yang betul untuk mengelakkan lenturan, serta papan gipsum tahan lembapan yang sesuai dengan iklim Malaysia. Bukaan downlight, kaset penghawa dingin dan cangkuk kipas dipotong bersepadu, dan panel akses dipasang untuk penyelenggaraan masa depan. Harga bermula dari RM 10 / sq ft.",
+ "Siling palsu menyembunyikan pendawaian, paip dan saluran penghawa dingin di atas siling asal sambil menurunkan ketinggian visual ruang untuk keselesaan dan susun atur pencahayaan yang lebih baik. Kami memasang siling palsu untuk rumah dan pejabat menggunakan rangka besi tergalvani (GI) yang tahan karat dengan jarak penggantung yang betul untuk mengelakkan lenturan, serta papan gipsum tahan lembapan yang sesuai untuk persekitaran lembap. Bukaan downlight, kaset penghawa dingin dan cangkuk kipas dipotong bersepadu, dan panel akses dipasang untuk penyelenggaraan masa depan. Harga bermula dari RM 14 / sq ft.",
       highlights: [
         "Rangka GI tahan karat dengan jarak penggantung betul",
         "Papan gipsum tahan lembapan sesuai iklim Malaysia",
@@ -10434,19 +10434,19 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "Skim & Serahan", desc: "Sendi ditutup dengan pita mesh dan sebatian, diamplas licin dan diprimer siap untuk cat." },
       ],
       faqs: [
-        { q: "Berapa kos pemasangan siling palsu?", a: "Harga bermula dari RM 10 / sq ft untuk siling palsu asas. Reka bentuk bertingkat, alur LED dan lengkung dihargai berasingan mengikut kerumitan." },
+        { q: "Berapa kos pemasangan siling palsu?", a: "Harga bermula dari RM 14 / sq ft untuk siling palsu asas. Reka bentuk bertingkat, alur LED dan lengkung dihargai berasingan mengikut kerumitan." },
         { q: "Adakah siling palsu sesuai untuk iklim Malaysia?", a: "Ya, dengan papan dan sistem yang betul. Kami menggunakan papan gipsum tahan lembapan dan rangka GI tahan karat supaya siling kekal rata walaupun dalam kelembapan tropika." },
         { q: "Bolehkah pendawaian dan saluran AC disembunyikan?", a: "Boleh — itulah kelebihan utama siling palsu. Pendawaian, paip dan saluran penghawa dingin dialirkan di atas siling, dengan panel akses di titik penting untuk penyelenggaraan." },
         { q: "Berapa lama pemasangan siling palsu mengambil masa?", a: "Untuk ruang tamu atau bilik standard, kerja rangka hingga siap skim biasanya mengambil beberapa hari bekerja. Keluasan besar atau reka bentuk bertingkat memerlukan masa lebih lanjut." },
       ],
-      metaTitle: "Pemasangan Siling Palsu KL & Selangor | Dari RM10/sqft",
-      metaDesc: "Siling palsu untuk rumah dan pejabat di KL & Selangor: rangka GI, papan tahan lembapan, bukaan lampu bersepadu. Dari RM 10/sq ft. Sebut harga percuma.",
+      metaTitle: "Pemasangan Siling Palsu | Dari RM14/sqft",
+ metaDesc: "Siling palsu untuk rumah dan pejabat : rangka GI, papan tahan lembapan, bukaan lampu bersepadu. Dari RM 14/sq ft. Sebut harga percuma.",
     },
     zh: {
       name: "假天花安装",
-      tagline: "住宅与办公室假天花，防锈 GI 龙骨配防潮板材。从 RM 10 / sq ft 起。",
+      tagline: "住宅与办公室假天花，防锈 GI 龙骨配防潮板材。从 RM 14 / sq ft 起。",
       description:
-        "假天花在原天花下方隐藏电线、水管与空调管线，同时降低视觉层高，让空间更舒适、照明布置更灵活。我们为住宅与办公室安装假天花，采用防锈镀锌铁（GI）龙骨，吊杆间距正确，杜绝下垂；板材选用适合马来西亚气候的防潮石膏板。筒灯、空调出风口与吊扇点位一体化开孔，并预留检修口方便日后维护。价格从 RM 10 / sq ft 起。",
+ "假天花在原天花下方隐藏电线、水管与空调管线，同时降低视觉层高，让空间更舒适、照明布置更灵活。我们为住宅与办公室安装假天花，采用防锈镀锌铁（GI）龙骨，吊杆间距正确，杜绝下垂；板材选用适合气候的防潮石膏板。筒灯、空调出风口与吊扇点位一体化开孔，并预留检修口方便日后维护。价格从 RM 14 / sq ft 起。",
       highlights: [
         "防锈 GI 龙骨，吊杆间距正确",
         "适合马来西亚气候的防潮石膏板",
@@ -10461,22 +10461,22 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "腻子与交付", desc: "网格带嵌缝、打磨光滑并刷底漆，即可上漆。" },
       ],
       faqs: [
-        { q: "假天花安装要多少钱？", a: "基础假天花从 RM 10 / sq ft 起。错层、LED 灯槽与弧形造型按复杂度另行计价。" },
+        { q: "假天花安装要多少钱？", a: "基础假天花从 RM 14 / sq ft 起。错层、LED 灯槽与弧形造型按复杂度另行计价。" },
         { q: "假天花适合马来西亚气候吗？", a: "适合，前提是选对板材与系统。我们使用防潮石膏板与防锈 GI 龙骨，即使在热带潮湿环境下也能保持天花平整。" },
         { q: "电线和空调管能藏进去吗？", a: "可以——这正是假天花的最大优点。电线、水管与空调管线走天花上方，并在关键位置预留检修口。" },
         { q: "假天花安装需要多久？", a: "客厅或标准房间从龙骨到腻子完成通常需几个工作日。大面积或错层设计耗时更长。" },
       ],
-      metaTitle: "吉隆坡假天花安装 | 从RM10/sqft起",
-      metaDesc: "吉隆坡与雪兰莪住宅办公室假天花：GI 龙骨、防潮板材、一体化灯孔。从 RM 10/sq ft 起。免费报价。",
+      metaTitle: "假天花安装 | 从RM14/sqft起",
+ metaDesc: "住宅办公室假天花：GI 龙骨、防潮板材、一体化灯孔。从 RM 14/sq ft 起。免费报价。",
     }
   },
 
   "plaster-ceiling/gypsum-ceiling": {
     ms: {
       name: "Siling Gipsum",
-      tagline: "Siling papan gipsum dengan pilihan tahan api dan tahan lembapan daripada Knauf, BNBM dan Gyproc. Dari RM 10 / sq ft.",
+      tagline: "Siling papan gipsum dengan pilihan tahan api dan tahan lembapan daripada Knauf, BNBM dan Gyproc. Dari RM 14 / sq ft.",
       description:
-        "Siling gipsum adalah piawaian untuk kemasan dalaman moden di Malaysia — licin, siap cat dan serasi dengan semua gaya reka bentuk. Kami memasang siling papan gipsum menggunakan papan daripada jenama yang dipercayai iaitu Knauf, BNBM dan Gyproc, dengan pilihan tahan api untuk keselamatan dan tahan lembapan untuk bilik mandi, dapur dan kawasan basah. Sistem rangka GI dengan sendi berperingkat, pita mesh gentian kaca dan dua lapisan sebatian sendi memastikan siling kekal rata dan bebas retak. Harga bermula dari RM 10 / sq ft.",
+ "Siling gipsum adalah piawaian untuk kemasan dalaman moden — licin, siap cat dan serasi dengan semua gaya reka bentuk. Kami memasang siling papan gipsum menggunakan papan daripada jenama yang dipercayai iaitu Knauf, BNBM dan Gyproc, dengan pilihan tahan api untuk keselamatan dan tahan lembapan untuk bilik mandi, dapur dan kawasan basah. Sistem rangka GI dengan sendi berperingkat, pita mesh gentian kaca dan dua lapisan sebatian sendi memastikan siling kekal rata dan bebas retak. Harga bermula dari RM 14 / sq ft.",
       highlights: [
         "Papan gipsum Knauf, BNBM dan Gyproc",
         "Pilihan tahan api untuk keselamatan keluarga",
@@ -10493,17 +10493,17 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       faqs: [
         { q: "Apakah beza papan gipsum biasa dan tahan lembapan?", a: "Papan tahan lembapan mempunyai teras dengan additive kalis air dan salutan hijau, sesuai untuk bilik mandi, dapur dan kawasan basah. Papan biasa digunakan untuk ruang kering seperti ruang tamu dan bilik tidur." },
         { q: "Adakah papan gipsum tahan api benar-benar membantu?", a: "Papan tahan api mempunyai teras gentian yang melambatkan penyebaran api, memberikan masa tambahan untuk pemindahan. Ia adalah pilihan yang bijak untuk dapur dan ruang utama rumah." },
-        { q: "Berapa kos siling gipsum?", a: "Harga bermula dari RM 10 / sq ft. Kos sebenar bergantung pada keluasan, jenis papan yang dipilih dan kerumitan reka bentuk seperti tingkat atau lengkung." },
+        { q: "Berapa kos siling gipsum?", a: "Harga bermula dari RM 14 / sq ft. Kos sebenar bergantung pada keluasan, jenis papan yang dipilih dan kerumitan reka bentuk seperti tingkat atau lengkung." },
         { q: "Bagaimana siling gipsum dihalang daripada retak?", a: "Kuncinya pada sistem sendi: rangka GI tanpa kayu, pita mesh gentian kaca pada setiap sendi, dan dua lapisan penuh sebatian sendi. Kami mengikut sistem ini untuk setiap pemasangan." },
       ],
-      metaTitle: "Siling Gipsum KL & Selangor | Knauf, Gyproc | Dari RM10",
-      metaDesc: "Siling papan gipsum di KL & Selangor: pilihan tahan api dan tahan lembapan Knauf, BNBM, Gyproc dengan rangka GI. Dari RM 10/sq ft. Sebut harga percuma.",
+      metaTitle: "Siling Gipsum | Knauf, Gyproc | Dari RM14",
+ metaDesc: "Siling papan gipsum : pilihan tahan api dan tahan lembapan Knauf, BNBM, Gyproc dengan rangka GI. Dari RM 14/sq ft. Sebut harga percuma.",
     },
     zh: {
       name: "石膏板天花",
-      tagline: "石膏板天花，可选 Knauf、BNBM、Gyproc 防火与防潮板材。从 RM 10 / sq ft 起。",
+      tagline: "石膏板天花，可选 Knauf、BNBM、Gyproc 防火与防潮板材。从 RM 14 / sq ft 起。",
       description:
-        "石膏板天花是马来西亚现代室内装修的主流——表面光滑、即可上漆，适配各种设计风格。我们使用值得信赖的品牌板材（Knauf、BNBM、Gyproc）安装石膏板天花，防火板材提升安全性，防潮板材适合卫生间、厨房与湿区。GI 龙骨系统配合错缝拼装、玻纤网格带与两层嵌缝料，确保天花持久平整不开裂。价格从 RM 10 / sq ft 起。",
+ "石膏板天花是现代室内装修的主流——表面光滑、即可上漆，适配各种设计风格。我们使用值得信赖的品牌板材（Knauf、BNBM、Gyproc）安装石膏板天花，防火板材提升安全性，防潮板材适合卫生间、厨房与湿区。GI 龙骨系统配合错缝拼装、玻纤网格带与两层嵌缝料，确保天花持久平整不开裂。价格从 RM 14 / sq ft 起。",
       highlights: [
         "Knauf、BNBM、Gyproc 品牌石膏板",
         "防火板材守护家人安全",
@@ -10520,11 +10520,11 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       faqs: [
         { q: "普通石膏板和防潮板有什么区别？", a: "防潮板芯材含防水添加剂，表面呈绿色，适合卫生间、厨房与湿区。普通板用于客厅、卧室等干燥空间。" },
         { q: "防火石膏板真的有用吗？", a: "防火板芯含玻璃纤维，能延缓火势蔓延，为撤离争取时间。厨房与主要生活区选它很明智。" },
-        { q: "石膏板天花要多少钱？", a: "价格从 RM 10 / sq ft 起。实际费用取决于面积、板材类型以及错层或弧形等设计复杂度。" },
+        { q: "石膏板天花要多少钱？", a: "价格从 RM 14 / sq ft 起。实际费用取决于面积、板材类型以及错层或弧形等设计复杂度。" },
         { q: "怎样防止石膏板天花开裂？", a: "关键在嵌缝系统：不用木材只用 GI 龙骨、每道缝贴玻纤网格带、嵌缝料做满两层。我们每次安装都严格执行这套工艺。" },
       ],
-      metaTitle: "吉隆坡石膏板天花 | Knauf/Gyproc | 从RM10起",
-      metaDesc: "吉隆坡与雪兰莪石膏板天花：Knauf、BNBM、Gyproc 防火防潮板材，GI 龙骨。从 RM 10/sq ft 起。免费报价。",
+      metaTitle: "石膏板天花 | Knauf/Gyproc | 从RM14起",
+ metaDesc: "石膏板天花：Knauf、BNBM、Gyproc 防火防潮板材，GI 龙骨。从 RM 14/sq ft 起。免费报价。",
     }
   },
 
@@ -10553,8 +10553,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa kos partisi gipsum?", a: "Harga bermula dari RM 11 / sq ft. Kos sebenar bergantung pada ketinggian, pilihan penebat bunyi, dua lapisan papan dan bukaan pintu atau kaca." },
         { q: "Bolehkah partisi pejabat dibina semasa pejabat beroperasi?", a: "Boleh — kerja partisi agak bersih berbanding dinding bata. Kami menyusun jadual bekerja mengikut jam yang sesuai dan mengehadkan habuk serta bunyi bising kepada waktu yang dipersetujui." },
       ],
-      metaTitle: "Partisi Gipsum & Pejabat KL & Selangor | Dari RM11/sqft",
-      metaDesc: "Partisi gipsum untuk pejabat dan rumah di KL & Selangor: pembahagian bilik, kabin, bilik mesyuarat, penebat bunyi. Dari RM 11/sq ft. Sebut harga percuma.",
+      metaTitle: "Partisi Gipsum & Pejabat | Dari RM11/sqft",
+ metaDesc: "Partisi gipsum untuk pejabat dan rumah : pembahagian bilik, kabin, bilik mesyuarat, penebat bunyi. Dari RM 11/sq ft. Sebut harga percuma.",
     },
     zh: {
       name: "石膏隔断与办公室隔断",
@@ -10580,8 +10580,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "石膏隔断要多少钱？", a: "价格从 RM 11/sq ft 起。实际费用取决于高度、隔音选项、双层板以及门或玻璃开口。" },
         { q: "办公室运营期间能施工吗？", a: "可以——隔断施工比砌砖干净得多。我们按协商时段安排工序，把粉尘与噪音控制在约定时间内。" },
       ],
-      metaTitle: "吉隆坡石膏隔断/办公室隔断 | 从RM11/sqft起",
-      metaDesc: "吉隆坡与雪兰莪石膏板隔断：房间分隔、办公卡位、会议室，可选隔音。从 RM 11/sq ft 起。免费报价。",
+      metaTitle: "石膏隔断/办公室隔断 | 从RM11/sqft起",
+ metaDesc: "石膏板隔断：房间分隔、办公卡位、会议室，可选隔音。从 RM 11/sq ft 起。免费报价。",
     }
   },
 
@@ -10610,8 +10610,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah titik elektrik ditambah pada partisi?", a: "Boleh — wayar lampi dan soket dialirkan dalam rongga partisi sebelum papan ditutup, jadi rancangan titik elektrik sebaiknya dibuat pada peringkat awal." },
         { q: "Berapa lama partisi bilik siap?", a: "Sebuah bilik standard biasanya siap dalam beberapa hari bekerja termasuk pintu, elektrik dan kemasan skim — jauh lebih pantas daripada dinding bata yang memerlukan pengeringan." },
       ],
-      metaTitle: "Partisi Bilik KL & Selangor | Dari RM11/sq ft",
-      metaDesc: "Partisi bilik tidur, belajar atau stor di KL & Selangor: rangka GI, pintu, titik elektrik dan penebat bunyi. Dari RM 11/sq ft. Sebut harga percuma.",
+      metaTitle: "Partisi Bilik | Dari RM11/sq ft",
+ metaDesc: "Partisi bilik tidur, belajar atau stor : rangka GI, pintu, titik elektrik dan penebat bunyi. Dari RM 11/sq ft. Sebut harga percuma.",
     },
     zh: {
       name: "房间隔断",
@@ -10637,8 +10637,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "隔断上能加插座吗？", a: "可以——灯线与插座线在封板前布进隔断空腔，所以点位规划最好在开工初期完成。" },
         { q: "隔断工期要多久？", a: "标准房间含门、电路与腻子通常几个工作日完成——远快于需要养护的砖墙。" },
       ],
-      metaTitle: "吉隆坡房间隔断 | 从RM11/sqft起",
-      metaDesc: "吉隆坡与雪兰莪卧室、书房、储物间隔断：GI 龙骨、门、电源点位与隔音。从 RM 11/sq ft 起。免费报价。",
+      metaTitle: "房间隔断 | 从RM11/sqft起",
+ metaDesc: "卧室、书房、储物间隔断：GI 龙骨、门、电源点位与隔音。从 RM 11/sq ft 起。免费报价。",
     }
   },
 
@@ -10667,8 +10667,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Panel fluted sesuai untuk rumah mana-mana gaya?", a: "Panel fluted memberikan tekstur menegak yang popular dalam gaya moden dan kontemporari. Untuk gaya klasik, wainscoting dan panel berkayu lebih sesuai — kami advise mengikut tema rumah anda." },
         { q: "Bolehkah dinding ciri dipasang di dinding konkrit sedia ada?", a: "Boleh — rangka dilekat atau dikembangkan ke dinding sedia ada tanpa kerja pemecahan. Ini menjadikan dinding ciri sesuai untuk kedua-dua rumah baru dan sedia ada." },
       ],
-      metaTitle: "Dinding Ciri & Panel Dinding KL | Dari RM18/sqft",
-      metaDesc: "Dinding ciri TV, panel fluted, wainscoting dengan LED tersembunyi di KL & Selangor. Dari RM 18/sq ft. Reka bentuk mengikut ruang anda. Sebut harga percuma.",
+      metaTitle: "Dinding Ciri & Panel Dinding | Dari RM18/sqft",
+ metaDesc: "Dinding ciri TV, panel fluted, wainscoting dengan LED tersembunyi. Dari RM 18/sq ft. Reka bentuk mengikut ruang anda. Sebut harga percuma.",
     },
     zh: {
       name: "背景墙与墙板",
@@ -10694,17 +10694,17 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "格栅板适合什么风格的房子？", a: "格栅板的竖向纹理在现代与轻奢风格中很受欢迎。古典风格更适合护墙板与木饰面板——我们按您家的主题给建议。" },
         { q: "现有混凝土墙上能装背景墙吗？", a: "可以——龙骨直接固定在现有墙面上，无需拆打。因此新房与旧房都适用。" },
       ],
-      metaTitle: "吉隆坡背景墙墙板 | 从RM18/sqft起",
-      metaDesc: "吉隆坡与雪兰莪电视背景墙、格栅板、护墙板，含隐藏式 LED。从 RM 18/sq ft 起。按空间定制，免费报价。",
+      metaTitle: "背景墙墙板 | 从RM18/sqft起",
+ metaDesc: "电视背景墙、格栅板、护墙板，含隐藏式 LED。从 RM 18/sq ft 起。按空间定制，免费报价。",
     }
   },
 
   "plaster-ceiling/skim-coat-and-wall-plastering": {
     ms: {
       name: "Skim Coat & Melepa Dinding",
-      tagline: "Salutan skim licin seperti kaca dan kerja melepa dinding untuk kemasan siap-cat dan pembaikan retakan. Dari RM 5 / sq ft.",
+      tagline: "Salutan skim licin seperti kaca dan kerja melepa dinding untuk kemasan siap-cat dan pembaikan retakan. Dari RM 7 / sq ft.",
       description:
-        "Kemasan cat yang cantik bermula dengan dinding yang rata. Skim coat ialah lapisan plaster halus terakhir yang menyembunyikan kesan trowel, retakan halus dan sendi tidak rata, menghasilkan permukaan licin seperti kaca yang sedia untuk cat. Kami melakukan skim coat dan melepa dinding untuk rumah baru yang belum dicat serta rumah lama yang hendak diperbaharui — termasuk mengisi retakan, merawat sendi dan meratakan permukaan beralun. Dua hingga tiga lapisan dilakukan dengan pengamplasan antara lapisan untuk hasil yang sekata. Harga bermula dari RM 5 / sq ft.",
+        "Kemasan cat yang cantik bermula dengan dinding yang rata. Skim coat ialah lapisan plaster halus terakhir yang menyembunyikan kesan trowel, retakan halus dan sendi tidak rata, menghasilkan permukaan licin seperti kaca yang sedia untuk cat. Kami melakukan skim coat dan melepa dinding untuk rumah baru yang belum dicat serta rumah lama yang hendak diperbaharui — termasuk mengisi retakan, merawat sendi dan meratakan permukaan beralun. Dua hingga tiga lapisan dilakukan dengan pengamplasan antara lapisan untuk hasil yang sekata. Harga bermula dari RM 7 / sq ft.",
       highlights: [
         "Permukaan licin seperti kaca sedia untuk cat",
         "Mengisi retakan halus dan merawat sendi dinding",
@@ -10720,18 +10720,18 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "Bilakah skim coat diperlukan?", a: "Skim coat diperlukan untuk dinding rumah baru yang belum licin, dinding lama yang berkedut atau beralun selepas tanggalkan kertas dinding, atau sebelum cat gelap dan berkilat yang mendedahkan setiap kecacatan." },
-        { q: "Berapa kos skim coat dinding?", a: "Harga bermula dari RM 5 / sq ft. Kos sebenar bergantung pada keadaan dinding — dinding yang rosak teruk memerlukan lapisan dan kerja pembaikan lebih banyak." },
+        { q: "Berapa kos skim coat dinding?", a: "Harga bermula dari RM 7 / sq ft. Kos sebenar bergantung pada keadaan dinding — dinding yang rosak teruk memerlukan lapisan dan kerja pembaikan lebih banyak." },
         { q: "Berapa lama skim coat mengering?", a: "Setiap lapisan perlu kering sepenuhnya sebelum lapisan seterusnya, biasanya satu hari setiap lapisan bergantung pada pengudaraan dan kelembapan. Keseluruhan proses untuk satu bilik mengambil beberapa hari." },
         { q: "Adakah skim coat menyelesaikan masalah retakan dinding?", a: "Retakan halus dirawat dan disembunyikan oleh skim coat. Retakan struktur yang berulang perlu dirawat punca asalnya dahulu — kami periksa dan beritahu anda jika retakan memerlukan rawatan khas." },
       ],
-      metaTitle: "Skim Coat & Melepa Dinding KL & Selangor | Dari RM5/sqft",
-      metaDesc: "Skim coat dan melepa dinding di KL & Selangor untuk kemasan licin sedia cat. Dari RM 5/sq ft. Mengisi retakan, meratakan dinding. Sebut harga percuma.",
+      metaTitle: "Skim Coat & Melepa Dinding | Dari RM7/sqft",
+ metaDesc: "Skim coat dan melepa dinding untuk kemasan licin sedia cat. Dari RM 7/sq ft. Mengisi retakan, meratakan dinding. Sebut harga percuma.",
     },
     zh: {
       name: "刮腻子与墙面抹灰",
-      tagline: "镜面光滑刮腻子与墙面抹灰，即可上漆，并修补裂缝。从 RM 5 / sq ft 起。",
+      tagline: "镜面光滑刮腻子与墙面抹灰，即可上漆，并修补裂缝。从 RM 7 / sq ft 起。",
       description:
-        "油漆效果好看，前提是墙面平整。腻子（skim coat）是最后一层细腻子层，遮盖抹灰刀痕、发丝裂与不平接缝，形成可直接上漆的镜面般光滑表面。我们为尚未油漆的新房以及翻新中的旧房做刮腻子与墙面抹灰——包括填补裂缝、处理接缝、找平波浪墙面。两到三层施工，层间打磨，效果均匀。价格从 RM 5/sq ft 起。",
+        "油漆效果好看，前提是墙面平整。腻子（skim coat）是最后一层细腻子层，遮盖抹灰刀痕、发丝裂与不平接缝，形成可直接上漆的镜面般光滑表面。我们为尚未油漆的新房以及翻新中的旧房做刮腻子与墙面抹灰——包括填补裂缝、处理接缝、找平波浪墙面。两到三层施工，层间打磨，效果均匀。价格从 RM 7/sq ft 起。",
       highlights: [
         "镜面般光滑，即可上漆",
         "填补发丝裂并处理墙面接缝",
@@ -10747,12 +10747,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "什么时候需要刮腻子？", a: "新房墙面不够光滑、旧墙撕墙纸后起皮起皱，或者要刷深色/亮光漆（会暴露任何瑕疵）时，都需要刮腻子。" },
-        { q: "刮腻子要多少钱？", a: "价格从 RM 5/sq ft 起。实际费用取决于墙面状况——损坏严重的墙需要更多层数与修补。" },
+        { q: "刮腻子要多少钱？", a: "价格从 RM 7/sq ft 起。实际费用取决于墙面状况——损坏严重的墙需要更多层数与修补。" },
         { q: "腻子要干多久？", a: "每层需完全干透后再批下一层，视通风与湿度通常每层约一天。单个房间整体需数天。" },
         { q: "刮腻子能解决墙面裂缝吗？", a: "发丝裂可被处理和遮盖。反复出现的结构性裂缝需先治理根源——我们会检查并告知是否需要特殊处理。" },
       ],
-      metaTitle: "吉隆坡刮腻子抹灰 | 从RM5/sqft起",
-      metaDesc: "吉隆坡与雪兰莪刮腻子与墙面抹灰：镜面光滑即可上漆，填补裂缝找平墙面。从 RM 5/sq ft 起。免费报价。",
+      metaTitle: "刮腻子抹灰 | 从RM7/sqft起",
+ metaDesc: "刮腻子与墙面抹灰：镜面光滑即可上漆，填补裂缝找平墙面。从 RM 7/sq ft 起。免费报价。",
     }
   },
 
@@ -10781,8 +10781,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Retakan halus dan retakan struktur bagaimana bezanya?", a: "Retakan halus nipis dan cetek, selalunya pada lapisan skim — mudah dirawat. Retakan struktur lebih lebar, menegak atau bertemu di penjuru dan perlu diperiksa dengan teliti kerana ia melibatkan dinding itu sendiri." },
         { q: "Bolehkah kawasan kerja disamarkan sepenuhnya?", a: "Ya — kawasan kerja diskim dan dicat semula. Untuk hasil terbaik kami cadangkan mengecat semula keseluruhan dinding berbanding tampalan setempat supaya warna dan tekstur seragam." },
       ],
-      metaTitle: "Pembaikan Retak Dinding & Cat Semula KL | Dari RM180",
-      metaDesc: "Baiki retakan dinding di KL & Selangor: pengisian betul, pita mesh, sealer dan pengecatan semula premium. Dari RM 180. Sebut harga percuma.",
+      metaTitle: "Pembaikan Retak Dinding & Cat Semula | Dari RM180",
+ metaDesc: "Baiki retakan dinding : pengisian betul, pita mesh, sealer dan pengecatan semula premium. Dari RM 180. Sebut harga percuma.",
     },
     zh: {
       name: "墙面裂缝修补与重漆",
@@ -10808,8 +10808,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "发丝裂和结构裂缝怎么区分？", a: "发丝裂细而浅，通常只在腻子层，容易处理。结构裂缝较宽、竖向或出现在转角交汇处，涉及墙体本身，需仔细检查。" },
         { q: "修补处能完全看不出吗？", a: "可以——修补区域刮腻子后重漆。为达到最佳效果，建议整面墙重漆而非局部补漆，颜色与质感更统一。" },
       ],
-      metaTitle: "吉隆坡墙面裂缝修补重漆 | 从RM180起",
-      metaDesc: "吉隆坡与雪兰莪墙面裂缝修补：正确填补、网格带、底漆与优质重漆。从 RM 180 起。免费报价。",
+      metaTitle: "墙面裂缝修补重漆 | 从RM180起",
+ metaDesc: "墙面裂缝修补：正确填补、网格带、底漆与优质重漆。从 RM 180 起。免费报价。",
     }
   },
 
@@ -10817,9 +10817,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
   "flooring/vinyl-flooring-installation": {
     ms: {
       name: "Pemasangan Lantai Vinyl",
-      tagline: "Lantai vinyl kepingan (plank) atau kepingan besar untuk kawasan basah, dapur dan ruang komersial dengan sambungan dikimpal. Dari RM 12 / kaki persegi.",
+      tagline: "Lantai vinyl kepingan (plank) atau kepingan besar untuk kawasan basah, dapur dan ruang komersial dengan sambungan dikimpal. Dari RM 18 / kaki persegi.",
       description:
-        "Lantai vinyl memberikan keselesaan berjalan kaki yang hangat, rintangan air yang baik dan harga yang berpatutan — sebab ia menjadi pilihan utama untuk dapur, kawasan basah dan ruang komersial di Malaysia. Kami memasang lantai vinyl dalam bentuk papan (plank) dengan corak kayu atau kepingan besar dengan sambungan yang dikimpal untuk kawasan yang kerap basah. Untuk hasil yang tahan lama, persediaan subfloor adalah segalanya: lantai diratakan, dibersihkan dan diprimer sebelum pelekat dan vinyl dipasang. Harga bermula dari RM 12 / kaki persegi.",
+ "Lantai vinyl memberikan keselesaan berjalan kaki yang hangat, rintangan air yang baik dan harga yang berpatutan — sebab ia menjadi pilihan utama untuk dapur, kawasan basah dan ruang komersial. Kami memasang lantai vinyl dalam bentuk papan (plank) dengan corak kayu atau kepingan besar dengan sambungan yang dikimpal untuk kawasan yang kerap basah. Untuk hasil yang tahan lama, persediaan subfloor adalah segalanya: lantai diratakan, dibersihkan dan diprimer sebelum pelekat dan vinyl dipasang. Harga bermula dari RM 18 / kaki persegi.",
       highlights: [
         "Vinyl papan corak kayu atau kepingan besar",
         "Sambungan dikimpal untuk kawasan kerap basah",
@@ -10835,18 +10835,18 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "Adakah lantai vinyl sesuai untuk dapur Malaysia?", a: "Ya — vinyl tahan air dan senang dibersihkan daripada tumpahan minyak dan sos. Untuk kawasan yang kerap terkena air, kami mengesyorkan vinyl kepingan besar dengan sambungan dikimpal." },
-        { q: "Berapa kos pemasangan lantai vinyl?", a: "Harga bermula dari RM 12 / kaki persegi termasuk pemasangan. Kos sebenar bergantung pada jenis vinyl, keluasan dan kerja perataan subfloor yang diperlukan." },
+        { q: "Berapa kos pemasangan lantai vinyl?", a: "Harga bermula dari RM 18 / kaki persegi termasuk pemasangan. Kos sebenar bergantung pada jenis vinyl, keluasan dan kerja perataan subfloor yang diperlukan." },
         { q: "Berapa lama lantai vinyl bertahan?", a: "Jangka hayat vinyl bergantung pada kualiti produk dan persediaan subfloor. Pemasangan yang betul di atas subfloor rata memanjangkan hayat lantai dengan ketara." },
         { q: "Bolehkah vinyl dipasang atas jubin lama?", a: "Boleh jika jubin lama masih rata dan melekat kukuh — ini menjimatkan kos pemecahan. Jubin yang berongga atau tidak rata perlu dibuang atau diratakan dahulu." },
       ],
-      metaTitle: "Pemasangan Lantai Vinyl KL & Selangor | Dari RM12/kaki²",
-      metaDesc: "Pasang lantai vinyl di KL & Selangor untuk dapur, kawasan basah dan ruang komersial. Sambungan dikimpal. Dari RM 12/kaki persegi. Sebut harga percuma.",
+      metaTitle: "Pemasangan Lantai Vinyl | Dari RM 18/kaki²",
+ metaDesc: "Pasang lantai vinyl untuk dapur, kawasan basah dan ruang komersial. Sambungan dikimpal. Dari RM 18/kaki persegi. Sebut harga percuma.",
     },
     zh: {
       name: "乙烯基地板安装",
-      tagline: "片材与大板乙烯基地板（vinyl），适合湿区、厨房与商业空间，接缝焊接。从 RM 12 / 平方英尺 起。",
+      tagline: "片材与大板乙烯基地板（vinyl），适合湿区、厨房与商业空间，接缝焊接。从 RM 18 / 平方英尺 起。",
       description:
-        "乙烯基地板（vinyl）脚感温暖、防水性好、价格实惠——因此成为马来西亚厨房、湿区与商业空间的首选。我们安装木纹板式 vinyl 或大板片材，常湿区域接缝焊接处理。要经久耐用，基层处理是关键：铺装前地面需找平、清洁并刷界面剂。价格从 RM 12 / 平方英尺 起。",
+ "乙烯基地板（vinyl）脚感温暖、防水性好、价格实惠——因此成为厨房、湿区与商业空间的首选。我们安装木纹板式 vinyl 或大板片材，常湿区域接缝焊接处理。要经久耐用，基层处理是关键：铺装前地面需找平、清洁并刷界面剂。价格从 RM 18 / 平方英尺 起。",
       highlights: [
         "木纹板式或大板片材 vinyl",
         "常湿区域接缝焊接处理",
@@ -10862,21 +10862,21 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "vinyl 地板适合马来西亚厨房吗？", a: "适合——vinyl 防水，油渍酱汁洒落易清洁。常接触水的区域建议用大板片材加接缝焊接。" },
-        { q: "vinyl 地板安装要多少钱？", a: "价格从 RM 12 / 平方英尺 起（含安装）。实际费用取决于 vinyl 类型、面积与基层找平工程量。" },
+        { q: "vinyl 地板安装要多少钱？", a: "价格从 RM 18 / 平方英尺 起（含安装）。实际费用取决于 vinyl 类型、面积与基层找平工程量。" },
         { q: "vinyl 地板能用多久？", a: "寿命取决于产品质量与基层处理。平整基层上的正确安装能显著延长地板寿命。" },
         { q: "旧瓷砖上能直接铺 vinyl 吗？", a: "旧砖平整且粘结牢固时可以——省下拆除费用。空鼓或不平的瓷砖需先拆除或找平。" },
       ],
-      metaTitle: "吉隆坡乙烯基地板安装 | 从RM12/尺²起",
-      metaDesc: "吉隆坡与雪兰莪 vinyl 地板安装：厨房、湿区与商业空间，接缝焊接。从 RM 12/平方英尺 起。免费报价。",
+      metaTitle: "乙烯基地板安装 | 从RM 18/尺²起",
+ metaDesc: "vinyl 地板安装：厨房、湿区与商业空间，接缝焊接。从 RM 18/平方英尺 起。免费报价。",
     }
   },
 
   "flooring/floor-tile-installation": {
     ms: {
       name: "Pemasangan Jubin Lantai",
-      tagline: "Pemasangan jubin lantai porselin, seramik, format besar dan mozek untuk binaan baru dan pengubahsuaian. Dari RM 14 / kaki persegi.",
+      tagline: "Pemasangan jubin lantai porselin, seramik, format besar dan mozek untuk binaan baru dan pengubahsuaian. Dari RM 18 / kaki persegi.",
       description:
-        "Lantai jubin yang baik ialah gabungan jubin yang sesuai dan pemasangan yang betul. Kami memasang semua jenis jubin lantai — porselin, seramik, format besar dan mozek — untuk rumah baru dan projek pengubahsuaian di seluruh KL dan Selangor. Perhatian diberikan kepada perkara yang menentukan hasil akhir: susun atur yang mengurangkan potongan buruk, aras yang seragam antara keping, cerun yang betul di kawasan basah, dan grout yang dipadankan dengan warna jubin. Pemasangan yang rapi menjadikan jubin biasa kelihatan mahal. Harga bermula dari RM 14 / kaki persegi.",
+ "Lantai jubin yang baik ialah gabungan jubin yang sesuai dan pemasangan yang betul. Kami memasang semua jenis jubin lantai — porselin, seramik, format besar dan mozek — untuk rumah baru dan projek pengubahsuaian di seluruh kawasan. Perhatian diberikan kepada perkara yang menentukan hasil akhir: susun atur yang mengurangkan potongan buruk, aras yang seragam antara keping, cerun yang betul di kawasan basah, dan grout yang dipadankan dengan warna jubin. Pemasangan yang rapi menjadikan jubin biasa kelihatan mahal. Harga bermula dari RM 18 / kaki persegi.",
       highlights: [
         "Jubin porselin, seramik, format besar dan mozek",
         "Susun atur dirancang untuk potongan minimum",
@@ -10891,19 +10891,19 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "Grout & Pembersihan", desc: "Grout dipadankan warna disapu selepas pelekat mengeras, dan lantai dibersihkan untuk serahan." },
       ],
       faqs: [
-        { q: "Berapa kos pemasangan jubin lantai?", a: "Harga pemasangan bermula dari RM 14 / kaki persegi. Keluasan, saiz jubin dan kerja penyediaan subfloor menentukan kos keseluruhan projek anda." },
+        { q: "Berapa kos pemasangan jubin lantai?", a: "Harga pemasangan bermula dari RM 18 / kaki persegi. Keluasan, saiz jubin dan kerja penyediaan subfloor menentukan kos keseluruhan projek anda." },
         { q: "Jubin saiz apa paling sesuai untuk ruang tamu?", a: "Jubin besar seperti 600x600mm atau 800x800mm menjadikan ruang tamu kelihatan lebih luas dengan kurang garisan grout. Saiz akhir bergantung pada dimensi bilik dan bajet jubin anda." },
         { q: "Berapa lama pemasangan jubin lantai mengambil masa?", a: "Untuk sebuah bilik standard, pemasangan mengambil beberapa hari termasuk masa pelekat mengeras sebelum grout. Keseluruhan rumah dijadualkan berperingkat supaya anda masih mempunyai akses." },
         { q: "Bolehkah pemasangan dibuat tanpa merosakkan skirting sedia ada?", a: "Skirting biasanya perlu ditanggalkan dan dipasang semula atau diganti selepas lantai baharu. Kami menyelaraskan kerja skirting bersama lantai supaya hasilnya kemas dan seragam." },
       ],
-      metaTitle: "Pemasangan Jubin Lantai KL & Selangor | Dari RM14/kaki²",
-      metaDesc: "Pasang jubin lantai di KL & Selangor: porselin, seramik, format besar, mozek. Susun atur terancang, aras rata. Dari RM 14/kaki persegi. Sebut harga percuma.",
+      metaTitle: "Pemasangan Jubin Lantai | Dari RM 18/kaki²",
+ metaDesc: "Pasang jubin lantai : porselin, seramik, format besar, mozek. Susun atur terancang, aras rata. Dari RM 18/kaki persegi. Sebut harga percuma.",
     },
     zh: {
       name: "地面瓷砖安装",
-      tagline: "抛光砖、陶瓷砖、大板与马赛克地面安装，适用于新建与翻新。从 RM 14 / 平方英尺 起。",
+      tagline: "抛光砖、陶瓷砖、大板与马赛克地面安装，适用于新建与翻新。从 RM 18 / 平方英尺 起。",
       description:
-        "好的瓷砖地面 = 合适的瓷砖 + 正确的铺装。我们为吉隆坡与雪兰莪的新房与翻新项目铺装各类地砖——抛光砖、陶瓷砖、大板与马赛克。我们专注于决定最终效果的关键：排砖方案减少难看切割、片间标高一致、湿区坡度正确、美缝与砖色搭配。工整的铺装能让普通瓷砖呈现高级感。价格从 RM 14 / 平方英尺 起。",
+ "好的瓷砖地面 = 合适的瓷砖 + 正确的铺装。我们为的新房与翻新项目铺装各类地砖——抛光砖、陶瓷砖、大板与马赛克。我们专注于决定最终效果的关键：排砖方案减少难看切割、片间标高一致、湿区坡度正确、美缝与砖色搭配。工整的铺装能让普通瓷砖呈现高级感。价格从 RM 18 / 平方英尺 起。",
       highlights: [
         "抛光砖、陶瓷砖、大板与马赛克",
         "排砖方案让切割最少",
@@ -10918,13 +10918,13 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "美缝与清洁", desc: "粘结剂硬化后做配色美缝，清洁地面交付。" },
       ],
       faqs: [
-        { q: "地砖铺装要多少钱？", a: "铺装价格从 RM 14 / 平方英尺 起。面积、瓷砖尺寸与基层处理量决定项目总费用。" },
+        { q: "地砖铺装要多少钱？", a: "铺装价格从 RM 18 / 平方英尺 起。面积、瓷砖尺寸与基层处理量决定项目总费用。" },
         { q: "客厅铺多大尺寸的砖合适？", a: "600x600mm 或 800x800mm 大砖缝少显宽敞，能让客厅看起来更大。最终尺寸取决于房间尺寸与瓷砖预算。" },
         { q: "铺地砖工期要多久？", a: "标准房间含粘结剂硬化到美缝需几天。全屋铺装会分阶段排期，保证您仍有活动空间。" },
         { q: "铺砖会损坏现有踢脚线吗？", a: "踢脚线通常需拆下重装或更换。我们会把踢脚线与地面工程协调好，效果统一整洁。" },
       ],
-      metaTitle: "吉隆坡地砖安装 | 从RM14/尺²起",
-      metaDesc: "吉隆坡与雪兰莪地砖安装：抛光砖、陶瓷砖、大板、马赛克。排砖合理、标高平整。从 RM 14/平方英尺 起。免费报价。",
+      metaTitle: "地砖安装 | 从RM 18/尺²起",
+ metaDesc: "地砖安装：抛光砖、陶瓷砖、大板、马赛克。排砖合理、标高平整。从 RM 18/平方英尺 起。免费报价。",
     }
   },
 
@@ -10953,8 +10953,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah screed lama perlu dipecahkan juga?", a: "Screed yang masih kukuh dan rata boleh dikekalkan, menjimatkan kos. Screed yang berongga, retak atau tidak rata perlu dibuang supaya lantai baharu tidak gagal." },
         { q: "Berapa lama projek penggantian lantai penuh?", a: "Untuk sebuah rumah teres, pemecahan hingga pemasangan jubin baru biasanya mengambil beberapa minggu termasuk masa pengeringan screed. Jadual terperinci diberikan selepas tinjauan." },
       ],
-      metaTitle: "Ganti Jubin Lantai & Pecah Subfloor KL | Dari RM18",
-      metaDesc: "Ganti jubin lantai di KL & Selangor: pemecahan penuh, perataan subfloor, kalis air dan jubin baru. Dari RM 18/kaki persegi. Sebut harga percuma.",
+      metaTitle: "Ganti Jubin Lantai & Pecah Subfloor | Dari RM18",
+ metaDesc: "Ganti jubin lantai : pemecahan penuh, perataan subfloor, kalis air dan jubin baru. Dari RM 18/kaki persegi. Sebut harga percuma.",
     },
     zh: {
       name: "地面瓷砖更换与基层拆除",
@@ -10980,17 +10980,17 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "旧砂浆层也要拆吗？", a: "牢固平整的砂浆层可保留，节省费用。空鼓、开裂或不平的砂浆层必须清除，否则新地面会出问题。" },
         { q: "整体换地面工期多久？", a: "排屋从拆除到铺完新砖通常需数周，含砂浆养护时间。勘察后提供详细工期表。" },
       ],
-      metaTitle: "吉隆坡换地砖拆基层 | 从RM18/尺²起",
-      metaDesc: "吉隆坡与雪兰莪地砖更换：整体拆除、基层找平、防水与新砖铺贴。从 RM 18/平方英尺 起。免费报价。",
+      metaTitle: "换地砖拆基层 | 从RM18/尺²起",
+ metaDesc: "地砖更换：整体拆除、基层找平、防水与新砖铺贴。从 RM 18/平方英尺 起。免费报价。",
     }
   },
 
   "flooring/porcelain-and-ceramic-tiles": {
     ms: {
       name: "Jubin Porselin & Seramik",
-      tagline: "Bekalan dan pemasangan jubin porselin dan seramik homogen dalam kemasan matte, berkilat atau rupa kayu. Dari RM 16 / kaki persegi.",
+      tagline: "Bekalan dan pemasangan jubin porselin dan seramik homogen dalam kemasan matte, berkilat atau rupa kayu. Dari RM 18 / kaki persegi.",
       description:
-        "Kami menyediakan perkhidmatan bekalan dan pasang jubin porselin dan seramik supaya anda tidak perlu menyelaraskan pembelian bahan dan tukang secara berasingan. Pilihan termasuk jubin porselin homogen untuk lantai dengan kemasan matte, berkilat atau rupa kayu, dan jubin seramik untuk dinding dan kawasan kering. Kami menyerahkan sampel fizikal untuk dipilih di rumah anda supaya warna dan tekstur dapat dinilai di bawah pencahayaan sebenar, kemudian mengira kuantiti dengan sisa minimum. Harga bermula dari RM 16 / kaki persegi.",
+        "Kami menyediakan perkhidmatan bekalan dan pasang jubin porselin dan seramik supaya anda tidak perlu menyelaraskan pembelian bahan dan tukang secara berasingan. Pilihan termasuk jubin porselin homogen untuk lantai dengan kemasan matte, berkilat atau rupa kayu, dan jubin seramik untuk dinding dan kawasan kering. Kami menyerahkan sampel fizikal untuk dipilih di rumah anda supaya warna dan tekstur dapat dinilai di bawah pencahayaan sebenar, kemudian mengira kuantiti dengan sisa minimum. Harga bermula dari RM 18 / kaki persegi.",
       highlights: [
         "Perkhidmatan bekalan dan pasang dalam satu sebut harga",
         "Kemasan matte, berkilat dan rupa kayu untuk lantai",
@@ -11005,19 +11005,19 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "Grout & Serahan", desc: "Grout sepadan warna dan pembersihan akhir sebelum pemeriksaan bersama." },
       ],
       faqs: [
-        { q: "Adakah harga merangkumi jubin dan pemasangan?", a: "Ya, perkhidmatan bekalan dan pasang bermula dari RM 16 / kaki persegi termasuk jubin terpilih dalam julat itu dan kerja pemasangan. Jubin premium dihargai mengikut pilihan anda." },
+        { q: "Adakah harga merangkumi jubin dan pemasangan?", a: "Ya, perkhidmatan bekalan dan pasang bermula dari RM 18 / kaki persegi termasuk jubin terpilih dalam julat itu dan kerja pemasangan. Jubin premium dihargai mengikut pilihan anda." },
         { q: "Bagaimana memilih antara matte dan berkilat?", a: "Berkilat kelihatan mewah dan mudah dibersihkan tetapi licin apabila basah — sesuai untuk ruang tamu. Matte lebih selamat untuk bilik mandi dan balkoni. Rupa kayu memberi kehangatan dengan penyelenggaraan jubin." },
         { q: "Bolehkah saya gunakan jubin yang saya beli sendiri?", a: "Boleh — kami juga menyediakan perkhidmatan pemasangan sahaja untuk jubin yang anda beli sendiri. Kami periksa jubin tersebut sebelum kerja untuk memastikan ia sesuai dengan kaedah pemasangan." },
         { q: "Berapa lama bekalan jubin mengambil masa?", a: "Tempoh bekalan bergantung pada stok dan jenis jubin. Sampel yang dipilih dari stok sedia ada boleh diperoleh dengan pantas; jubin import khusus memerlukan masa tempahan yang lebih panjang." },
       ],
-      metaTitle: "Jubin Porselin & Seramik KL: Bekal & Pasang | Dari RM16",
-      metaDesc: "Bekalan dan pemasangan jubin porselin dan seramik di KL & Selangor: matte, berkilat, rupa kayu. Dari RM 16/kaki persegi. Sebut harga percuma.",
+      metaTitle: "Jubin Porselin & Seramik : Bekal & Pasang | Dari RM 18",
+ metaDesc: "Bekalan dan pemasangan jubin porselin dan seramik : matte, berkilat, rupa kayu. Dari RM 18/kaki persegi. Sebut harga percuma.",
     },
     zh: {
       name: "抛光砖与陶瓷砖",
-      tagline: "供应并安装通体抛光砖与陶瓷砖，哑光、亮光或木纹饰面。从 RM 16 / 平方英尺 起。",
+      tagline: "供应并安装通体抛光砖与陶瓷砖，哑光、亮光或木纹饰面。从 RM 18 / 平方英尺 起。",
       description:
-        "我们提供抛光砖与陶瓷砖的包工包料服务，您无需分别协调买料与工人。地面可选通体抛光砖——哑光、亮光或木纹饰面；墙面与干燥区域可选陶瓷砖。我们把实物样品送到您家中挑选，在真实光线下评估颜色与质感，然后按最少损耗计算用量。价格从 RM 16 / 平方英尺 起。",
+        "我们提供抛光砖与陶瓷砖的包工包料服务，您无需分别协调买料与工人。地面可选通体抛光砖——哑光、亮光或木纹饰面；墙面与干燥区域可选陶瓷砖。我们把实物样品送到您家中挑选，在真实光线下评估颜色与质感，然后按最少损耗计算用量。价格从 RM 18 / 平方英尺 起。",
       highlights: [
         "包工包料，一份报价搞定",
         "地面可选哑光、亮光与木纹饰面",
@@ -11032,22 +11032,22 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "04", title: "美缝与交付", desc: "配色美缝，最终清洁后联合验收。" },
       ],
       faqs: [
-        { q: "价格含瓷砖和安装吗？", a: "是的，包工包料从 RM 16 / 平方英尺 起，含该区间瓷砖与安装。高端瓷砖按选择另计。" },
+        { q: "价格含瓷砖和安装吗？", a: "是的，包工包料从 RM 18 / 平方英尺 起，含该区间瓷砖与安装。高端瓷砖按选择另计。" },
         { q: "哑光和亮光怎么选？", a: "亮光气派易清洁但湿水滑——适合客厅。哑光更适合卫生间与阳台。木纹砖既有温暖感又好打理。" },
         { q: "可以只用自己买的砖吗？", a: "可以——我们也提供纯安装服务。开工前会检查您自购的瓷砖是否适合所选铺法。" },
         { q: "瓷砖供货要等多久？", a: "看库存与类型。现货样品可快速到货；特殊进口砖需较长订货周期。" },
       ],
-      metaTitle: "吉隆坡抛光砖陶瓷砖包工包料 | 从RM16起",
-      metaDesc: "吉隆坡与雪兰莪抛光砖与陶瓷砖供应安装：哑光、亮光、木纹。从 RM 16/平方英尺 起。免费报价。",
+      metaTitle: "抛光砖陶瓷砖包工包料 | 从RM18起",
+ metaDesc: "抛光砖与陶瓷砖供应安装：哑光、亮光、木纹。从 RM 18/平方英尺 起。免费报价。",
     }
   },
 
   "flooring/large-format-and-mosaic-tiles": {
     ms: {
       name: "Jubin Format Besar & Mozek",
-      tagline: "Slab besar 600x1200mm, 800x800mm dan corak mozek dipasang dengan klip perata untuk permukaan rata sempurna. Dari RM 22 / kaki persegi.",
+ tagline: "Slab besar 600x1200mm, 800x800mm dan corak mozek dipasang dengan ip perata untuk permukaan rata sempurna. Dari RM 22 / kaki persegi.",
       description:
-        "Jubin format besar dan slab memberikan kesan mewah dengan garisan grout yang minimum — tetapi ia juga paling mencabar untuk dipasang: berat, mudah pecah semasa pengendalian dan mendedahkan apa-apa ketidakrataan. Kami memasang slab 600x1200mm, 800x800mm dan jubin besar lain dengan klip perata profesional, pelebat bertetulang dan teknik pengendalian yang betul. Untuk kesan sebaliknya, corak mozek pula memberikan tekstur halus untuk dinding dan kawasan tertentu. Kedua-dua gaya memerlukan kemahiran berbeza — kami mempunyai pengalaman dengan kedua-duanya. Harga bermula dari RM 22 / kaki persegi.",
+ "Jubin format besar dan slab memberikan kesan mewah dengan garisan grout yang minimum — tetapi ia juga paling mencabar untuk dipasang: berat, mudah pecah semasa pengendalian dan mendedahkan apa-apa ketidakrataan. Kami memasang slab 600x1200mm, 800x800mm dan jubin besar lain dengan ip perata profesional, pelebat bertetulang dan teknik pengendalian yang betul. Untuk kesan sebaliknya, corak mozek pula memberikan tekstur halus untuk dinding dan kawasan tertentu. Kedua-dua gaya memerlukan kemahiran berbeza — kami mempunyai pengalaman dengan kedua-duanya. Harga bermula dari RM 22 / kaki persegi.",
       highlights: [
         "Slab 600x1200mm dan 800x800mm dengan klip perata",
         "Pengendalian berhati-hati untuk elak keretakan slab",
@@ -11063,12 +11063,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "Mengapa jubin besar lebih sukar dipasang?", a: "Jubin besar dan slab berat, mudah pecah semasa diangkat, dan apa-apa ketidakrataan subfloor menyebabkan lapisan tinggi atau keretakan. Klip perata dan subfloor yang rata adalah wajib untuk hasil yang sempurna." },
-        { q: "Berapa kos pemasangan slab besar?", a: "Harga bermula dari RM 22 / kaki persegi kerana pemasangan slab memerlukan alat khas, klip perata dan pengendalian berhati-hata. Keluasan dan jenis slab menentukan kos akhir." },
+ { q: "Berapa kos pemasangan slab besar?", a: "Harga bermula dari RM 22 / kaki persegi kerana pemasangan slab memerlukan alat khas, ip perata dan pengendalian berhati-hata. Keluasan dan jenis slab menentukan kos akhir." },
         { q: "Adakah jubin besar sesuai untuk rumah kecil?", a: "Ya — sebenarnya jubin besar membuatkan ruang kecil kelihatan lebih luas kerana garisan grout yang kurang. Potongan yang kurang bermakna corak lebih berterusan." },
         { q: "Bolehkah mozek digabungkan dengan jubin besar?", a: "Boleh dan sangat popular — contohnya lantai slab besar dengan dinding aksen mozek di bilik mandi atau backsplash dapur. Peralihan antara kedua-dua perlu dirancang dengan trim yang betul." },
       ],
-      metaTitle: "Jubin Format Besar & Mozek KL | Dari RM22/kaki²",
-      metaDesc: "Pemasangan slab besar 600x1200mm, 800x800mm dan mozek di KL & Selangor dengan klip perata profesional. Dari RM 22/kaki persegi. Sebut harga percuma.",
+      metaTitle: "Jubin Format Besar & Mozek | Dari RM22/kaki²",
+ metaDesc: "Pemasangan slab besar 600x1200mm, 800x800mm dan mozek dengan ip perata profesional. Dari RM 22/kaki persegi. Sebut harga percuma.",
     },
     zh: {
       name: "大板与马赛克瓷砖",
@@ -11094,8 +11094,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "小房子适合用大砖吗？", a: "适合——大砖缝少，反而让小空间显得更宽敞。切割少也意味着图案更连贯。" },
         { q: "大砖能配马赛克吗？", a: "可以而且很流行——比如大板地面配卫生间马赛克墙或厨房挡水板。两种材料之间需用合适的收边条过渡。" },
       ],
-      metaTitle: "吉隆坡大板马赛克铺贴 | 从RM22/尺²起",
-      metaDesc: "吉隆坡与雪兰莪 600x1200mm、800x800mm 大板与马赛克铺贴，专业找平器。从 RM 22/平方英尺 起。免费报价。",
+      metaTitle: "大板马赛克铺贴 | 从RM22/尺²起",
+ metaDesc: "600x1200mm、800x800mm 大板与马赛克铺贴，专业找平器。从 RM 22/平方英尺 起。免费报价。",
     }
   },
 
@@ -11104,7 +11104,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       name: "Pemerataan Lantai & Screed",
       tagline: "Sebatian rata-sendiri (self-leveling) dan screed simen untuk membetulkan lantai tidak rata sebelum pemasangan lantai. Dari RM 8 / kaki persegi.",
       description:
-        "Semua lantai baharu — jubin, vinyl, SPC atau laminate — bergantung pada lantai dasar yang rata. Kami menyediakan kerja screed simen untuk pembetulan aras besar dan pembentukan cerun, serta sebatian self-leveling yang dituang untuk mencapai kerataan tinggi yang diperlukan oleh lantai klik dan vinyl. Kerja dimulakan dengan pengukuran aras laser untuk mengenal pasti titik tinggi dan rendah, diikuti penyediaan permukaan dan primer yang betul supaya lapisan baru melekat secara kekal. Harga bermula dari RM 8 / kaki persegi.",
+ "Semua lantai baharu — jubin, vinyl, SPC atau laminate — bergantung pada lantai dasar yang rata. Kami menyediakan kerja screed simen untuk pembetulan aras besar dan pembentukan cerun, serta sebatian self-leveling yang dituang untuk mencapai kerataan tinggi yang diperlukan oleh lantai ik dan vinyl. Kerja dimulakan dengan pengukuran aras laser untuk mengenal pasti titik tinggi dan rendah, diikuti penyediaan permukaan dan primer yang betul supaya lapisan baru melekat secara kekal. Harga bermula dari RM 8 / kaki persegi.",
       highlights: [
         "Screed simen untuk pembetulan aras besar",
         "Self-leveling untuk lantai klik dan vinyl",
@@ -11124,8 +11124,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah screed lama perlu dibuang dahulu?", a: "Screed lama yang kukuh dan rata boleh dikekalkan sebagai asas. Screed berongga atau rosak perlu dibuang kerana lapisan baharu di atasnya akan gagal bersama-sama." },
         { q: "Berapa lama screed perlu kering?", a: "Tempoh pengeringan bergantung pada ketebalan screed dan pengudaraan. Lantai tidak boleh dipasang sebelum kelembapan mencapai tahap yang selamat — kami mengukur dan memberitahu anda bila boleh diteruskan." },
       ],
-      metaTitle: "Screed & Pemerataan Lantai KL & Selangor | Dari RM8",
-      metaDesc: "Screed simen dan self-leveling di KL & Selangor untuk lantai rata sepasang jubin, vinyl atau SPC. Dari RM 8/kaki persegi. Sebut harga percuma.",
+      metaTitle: "Screed & Pemerataan Lantai | Dari RM8",
+ metaDesc: "Screed simen dan self-leveling untuk lantai rata sepasang jubin, vinyl atau SPC. Dari RM 8/kaki persegi. Sebut harga percuma.",
     },
     zh: {
       name: "地面找平与地台",
@@ -11151,8 +11151,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "旧砂浆层要先拆吗？", a: "牢固平整的旧砂浆层可保留作基层。空鼓破损的必须拆除，否则上面的新层会一起失效。" },
         { q: "砂浆要干多久？", a: "取决于厚度与通风。湿度未达标不能铺地板——我们会实测并告知可施工时间。" },
       ],
-      metaTitle: "吉隆坡地面找平砂浆自流平 | 从RM8/尺²起",
-      metaDesc: "吉隆坡与雪兰莪水泥砂浆找平与自流平：贴砖、vinyl、SPC 前的平整基层。从 RM 8/平方英尺 起。免费报价。",
+      metaTitle: "地面找平砂浆自流平 | 从RM8/尺²起",
+ metaDesc: "水泥砂浆找平与自流平：贴砖、vinyl、SPC 前的平整基层。从 RM 8/平方英尺 起。免费报价。",
     }
   },
 
@@ -11182,7 +11182,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Mengapa jubin menjadi berongga?", a: "Sebab lazim termasuk pelekat yang disapu hanya di titik (bukan penuh), subfloor berhabuk semasa pemasangan, atau tiada ruang penyambungan pada jahitan. Membaiki tanpa mengubah sebab akan menyebabkan ia berulang." },
       ],
       metaTitle: "Pembaikan Jubin Berongga & Lantai Tidak Rata | Dari RM250",
-      metaDesc: "Baiki jubin berongga di KL & Selangor: tap-test, tanggalkan dan pasang semula dengan pelekat penuh. Pengisaran lantai tidak rata. Dari RM 250. Sebut harga percuma.",
+ metaDesc: "Baiki jubin berongga : tap-test, tanggalkan dan pasang semula dengan pelekat penuh. Pengisaran lantai tidak rata. Dari RM 250. Sebut harga percuma.",
     },
     zh: {
       name: "空鼓砖与不平地面维修",
@@ -11208,8 +11208,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "旧砖可以重复使用吗？", a: "小心拆下且未破的砖可以重铺。但部分砖拆除时会破——我们会查看您的备用砖或匹配相近的替换砖。" },
         { q: "瓷砖为什么会空鼓？", a: "常见原因：点贴而非满浆铺贴、铺贴时基层有灰、砖缝没留伸缩缝。不解决原因直接修补会复发。" },
       ],
-      metaTitle: "吉隆坡空鼓砖维修 | 不平地面找平 | 从RM250起",
-      metaDesc: "吉隆坡与雪兰莪空鼓砖维修：敲击检测、拆除重铺满浆粘贴，不平地面打磨。从 RM 250 起。免费报价。",
+      metaTitle: "空鼓砖维修 | 不平地面找平 | 从RM250起",
+ metaDesc: "空鼓砖维修：敲击检测、拆除重铺满浆粘贴，不平地面打磨。从 RM 250 起。免费报价。",
     }
   },
 
@@ -11239,8 +11239,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Apakah kemasan pintu yang tahan lama untuk iklim Malaysia?", a: "Melamin laminated tahan lembapan dan senang dijaga; pintu aluminium-framed dan acrylic memberi kemasan premium. Kami menerangkan pilihan mengikut bajet semasa perundingan." },
         { q: "Bolehkah kabinet sedia ada ditukar pintu sahaja?", a: "Untuk kabinet yang struktur masih kukuh, tukar pintu dan perkakasan boleh membaharui penampilan dengan kos lebih rendah. Kami periksa keadaan kabinet sebelum mengesyorkan pilihan ini." },
       ],
-      metaTitle: "Pemasangan Kabinet Dapur KL & Selangor | Dari RM4,500",
-      metaDesc: "Kabinet dapur custom di KL & Selangor: kabinet bawah, dinding dan tinggi dengan soft-close, pull-out pantry. Dari RM 4,500. Sebut harga percuma.",
+      metaTitle: "Pemasangan Kabinet Dapur | Dari RM4,500",
+ metaDesc: "Kabinet dapur custom : kabinet bawah, dinding dan tinggi dengan soft-close, pull-out pantry. Dari RM 4,500. Sebut harga percuma.",
     },
     zh: {
       name: "厨房橱柜安装",
@@ -11266,8 +11266,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "马来西亚气候用什么门板耐久？", a: "防潮三聚氰胺板耐用易打理；铝框亚克力门板更显高级。咨询时我们按预算详细介绍。" },
         { q: "旧柜能只换门板吗？", a: "柜体结构牢固时，换门板与五金能用较低成本焕新外观。我们会先检查柜况再建议。" },
       ],
-      metaTitle: "吉隆坡厨房橱柜安装 | 从RM4,500起",
-      metaDesc: "吉隆坡与雪兰莪定制橱柜：地柜、吊柜、高柜，阻尼铰链、储藏拉篮。从 RM 4,500 起。免费报价。",
+      metaTitle: "厨房橱柜安装 | 从RM4,500起",
+ metaDesc: "定制橱柜：地柜、吊柜、高柜，阻尼铰链、储藏拉篮。从 RM 4,500 起。免费报价。",
     }
   },
 
@@ -11296,8 +11296,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah countertop diganti tanpa tukar kabinet?", a: "Boleh, selagi struktur kabinet bawah masih kukuh untuk menampung berat countertop baharu. Ini adalah cara popular mengemas kini dapur dengan kos lebih rendah." },
         { q: "Adakah jahitan countertop ketara?", a: "Jahitan wujud untuk countertop panjang tetapi dirawat dengan resin sepadan warna supaya kurang ketara. Perletakan jahitan dirancang di kawasan yang kurang dilihat." },
       ],
-      metaTitle: "Penggantian Countertop Dapur KL | Dari RM1,800",
-      metaDesc: "Ganti countertop dapur di KL & Selangor: quartz, granit, sintered stone dengan potongan singki dan profil tepi. Dari RM 1,800. Sebut harga percuma.",
+      metaTitle: "Penggantian Countertop Dapur | Dari RM1,800",
+ metaDesc: "Ganti countertop dapur : quartz, granit, sintered stone dengan potongan singki dan profil tepi. Dari RM 1,800. Sebut harga percuma.",
     },
     zh: {
       name: "厨房台面更换",
@@ -11323,8 +11323,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "不换柜体能只换台面吗？", a: "可以，只要地柜结构牢固、能承重新台面重量。这是低成本更新厨房的流行做法。" },
         { q: "台面拼缝明显吗？", a: "长台面会有拼缝，但用同色树脂处理后会很不显眼。拼缝位置会规划在视线较少的位置。" },
       ],
-      metaTitle: "吉隆坡厨房台面更换 | 从RM1,800起",
-      metaDesc: "吉隆坡与雪兰莪台面更换：石英石、花岗岩、岩板，水槽开孔与边型。从 RM 1,800 起。免费报价。",
+      metaTitle: "厨房台面更换 | 从RM1,800起",
+ metaDesc: "台面更换：石英石、花岗岩、岩板，水槽开孔与边型。从 RM 1,800 起。免费报价。",
     }
   },
 
@@ -11353,8 +11353,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Grout apa yang sesuai untuk belakang dapur?", a: "Grout epoxy adalah pilihan terbaik di belakang dapur kerana ia tahan gris dan tidak menyerap kotoran. Grout simen biasa boleh digunakan di kawasan lain dengan pemadanan warna yang kemas." },
         { q: "Bolehkah backsplash dipasang atas permukaan sedia ada?", a: "Pemasangan atas jubin lama kadangkala mungkin tetapi memerlukan permukaan yang rata dan bersih. Pembuangan lapisan lama memberikan hasil yang lebih rata dan jangka hayat lebih panjang." },
       ],
-      metaTitle: "Backsplash Dapur KL & Selangor | Dari RM18/kaki²",
-      metaDesc: "Pemasangan backsplash dapur di KL & Selangor: porselin, seramik, mozek, subway dengan grout epoxy dan seal anti-kulat. Dari RM 18/kaki persegi. Sebut harga percuma.",
+      metaTitle: "Backsplash Dapur | Dari RM18/kaki²",
+ metaDesc: "Pemasangan backsplash dapur : porselin, seramik, mozek, subway dengan grout epoxy dan seal anti-kulat. Dari RM 18/kaki persegi. Sebut harga percuma.",
     },
     zh: {
       name: "厨房防溅墙瓷砖安装",
@@ -11380,8 +11380,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "灶后用什么美缝合适？", a: "环氧美缝最合适，抗油污不吸脏。其他区域可用配色水泥美缝。" },
         { q: "能在旧饰面上直接铺吗？", a: "旧砖平整洁净时有时可行，但清除旧层效果更平整、寿命更长。" },
       ],
-      metaTitle: "吉隆坡厨房防溅墙贴砖 | 从RM18/尺²起",
-      metaDesc: "吉隆坡与雪兰莪厨房防溅墙：瓷砖、马赛克、面包砖，环氧美缝与防霉密封。从 RM 18/平方英尺 起。免费报价。",
+      metaTitle: "厨房防溅墙贴砖 | 从RM18/尺²起",
+ metaDesc: "厨房防溅墙：瓷砖、马赛克、面包砖，环氧美缝与防霉密封。从 RM 18/平方英尺 起。免费报价。",
     }
   },
 
@@ -11396,7 +11396,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         "Bar sarapan untuk keluarga dan rakan",
         "Power point untuk perkakasan kecil",
         "Pilihan waterfall edge yang mewah",
-        "Pembatas semula jadi untuk dapur terbuka",
+        "Pembatas semula jauntuk dapur terbuka",
       ],
       process: [
         { step: "01", title: "Reka Letak & Peruntukan", desc: "Saiz dan kedudukan island dirancang dengan laluan pergerakan yang selesa di sekelilingnya." },
@@ -11410,8 +11410,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah singki dipasang di island?", a: "Boleh, tetapi ia memerlukan penyaluran paip dan saliran ke tengah dapur yang perlu dirancang awal. Ramai pemilik memilih island untuk zon penyediaan kering dan membiarkan singki di kabinet utama." },
         { q: "Apakah waterfall edge?", a: "Waterfall edge ialah countertop yang memanjang menegak ke lantai di kedua-dua hujung island, memberikan kesan mewah dan melindungi sisi kabinet. Ia popular dengan quartz dan sintered stone." },
       ],
-      metaTitle: "Kitchen Island & Peninsula KL & Selangor | Dari RM2,200",
-      metaDesc: "Bina kitchen island dan peninsula di KL & Selangor: storan, bar sarapan, power point, waterfall edge. Dari RM 2,200. Sebut harga percuma.",
+      metaTitle: "Kitchen Island & Peninsula | Dari RM2,200",
+ metaDesc: "Bina kitchen island dan peninsula : storan, bar sarapan, power point, waterfall edge. Dari RM 2,200. Sebut harga percuma.",
     },
     zh: {
       name: "厨房中岛与半岛",
@@ -11437,8 +11437,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "中岛上能装水槽吗？", a: "可以，但需把水管与排水引到厨房中央，必须早期规划。许多业主选择中岛做干区操作台，水槽留在主柜。" },
         { q: "什么是瀑布边？", a: "瀑布边是台面在中岛两端垂直延伸到地面，效果高级并保护柜体侧面。石英石与岩板最常做。" },
       ],
-      metaTitle: "吉隆坡厨房中岛建造 | 从RM2,200起",
-      metaDesc: "吉隆坡与雪兰莪定制中岛与半岛：储物、早餐吧、插座、瀑布边。从 RM 2,200 起。免费报价。",
+      metaTitle: "厨房中岛建造 | 从RM2,200起",
+ metaDesc: "定制中岛与半岛：储物、早餐吧、插座、瀑布边。从 RM 2,200 起。免费报价。",
     }
   },
 
@@ -11447,7 +11447,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       name: "Pengubahsuaian Dapur Basah",
       tagline: "Dapur basah tugas berat untuk masakan kuali: floor trap, singki keluli tahan karat, jubin dinding penuh dan pengudaraan kuat. Dari RM 6,500.",
       description:
-        "Masakan kuali Malaysia menghasilkan asap, wap dan minyak yang banyak — dapur basah yang direka betul menjadikan semua itu terkawal. Kami mengubah suai dapur basah tugas berat dengan floor trap yang menyalirkan dengan lancar, singki keluli tahan karat yang lasak, jubin dinding hingga siling yang senang dicuci, pengudaraan yang kuat dan pencahayaan task lighting di zon memasak. Bahan tahan haba dan lembapan digunakan di seluruh zon kerja, dan susun atur dirancang supaya aluran basuh-paring-masak tidak bersilang. Harga bermula dari RM 6,500.",
+ "Masakan kuali menghasilkan asap, wap dan minyak yang banyak — dapur basah yang direka betul menjadikan semua itu terkawal. Kami mengubah suai dapur basah tugas berat dengan floor trap yang menyalirkan dengan lancar, singki keluli tahan karat yang lasak, jubin dinding hingga siling yang senang dicuci, pengudaraan yang kuat dan pencahayaan task lighting di zon memasak. Bahan tahan haba dan lembapan digunakan di seluruh zon kerja, dan susun atur dirancang supaya aluran basuh-paring-masak tidak bersilang. Harga bermula dari RM 6,500.",
       highlights: [
         "Floor trap dengan saliran yang lancar",
         "Singki keluli tahan karat yang lasak",
@@ -11467,14 +11467,14 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Mengapa floor trap penting di dapur basah?", a: "Pembasuhan dapur basah menghasilkan air sisa setiap hari. Floor trap yang betul menyalirkan air dengan cepat dan menghalang bau dari saluran kembali ke dapur — masalah lazim di dapur lama." },
         { q: "Adakah jubin dinding penuh perlu sampai siling?", a: "Liputan penuh disyorkan untuk dapur basah kerana wap dan minyak naik sehingga siling. Jubin menjadikan pembersihan mudah berbanding dinding cat yang menyerap gris." },
       ],
-      metaTitle: "Pengubahsuaian Dapur Basah KL & Selangor | Dari RM6,500",
-      metaDesc: "Dapur basah tugas berat di KL & Selangor: floor trap, singki keluli, jubin penuh, pengudaraan kuat. Dari RM 6,500. Sebut harga percuma.",
+      metaTitle: "Pengubahsuaian Dapur Basah | Dari RM6,500",
+ metaDesc: "Dapur basah tugas berat : floor trap, singki keluli, jubin penuh, pengudaraan kuat. Dari RM 6,500. Sebut harga percuma.",
     },
     zh: {
       name: "湿厨房翻新",
       tagline: "适合爆炒的重型湿厨房：地漏、不锈钢水槽、墙砖贴至天花、强力通风。从 RM 6,500 起。",
       description:
-        "马来西亚的爆炒烹饪油烟、蒸汽与油污量大——设计得当的湿厨房能把这一切控制住。我们翻新重型湿厨房：排水顺畅的地漏、皮实的不锈钢水槽、易擦洗的满铺墙砖、强力通风以及烹饪区的任务照明。整个操作区使用耐热防潮材料，并按洗-切-烧动线规划布局，避免交叉。价格从 RM 6,500 起。",
+ "的爆炒烹饪油烟、蒸汽与油污量大——设计得当的湿厨房能把这一切控制住。我们翻新重型湿厨房：排水顺畅的地漏、皮实的不锈钢水槽、易擦洗的满铺墙砖、强力通风以及烹饪区的任务照明。整个操作区使用耐热防潮材料，并按洗-切-烧动线规划布局，避免交叉。价格从 RM 6,500 起。",
       highlights: [
         "排水顺畅的地漏",
         "皮实耐用的不锈钢水槽",
@@ -11494,8 +11494,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "湿厨房为什么地漏很重要？", a: "湿厨房每天产生废水。正确的地漏快速排水并防止管道臭气回流——这是旧厨房的常见问题。" },
         { q: "墙砖一定要贴到顶吗？", a: "建议满铺。蒸汽与油污会升到天花高度，瓷砖比吸油的乳胶漆墙面好清理得多。" },
       ],
-      metaTitle: "吉隆坡湿厨房翻新 | 从RM6,500起",
-      metaDesc: "吉隆坡与雪兰莪湿厨房翻新：地漏、不锈钢水槽、满铺墙砖、强力通风。从 RM 6,500 起。免费报价。",
+      metaTitle: "湿厨房翻新 | 从RM6,500起",
+ metaDesc: "湿厨房翻新：地漏、不锈钢水槽、满铺墙砖、强力通风。从 RM 6,500 起。免费报价。",
     }
   },
 
@@ -11524,8 +11524,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Apakah bahan terbaik untuk countertop dapur kering?", a: "Tanpa beban haba berat, pilihan lebih luas — solid surface tanpa jahitan, quartz dan laminated premium semuanya sesuai. Pilihan dibuat mengikut gaya dan bajet anda." },
         { q: "Bolehkah dapur kering ditambah pada ruang sedia ada?", a: "Boleh — dapur kering sering dibina di ruang makan, koridor lebar atau sebahagian ruang tamu. Keperluan utamanya ialah titik elektrik dan pengudaraan yang cukup untuk kegunaan ringan." },
       ],
-      metaTitle: "Pengubahsuaian Dapur Kering KL & Selangor | Dari RM5,500",
-      metaDesc: "Dapur kering moden di KL & Selangor: island, kabinet paparan, rak wain, pencahayaan ambien. Dari RM 5,500. Sebut harga percuma.",
+      metaTitle: "Pengubahsuaian Dapur Kering | Dari RM5,500",
+ metaDesc: "Dapur kering moden : island, kabinet paparan, rak wain, pencahayaan ambien. Dari RM 5,500. Sebut harga percuma.",
     },
     zh: {
       name: "干厨房翻新",
@@ -11551,8 +11551,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "干厨房台面用什么材料好？", a: "没有重热负担时选择更广——无缝实心面材、石英石与高端饰面板都适合，按风格与预算定。" },
         { q: "现有空间能加建干厨房吗？", a: "可以——干厨房常建在餐厅、宽走廊或客厅一角。主要需求是足够的插座与轻食使用的通风。" },
       ],
-      metaTitle: "吉隆坡干厨房翻新 | 从RM5,500起",
-      metaDesc: "吉隆坡与雪兰莪现代干厨房：中岛、展示柜、酒架、氛围照明。从 RM 5,500 起。免费报价。",
+      metaTitle: "干厨房翻新 | 从RM5,500起",
+ metaDesc: "现代干厨房规划，涵盖中岛、展示柜、酒架与氛围照明。从 RM 5,500 起，可按空间与日常备餐需求定制。免费报价。",
     }
   },
 
@@ -11581,7 +11581,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama kerja sambungan dapur?", a: "Tempoh bergantung pada saiz sambungan, cuaca dan kelulusan. Kerja hanya bermula selepas semua kelulusan diperoleh, dan jadual terperinci disediakan dalam sebut harga." },
         { q: "Bolehkah sambungan dapur untuk rumah berkongsi dinding?", a: "Rumah teres dan berkongsi dinding mempunyai pertimbangan sempadan dan jiran yang perlu dihormati. Kami mengkajar keperluan ini semasa tinjauan dan memastikan kerja mematuhi garis panduan yang berkenaan." },
       ],
-      metaTitle: "Sambungan Dapur KL & Selangor | Atas Sebut Harga",
+      metaTitle: "Sambungan Dapur | Atas Sebut Harga",
       metaDesc: "Sambungan dapur belakang atau sisi di KL & Selangor: kerja bata, bumbung, saliran, kalis air dan panduan DBKL/MBSA. Atas sebut harga selepas tinjauan.",
     },
     zh: {
@@ -11638,8 +11638,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Bolehkah titik ditambah selepas kabinet dipasang?", a: "Penambahan selepas kabinet dipasang adalah mungkin tetapi lebih sukar dan mahal kerana laluan perlu dibuka. Perancangan titik bersama reka bentuk kabinet adalah jauh lebih efisien." },
         { q: "Adakah dishwasher perlu titik khas?", a: "Dishwasher memerlukan saluran air masuk, saliran dan punca elektrik yang betul. Semasa pengubahsuaian dapur, kami mengalirkan ketiga-tiganya ke lokasi dishwasher yang dirancang." },
       ],
-      metaTitle: "Paip & Elektrik Dapur KL & Selangor | Dari RM950",
-      metaDesc: "Kerja paip dan elektrik dapur di KL & Selangor: titik singki, dishwasher, penapis air, hob, hood, power point 13A/15A. Dari RM 950. Sebut harga percuma.",
+      metaTitle: "Paip & Elektrik Dapur | Dari RM950",
+ metaDesc: "Kerja paip dan elektrik dapur : titik singki, dishwasher, penapis air, hob, hood, power point 13A/15A. Dari RM 950. Sebut harga percuma.",
     },
     zh: {
       name: "厨房水电",
@@ -11665,8 +11665,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "装完橱柜还能加点位吗？", a: "可以但更难更贵，因为要开走线路径。与橱柜设计同步规划点位效率高得多。" },
         { q: "洗碗机需要专用点位吗？", a: "需要。洗碗机要进水、排水与正确电源。厨房翻新时我们会把三项都引到规划位置。" },
       ],
-      metaTitle: "吉隆坡厨房水电 | 从RM950起",
-      metaDesc: "吉隆坡与雪兰莪厨房水电：水槽、洗碗机、净水器、灶具、油烟机、13A/15A 插座与 LED。从 RM 950 起。免费报价。",
+      metaTitle: "厨房水电 | 从RM950起",
+ metaDesc: "厨房水电：水槽、洗碗机、净水器、灶具、油烟机、13A/15A 插座与 LED。从 RM 950 起。免费报价。",
     }
   },
 
@@ -11696,8 +11696,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah WC jimat air berbaloi?", a: "WC dua-flush moden menggunakan air jauh lebih sedikit setiap flush berbanding model lama. Untuk keluarga, penjimatan air bermakna kos pengubahsuaian berbaloi dari semasa ke semasa." },
         { q: "Tandas tanpa tingkap boleh di ventilasi bagaimana?", a: "Kipas ekzos yang bersaiz betul dan dipasang dengan saluran keluar yang betul menyelesaikan masalah bau dan lembapan. Kami memasang ekzos dengan timer atau suis berasingan supaya ia berjalan selepas guna." },
       ],
-      metaTitle: "Pengubahsuaian Tandas KL & Selangor | Dari RM4,500",
-      metaDesc: "Ubah suai tandas kecil di KL & Selangor: ganti WC, jubin, paip dan pengudaraan. Dari RM 4,500. Ruang kecil dirancang bijak. Sebut harga percuma.",
+      metaTitle: "Pengubahsuaian Tandas | Dari RM4,500",
+ metaDesc: "Ubah suai tandas kecil : ganti WC, jubin, paip dan pengudaraan. Dari RM 4,500. Ruang kecil dirancang bijak. Sebut harga percuma.",
     },
     zh: {
       name: "厕所翻新",
@@ -11723,8 +11723,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "节水马桶值得吗？", a: "现代双冲水马桶每次冲水量远低于旧款。对家庭来说，节水让翻新成本随时间摊还。" },
         { q: "无窗厕所怎么通风？", a: "尺寸正确、配规范排气管的排气扇能解决异味与潮湿。我们会加装带定时或独立开关的排气扇。" },
       ],
-      metaTitle: "吉隆坡厕所翻新 | 从RM4,500起",
-      metaDesc: "吉隆坡与雪兰莪小厕所翻新：换马桶、贴砖、水管与通风。从 RM 4,500 起。小空间巧布局，免费报价。",
+      metaTitle: "厕所翻新 | 从RM4,500起",
+ metaDesc: "小厕所翻新：换马桶、贴砖、水管与通风。从 RM 4,500 起。小空间巧布局，免费报价。",
     }
   },
 
@@ -11753,8 +11753,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama makeover bilik mandi mengambil masa?", a: "Tanpa pemecahan besar, makeover biasanya siap dalam beberapa hari hingga seminggu — jauh lebih pantas daripada pengubahsuaian penuh yang mengambil masa untuk kalis air dan screed." },
         { q: "Bolehkah jubin dipasang atas jubin lama?", a: "Pemasangan jubin atas jubin lama mungkin jika jubin sedia ada masih melekat kukuh dan rata. Ia menjimatkan masa pemecahan tetapi menaikkan aras lantai sedikit — kami periksa kesesuaian semasa penilaian." },
       ],
-      metaTitle: "Makeover Bilik Mandi KL & Selangor | Dari RM5,500",
-      metaDesc: "Makeover bilik mandi tanpa pemecahan besar di KL & Selangor: jubin semula, vaniti, pancuran dan pencahayaan. Dari RM 5,500. Sebut harga percuma.",
+      metaTitle: "Makeover Bilik Mandi | Dari RM5,500",
+ metaDesc: "Makeover bilik mandi tanpa pemecahan besar : jubin semula, vaniti, pancuran dan pencahayaan. Dari RM 5,500. Sebut harga percuma.",
     },
     zh: {
       name: "卫生间改造",
@@ -11780,8 +11780,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "改造工期多久？", a: "不大拆的改造通常几天到一周完成——远快于需防水与砂浆养护的全翻。" },
         { q: "旧砖上能直接贴新砖吗？", a: "旧砖牢固平整时可以。省去拆砖时间但地面标高略升——评估时我们会核实可行性。" },
       ],
-      metaTitle: "吉隆坡卫生间改造 | 从RM5,500起",
-      metaDesc: "吉隆坡与雪兰莪卫生间表面改造：重新贴砖、浴室柜、花洒与照明升级。从 RM 5,500 起。免费报价。",
+      metaTitle: "卫生间改造 | 从RM5,500起",
+ metaDesc: "卫生间表面改造：重新贴砖、浴室柜、花洒与照明升级。从 RM 5,500 起。免费报价。",
     }
   },
 
@@ -11810,8 +11810,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Saliran linear atau titik saliran lebih baik?", a: "Saliran linear kelihatan moden dan membolehkan jubin besar dengan cerun satu arah; titik saliran lebih ekonomi dan sesuai untuk bilik kecil. Kedua-duanya berkesan jika cerun dibuat betul." },
         { q: "Adakah skrin kaca selamat untuk keluarga?", a: "Kami menggunakan kaca temperaed dengan ketebalan yang betul yang pecah kepada serpihan kecil jika rosak. Bagi keluarga dengan orang tua, combo pancuran + tab dengan bar pemegang boleh ditambah." },
       ],
-      metaTitle: "Pengubahsuaian Kawasan Pancuran KL | Dari RM2,800",
-      metaDesc: "Bina semula kawasan pancuran di KL & Selangor: kalis air, jubin anti-gelincir, pancuran hujan, skrin kaca, niche. Dari RM 2,800. Sebut harga percuma.",
+      metaTitle: "Pengubahsuaian Kawasan Pancuran | Dari RM2,800",
+ metaDesc: "Bina semula kawasan pancuran : kalis air, jubin anti-gelincir, pancuran hujan, skrin kaca, niche. Dari RM 2,800. Sebut harga percuma.",
     },
     zh: {
       name: "淋浴区翻新",
@@ -11837,17 +11837,17 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "线性地漏和点式地漏哪个好？", a: "线性地漏现代，可配大砖单向找坡；点式地漏经济，适合小卫生间。坡度做对，两种都好用。" },
         { q: "玻璃屏对家庭安全吗？", a: "我们使用厚度达标的钢化玻璃，万一破损呈小颗粒状。家有老人可加装扶手组合。" },
       ],
-      metaTitle: "吉隆坡淋浴区翻新 | 从RM2,800起",
-      metaDesc: "吉隆坡与雪兰莪淋浴区重建：防水、防滑砖、雨淋花洒、玻璃屏、壁龛。从 RM 2,800 起。免费报价。",
+      metaTitle: "淋浴区翻新 | 从RM2,800起",
+ metaDesc: "淋浴区重建：防水、防滑砖、雨淋花洒、玻璃屏、壁龛。从 RM 2,800 起。免费报价。",
     }
   },
 
   "bathroom-renovation/bathroom-tiling": {
     ms: {
       name: "Jubin Bilik Mandi",
-      tagline: "Jubin dinding dan lantai bilik mandi dengan corak lurus, brick-bond atau herringbone dan grout epoxy. Dari RM 16 / kaki persegi.",
+      tagline: "Jubin dinding dan lantai bilik mandi dengan corak lurus, brick-bond atau herringbone dan grout epoxy. Dari RM 18 / kaki persegi.",
       description:
-        "Jubin menentukan watak bilik mandi — dan corak susunan memberikan perbezaan besar. Kami memasang jubin dinding dan lantai bilik mandi dalam corak lurus yang bersih, brick-bond yang klasik atau herringbone yang berstatement, dengan grout epoxy yang tahan kotoran dan kulat di kawasan kerap basah. Perhatian khusus diberikan kepada cerun lantai ke saluran, pemotongan kemas di penjuru dan longkang, serta trim dan silikon di semua pertemuan permukaan. Jubin anti-gelincir sentiasa digalakkan untuk lantai bilik mandi. Harga bermula dari RM 16 / kaki persegi.",
+ "Jubin menentukan watak bilik mandi — dan corak susunan memberikan perbezaan besar. Kami memasang jubin dinding dan lantai bilik mandi dalam corak lurus yang bersih, brick-bond yang asik atau herringbone yang berstatement, dengan grout epoxy yang tahan kotoran dan kulat di kawasan kerap basah. Perhatian khusus diberikan kepada cerun lantai ke saluran, pemotongan kemas di penjuru dan longkang, serta trim dan silikon di semua pertemuan permukaan. Jubin anti-gelincir sentiasa digalakkan untuk lantai bilik mandi. Harga bermula dari RM 18 / kaki persegi.",
       highlights: [
         "Corak lurus, brick-bond dan herringbone",
         "Grout epoxy tahan kotoran dan kulat",
@@ -11863,18 +11863,18 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "Apakah corak paling sesuai untuk bilik mandi kecil?", a: "Corak lurus dengan jubin bersaiz sederhana membuatkan bilik kecil kelihatan lebih besar dan kurang potongan. Herringbone cantik tetapi menghasilkan lebih banyak potongan — lebih sesuai untuk dinding aksen." },
-        { q: "Berapa kos jubin bilik mandi?", a: "Harga bermula dari RM 16 / kaki persegi termasuk pemasangan. Corak herringbone dan jubin besar memerlukan lebih banyak kerja pemotongan dan dihargai berbeza." },
+        { q: "Berapa kos jubin bilik mandi?", a: "Harga bermula dari RM 18 / kaki persegi termasuk pemasangan. Corak herringbone dan jubin besar memerlukan lebih banyak kerja pemotongan dan dihargai berbeza." },
         { q: "Mengapa grout epoxy disyorkan untuk bilik mandi?", a: "Grout epoxy tidak menyerap air dan menahan kulat dan kotoran — sangat penting di kawasan kerap basah. Ia lebih mahal daripada grout simen tetapi kekal bersih jauh lebih lama." },
         { q: "Berapa tinggi jubin dinding patut dipasang?", a: "Untuk kawasan pancuran, liputan penuh hingga siling disyorkan. Untuk bahagian lain bilik mandi, ketinggian 1.2m hingga 2m adalah lazim bergantung pada reka bentuk dan kabinet vaniti." },
       ],
-      metaTitle: "Jubin Bilik Mandi KL & Selangor | Dari RM16/kaki²",
-      metaDesc: "Jubin bilik mandi di KL & Selangor: corak lurus, brick-bond, herringbone dengan grout epoxy. Dari RM 16/kaki persegi. Sebut harga percuma.",
+      metaTitle: "Jubin Bilik Mandi | Dari RM 18/kaki²",
+ metaDesc: "Jubin bilik mandi : corak lurus, brick-bond, herringbone dengan grout epoxy. Dari RM 18/kaki persegi. Sebut harga percuma.",
     },
     zh: {
       name: "卫生间贴砖",
-      tagline: "卫生间墙地贴砖，直铺、工字或人字拼，环氧美缝。从 RM 16 / 平方英尺 起。",
+      tagline: "卫生间墙地贴砖，直铺、工字或人字拼，环氧美缝。从 RM 18 / 平方英尺 起。",
       description:
-        "瓷砖决定卫生间的气质——铺贴纹路更会带来大不同。我们铺贴卫生间墙地砖：整洁的直铺、经典的工字拼或个性的人字拼，常湿区域使用抗污防霉的环氧美缝。我们特别关注地面朝地漏的坡度、转角与地漏处的精细切割，以及所有交界面的收边条与硅胶。卫生间地面始终建议用防滑砖。价格从 RM 16 / 平方英尺 起。",
+        "瓷砖决定卫生间的气质——铺贴纹路更会带来大不同。我们铺贴卫生间墙地砖：整洁的直铺、经典的工字拼或个性的人字拼，常湿区域使用抗污防霉的环氧美缝。我们特别关注地面朝地漏的坡度、转角与地漏处的精细切割，以及所有交界面的收边条与硅胶。卫生间地面始终建议用防滑砖。价格从 RM 18 / 平方英尺 起。",
       highlights: [
         "直铺、工字拼与人字拼可选",
         "抗污防霉的环氧美缝",
@@ -11890,12 +11890,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "小卫生间适合什么铺法？", a: "中等尺寸的直铺让小空间显大、切割少。人字拼好看但切割多——更适合做点缀墙。" },
-        { q: "卫生间贴砖要多少钱？", a: "含安装从 RM 16 / 平方英尺 起。人字拼与大砖切割量大，计价不同。" },
+        { q: "卫生间贴砖要多少钱？", a: "含安装从 RM 18 / 平方英尺 起。人字拼与大砖切割量大，计价不同。" },
         { q: "卫生间为什么推荐环氧美缝？", a: "环氧美缝不吸水、抗霉菌污垢——常湿区域至关重要。比水泥美缝贵，但洁净持久得多。" },
         { q: "墙面瓷砖要贴多高？", a: "淋浴区建议贴到顶。其他区域常见 1.2 米至 2 米，视设计与浴室柜位置而定。" },
       ],
-      metaTitle: "吉隆坡卫生间贴砖 | 从RM16/尺²起",
-      metaDesc: "吉隆坡与雪兰莪卫生间贴砖：直铺、工字、人字拼，环氧美缝。从 RM 16/平方英尺 起。免费报价。",
+      metaTitle: "卫生间贴砖 | 从RM 18/尺²起",
+ metaDesc: "卫生间贴砖：直铺、工字、人字拼，环氧美缝。从 RM 18/平方英尺 起。免费报价。",
     }
   },
 
@@ -11924,8 +11924,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah paip air panas perlukan bahan berbeza?", a: "Ya — paip dan sambungan untuk air panas mesti diberi rating suhu yang sesuai. Penggunaan paip biasa pada saluran panas menyebabkan kebocoran awal dan kerosakan sambungan." },
         { q: "Bilakah masa terbaik menukar paip bilik mandi?", a: "Semasa pengubahsuaian apabila dinding dan lantai dibuka — kos membuka dan menutup semula jauh lebih tinggi daripada kerja paip itu sendiri. Jika paip sudah bocor, jangan tunggu pengubahsuaian untuk membaikinya." },
       ],
-      metaTitle: "Paip Bilik Mandi KL & Selangor | Dari RM850",
-      metaDesc: "Kerja paip bilik mandi di KL & Selangor: ubah hala paip panas/sejuk, ganti floor trap, pembetulan saliran, ujian tekanan. Dari RM 850. Sebut harga percuma.",
+      metaTitle: "Paip Bilik Mandi | Dari RM850",
+ metaDesc: "Kerja paip bilik mandi : ubah hala paip panas/sejuk, ganti floor trap, pembetulan saliran, ujian tekanan. Dari RM 850. Sebut harga percuma.",
     },
     zh: {
       name: "卫生间水管",
@@ -11951,8 +11951,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "热水管要用不同材料吗？", a: "要——热水管与接头必须有相应耐温等级。普通管走热水会提前漏损、接头老化。" },
         { q: "什么时候换管最合适？", a: "翻新打开墙地面时最合适——单为换管而开墙封墙的成本远超水管本身。但若已漏水，别等翻新，立即修。" },
       ],
-      metaTitle: "吉隆坡卫生间水管 | 从RM850起",
-      metaDesc: "吉隆坡与雪兰莪卫生间水路：冷热水管改道、换地漏、排水修正、打压测试。从 RM 850 起。免费报价。",
+      metaTitle: "卫生间水管 | 从RM850起",
+ metaDesc: "卫生间水路：冷热水管改道、换地漏、排水修正、打压测试。从 RM 850 起。免费报价。",
     }
   },
 
@@ -11981,8 +11981,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah WC saya perlu ditukar jika hanya bocor sikit?", a: "Tidak semestinya — kebocoran di pangkal WC selalunya boleh dibaiki dengan meterai wax atau flapper baharu. Kami diagnosis dahulu dan hanya ganti jika badan WC sendiri sudah retak." },
         { q: "Berapa lama pemasangan sanitari mengambil masa?", a: "Pemasangan satu atau dua item seperti WC dan besen siap dalam beberapa jam. Set bilik mandi penuh dengan vaniti, pancuran dan aksesori mengambil sehingga satu hari kerja." },
       ],
-      metaTitle: "Pemasangan Sanitari KL & Selangor | Dari RM650",
-      metaDesc: "Pemasangan sanitari di KL & Selangor: WC, besen, vaniti, set pancuran, tab mandi dan aksesori. Dari RM 650. Sebut harga percuma.",
+      metaTitle: "Pemasangan Sanitari | Dari RM650",
+ metaDesc: "Pemasangan sanitari : WC, besen, vaniti, set pancuran, tab mandi dan aksesori. Dari RM 650. Sebut harga percuma.",
     },
     zh: {
       name: "洁具安装",
@@ -12008,8 +12008,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "马桶轻微渗漏就要换吗？", a: "不一定——马桶底部的渗漏通常换蜡封或排水阀就能修。我们先诊断，只有缸体开裂才需更换。" },
         { q: "洁具安装要多久？", a: "一两件如马桶与台盆几小时完成。含浴室柜、花洒与配件的全套最多一个工作日。" },
       ],
-      metaTitle: "吉隆坡洁具安装 | 从RM650起",
-      metaDesc: "吉隆坡与雪兰莪洁具安装：马桶、台盆、浴室柜、花洒套装、浴缸与配件。从 RM 650 起。免费报价。",
+      metaTitle: "洁具安装 | 从RM650起",
+ metaDesc: "洁具安装：马桶、台盆、浴室柜、花洒套装、浴缸与配件。从 RM 650 起。免费报价。",
     }
   },
 
@@ -12038,8 +12038,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah dinding perlu diubah juga?", a: "Tidak semestinya — lantai boleh diganti secara berasingan jika dinding masih baik. Namun jika kalis air dinding juga sudah gagal atau jubin dinding akan ditukar tidak lama lagi, melakukan sekali gus lebih menjimatkan." },
         { q: "Jubin anti-gelincir macam mana dipilih?", a: "Kami melihat tekstur permukaan dan penilaian rintangan gelincir jubin — jubin bertekstur atau matte dengan rating R10 ke atas sesuai untuk lantai bilik mandi. Kami menunjukkan pilihan yang selamat dan cantik dalam sampel fizikal." },
       ],
-      metaTitle: "Ganti Lantai Bilik Mandi KL & Selangor | Dari RM1,800",
-      metaDesc: "Ganti lantai bilik mandi di KL & Selangor: pecah lama, screed cerun, kalis air penuh, jubin anti-gelincir. Dari RM 1,800. Sebut harga percuma.",
+      metaTitle: "Ganti Lantai Bilik Mandi | Dari RM1,800",
+ metaDesc: "Ganti lantai bilik mandi : pecah lama, screed cerun, kalis air penuh, jubin anti-gelincir. Dari RM 1,800. Sebut harga percuma.",
     },
     zh: {
       name: "卫生间地面更换",
@@ -12065,8 +12065,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "墙面也要一起做吗？", a: "不一定——墙面状况好时可单独换地面。但若墙面防水也失效、或墙砖也快换，一起做更划算。" },
         { q: "防滑砖怎么选？", a: "看表面纹理与防滑等级——带纹理的哑光砖 R10 级以上适合卫生间地面。我们会用实物样品展示既安全又好看的选项。" },
       ],
-      metaTitle: "吉隆坡卫生间换地面 | 从RM1,800起",
-      metaDesc: "吉隆坡与雪兰莪卫生间地面更换：拆除、找平带坡、满做防水、防滑地砖。从 RM 1,800 起。免费报价。",
+      metaTitle: "卫生间换地面 | 从RM1,800起",
+ metaDesc: "卫生间地面更换：拆除、找平带坡、满做防水、防滑地砖。从 RM 1,800 起。免费报价。",
     }
   },
 
@@ -12095,8 +12095,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Berapa lama penggantian jubin dinding?", a: "Untuk bilik mandi standard, kerja pemecahan hingga jubin baharu siap mengambil beberapa hari termasuk masa plaster dan kalis air mengering." },
         { q: "Adakah jubin dinding lama perlu dipecahkan sepenuhnya?", a: "Pemecahan penuh disyorkan kerana ia mendedahkan keadaan dinding sebenar dan membolehkan kalis air baharu dipasang. Pemasangan atas jubin lama mungkin tetapi menambah beban dinding dan menyembunyikan masalah di belakang." },
       ],
-      metaTitle: "Ganti Jubin Dinding Bilik Mandi KL | Dari RM2,200",
-      metaDesc: "Ganti jubin dinding bilik mandi di KL & Selangor: pecah lama, plaster semula, kalis air, jubin baharu dengan trim. Dari RM 2,200. Sebut harga percuma.",
+      metaTitle: "Ganti Jubin Dinding Bilik Mandi | Dari RM2,200",
+ metaDesc: "Ganti jubin dinding bilik mandi : pecah lama, plaster semula, kalis air, jubin baharu dengan trim. Dari RM 2,200. Sebut harga percuma.",
     },
     zh: {
       name: "卫生间墙砖更换",
@@ -12122,8 +12122,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "换墙砖工期多久？", a: "标准卫生间从拆除到贴完新砖需几天，含抹灰与防水养护时间。" },
         { q: "旧墙砖一定要全拆吗？", a: "建议全拆，能看清墙体真实状况并做新防水。旧砖上直接贴虽可行，但增加墙体负担还掩盖背后问题。" },
       ],
-      metaTitle: "吉隆坡卫生间墙砖更换 | 从RM2,200起",
-      metaDesc: "吉隆坡与雪兰莪卫生间墙砖更换：拆除、重新抹灰、防水、新墙砖与收边。从 RM 2,200 起。免费报价。",
+      metaTitle: "卫生间墙砖更换 | 从RM2,200起",
+ metaDesc: "卫生间墙砖更换：拆除、重新抹灰、防水、新墙砖与收边。从 RM 2,200 起。免费报价。",
     }
   },
 
@@ -12152,8 +12152,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Gypsum atau aluminium lebih baik untuk siling bilik mandi?", a: "Aluminium tahan wap sepenuhnya dan sesuai untuk bilik mandi yang sangat lembap. Gypsum tahan lembapan memberikan kemasan yang lebih licin untuk cat dan sesuai jika pengudaraan baik. Kami membantu memilih mengikut keadaan bilik anda." },
         { q: "Adakah kipas ekzos wajib dalam bilik mandi?", a: "Pengudaraan adalah penting untuk menghalang kulat dan merosakkan siling. Jika bilik mandi tiada tingkap, kipas ekzos dengan saluran keluar yang betul amat disyorkan bersama siling baharu." },
       ],
-      metaTitle: "Pembaikan Siling Bilik Mandi KL | Dari RM450",
-      metaDesc: "Ganti siling bilik mandi di KL & Selangor: gypsum tahan lembapan atau aluminium, titik ekzos dan LED. Dari RM 450. Sebut harga percuma.",
+      metaTitle: "Pembaikan Siling Bilik Mandi | Dari RM450",
+ metaDesc: "Ganti siling bilik mandi : gypsum tahan lembapan atau aluminium, titik ekzos dan LED. Dari RM 450. Sebut harga percuma.",
     },
     zh: {
       name: "卫生间天花维修",
@@ -12179,8 +12179,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "石膏板和铝板哪个好？", a: "铝板完全耐水汽，适合特别潮湿的卫生间。防潮石膏板漆面更细腻，通风良好时也适用。我们按您的卫生间状况推荐。" },
         { q: "卫生间一定要装排气扇吗？", a: "通风对防霉与保护天花至关重要。无窗卫生间强烈建议配规范排气管的排气扇，与新天花一起装。" },
       ],
-      metaTitle: "吉隆坡卫生间天花维修 | 从RM450起",
-      metaDesc: "吉隆坡与雪兰莪卫生间天花更换：防潮石膏板或铝扣板，排气扇点位与 LED。从 RM 450 起。免费报价。",
+      metaTitle: "卫生间天花维修 | 从RM450起",
+ metaDesc: "卫生间天花更换：防潮石膏板或铝扣板，排气扇点位与 LED。从 RM 450 起。免费报价。",
     }
   },
 
@@ -12209,8 +12209,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah suntikan PU benar-benar berkesan?", a: "Suntikan PU tekanan tinggi sangat berkesan untuk retakan slab yang jelas — resin mengembang dan mengedap laluan air. Ia sesuai apabila diagnosis mengesahkan punca berada di retakan yang boleh dicapai tanpa pecah jubin." },
         { q: "Bolehkah siling bawah dibaiki sebelum bocor dihentikan?", a: "Tidak — membaiki siling sebelum kebocoran dihentikan bermakna kerosakan akan berulang. Kami menghentikan bocor dahulu, memastikan kawasan kering, kemudian memulihkan siling." },
       ],
-      metaTitle: "Pembaikan Bocor Bilik Mandi KL & Selangor | Dari RM350",
-      metaDesc: "Baiki bilik mandi bocor di KL & Selangor: diagnosis terma, suntikan PU tanpa pecah jubin, pembaikan membran dan siling. Dari RM 350. Sebut harga percuma.",
+      metaTitle: "Pembaikan Bocor Bilik Mandi | Dari RM350",
+ metaDesc: "Baiki bilik mandi bocor : diagnosis terma, suntikan PU tanpa pecah jubin, pembaikan membran dan siling. Dari RM 350. Sebut harga percuma.",
     },
     zh: {
       name: "卫生间漏水维修",
@@ -12236,8 +12236,8 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "PU 注浆真的有效吗？", a: "对明确的板底裂缝非常有效——树脂膨胀封堵水路。当诊断确认漏点在可达裂缝且无需砸砖时，它是理想方案。" },
         { q: "止漏前能先修楼下天花吗？", a: "不能——止漏前修天花，损坏会重演。我们先止漏、确保干透，再修复天花。" },
       ],
-      metaTitle: "吉隆坡卫生间漏水维修 | 从RM350起",
-      metaDesc: "吉隆坡与雪兰莪卫生间漏水维修：热成像诊断、免砸砖 PU 注浆、防水膜与天花修复。从 RM 350 起。免费报价。",
+      metaTitle: "卫生间漏水维修 | 从RM350起",
+ metaDesc: "卫生间漏水维修：热成像诊断、免砸砖 PU 注浆、防水膜与天花修复。从 RM 350 起。免费报价。",
     }
   },
 
@@ -12269,7 +12269,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Adakah awning car porch perlu longkang?", a: "Tidak semestinya, tetapi kecerunan yang mencukupi adalah wajib supaya air mengalir keluar. Untuk porch yang besar atau kawasan hujan lebat, longkang/paip bawah boleh ditambah bagi mengarahkan aliran air." },
         { q: "Bagaimana cara mendapatkan sebut harga?", a: "Hantar gambar car porch, lokasi dan anggaran ukuran di WhatsApp. Kami akan menasihati sama ada sebut harga boleh dibuat dari jauh atau penilaian tapak diperlukan." },
       ],
-      metaTitle: "Pemasangan Awning Car Porch KL & Selangor | Sebut Harga Projek",
+      metaTitle: "Pemasangan Awning Car Porch | Sebut Harga Projek",
       metaDesc: "Awning car porch tersuai di KL & Selangor — polikarbonat tinted, ACP atau metal deck bertebat, rangka anti-karat, saliran dirancang. Minta sebut harga projek di WhatsApp.",
     },
     zh: {
@@ -12711,7 +12711,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "现有骨架可以沿用吗？", a: "如果骨架仍牢固、没有严重生锈且尺寸合适，有时可以配合新面板和新密封继续使用。我们会先评估结构再作此建议。" },
       ],
       metaTitle: "吉隆坡与雪兰莪雨棚更换与维修 | 漏水、生锈",
-      metaDesc: "维修与更换吉隆坡、雪兰莪老旧、漏水、生锈、积水或下垂的雨棚——维修从公布的 RM 280 起，评估清晰、报价明确。欢迎通过 WhatsApp 联系。",
+ metaDesc: "维修与更换、老旧、漏水、生锈、积水或下垂的雨棚——维修从公布的 RM 280 起，评估清晰、报价明确。欢迎通过 WhatsApp 联系。",
     },
   },
 

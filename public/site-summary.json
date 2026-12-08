@@ -237,7 +237,7 @@
   "tools": [
     {
       "slug": "painting-calculator",
-      "heading": "Painting Cost Calculator for KL & Selangor",
+      "heading": "Painting Cost Calculator",
       "urls": {
         "en": "/tools/painting-calculator",
         "ms": "/ms/alatan/kalkulator-cat",
@@ -552,7 +552,7 @@
     },
     {
       "slug": "aircon-installation-cost",
-      "heading": "Aircon Installation Cost Calculator for KL & Selangor",
+      "heading": "Aircon Installation Cost Calculator for",
       "urls": {
         "en": "/tools/aircon-installation-cost",
         "ms": "/ms/alatan/kalkulator-kos-pemasangan-aircond",
@@ -561,7 +561,7 @@
     },
     {
       "slug": "aircon-gas-topup-cost",
-      "heading": "Aircon Gas Top-Up Cost Calculator for KL & Selangor",
+      "heading": "Aircon Gas Top-Up Cost Calculator for",
       "urls": {
         "en": "/tools/aircon-gas-topup-cost",
         "ms": "/ms/alatan/kalkulator-kos-topup-gas-aircond",
@@ -588,7 +588,7 @@
     },
     {
       "slug": "aircon-electricity-cost",
-      "heading": "Aircon Electricity Cost Calculator for Malaysia",
+      "heading": "Aircon Electricity Cost Calculator for",
       "urls": {
         "en": "/tools/aircon-electricity-cost",
         "ms": "/ms/alatan/kalkulator-kos-elektrik-aircond",
@@ -622,7 +622,7 @@
     "blogPosts": 216,
     "indexablePages": 4114
   },
-  "pricingPrinciple": "fair standard Malaysian pricing, itemised and confirmed in writing before work begins",
+  "pricingPrinciple": "fair, itemised pricing confirmed in writing before work begins",
   "hours": "Mon–Sun · 9:00 AM – 6:00 PM (Everyday Open)",
   "languages": [
     "en-MY",

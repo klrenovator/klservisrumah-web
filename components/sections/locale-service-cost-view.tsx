@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import type { MarketRateItem } from "@/config/market-rates";
 import type { Locale } from "@/lib/i18n";
 import type { LocaleMap, RelatedCostGuideEntry, ServiceBundleEntry, ServiceCostDetail } from "@/lib/location-bundles";
 import type { ServiceScopeBook } from "@/lib/estimator/rate-book.generated";
@@ -15,7 +14,6 @@ type LocaleServiceCostViewProps = {
   detail: LocaleMap<ServiceCostDetail>;
   /** The service's rate-book entry (published scopes + quote-only scopes). */
   scopeBook: ServiceScopeBook;
-  rates: MarketRateItem[];
   startPrice: string;
   /** Where the interactive estimator lives (deep tool for 6 trades, share URL otherwise). */
   estimatorHref: string;
@@ -39,7 +37,6 @@ export function LocaleServiceCostView({
   bundle,
   detail,
   scopeBook,
-  rates,
   startPrice,
   estimatorHref,
   related
@@ -56,7 +53,6 @@ export function LocaleServiceCostView({
       bundle={bundle}
       detail={detail}
       scopeBook={scopeBook}
-      rates={rates}
       startPrice={startPrice}
       estimatorHref={estimatorHref}
       related={related}

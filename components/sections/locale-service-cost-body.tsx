@@ -1,7 +1,6 @@
 import React from "react";
 import Link from "next/link";
 import { Calculator, CheckCircle2, FileText, MessageSquare, Ruler, Siren } from "lucide-react";
-import type { MarketRateItem } from "@/config/market-rates";
 import type { Locale, Translator } from "@/lib/i18n";
 import type { LocaleMap, RelatedCostGuideEntry, ServiceBundleEntry, ServiceCostDetail } from "@/lib/location-bundles";
 import type { ServiceScopeBook, ScopeUnit } from "@/lib/estimator/rate-book.generated";
@@ -37,19 +36,11 @@ export type CostPageBodyProps = {
   detail: LocaleMap<ServiceCostDetail>;
   /** The service's rate-book entry (published scopes + quote-only scopes). */
   scopeBook: ServiceScopeBook;
-  rates: MarketRateItem[];
   startPrice: string;
   /** Where the interactive estimator lives (deep tool for 6 trades, share URL otherwise). */
   estimatorHref: string;
   /** Six circular sibling cost guides (slug + localized titles; href composed per tree). */
   related: RelatedCostGuideEntry[];
-};
-
-type CostTableRow = {
-  label: string;
-  publishedRate: string;
-  typicalRange: string;
-  note: string;
 };
 
 const factorKeys = [1, 2, 3, 4, 5, 6] as const;
@@ -86,8 +77,8 @@ function hasAmount(price: string): boolean {
  *
  * CF-4: the page is the canonical "harga {service}" guide. It shows the
  * full published rate book (every priced scope + every quote-only scope, the
- * same data that drives the estimators), the verified Klang Valley market
- * baseline where one exists, a worked example, the pricing methodology, what
+ * same data that drives the estimators), a worked example, the pricing
+ * methodology, what
  * to measure before requesting a quote, and the service's own FAQs — all in
  * EN / BM / 中文.
  *
@@ -106,7 +97,6 @@ export function CostPageBody({
   bundle,
   detail,
   scopeBook,
-  rates,
   startPrice,
   estimatorHref,
   related
@@ -126,7 +116,6 @@ export function CostPageBody({
   // priced and quote-only splits zip index-for-index.
   const pricedSubs = service.subServices.filter((sub) => hasAmount(sub.price));
   const quoteOnlySubs = service.subServices.filter((sub) => !hasAmount(sub.price));
-  const marketRows = buildRows({ slug, rates, t });
   // The prefill keeps the *localized* service title only. It used to append
   // the English words " cost quote", which leaked into the BM/中文 WhatsApp
   // message the visitor sends — the template itself already asks for a quote
@@ -282,51 +271,6 @@ export function CostPageBody({
                 })}
               </div>
             </div>
-          )}
-
-          {/* ── Verified market baseline ────────────────────────────── */}
-          {marketRows.length > 0 && (
-            <div className="mt-10">
-              <span className="text-xs font-extrabold uppercase tracking-[0.24em] text-[#0EA5E9]">
-                {t("costPage.marketEyebrow")}
-              </span>
-              <h2 className="mt-3 text-2xl font-extrabold text-[#075985] sm:text-3xl">
-                {t("costPage.marketHeading", { name: service.title })}
-              </h2>
-              <p className="mt-2 max-w-3xl text-sm font-semibold leading-relaxed text-[#475569]">
-                {t("costPage.marketSub", { reviewed: latestReviewed(rates) })}
-              </p>
-              <div className="mt-6 overflow-x-auto rounded-3xl border border-slate-100 bg-white shadow-xs">
-                <table className="w-full min-w-[720px] text-left text-sm">
-                  <caption className="sr-only">{t("costPage.tableCaption", { name: service.title })}</caption>
-                  <thead className="bg-slate-50 text-xs uppercase tracking-widest text-[#075585]">
-                    <tr>
-                      <th className="px-5 py-4">{t("costPage.scope")}</th>
-                      <th className="px-5 py-4">{t("costPage.publishedRate")}</th>
-                      <th className="px-5 py-4">{t("costPage.typicalRange")}</th>
-                      <th className="px-5 py-4">{t("costPage.notes")}</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-slate-100">
-                    {marketRows.map((rate) => (
-                      <tr key={rate.label}>
-                        <td className="px-5 py-4 font-extrabold text-[#075985]">{rate.label}</td>
-                        <td className="whitespace-nowrap px-5 py-4 font-bold text-[#0EA5E9]">{rate.publishedRate}</td>
-                        <td className="px-5 py-4 text-[#475569]">{rate.typicalRange}</td>
-                        <td className="px-5 py-4 text-xs font-semibold text-[#475569]">{rate.note}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          )}
-
-          {/* ── No third-party averages (most services have no baseline) ─ */}
-          {marketRows.length === 0 && (
-            <p className="mt-8 rounded-2xl border border-slate-100 bg-white p-5 text-sm font-semibold leading-relaxed text-[#475569] shadow-xs">
-              {t("costPage.noMarketRange", { name: service.title })}
-            </p>
           )}
 
           {/* ── Worked example ──────────────────────────────────────── */}
@@ -547,10 +491,6 @@ export function CostPageBody({
   );
 }
 
-function latestReviewed(rates: MarketRateItem[]): string {
-  return rates.reduce((latest, rate) => (rate.lastReviewed > latest ? rate.lastReviewed : latest), "");
-}
-
 function buildExample({
   scopeBook,
   pricedSubs,
@@ -590,24 +530,4 @@ function cleanAmount(published: string): string {
     .replace(/^从\s*/u, "")
     .replace(/起$/, "")
     .trim();
-}
-
-function buildRows({
-  slug,
-  rates,
-  t
-}: {
-  slug: string;
-  rates: MarketRateItem[];
-  t: Translator;
-}): CostTableRow[] {
-  return rates.map((rate, index) => {
-    const prefix = `costPage.rateCopy.${slug}.${index}`;
-    return {
-      label: t(`${prefix}.label`, { defaultValue: rate.label }),
-      publishedRate: t(`${prefix}.publishedRate`, { defaultValue: rate.publishedRate }),
-      typicalRange: t(`${prefix}.range`, { defaultValue: rate.marketRange }),
-      note: t(`${prefix}.note`, { defaultValue: rate.validationNote })
-    };
-  });
 }

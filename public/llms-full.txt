@@ -36,7 +36,7 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Exterior House Painting — From RM 2,200
 - Commercial & Office Painting — On Quote
 - Wall Crack & Moisture Repair — From RM 180
-- Condo & Apartment Painting — From RM 450 / room
+- Condo & Apartment Painting — From RM 650 / room
 - Ceiling Painting — On Quote
 - Wall Preparation & Priming — On Quote
 - Feature Wall Painting — On Quote
@@ -48,7 +48,7 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Warranty: 30-Day Joint Seal & Workmanship Warranty
 - Water Leakage Diagnosis & Repair — From RM 380
 - Toilet, Tap & Sink Installation — From RM 150
-- Drain Unclogging & Cleaning — From RM 180
+- Drain Unclogging & Cleaning — From RM 380
 - Water Heater & Pump Installation — From RM 180
 - Bathroom Plumbing Renovation — On Quote
 - Kitchen Plumbing Renovation — On Quote
@@ -63,7 +63,7 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Starting price: RM 450
 - Warranty: 90-Day Structural Sagging & Crack-Free Warranty
 - Water-Damaged Ceiling Repair — From RM 450
-- Plaster Ceiling Installation — From RM 10 / sq ft
+- Plaster Ceiling Installation — From RM 14 / sq ft
 - Gypsum Board Partition Wall — From RM 11 / sq ft
 - Cornice & L-Box Concealed Light Trough — On Quote
 - Cost guide: https://www.klservisrumah.my/services/ceiling/cost
@@ -76,7 +76,7 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Bathroom & Wet Area Waterproofing — From RM 1,000
 - Roof & Concrete Slab Waterproofing — On Quote
 - Wall Dampness & Efflorescence Repair — From RM 350
-- Toilet Waterproofing — From RM 900
+- Toilet Waterproofing — From RM 1,000
 - Balcony Waterproofing — From RM 1,200
 - Concrete Slab & Car Porch Waterproofing — On Quote
 - Water Leakage Repair — From RM 350
@@ -124,7 +124,7 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Lighting Point & Downlight Installation — From RM 120 / point
 - Aircond, Water Heater & Oven Point — From RM 220 / point
 - House Rewiring — From RM 2,200
-- Additional Power Points — From RM 150 / point
+- Additional Power Points — From RM 350 / point
 - Switch Installation — From RM 150 / point
 - Kitchen Electrical — From RM 220 / point
 - Bathroom Electrical — From RM 220 / point
@@ -166,10 +166,10 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Starting price: RM 18 / sq ft
 - Warranty: 12-Month Tile Adhesion & Grout Warranty
 - Floor Tiling Installation — From RM 18 / sq ft
-- Wall Tiling Installation — From RM 16 / sq ft
+- Wall Tiling Installation — From RM 18 / sq ft
 - Floor Tile Replacement & Tile Hacking — From RM 18 / sq ft
-- Porcelain Tiles Installation — From RM 16 / sq ft
-- Ceramic Tiles Installation — From RM 14 / sq ft
+- Porcelain Tiles Installation — From RM 18 / sq ft
+- Ceramic Tiles Installation — From RM 18 / sq ft
 - Large-Format Slab Tiling — From RM 26 / sq ft
 - Mosaic Tiles Installation — From RM 22 / sq ft
 - Bathroom Tiling & Waterproofing — From RM 18 / sq ft
@@ -183,14 +183,14 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Starting price: RM 14 / sq ft
 - Warranty: 10-Year Sag-Free & Crack-Free Warranty
 - Flat Plaster Ceiling — From RM 14 / sq ft
-- False Ceiling Installation — From RM 10 / sq ft
-- Gypsum Ceiling — From RM 10 / sq ft
+- False Ceiling Installation — From RM 14 / sq ft
+- Gypsum Ceiling — From RM 14 / sq ft
 - Tiered & L-Box Ceiling — From RM 14 / sq ft
 - Cove & Curved Ceiling — From RM 22 / sq ft
 - Gypsum Partition & Office Partition — From RM 11 / sq ft
 - Room Partition — From RM 11 / sq ft
 - Feature Wall & Wall Panel — From RM 18 / sq ft
-- Skim Coat & Wall Plastering — From RM 5 / sq ft
+- Skim Coat & Wall Plastering — From RM 7 / sq ft
 - Wall Crack Repair & Repainting — From RM 180
 - Ceiling Repair & Re-Skim — From RM 8 / sq ft
 - Cost guide: https://www.klservisrumah.my/services/plaster-ceiling/cost
@@ -210,12 +210,12 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Starting price: RM 18 / sq ft
 - Warranty: 5-Year Installation Workmanship Warranty
 - SPC Click-Lock Flooring Install — From RM 18 / sq ft
-- Laminate Flooring Install — From RM 11 / sq ft
-- Luxury Vinyl Plank (LVP) Install — From RM 16 / sq ft
-- Vinyl Flooring Installation — From RM 12 / sq ft
-- Floor Tile Installation — From RM 14 / sq ft
+- Laminate Flooring Install — From RM 18 / sq ft
+- Luxury Vinyl Plank (LVP) Install — From RM 18 / sq ft
+- Vinyl Flooring Installation — From RM 18 / sq ft
+- Floor Tile Installation — From RM 18 / sq ft
 - Floor Tile Replacement & Subfloor Hacking — From RM 18 / sq ft
-- Porcelain & Ceramic Tiles — From RM 16 / sq ft
+- Porcelain & Ceramic Tiles — From RM 18 / sq ft
 - Large Format & Mosaic Tiles — From RM 22 / sq ft
 - Floor Leveling & Screeding — From RM 8 / sq ft
 - Hollow Tile & Uneven Floor Repair — From RM 250
@@ -399,8 +399,8 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Toilet Renovation — From RM 4,500
 - Bathroom Makeover — From RM 5,500
 - Shower Area Renovation — From RM 2,800
-- Bathroom Tiling — From RM 16 / sq ft
-- Bathroom Waterproofing — From RM 1,200
+- Bathroom Tiling — From RM 18 / sq ft
+- Bathroom Waterproofing — From RM 1,000
 - Bathroom Plumbing — From RM 850
 - Sanitary Installation — From RM 650
 - Bathroom Floor Replacement — From RM 1,800
@@ -573,7 +573,7 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - Auto Gate Installation Guide for Malaysian Homes — https://www.klservisrumah.my/blog/auto-gate-installation-guide-malaysia
 - Condo Repaint vs Landed Terrace House Repaint: What's Different? — https://www.klservisrumah.my/blog/when-to-repaint-condo-vs-repaint-terrace-house
 - How to Hire an Honest Home Contractor in Malaysia (Red Flag Guide) — https://www.klservisrumah.my/blog/how-to-hire-honest-contractor-malaysia
-- Aircon Service Price Malaysia 2026: Full Price Guide — https://www.klservisrumah.my/blog/aircon-service-price-malaysia-2026
+- Aircon Service Price 2026: Full Price Guide — https://www.klservisrumah.my/blog/aircon-service-price-malaysia-2026
 - Chemical Wash vs Chemical Overhaul: Which Aircon Service Do You Need? — https://www.klservisrumah.my/blog/chemical-wash-vs-chemical-overhaul-aircon
 - Aircon Gas Top-Up Guide: R22, R410A & R32 Prices in Malaysia — https://www.klservisrumah.my/blog/aircon-gas-topup-guide-malaysia
 - Aircon Installation Cost in Malaysia 2026: What's Included — https://www.klservisrumah.my/blog/aircon-installation-cost-malaysia
@@ -775,7 +775,7 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 ## Free Estimator Tools
 Trilingual, single-page estimators priced from the published rate list.
 - Tools index — EN https://www.klservisrumah.my/tools · BM https://www.klservisrumah.my/ms/alatan · 中文 https://www.klservisrumah.my/zh/gongju
-- Painting Cost Calculator for KL & Selangor — EN https://www.klservisrumah.my/tools/painting-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-cat · 中文 https://www.klservisrumah.my/zh/gongju/油漆计算器
+- Painting Cost Calculator — EN https://www.klservisrumah.my/tools/painting-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-cat · 中文 https://www.klservisrumah.my/zh/gongju/油漆计算器
 - Water Leak Triage & Repair Cost Estimator — EN https://www.klservisrumah.my/tools/leak-triage · BM https://www.klservisrumah.my/ms/alatan/diagnosis-kebocoran · 中文 https://www.klservisrumah.my/zh/gongju/漏水诊断
 - Ceiling Repair & Installation Cost Estimator — EN https://www.klservisrumah.my/tools/ceiling-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-siling · 中文 https://www.klservisrumah.my/zh/gongju/天花板计算器
 - Plumbing Diagnostic & Repair Cost Estimator — EN https://www.klservisrumah.my/tools/plumbing-diagnostic · BM https://www.klservisrumah.my/ms/alatan/diagnostik-paip · 中文 https://www.klservisrumah.my/zh/gongju/水管诊断
@@ -810,11 +810,11 @@ Trilingual, single-page estimators priced from the published rate list.
 - Room Renovation Estimator — EN https://www.klservisrumah.my/tools/room-renovation-estimator · BM https://www.klservisrumah.my/ms/alatan/renovasi-bilik · 中文 https://www.klservisrumah.my/zh/gongju/房间装修估价
 - Kitchen Renovation Estimator — EN https://www.klservisrumah.my/tools/kitchen-renovation-estimator · BM https://www.klservisrumah.my/ms/alatan/renovasi-dapur · 中文 https://www.klservisrumah.my/zh/gongju/厨房装修估价
 - Bathroom Renovation Estimator — EN https://www.klservisrumah.my/tools/bathroom-renovation-estimator · BM https://www.klservisrumah.my/ms/alatan/renovasi-bilik-air · 中文 https://www.klservisrumah.my/zh/gongju/浴室装修估价
-- Aircon Installation Cost Calculator for KL & Selangor — EN https://www.klservisrumah.my/tools/aircon-installation-cost · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kos-pemasangan-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调安装费用计算器
-- Aircon Gas Top-Up Cost Calculator for KL & Selangor — EN https://www.klservisrumah.my/tools/aircon-gas-topup-cost · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kos-topup-gas-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调加雪种费用计算器
+- Aircon Installation Cost Calculator for — EN https://www.klservisrumah.my/tools/aircon-installation-cost · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kos-pemasangan-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调安装费用计算器
+- Aircon Gas Top-Up Cost Calculator for — EN https://www.klservisrumah.my/tools/aircon-gas-topup-cost · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kos-topup-gas-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调加雪种费用计算器
 - Aircon Size Calculator — What HP Do You Need? — EN https://www.klservisrumah.my/tools/aircon-size-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-saiz-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调匹数计算器
 - Aircon BTU Calculator for Malaysian Rooms — EN https://www.klservisrumah.my/tools/aircon-btu-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-btu-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调BTU计算器
-- Aircon Electricity Cost Calculator for Malaysia — EN https://www.klservisrumah.my/tools/aircon-electricity-cost · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kos-elektrik-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调电费计算器
+- Aircon Electricity Cost Calculator for — EN https://www.klservisrumah.my/tools/aircon-electricity-cost · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kos-elektrik-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调电费计算器
 - Inverter Aircon Savings Calculator for Malaysia — EN https://www.klservisrumah.my/tools/aircon-savings-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-penjimatan-aircond-inverter · 中文 https://www.klservisrumah.my/zh/gongju/变频空调省电计算器
 - Which Aircon Service Do I Need? — Diagnostic — EN https://www.klservisrumah.my/tools/aircon-service-picker · BM https://www.klservisrumah.my/ms/alatan/diagnostik-servis-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调服务诊断
 - Shareable per-service estimators: https://www.klservisrumah.my/estimate

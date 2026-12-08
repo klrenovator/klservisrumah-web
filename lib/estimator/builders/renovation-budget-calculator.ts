@@ -1,4 +1,4 @@
-import { roundMoney } from "../pricing";
+import { RATES, roundMoney } from "../pricing";
 import type { EstimatorSpec } from "../types";
 import { num, type Translator } from "./shared";
 
@@ -310,7 +310,7 @@ export function buildRenovationBudgetCalculatorSpec(t: Translator): EstimatorSpe
 
       // Waterproofing
       if (waterproofing === "yes" && bathroomCount > 0) {
-        total += bathroomCount * 1200;
+        total += bathroomCount * RATES.waterproofing.bathroom;
       }
 
       // Demolition

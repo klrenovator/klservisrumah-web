@@ -23,7 +23,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "House Painting Services",
     "startPrice": "RM 650 / room",
     "icon": "paint-brush",
-    "tagline": "Interior, exterior and wall repainting for homes, offices and shops across KL & Selangor, with surface preparation, floor and furniture protection, and clean handover. From RM 650 / room.",
+    "tagline": "Interior, exterior and wall repainting for homes, offices and shops, with surface preparation, floor and furniture protection, and clean handover. From RM 650 / room.",
     "subServices": [
       {
         "name": "Interior House Painting"
@@ -121,7 +121,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "Plumbing & Leak Repair Services",
     "startPrice": "RM 380",
     "icon": "droplet",
-    "tagline": "Plumbing and leak repair for pipes, taps, toilets, drains, water heaters and pumps across KL & Selangor, with the scope confirmed before work. From RM 380.",
+    "tagline": "Plumbing and leak repair for pipes, taps, toilets, drains, water heaters and pumps, with the scope confirmed before work. From RM 380.",
     "subServices": [
       {
         "name": "Water Leakage Diagnosis & Repair"
@@ -237,7 +237,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "Ceiling & Partition Services",
     "startPrice": "RM 450",
     "icon": "layout-grid",
-    "tagline": "Plaster ceiling installation and repair, gypsum partitions, cornices, L-box features and skim finishing for homes and commercial spaces across KL & Selangor. From RM 450.",
+    "tagline": "Plaster ceiling installation and repair, gypsum partitions, cornices, L-box features and skim finishing for homes and commercial spaces. From RM 450.",
     "subServices": [
       {
         "name": "Water-Damaged Ceiling Repair"
@@ -299,7 +299,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "Waterproofing & Leak Repair Services",
     "startPrice": "RM 380 / point",
     "icon": "shield",
-    "tagline": "Bathroom, roof, balcony and concrete waterproofing plus PU injection grouting for leaks across KL & Selangor, selected after assessing the cause. From RM 380 / point.",
+    "tagline": "Bathroom, roof, balcony and concrete waterproofing plus PU injection grouting for leaks, selected after assessing the cause. From RM 380 / point.",
     "subServices": [
       {
         "name": "PU High-Pressure Injection Grouting"
@@ -415,7 +415,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "Handyman Services",
     "startPrice": "RM 280",
     "icon": "wrench",
-    "tagline": "TV mounting, door and lock repair, furniture assembly, curtain and shelf installation, cabinet adjustments and general maintenance across KL & Selangor. From RM 280.",
+    "tagline": "TV mounting, door and lock repair, furniture assembly, curtain and shelf installation, cabinet adjustments and general maintenance. From RM 280.",
     "subServices": [
       {
         "name": "Heavy TV Wall Mounting"
@@ -1973,7 +1973,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "Glass & Aluminium Fabrication",
     "startPrice": "RM 420 / panel",
     "icon": "panel-top",
-    "tagline": "Shower screens, glass partitions, aluminium windows, sliding doors, and mirror installation across KL & Selangor. From RM 420 / panel.",
+    "tagline": "Shower screens, glass partitions, aluminium windows, sliding doors, and mirror installation. From RM 420 / panel.",
     "subServices": [
       {
         "name": "Frameless Shower Screen"
@@ -2010,7 +2010,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Fabrikasi Kaca & Aluminium",
-        "tagline": "Skrin pancuran, partition kaca, tingkap aluminium, pintu gelangsar dan pemasangan cermin di seluruh KL & Selangor. Dari RM 420 / panel.",
+        "tagline": "Skrin pancuran, partition kaca, tingkap aluminium, pintu gelangsar dan pemasangan cermin. Dari RM 420 / panel.",
         "subServices": [
           {
             "name": "Skrin Pancuran Tanpa Bingkai"
@@ -2047,7 +2047,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "玻璃与铝业工程",
-        "tagline": "吉隆坡与雪兰莪的淋浴屏、玻璃隔断、铝合金窗、推拉门与镜子安装。从 RM 420 / 扇。",
+        "tagline": "的淋浴屏、玻璃隔断、铝合金窗、推拉门与镜子安装。从 RM 420 / 扇。",
         "subServices": [
           {
             "name": "无框淋浴屏"
@@ -2151,7 +2151,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "Auto Gate & Motorised Gate",
     "startPrice": "RM 2,200",
     "icon": "move",
-    "tagline": "Swing, sliding, and folding autogate supply, install, and motor servicing across KL & Selangor. From RM 2,200.",
+    "tagline": "Swing, sliding, and folding autogate supply, install, and motor servicing. From RM 2,200.",
     "subServices": [
       {
         "name": "Single Swing Autogate"
@@ -2170,7 +2170,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Autogate & Pagar Bermotor",
-        "tagline": "Bekalan, pemasangan dan servis motor autogate hayun, gelangsar dan lipat di seluruh KL & Selangor. Dari RM 2,200.",
+        "tagline": "Bekalan, pemasangan dan servis motor autogate hayun, gelangsar dan lipat. Dari RM 2,200.",
         "subServices": [
           {
             "name": "Autogate Hayun Tunggal"
@@ -2189,7 +2189,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "电动门与自动门系统",
-        "tagline": "吉隆坡与雪兰莪平开、推拉与折叠电动门的供应、安装与电机保养。从 RM 2,200 起。",
+        "tagline": "平开、推拉与折叠电动门的供应、安装与电机保养。从 RM 2,200 起。",
         "subServices": [
           {
             "name": "单开平开电动门"
@@ -2213,7 +2213,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "Welding & Metal Fabrication",
     "startPrice": "RM 42 / sq ft",
     "icon": "welding-spark",
-    "tagline": "Custom grilles, gates, structural repair, staircase fabrication, and on-site welding across KL & Selangor. From RM 42 / sq ft.",
+    "tagline": "Custom grilles, gates, structural repair, staircase fabrication, and on-site welding. From RM 42 / sq ft.",
     "subServices": [
       {
         "name": "Custom Window Grille"
@@ -2250,7 +2250,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Kimpalan & Fabrikasi Logam",
-        "tagline": "Grilles kustom, pagar, pembaikan struktur, fabrikasi tangga dan kimpalan di tapak di seluruh KL & Selangor. Dari RM 42 / kaki persegi.",
+        "tagline": "Grilles kustom, pagar, pembaikan struktur, fabrikasi tangga dan kimpalan di tapak. Dari RM 42 / kaki persegi.",
         "subServices": [
           {
             "name": "Grille Tingkap Kustom"
@@ -2287,7 +2287,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "焊接与金属加工",
-        "tagline": "吉隆坡与雪兰莪的定制防护格栅、大门、结构维修、楼梯制作与现场焊接。从 RM 42 / 平方英尺。",
+        "tagline": "的定制防护格栅、大门、结构维修、楼梯制作与现场焊接。从 RM 42 / 平方英尺。",
         "subServices": [
           {
             "name": "定制窗户防护格栅"
@@ -2329,7 +2329,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "Aircon Service, Repair & Installation",
     "startPrice": "RM 129",
     "icon": "snowflake",
-    "tagline": "Air-conditioner basic servicing, chemical wash, chemical overhaul, gas top-up, repair, new installation and dismantling for homes and offices across KL & Selangor. From RM 129.",
+    "tagline": "Air-conditioner basic servicing, chemical wash, chemical overhaul, gas top-up, repair, new installation and dismantling for homes and offices. From RM 129.",
     "subServices": [
       {
         "name": "Basic Servicing"
@@ -2360,7 +2360,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Servis, Baiki & Pemasangan Aircond",
-        "tagline": "Servis asas, cucian kimia, overhaul kimia, top-up gas, pembaikan, pemasangan baharu dan pembongkaran penghawa dingin untuk rumah dan pejabat di seluruh KL & Selangor. Dari RM 129.",
+        "tagline": "Servis asas, cucian kimia, overhaul kimia, top-up gas, pembaikan, pemasangan baharu dan pembongkaran penghawa dingin untuk rumah dan pejabat. Dari RM 129.",
         "subServices": [
           {
             "name": "Servis Asas"
@@ -2391,7 +2391,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "空调保养、维修与安装",
-        "tagline": "为吉隆坡与雪兰莪的住宅和办公室提供空调基本保养、化学清洗、全面大修、加雪种、维修、新安装与拆除。从 RM 129 起。",
+        "tagline": "为的住宅和办公室提供空调基本保养、化学清洗、全面大修、加雪种、维修、新安装与拆除。从 RM 129 起。",
         "subServices": [
           {
             "name": "基本保养"
@@ -2427,7 +2427,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "Kitchen Renovation",
     "startPrice": "RM 8,000",
     "icon": "cooking-pot",
-    "tagline": "Complete kitchen makeover: hacking, tiling, waterproofing, cabinetry, countertop, plumbing, electrical and lighting across KL & Selangor. From RM 8,000.",
+    "tagline": "Complete kitchen makeover: hacking, tiling, waterproofing, cabinetry, countertop, plumbing, electrical and lighting. From RM 8,000.",
     "subServices": [
       {
         "name": "Full Kitchen Renovation"
@@ -2461,7 +2461,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Pengubahsuaian Dapur",
-        "tagline": "Makeover dapur lengkap: pecah, jubin, kalis air, kabinet, countertop, paip, elektrik dan pencahayaan di KL & Selangor. Dari RM 8,000.",
+        "tagline": "Makeover dapur lengkap: pecah, jubin, kalis air, kabinet, countertop, paip, elektrik dan pencahayaan. Dari RM 8,000.",
         "subServices": [
           {
             "name": "Pengubahsuaian Dapur Penuh"
@@ -2495,7 +2495,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "厨房翻新",
-        "tagline": "吉隆坡与雪兰莪全套厨房改造：拆除、贴砖、防水、橱柜、台面、水电与照明。从 RM 8,000 起。",
+        "tagline": "全套厨房改造：拆除、贴砖、防水、橱柜、台面、水电与照明。从 RM 8,000 起。",
         "subServices": [
           {
             "name": "全套厨房翻新"
@@ -2534,7 +2534,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "Bathroom Renovation",
     "startPrice": "RM 6,000",
     "icon": "bath",
-    "tagline": "Full bathroom and toilet makeover: hacking, waterproofing, tiling, plumbing, sanitary, electrical and ventilation in KL & Selangor. From RM 6,000.",
+    "tagline": "Full bathroom and toilet makeover: hacking, waterproofing, tiling, plumbing, sanitary, electrical and ventilation. From RM 6,000.",
     "subServices": [
       {
         "name": "Full Bathroom Renovation"
@@ -2577,7 +2577,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Pengubahsuaian Bilik Mandi",
-        "tagline": "Makeover bilik mandi dan tandas penuh: pecah, kalis air, jubin, paip, sanitari, elektrik dan pengudaraan di KL & Selangor. Dari RM 6,000.",
+        "tagline": "Makeover bilik mandi dan tandas penuh: pecah, kalis air, jubin, paip, sanitari, elektrik dan pengudaraan. Dari RM 6,000.",
         "subServices": [
           {
             "name": "Pengubahsuaian Bilik Mandi Penuh"
@@ -2620,7 +2620,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "卫生间翻新",
-        "tagline": "吉隆坡与雪兰莪全套卫生间与厕所改造：拆除、防水、贴砖、水管、洁具、电与通风。从 RM 6,000 起。",
+        "tagline": "全套卫生间与厕所改造：拆除、防水、贴砖、水管、洁具、电与通风。从 RM 6,000 起。",
         "subServices": [
           {
             "name": "全套卫生间翻新"
@@ -2668,7 +2668,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "Awning Installation Services",
     "startPrice": "RM 1,800",
     "icon": "awning-canopy",
-    "tagline": "Custom awnings and awning roofing for car porches, entrances, windows, balconies and yards across the Klang Valley (KL & Selangor) — polycarbonate, metal deck, aluminium composite (ACP), glass and fabric systems, plus retractable awnings and outdoor roller blinds, fabricated and installed to suit your site. Starting from RM 1,800 with per-sq-ft rates for every material, project-quoted with a 12-month workmanship warranty.",
+    "tagline": "Custom awnings and awning roofing for car porches, entrances, windows, balconies and yards — polycarbonate, metal deck, aluminium composite (ACP), glass and fabric systems, plus retractable awnings and outdoor roller blinds, fabricated and installed to suit your site. Starting from RM 1,800 with per-sq-ft rates for every material, project-quoted with a 12-month workmanship warranty.",
     "subServices": [
       {
         "name": "Car Porch Awning Installation"
@@ -2702,7 +2702,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Pemasangan Awning",
-        "tagline": "Awning tersuai dan bumbung awning untuk car porch, pintu masuk, tingkap, balkoni dan halaman rumah di seluruh Lembah Klang (KL & Selangor) — sistem polikarbonat, metal deck, panel komposit aluminium (ACP), kaca dan fabrik, serta awning boleh-tarik dan bidai luar (roller blind), difabrikasi dan dipasang mengikut tapak anda. Bermula dari RM 1,800 dengan kadar sekaki persegi untuk setiap bahan, sebut harga projek dengan waranti mutu kerja 12 bulan.",
+        "tagline": "Awning tersuai dan bumbung awning untuk car porch, pintu masuk, tingkap, balkoni dan halaman rumah di seluruh Lembah ang — sistem polikarbonat, metal deck, panel komposit aluminium (ACP), kaca dan fabrik, serta awning boleh-tarik dan bidai luar (roller blind), difabrikasi dan dipasang mengikut tapak anda. Bermula dari RM 1,800 dengan kadar sekaki persegi untuk setiap bahan, sebut harga projek dengan waranti mutu kerja 12 bulan.",
         "subServices": [
           {
             "name": "Pemasangan Awning Car Porch"
@@ -2736,7 +2736,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "雨棚安装服务",
-        "tagline": "为巴生谷（吉隆坡与雪兰莪）的车棚、入口、窗户、阳台及庭院定制雨棚与雨棚屋顶——聚碳酸酯、金属瓦、铝塑板（ACP）、玻璃与布艺系统，另有伸缩雨棚与户外卷帘，按现场尺寸制作安装。小型工程从 RM 1,800 起，每种材料均公布每平方尺起步价，按项目报价，含12个月工艺保修。",
+        "tagline": "为（）的车棚、入口、窗户、阳台及庭院定制雨棚与雨棚屋顶——聚碳酸酯、金属瓦、铝塑板（ACP）、玻璃与布艺系统，另有伸缩雨棚与户外卷帘，按现场尺寸制作安装。小型工程从 RM 1,800 起，每种材料均公布每平方尺起步价，按项目报价，含12个月工艺保修。",
         "subServices": [
           {
             "name": "车棚雨棚安装"

@@ -85,7 +85,7 @@ Even the most expensive premium paint topcoat will peel, bubble, or flake if you
 ### Need Professional Painting in KL & Selangor?
 Don't risk crooked borders, paint splatters on your expensive sofa, or peeling coats. **KL Servis Rumah** provides fully insured house painting with 100% transparent pricing and comprehensive warranties. 
 
-*   *Room painting from RM 450*
+*   *Room painting from RM 650*
 *   *Nippon Paint & Dulux premium brands*
 *   *Zero-mess furniture masking protection*
 
@@ -175,10 +175,10 @@ import { batch4BlogPosts } from "@/config/blog-data-batch4";
 import { awningBlogPosts } from "@/config/blog-data-awning";
 import productionBlogRecords from "@/config/blog-production.generated.json" with { type: "json" };
 (blogPosts as BlogPost[]).push(
-  ...extraBlogPosts,
-  ...batch4BlogPosts,
-  ...awningBlogPosts,
-  ...(productionBlogRecords.map((record) => record.en) as BlogPost[])
+ ...extraBlogPosts,
+ ...batch4BlogPosts,
+ ...awningBlogPosts,
+ ...(productionBlogRecords.map((record) => record.en) as BlogPost[])
 );
 
 export const blogCategories = [

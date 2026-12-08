@@ -119,7 +119,6 @@ export function LocalePricingContent() {
                         <p className="text-xs font-extrabold uppercase tracking-[0.24em] text-[#0EA5E9]">{rate.pricingUnit}</p>
                         <h4 className="mt-2 text-base font-extrabold text-[#075985]">{rate.label}</h4>
                         <p className="mt-3 text-lg font-extrabold text-[#0284C7]">{rate.publishedRate}</p>
-                        <p className="mt-2 text-xs font-semibold leading-relaxed text-[#475569]">{rate.marketRange}</p>
                       </div>
                     ))}
                   </div>

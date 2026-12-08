@@ -43,7 +43,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Guna emulsi boleh dibasuh dan toleran kelembapan di bilik lembap dan sistem tahan cuaca di luar",
       "Betulkan punca kelembapan — kebocoran, kondensasi, atau rembesan — dalam kerja yang sama dengan pengecatan, bukan kemudian",
     ],
-    costDetail: "Tampalan pengelupasan setempat — kikis, sealer, dan dua lapisan — bermula sekitar RM150. Satu bilik penuh dengan persediaan yang betul (kikis, sandar, sealer, primer, dan dua topcoat) biasanya dinilai dari RM400 setiap bilik, dan harga bergerak dengan keadaan dinding, ketinggian siling, dan sama ada pembaikan kelembapan disertakan. Kami periksa dinding untuk kelembapan sebelum menilai, kerana mengecat di atas kebocoran aktif hanya memindahkan masalah ke musim depan. Kerja membawa jaminan standard."
+    costDetail: "Tampalan pengelupasan setempat — kikis, sealer, dan dua lapisan — bermula sekitar RM150. Satu bilik penuh dengan persediaan yang betul (kikis, sandar, sealer, primer, dan dua topcoat) biasanya dinilai dari RM650 setiap bilik, dan harga bergerak dengan keadaan dinding, ketinggian siling, dan sama ada pembaikan kelembapan disertakan. Kami periksa dinding untuk kelembapan sebelum menilai, kerana mengecat di atas kebocoran aktif hanya memindahkan masalah ke musim depan. Kerja membawa jaminan standard."
   },
   "faded-exterior-paint-malaysia": {
     symptom: "Dinding luaran kelihatan berkapur, berbintik-bintik atau pudar selepas terdedah kepada UV dan kitaran hujan lebat.",
@@ -67,7 +67,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Pangkas pokok dan sulur yang mengekang kelembapan terhadap dinding menghadap barat",
       "Baiki sebarang retak atau titik bocor luaran dalam tahun itu — air dan UV bekerja bersama menua dinding dua kali lebih laju",
     ],
-    costDetail: "Pengecatan luaran seluruh rumah di Lembah Klang mencecah RM1,800–RM8,000+ bergantung kepada saiz rumah, tingkat dan sama ada perancah atau boom lift diperlukan; kerja termasuk pembersihan tekanan tinggi, rawatan retak, sealer tahan alkali, dan dua lapisan topcoat tahan cuaca. Elevasi menghadap barat atau yang berkapur teruk mungkin memerlukan persediaan tambahan, yang kami nilai selepas pemeriksaan. Kami menggunakan sistem tahan cuaca yang berjenama dan cat diaplikasikan pada tingkap kelembapan dan pengeringan yang betul; mutu kerja dan filem cat dilindungi di bawah jaminan standard."
+    costDetail: "Pengecatan luaran seluruh rumah mencecah RM1,800–RM8,000+ bergantung kepada saiz rumah, tingkat dan sama ada perancah atau boom lift diperlukan; kerja termasuk pembersihan tekanan tinggi, rawatan retak, sealer tahan alkali, dan dua lapisan topcoat tahan cuaca. Elevasi menghadap barat atau yang berkapur teruk mungkin memerlukan persediaan tambahan, yang kami nilai selepas pemeriksaan. Kami menggunakan sistem tahan cuaca yang berjenama dan cat diaplikasikan pada tingkap kelembapan dan pengeringan yang betul; mutu kerja dan filem cat dilindungi di bawah jaminan standard."
   },
   "damp-walls-paint-bubbling": {
     symptom: "Cat berbuih, ada kesan perang atau garam putih kerana air bergerak melalui dinding atau papak.",
@@ -91,7 +91,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Guna primer boleh bernafas dan toleran kelembapan pada dinding dengan sejarah lembap",
       "Periksa dinding dengan meter kelembapan sebelum sebarang pengecatan jika kawasan yang sama telah berbuih dua kali",
     ],
-    costDetail: "Diagnosis dengan bacaan kelembapan bermula sekitar RM150–RM300. Penutupan satu punca (grout, retak atau garis silikon) plus pembaikan plaster dan pengecatan dinding terjejas mencecah RM600–RM1,500, manakala pembaikan punca kebocoran penuh yang melibatkan membran bilik mandi atau balkoni berada pada RM1,500–RM2,500+. Kami sentiasa sahkan punca dengan bacaan sebelum menilai, kerana mengecat di atas kebocoran aktif hanya memindahkan masalah ke musim depan. Kerja dilindungi jaminan standard."
+    costDetail: "Lawatan pengesanan kebocoran profesional dengan pemetaan kelembapan bermula pada RM300 dan boleh mencecah RM800 untuk kes tersembunyi atau berbilang punca yang kompleks dengan pemeriksaan akustik atau terma. Penutupan satu punca (grout, retak atau garis silikon) bersama pembaikan plaster dan pengecatan dinding terjejas mencecah RM600–RM1,500, manakala pembaikan punca kebocoran penuh yang melibatkan membran bilik mandi atau balkoni berada pada RM1,500–RM2,500+. Kami sahkan punca sebelum menilai kerana mengecat di atas kebocoran aktif hanya memindahkan masalah ke musim depan. Kerja dilindungi jaminan standard."
   },
   "ceiling-mold-stains": {
     symptom: "Papan siling menunjukkan acuan gelap, cincin kuning-perang atau kawasan kendur lembut selepas terdedah kepada air.",
@@ -126,7 +126,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       q: "Apa yang perlu saya lakukan pertama kali apabila paip pecah?",
       a: "Matikan injap air utama, jauhkan orang dari kawasan elektrik dan hubungi tukang paip dengan foto atau video."
     },
-    overview: "Paip pecah ialah setaraf kebakaran rumah dalam bidang paip: kerosakan berganda setiap minit air mengalir, dan kos terbesar kedua selepas paip itu sendiri biasanya kerosakan air yang disebabkan kepada lantai, siling di bawah, dan jiran. Di rumah KL dan Selangor lama, suspek biasa ialah sambungan galvanis berkarat yang akhirnya putus di bawah tekanan, fitting yang dilekatkan bukannya berulir, lonjakan tekanan dari bekalan utama, atau — dalam musim renovasi — gerudi yang menemui paip tersorok. Urutan respons tetap: hentikan air dahulu, lindungi elektrik kedua, dan baru kemudian mula pada paip. Melakukan mengikut urutan itu adalah apa yang memegang pembaikan paip RM200 daripada menjadi tuntutan kerosakan air RM2,000.",
+    overview: "Paip pecah ialah setaraf kebakaran rumah dalam bidang paip: kerosakan berganda setiap minit air mengalir, dan kos terbesar kedua selepas paip itu sendiri biasanya kerosakan air yang disebabkan kepada lantai, siling di bawah, dan jiran. Di rumah lama, suspek biasa ialah sambungan galvanis berkarat yang akhirnya putus di bawah tekanan, fitting yang dilekatkan bukannya berulir, lonjakan tekanan dari bekalan utama, atau — dalam musim renovasi — gerudi yang menemui paip tersorok. Urutan respons tetap: hentikan air dahulu, lindungi elektrik kedua, dan baru kemudian mula pada paip. Melakukan mengikut urutan itu adalah apa yang memegang pembaikan paip RM200 daripada menjadi tuntutan kerosakan air RM2,000.",
     diyChecks: [
       "Cari dan matikan injap air utama (biasanya di meter) sebelum apa-apa lagi — walaupun anda tidak nampak pecah",
       "Matikan kuasa ke sebarang soket atau alat yang berdiri di air di DB utama, bukan di soket",
@@ -173,7 +173,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Siram hanya kertas tandas; tisu basah dan barangan sanitari punca paling biasa tandas tersumbat",
       "Tuang air panas ke longkang setiap minggu untuk mengelak pembentukan filem sabun"
     ],
-    costDetail: "Pembersihan lekapan ringkas dengan alat manual atau spring bermula sekitar RM150. Penanggalkan tandas, pembersihan perangkap lantai atau halangan saluran utama boleh mencecah RM500 dan ke atas. Kami sahkan kedalaman tersumbat dan kaedah sebelum mula, dan mutu kerja dilindungi jaminan standard."
+    costDetail: "Penyahsumbatan saliran bermula dari RM380 untuk satu lekapan. Sumbatan lebih dalam, penanggalan tandas atau kerja saliran utama boleh mencecah RM700 dan ke atas. Kami sahkan kedalaman sumbatan dan kaedah sebelum mula, dan mutu kerja dilindungi jaminan standard."
   },
   "water-heater-not-working": {
     symptom: "Pemanas air tidak panas, bocor atau tidak berfungsi sama sekali.",
@@ -290,7 +290,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       q: "Adakah saya perlu memecah jubin untuk membaiki kebocoran bilik mandi?",
       a: "Tidak selalu. Kami cuba kaedah tanpa merosakkan seperti suntikan PU terlebih dahulu. Jika gagal, barulah perlu hacking."
     },
-    overview: "Siling yang menitik di bawah bilik mandi tingkat atas ialah salah satu kebocoran paling menekan — dan paling mahal jika salah dinilai — di rumah Malaysia, kerana pembetulannya merangkumi dari gasket trap RM250 hingga kalis air penuh yang kosnya lima angka. Corak memberitahu di mana anda duduk pada skala itu: menitik hanya selepas mandi menunjuk ke permukaan lantai (grout, membran atau slab); titisan perlahan berterusan menunjuk ke paip atau trap; dan tompok yang menggelap dengan musim hujan menunjuk ke slab itu sendiri. Ramalan salah mahal dalam kedua-dua arah — hacking jubin untuk kebocoran paip memusnahkan lantai yang baik, dan PU-grouting pada membran yang gagal akan menyerah selepas hujan lebat pertama.",
+    overview: "Siling yang menitik di bawah bilik mandi tingkat atas ialah salah satu kebocoran paling menekan — dan paling mahal jika salah dinilai — di rumah, kerana pembetulannya merangkumi dari gasket trap RM250 hingga kalis air penuh yang kosnya lima angka. Corak memberitahu di mana anda duduk pada skala itu: menitik hanya selepas mandi menunjuk ke permukaan lantai (grout, membran atau slab); titisan perlahan berterusan menunjuk ke paip atau trap; dan tompok yang menggelap dengan musim hujan menunjuk ke slab itu sendiri. Ramalan salah mahal dalam kedua-dua arah — hacking jubin untuk kebocoran paip memusnahkan lantai yang baik, dan PU-grouting pada membran yang gagal akan menyerah selepas hujan lebat pertama.",
     diyChecks: [
       "Waktu kebocoran: jalankan shower di atas selama 5 minit, kemudian pantau siling bawah selama 30 minit — menggelap terus ialah kebocoran permukaan/slab",
       "Matikan bekalan air di atas dan pantau: jika titisan berterusan tanpa air berjalan, punca kemungkinan paip atau trap, bukan lantai",
@@ -303,7 +303,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Servis trap lantai dan periksa sambungan yang menitik setiap 12 bulan",
       "Di kondominium, laporkan tompok siling perlahan kepada JMB awal supaya kebocoran didiagnosis sebelum menjadi tuntutan",
     ],
-    costDetail: "Penggantian gasket trap atau paip bermula sekitar RM250–RM500. Suntikan PU ke retak slab dinilai setiap titik dan biasanya mendarat pada RM1,500–RM3,500 untuk kebocoran bilik mandi standard, manakala sistem salutan permukaan tanpa hacking sesuai untuk rembesan garis grout dalam julat RM800–RM2,000. Hacking penuh dan penggantian membran — jalan terakhir untuk membran yang gagal sepenuhnya — mencecah RM4,500–RM9,000 bergantung kepada saiz bilik mandi dan jubin. Kami mendiagnosis punca kebocoran dahulu dan menilai kaedah yang benar-benar sepadan; kerja penutupan kebocoran membawa jaminan standard, dan pembaikan siling dinilai berasingan jika diperlukan."
+    costDetail: "Penggantian gasket trap atau paip bermula sekitar RM250–RM500. Harga suntikan PU pada retak slab yang diterbitkan ialah RM380 setiap titik suntikan; jumlah bergantung pada bilangan titik yang dikenal pasti semasa diagnosis. Rawatan permukaan setempat tanpa hacking untuk rembesan garis grout dianggarkan RM800–RM2,000; skop kalis air penuh bilik mandi tanpa hacking bermula pada RM1,000. Hacking penuh dan penggantian membran — jalan terakhir untuk membran yang gagal sepenuhnya — mencecah RM4,500–RM9,000 bergantung pada saiz bilik mandi dan jubin. Kami mendiagnosis punca kebocoran dahulu dan menilai kaedah yang sepadan; kerja penutupan kebocoran membawa jaminan standard, dan pembaikan siling dinilai berasingan jika diperlukan."
   },
   "roof-leak-rainy-season": {
     symptom: "Kebocoran bumbung berlaku atau bertambah teruk semasa musim hujan.",
@@ -423,7 +423,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Salur kabel dengan trunking atau saluran tersorok supaya ia tidak menarik gantungan",
       "Semak gantungan semula setiap tahun — terutama selepas enapan rumah dalam 2–5 tahun pertama",
     ],
-    costDetail: "Pasang semula standard dengan lencana betul untuk konkrit, bata atau gipsum diperkukuh bermula sekitar RM120–RM250; gantungan gerak penuh atau berat dengan pengukuhan stud pada dinding pembahagi mencecah RM300–RM450+. Kami kenal pasti jenis dinding, pilih lencana yang betul, uji berat pemasangan, dan mendatarkannya sebelum serahan. Penyorakan kabel dinilai berasingan jika jenis dinding membenarkannya. Masa kerja tipikal 45–90 minit."
+    costDetail: "Pasang semula standard dengan lencana betul untuk konkrit, bata atau gipsum diperkukuh bermula sekitar RM280; gantungan gerak penuh atau berat dengan pengukuhan stud pada dinding pembahagi mencecah RM300–RM450+. Kami kenal pasti jenis dinding, pilih lencana yang betul, uji berat pemasangan, dan mendatarkannya sebelum serahan. Penyorakan kabel dinilai berasingan jika jenis dinding membenarkannya. Masa kerja tipikal 45–90 minit."
   },
   "stuck-window-lock": {
     symptom: "Kunci tingkap tersangkut, sukar dibuka atau ditutup.",
@@ -920,7 +920,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Tambah pengudaraan atau filem UV pada tingkap menghadap barat supaya filem cat tidak dipanggang sepanjang petang",
       "Ecat semula dinding putih setiap 3–5 tahun, bukan menunggu warna krim menetapkan",
     ],
-    costDetail: "Satu bilik — bersihkan, sekat tompok, dan dua lapisan akrilik putih premium — mencecah RM400–RM900 bergantung kepada luas dinding dan ketinggian. Pengecatan semula seluruh rumah untuk memulihkan putih berada pada RM2,000–RM3,500+ untuk 3 bilik tidur tipikal, dan harga naik di mana sealer perlu diganti atau dinding memerlukan pembersihan persediaan penuh. Kami padankan sistem cat kepada punca (UV, gris, atau rembesan sealer), bukan hanya warna, dan kerja membawa jaminan standard."
+    costDetail: "Satu bilik — bersihkan, sekat tompok, dan dua lapisan akrilik putih premium — mencecah RM650–RM900 bergantung kepada luas dinding dan ketinggian. Pengecatan semula seluruh rumah untuk memulihkan putih berada pada RM2,000–RM3,500+ untuk 3 bilik tidur tipikal, dan harga naik di mana sealer perlu diganti atau dinding memerlukan pembersihan persediaan penuh. Kami padankan sistem cat kepada punca (UV, gris, atau rembesan sealer), bukan hanya warna, dan kerja membawa jaminan standard."
   },
   "paint-cracking-hairline-walls": {
     symptom: "Retak halus seperti labah-labah muncul pada dinding yang dicat, sering di sekitar bingkai tingkap, pintu atau persimpangan siling-dinding.",
@@ -968,7 +968,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Betulkan sebarang sambungan paip yang menitik pada minggu ia ditemui, bukan bulan",
       "Di kondominium, laporkan tompok siling perlahan kepada JMB awal — kebocoran paling murah untuk dibetulkan sebelum menjadi tuntutan",
     ],
-    costDetail: "Penyilikon semula skrin shower atau tab mencecah RM180–RM350. PU grouting slab dari bawah — tanpa hacking jubin — mencecah RM350–RM1,500 bergantung kepada garisan kebocoran. Di mana membran telah gagal sepenuhnya, kalis air semula penuh dengan hacking jubin ialah kerja RM3,500–RM8,500 untuk bilik mandi standard. Kami mendiagnosis punca dahulu — ujian tekanan untuk paip, ujian ketukan untuk slab — dan menilai kaedah yang sepadan dengan kegagalan sebenar. Kebocoran aktif di Lembah Klang mendapat penghantaran sama hari, dan kerja membawa jaminan standard."
+    costDetail: "Penyilikon semula skrin shower atau tab mencecah RM180–RM350. Kadar diterbitkan untuk PU grouting slab dari bawah — tanpa hacking jubin — ialah RM380 setiap titik suntikan; jumlah bergantung pada bilangan titik yang dikenal pasti selepas diagnosis. Di mana membran gagal sepenuhnya, hacking jubin penuh dan penggantian membran ialah kerja RM4,500–RM9,000 untuk bilik mandi standard. Kami mendiagnosis punca dahulu — ujian tekanan untuk paip, ujian ketukan untuk slab — dan menilai kaedah yang sepadan dengan kegagalan sebenar. Kebocoran aktif mendapat penghantaran sama hari, dan kerja membawa jaminan standard."
   },
   "low-water-pressure": {
     symptom: "Aliran shower lemah, paip menitis, atau pemanas air sukar berfungsi kerana tekanan air masuk terlalu rendah.",
@@ -979,7 +979,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       q: "Perlukah saya pasang pam penggalak?",
       a: "Jika rumah anda 2+ tingkat atau tekanan rendah di tingkat atas, pam penggalak biasanya penyelesaian yang tepat. Pemasangan biasa: RM 900 hingga RM 2,200."
     },
-    overview: "Tekanan air rendah di rumah Malaysia ialah masalah penyempitan: di mana-mana antara bekalan utama dan pam anda, laluan aliran telah menjadi lebih kecil. Punca klasik, mengikut urutan betapa kerapnya kami melihatnya: kepala shower atau penapis inlet tersumbat (yang murah), paip galvanis lama yang telah berkarat diameternya selama 20+ tahun, injap stop separa tertutup, pam booster yang gagal di rumah berbilang tingkat, atau — jarang — isu sisi bekalan daripada pihak berkuasa. Penunjuknya ialah skop. Satu pam lemah menunjuk ke aerator pam itu atau laluan paip setempatnya; seluruh rumah lemah menunjuk ke injap, pam, atau garisan utama; dan tekanan yang turun tiba-tiba selepas kerja jalan menunjuk ke bekalan. Pembetulan sepadan dengan punca — pertukaran penapis RM50 atau pam RM2,000 — itulah mengapa diagnosis datang dahulu.",
+    overview: "Tekanan air rendah di rumah ialah masalah penyempitan: di mana-mana antara bekalan utama dan pam anda, laluan aliran telah menjadi lebih kecil. Punca klasik, mengikut urutan betapa kerapnya kami melihatnya: kepala shower atau penapis inlet tersumbat (yang murah), paip galvanis lama yang telah berkarat diameternya selama 20+ tahun, injap stop separa tertutup, pam booster yang gagal di rumah berbilang tingkat, atau — jarang — isu sisi bekalan daripada pihak berkuasa. Penunjuknya ialah skop. Satu pam lemah menunjuk ke aerator pam itu atau laluan paip setempatnya; seluruh rumah lemah menunjuk ke injap, pam, atau garisan utama; dan tekanan yang turun tiba-tiba selepas kerja jalan menunjuk ke bekalan. Pembetulan sepadan dengan punca — pertukaran penapis RM50 atau pam RM2,000 — itulah mengapa diagnosis datang dahulu.",
     diyChecks: [
       "Lepaskan aerator kepala shower dan penapis pam dan bilas — jaring berkarat ialah yang paling biasa dan pembetulan percuma",
       "Uji satu pam berbanding yang lain: jika hanya satu lemah, masalahnya setempat pada perkakas itu",
@@ -1016,7 +1016,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Jalankan air panas plus rawatan enzim bulanan untuk kekalkan garisan bersih",
       "Siram hanya kertas tandas di tandas — tisu basah dan barangan sanitari penyumbat garisan utama klasik",
     ],
-    costDetail: "Snaking atau rodding mekanikal satu lekapan bermula sekitar RM150–RM250. Di mana garisan dapur teruk berskor dengan gris, jetting air tekanan tinggi larian penuh mencecah RM350–RM700. Pemeriksaan kamera ditambah di mana penyumbatan berulang, supaya halangan sebenar dilihat dan dinilai dengan betul. Kami bersihkan garisan secara mekanikal dahulu — bahan kimia kaustik kuat merosakkan sendi PVC lama dan membuatkan kerja susulan tidak selamat — dan kerja membawa jaminan standard."
+    costDetail: "Snaking atau rodding mekanikal satu lekapan bermula sekitar RM380–RM500. Di mana garisan dapur teruk berskor dengan gris, jetting air tekanan tinggi larian penuh mencecah RM380–RM700. Pemeriksaan kamera ditambah di mana penyumbatan berulang, supaya halangan sebenar dilihat dan dinilai dengan betul. Kami bersihkan garisan secara mekanikal dahulu — bahan kimia kaustik kuat merosakkan sendi PVC lama dan membuatkan kerja susulan tidak selamat — dan kerja membawa jaminan standard."
   },
   "toilet-not-flushing": {
     symptom: "Tandas flush lemah, tidak mengosongkan mangkuk dalam satu tekan, atau air terus mengalir selepas flush.",
@@ -1040,7 +1040,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Kekalkan air lembut di mana mungkin; air keras itulah yang menyumbat rim jets",
       "Jika anda telah menggantikan dua atau lebih bahagian dalam dua tahun lepas, nilai suite baharu — bajet bahagian akan melewati bajet penggantian",
     ],
-    costDetail: "Penggantian flaper atau valve isian termasuk bahagian mencecah RM150–RM250. Buang kapur rim jets dan servis tangki siram berada dalam julat yang sama. Di mana S-trap atau garisan buangan ialah masalah, snaking atau penggantian trap menambah kepada kerja. Penggantian suite penuh — menanggalkan unit lama, bekalan dan pasang suite dual-flush, dan pembuangan — mencecah RM550–RM1,800 bergantung kepada gred suite. Kami kenal pasti bahagian yang gagal dahulu dan menilai pembaikan terkecil yang benar-benar berfungsi, dan kerja membawa jaminan standard."
+    costDetail: "Penggantian flaper atau valve isian termasuk bahagian mencecah RM150–RM350. Buang kapur rim jets dan servis tangki siram berada dalam julat yang sama. Di mana S-trap atau garisan buangan ialah masalah, snaking atau penggantian trap menambah kepada kerja. Penggantian suite penuh — menanggalkan unit lama, bekalan dan pasang suite dual-flush, dan pembuangan — mencecah RM550–RM1,800 bergantung kepada gred suite. Kami kenal pasti bahagian yang gagal dahulu dan menilai pembaikan terkecil yang benar-benar berfungsi, dan kerja membawa jaminan standard."
   },
   "sagging-ceiling": {
     symptom: "Papan siling nampak kendur, bergelombang atau terasa lembut apabila ditekan.",
@@ -1098,7 +1098,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Jangan biarkan pasu duduk dalam air bertakung menampar tepi slab",
       "Membran semula balkoni pada tanda 10–15 tahun walaupun ia belum bocor — penggantian jauh lebih murah daripada tuntutan",
     ],
-    costDetail: "PU grouting slab dari bawah — dengan kebenaran pemilik di bawah, tanpa hacking jubin anda — bermula sekitar RM800–RM2,500 bergantung kepada garisan retak. Membran semula sebahagian zon yang gagal mencecah RM2,500–RM4,500. Hacking jubin penuh, membran baharu, dan jubin semula seluruh balkoni ialah kerja RM4,500–RM6,500+, biasanya 3–5 hari bekerja. Kami lakukan ujian air bertakung dahulu supaya kaedah sepadan dengan laluan kebocoran sebenar, dan kalis air membawa jaminan bertulis standard."
+    costDetail: "PU grouting slab dari bawah — dengan kebenaran pemilik di bawah, tanpa hacking jubin anda — diterbitkan pada RM380 setiap titik suntikan; jumlah bergantung pada bilangan titik yang dikenal pasti di sepanjang garisan kebocoran. Membran semula sebahagian zon yang gagal mencecah RM2,500–RM4,500. Untuk balkoni kondominium standard, hacking jubin penuh, membran baharu dan pemasangan semula jubin biasanya RM1,200–RM4,000. Teres yang lebih besar atau akses dan keadaan substrat yang sukar boleh mencecah RM4,500–RM6,500+, biasanya 3–5 hari bekerja. Kami lakukan ujian air bertakung dahulu supaya kaedah sepadan dengan laluan kebocoran sebenar, dan kalis air membawa jaminan bertulis standard."
   },
   "concrete-slab-crack-leak": {
     symptom: "Retak pada papak konkrit menyebabkan air hujan atau air guna masuk ke tingkat bawah.",
@@ -1122,7 +1122,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Laporkan kebocoran antara tingkat di kondominium kepada JMB awal supaya slab dirawat sebelum retak melebar",
       "Beri retak slab lebih 3 mm dinilai oleh jurutera struktur sebelum sebarang kerja suntikan",
     ],
-    costDetail: "PU grouting retak slab dinilai mengikut panjang retak dan akses, dan kebocoran monsun tipikal mencecah RM650–RM1,800 untuk satu garisan, meningkat ke RM3,800+ untuk berbilang garisan atau akses sukar. Kerja mengambil masa 2–4 jam, dilakukan dari bawah tanpa akses bumbung, mengeras pada hari yang sama, dan membawa jaminan bertulis sehingga 5 tahun. Di mana permukaan di atas boleh diakses, kami juga boleh menutupnya semula dengan membran akrilik dalam lawatan yang sama untuk liputan jangka panjang. Kami sahkan garisan retak dengan menjejak titisan sebelum menilai."
+    costDetail: "Kadar diterbitkan untuk suntikan PU pada retak papak ialah RM380 setiap titik suntikan. Jumlah bergantung pada bilangan titik di sepanjang retak yang dikesan dan akses; sapuan semula membran di permukaan atas ialah skop serta sebut harga berasingan. Kerja dilakukan dari bawah tanpa akses bumbung, biasanya mengambil masa 2–4 jam dan membawa jaminan bertulis sehingga 5 tahun. Kami jejak laluan titisan dan sahkan titik suntikan sebelum memberi sebut harga."
   },
   "curtain-track-falling": {
     symptom: "Rel tirai longgar dari siling atau dinding, bracket jatuh, atau tirai terjatuh.",
@@ -1180,7 +1180,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Lindungi lif, lobi, dan koridor biasa — tuntutan JMB untuk kerosakan mahal dan perlahan",
       "Simpan foto berjadual unit sebelum, semasa, dan selepas — ia menyelesaikan pertikaian dan mendokumentasikan kerja",
     ],
-    costDetail: "Pembaharuan penuh kondominium 3 bilik tidur di Lembah Klang mencecah RM22,000–RM180,000+ bergantung kepada saiz unit, gred bahan, dan skop. Jadual biasanya 6–10 minggu: hacking plus kalis air, jubin plus paip plus elektrik, dapur plus kerja kayu, kemudian cat plus serahan. Selepas lawatan tapak, kami mengeluarkan sebut harga beritem dengan setiap baris skop dinilai berasingan, supaya anda meluluskan baris mana yang diteruskan. Deposit JMB, permit, jam kerja, perlindungan lif, dan pembuangan puing diuruskan sebagai standard, dan setiap fasa membawa jaminan standard."
+    costDetail: "Pembaharuan penuh kondominium 3 bilik tidur mencecah RM22,000–RM180,000+ bergantung kepada saiz unit, gred bahan, dan skop. Jadual biasanya 6–10 minggu: hacking plus kalis air, jubin plus paip plus elektrik, dapur plus kerja kayu, kemudian cat plus serahan. Selepas lawatan tapak, kami mengeluarkan sebut harga beritem dengan setiap baris skop dinilai berasingan, supaya anda meluluskan baris mana yang diteruskan. Deposit JMB, permit, jam kerja, perlindungan lif, dan pembuangan puing diuruskan sebagai standard, dan setiap fasa membawa jaminan standard."
   },
   "power-tripping-frequently": {
     symptom: "Elektrik terputus kerap, MCCB/RCCB trip setiap kali menggunakan peralatan tertentu.",
@@ -1882,7 +1882,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Kekalkan lantai saliran — lantai bilik mandi yang terendam menguji membran setiap hari",
       "Di kondominium, laporkan sebarang tompok antara tingkat baharu serta-merta supaya jaminan dan rekod JMB selaras",
     ],
-    costDetail: "Kerja bertarget — menggantikan paip bekalan berkarat dan perkakas yang gagal — bermula sekitar RM800–RM2,000. Overhall bilik mandi penuh — hacking, laluan semula paip, membran tiga lapisan, ujian banjir 72 jam, jubin, dan perkakas — mencecah RM4,500–RM8,500+ untuk bilik mandi standard, biasanya 7–12 hari bekerja. Kami ujian tekanan garisan sebelum dan selepas, mendokumentasikan ujian banjir, dan kalis air membawa jaminan bertulis standard."
+    costDetail: "Kerja bertarget — menggantikan paip bekalan berkarat dan perkakas yang gagal — bermula sekitar RM800–RM2,000. Overhaul bilik mandi kelas pertengahan — hacking, laluan semula paip, membran tiga lapisan, ujian banjir 72 jam, jubin dan perkakas — biasanya RM12,000–RM20,000 untuk bilik mandi standard. Kemasan premium atau perubahan susun atur boleh menaikkan jumlah kepada RM25,000–RM50,000+, dengan tempoh kerja sekitar 7–12 hari bekerja. Kami ujian tekanan garisan sebelum dan selepas, mendokumentasikan ujian banjir, dan kalis air membawa jaminan bertulis standard."
   },
   "old-kitchen-cabinet-plumbing-damage": {
     symptom: "Bahagian bawah kabinet sinki kembang, mereput atau diserang anai-anai akibat titisan paip sinki yang berterusan, sementara susun atur dan soket elektrik usang mengehadkan penggunaan dapur.",
@@ -2023,7 +2023,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "潮湿房间用可擦洗耐湿乳胶漆，外墙用耐候体系",
       "水分源（渗漏、冷凝、渗透）与重刷同一次处理，不要拖到后面",
     ],
-    costDetail: "局部剥落修补（刮除、底涂、两遍面漆）约 RM150 起。整房含完整基层处理（刮、磨、底涂、封闭、两遍面漆）通常 RM400/房起，价格随墙体状况、层高及是否含防水处理浮动。报价前我们检测墙面水分——在活跃渗漏上重刷只是把问题顺延到下季。工艺享标准保修。"
+    costDetail: "局部剥落修补（刮除、底涂、两遍面漆）约 RM150 起。整房含完整基层处理（刮、磨、底涂、封闭、两遍面漆）通常 RM650/房起，价格随墙体状况、层高及是否含防水处理浮动。报价前我们检测墙面水分——在活跃渗漏上重刷只是把问题顺延到下季。工艺享标准保修。"
   },
   "faded-exterior-paint-malaysia": {
     symptom: "外墙在紫外线和暴雨循环后显得粉化、斑驳或褪色。",
@@ -2047,7 +2047,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "修剪贴靠西墙的树木藤蔓，减少墙体潮湿",
       "当年修复外墙裂缝与渗漏点——水与 UV 叠加会让墙体老化速度翻倍",
     ],
-    costDetail: "雪兰莪及吉隆坡地区整栋外墙重刷约 RM1,800–RM8,000+，视房屋面积、层数及是否需要脚手架或高空作业车；含高压清洗、裂缝处理、抗碱底涂与两遍耐候面漆。朝西或重度粉化的立面可能需额外基层处理，现场勘察后报价。我们使用品牌耐候漆体系，并在合适湿度与干燥窗口施工；工艺与漆膜享标准保修。"
+    costDetail: "整栋外墙重刷约 RM1,800–RM8,000+，视房屋面积、层数及是否需要脚手架或高空作业车；含高压清洗、裂缝处理、抗碱底涂与两遍耐候面漆。朝西或重度粉化的立面可能需额外基层处理，现场勘察后报价。我们使用品牌耐候漆体系，并在合适湿度与干燥窗口施工；工艺与漆膜享标准保修。"
   },
   "damp-walls-paint-bubbling": {
     symptom: "油漆起泡、出现棕色污渍或白色盐渍，因为水分正在穿过墙壁或楼板。",
@@ -2071,7 +2071,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "有潮湿史的墙面使用透气、耐湿底漆",
       "同一区域两次起泡，重刷前先用湿度仪检测",
     ],
-    costDetail: "含湿度检测的诊断约 RM150–RM300 起。单一水源封堵（美缝、裂缝或硅酮胶）加抹灰修复与受影响墙面重刷约 RM600–RM1,500；涉及浴室或阳台防水膜的完整堵漏约 RM1,500–RM2,500+。报价前我们一定用读数确认水源——在活跃渗漏上刷漆只是把问题顺延到下季。工艺享标准保修。"
+    costDetail: "专业漏水检测（含湿度测绘）从 RM300 起；复杂的暗漏或多处漏水若需声学或热成像检查，可达 RM800。封堵单一水源（美缝、裂缝或硅酮胶）并修补抹灰、重刷受影响墙面约 RM600–RM1,500；涉及浴室或阳台防水膜的完整堵漏约 RM1,500–RM2,500+。报价前我们先确认水源——在活跃渗漏上刷漆只会把问题拖到下个雨季。工艺享标准保修。"
   },
   "ceiling-mold-stains": {
     symptom: "天花板板材在接触水分后出现深色霉菌、黄褐色环或软性下垂区域。",
@@ -2153,7 +2153,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "只冲厕纸；湿巾和卫生用品是马桶堵塞最常见的原因",
       "每周用热水冲洗排水管，防止皂垢堆积"
     ],
-    costDetail: "用手动工具或弹簧疏通单个洁具约 RM150 起。拆马桶、清理存水弯或主管堵塞可达 RM500 以上。开工前我们会先确认堵塞深度和施工方式；人工享受标准保修。"
+    costDetail: "单个洁具排水疏通从 RM380 起。更深堵塞、拆马桶或主管疏通可达 RM700 以上。开工前我们会先确认堵塞深度和施工方式；人工享受标准保修。"
   },
   "water-heater-not-working": {
     symptom: "热水器不加热、漏水或完全不工作。",
@@ -2263,7 +2263,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
   },
   "bathroom-leak-upper-floor": {
     symptom: "楼上浴室漏水导致楼下天花板或墙壁出现水渍。",
-    causes: [" grout 或密封胶失效", "防水膜损坏", "隐藏管道漏水", "地漏堵塞"],
+    causes: ["grout 或密封胶失效", "防水膜损坏", "隐藏管道漏水", "地漏堵塞"],
     solutions: ["检查并修复 grout 和密封胶", "如有需要重新涂抹防水膜", "检查隐藏管道", "清洁地漏"],
     whenToCall: ["雨后或洗澡后仍有水滴", "水渍越来越大", "天花板有潮湿气味"],
     localFaq: {
@@ -2283,7 +2283,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "每 12 个月保养地漏并检查滴漏接口",
       "公寓住户尽早向 JMB 报告缓慢扩大的天花色斑，避免渗漏拖成索赔",
     ],
-    costDetail: "存水弯或管道密封件更换约 RM250–RM500 起。楼板裂缝聚氨酯注浆按点计价，标准浴室渗漏通常落在 RM1,500–RM3,500；免砸砖表面涂覆系统适合勾缝渗水，约 RM800–RM2,000。全面砸砖重做防水——彻底失效防水膜的最终手段——视浴室面积与瓷砖约 RM4,500–RM9,000。我们先诊断渗漏源再按匹配方案报价；堵漏工程享标准保修，如需天花修复另行报价。"
+    costDetail: "存水弯或管道密封件更换约 RM250–RM500 起。楼板裂缝 PU 注浆的已公布价格为每个注浆点 RM380；总价按诊断确认的点位数量计算。适用于瓷砖缝渗水的局部免砸砖表面处理估价为 RM800–RM2,000；整间浴室免砸砖防水起价 RM1,000。防水膜彻底失效时，全面砸砖重做防水约 RM4,500–RM9,000，视浴室面积与瓷砖而定。我们先诊断漏水源，再按匹配方案报价；堵漏工程享标准保修，如需修复天花则另行报价。"
   },
   "roof-leak-rainy-season": {
     symptom: "雨季屋顶漏水加剧或出现新漏水点。",
@@ -2403,7 +2403,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "用线槽或暗槽走线，防止线缆拉扯挂架",
       "每年复检一次挂架——交房后 2–5 年的沉降期尤其重要",
     ],
-    costDetail: "混凝土、砖墙或加固石膏墙的标准重装（正确锚栓）约 RM120–RM250 起；隔墙龙骨加固的全活动或重型支架约 RM300–RM450+。我们会确认墙体类型、选配正确锚固、做承重测试并调平后交付。允许走暗线的墙体另报价线缆隐蔽。常规施工 45–90 分钟。"
+    costDetail: "混凝土、砖墙或加固石膏墙的标准重装（正确锚栓）约 RM280 起；隔墙龙骨加固的全活动或重型支架约 RM300–RM450+。我们会确认墙体类型、选配正确锚固、做承重测试并调平后交付。允许走暗线的墙体另报价线缆隐蔽。常规施工 45–90 分钟。"
   },
   "stuck-window-lock": {
     symptom: "窗户锁卡住，难以打开或关闭。",
@@ -2900,7 +2900,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "朝西窗加通风或 UV 贴膜，别让漆膜整个下午暴晒",
       "白墙每 3–5 年重刷，不要等到米黄色定型",
     ],
-    costDetail: "单房（清洁、封固、两遍优质白漆）约 RM400–RM900，视墙面积与高度。整屋重刷恢复白色，标准三房约 RM2,000–RM3,500+；需要换底涂或墙面深度清洁时价格上浮。我们按原因（UV、油烟、底涂渗色）匹配漆料体系而不只是颜色，工程享标准保修。"
+    costDetail: "单房（清洁、封固、两遍优质白漆）约 RM650–RM900，视墙面积与高度。整屋重刷恢复白色，标准三房约 RM2,000–RM3,500+；需要换底涂或墙面深度清洁时价格上浮。我们按原因（UV、油烟、底涂渗色）匹配漆料体系而不只是颜色，工程享标准保修。"
   },
   "paint-cracking-hairline-walls": {
     symptom: "漆面出现细密的蛛网状裂缝，通常在窗框、门框或天花板与墙壁交接处。",
@@ -2948,7 +2948,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "管道接头滴漏发现当周就修，不要拖到下个月",
       "公寓住户尽早向 JMB 报告缓慢扩大的天花渍——渗漏在变成索赔前修最便宜",
     ],
-    costDetail: "淋浴房或浴缸重新打胶 RM180–RM350。楼下对楼板聚氨酯注浆（不砸砖）约 RM350–RM1,500，视渗漏线长度。防水膜彻底失效时，标准浴室全面砸砖重做约 RM3,500–RM8,500。我们先诊断水源——管道做压力测试、楼板做敲击检测——再按实际失效方式报价。雪隆活跃渗漏当天派工，工艺享标准保修。"
+    costDetail: "淋浴房或浴缸重新打胶 RM180–RM350。楼板下方免砸砖 PU 注浆的已公布价格为每个注浆点 RM380；总价按诊断确认的点位数量计算。防水膜彻底失效时，标准浴室全面砸砖并更换防水膜约 RM4,500–RM9,000。我们先诊断水源——管道做压力测试、楼板做敲击检测——再按实际失效方式报价。雪隆活跃渗漏当天派工，工艺享标准保修。"
   },
   "low-water-pressure": {
     symptom: "花洒出水弱、水龙头流水细、热水器因进水压力不足难以启动。",
@@ -2996,7 +2996,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "每周热水冲管+每月一次酶制剂，保持管道清洁",
       "马桶只冲厕纸——湿巾与卫生用品是主管堵塞的经典元凶",
     ],
-    costDetail: "单点机械疏通（弹簧/钢条）约 RM150–RM250 起。厨房管线重度油脂结垢时，全线高压水射流约 RM350–RM700。堵塞反复出现时加内窥镜检查，看清真实阻塞物再准确报价。我们先机械疏通——强碱化学剂会损伤老 PVC 接头并让后续作业不安全——工艺享标准保修。"
+    costDetail: "单个洁具机械疏通约 RM380–RM500。厨房管线重度油脂结垢时，全线高压水射流约 RM380–RM700。堵塞反复出现时加内窥镜检查，看清真实阻塞物再准确报价。我们先机械疏通——强碱化学剂会损伤老 PVC 接头并让后续作业不安全——工艺享标准保修。"
   },
   "toilet-not-flushing": {
     symptom: "马桶冲水无力、一次冲不干净、或冲水后持续流水。",
@@ -3020,7 +3020,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "条件允许时软化水质；硬水正是虹吸孔堵塞的根源",
       "两年内换过两个以上配件，就该报价换新座便器——配件钱会超过换新钱",
     ],
-    costDetail: "更换翻板阀或进水阀（含件）RM150–RM250。虹吸孔除垢与水箱保养同价段。问题在 S 弯或排污管时，疏通或换弯另加费用。整套换新（拆旧、双冲座便器供货安装、清运）视座便器档次 RM550–RM1,800。我们先定位故障件，再按能真正解决问题的最小方案报价，工艺享标准保修。"
+    costDetail: "更换翻板阀或进水阀（含件）RM150–RM350。虹吸孔除垢与水箱保养同价段。问题在 S 弯或排污管时，疏通或换弯另加费用。整套换新（拆旧、双冲座便器供货安装、清运）视座便器档次 RM550–RM1,800。我们先定位故障件，再按能真正解决问题的最小方案报价，工艺享标准保修。"
   },
   "sagging-ceiling": {
     symptom: "天花板面板看起来下垂、波浪形或按压时感觉柔软。",
@@ -3078,7 +3078,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "不要让花盆长期泡在积水里贴着楼板边缘",
       "防水膜 10–15 年到期即重做，哪怕还没漏——重做远便宜于理赔",
     ],
-    costDetail: "从楼下对楼板做聚氨酯注浆——需楼下业主同意，不砸你的砖——约 RM800–RM2,500，视裂缝长度。失效区域局部重做防水约 RM2,500–RM4,500。整阳台砸砖、新膜、重铺约 RM4,500–RM6,500+，通常 3–5 个工作日。我们先做蓄水试验让方案匹配真实渗漏路径，防水享标准书面保修。"
+    costDetail: "从楼下对楼板做 PU 注浆需先取得楼下业主同意，不砸楼上瓷砖；已公布价格为每个注浆点 RM380，总价按漏水裂缝所需点位数确定。失效区域局部重做防水约 RM2,500–RM4,500。标准公寓阳台全面砸砖、重做防水膜并重铺瓷砖通常 RM1,200–RM4,000；较大的露台或施工通道、基层处理复杂时可达 RM4,500–RM6,500+，通常需 3–5 个工作日。我们先做蓄水试验让方案匹配真实渗漏路径，防水享标准书面保修。"
   },
   "concrete-slab-crack-leak": {
     symptom: "混凝土楼板裂缝导致雨水或使用水渗入楼下。",
@@ -3102,7 +3102,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "公寓层间渗漏尽早报 JMB，趁裂缝还没变宽就处理楼板",
       "超过 3 毫米的楼板裂缝在注浆前先由结构工程师评估",
     ],
-    costDetail: "楼板裂缝聚氨酯注浆按裂缝长度与施工条件计价，典型单线季风渗漏约 RM650–RM1,800，多线或难点施工升至 RM3,800+。施工 2–4 小时，全程从下方进行无需上屋面，当日固化，书面保修最高 5 年。若上方板面可到达，同次可用丙烯酸防水膜复封做长期保护。报价前我们先沿滴水线确认裂缝走向。"
+    costDetail: "楼板裂缝 PU 注浆的已公布价格为每个注浆点 RM380。总价按沿已定位裂缝所需的注浆点数量及施工通道确定；上方表面另做防水膜须单独确认范围和报价。施工从楼下进行，无需上屋顶，通常需 2–4 小时，书面保修最长 5 年。报价前先追踪滴水路径并确认注浆点。"
   },
   "curtain-track-falling": {
     symptom: "窗帘轨道从天花板或墙壁松动、支架脱落、或窗帘掉落。",
@@ -3402,7 +3402,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     symptom: "因钥匙丢失、断在锁孔内或锁损坏而无法进入房屋。",
     causes: ["钥匙丢失或被盗", "钥匙断在锁芯内", "锁机构损坏", "门自动锁上但没带钥匙"],
     solutions: ["联系持证锁匠", "使用无损开锁技术（如可能）", "必要时更换锁芯", "进入后安装新锁"],
-    whenToCall: ["钥匙完全丢失", "钥匙断在锁孔内", " attempted break-in 后锁损坏"],
+    whenToCall: ["钥匙完全丢失", "钥匙断在锁孔内", "attempted break-in 后锁损坏"],
     localFaq: {
       q: "紧急叫锁匠多少钱？",
       a: "房屋通常 RM 150 至 RM 350。价格因时间（夜间/周末更贵）和锁类型而异。"
@@ -3846,7 +3846,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "保持地面排水——积水的浴室地面每天都在考验防水膜",
       "公寓里发现新的层间渍立即上报，让保修与 JMB 记录对得上",
     ],
-    costDetail: "针对性工程——更换锈蚀给水管与失效洁具——约 RM800–RM2,000 起。标准浴室整体翻新——砸砖、改管、三层防水膜、72 小时闭水试验、铺砖、洁具——约 RM4,500–RM8,500+，通常 7–12 个工作日。前后做管道压力测试、闭水试验留档，防水享标准书面保修。"
+    costDetail: "针对性工程——更换锈蚀给水管与失效洁具——约 RM800–RM2,000 起。中档浴室整体翻新——砸砖、改管、三层防水膜、72 小时闭水试验、铺砖、洁具——约 RM12,000–RM20,000，通常 7–12 个工作日。高档材料或改动布局可升至 RM25,000–RM50,000+。前后做管道压力测试、闭水试验留档，防水享标准书面保修。"
   },
   "old-kitchen-cabinet-plumbing-damage": {
     symptom: "厨房水槽下方橱柜底板受潮发胀、木板腐烂发霉甚至滋生白蚁，伴随老旧电路不足和动线不合理影响日常烹饪。",

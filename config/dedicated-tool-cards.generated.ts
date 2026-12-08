@@ -35,7 +35,7 @@ export const dedicatedToolCardBySlug: Record<string, DedicatedToolCard> = {
       },
       {
         "label": "Drain clearing from",
-        "value": "RM 180"
+        "value": "RM 380"
       },
       {
         "label": "Diagnosis time",

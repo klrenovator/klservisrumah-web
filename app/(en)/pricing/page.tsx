@@ -11,9 +11,9 @@ import { PricingHeroHeading } from "@/components/sections/pricing-hero-heading";
 import { LocalePricingContent } from "@/components/sections/locale-pricing-content";
 
 export const metadata = buildMetadata({
-  title: "Home Services Pricing KL & Selangor — 2026 Guide",
+  title: "Home Services Pricing — 2026 Guide",
   description:
-    "Honest 2026 prices for painting, plumbing, plaster ceiling, waterproofing and handyman work in Kuala Lumpur and Selangor. No hidden charges.",
+    "Clear 2026 prices for painting, plumbing, plaster ceiling, waterproofing and handyman work. No hidden charges.",
   path: "/pricing",
   languageUrls: {
     en: "/pricing",
@@ -31,7 +31,7 @@ export const metadata = buildMetadata({
 const pricingFaqs = [
   {
     q: "How do you set your prices?",
-    a: "We follow fair Klang Valley rates. Prices are not inflated and not underpriced. Final quotes are confirmed only after scope, access, materials and urgency are checked.",
+    a: "We publish service prices and explain the scope, access, materials and urgency that can affect a final quote.",
   },
   {
     q: "Do you charge hidden fees later?",

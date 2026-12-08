@@ -18,7 +18,7 @@ function post(entry: Omit<BlogPost, "author" | "readTime">): BlogPost {
   return {
     author: "KL Servis Rumah Editorial Team",
     readTime: "6 min read",
-    ...entry
+   ...entry
   };
 }
 
@@ -110,7 +110,7 @@ For car porches specifically, tinted polycarbonate, ACP and insulated metal deck
 
 ## What affects the price of an awning
 
-KL Servis Rumah publishes minimum starting prices for every awning scope — small awnings from RM 380, material rates from RM 18–60 per square foot depending on the material, and outdoor roller blinds from RM 15 per square foot — but the final figure is confirmed per project, because every site differs. The main cost factors are:
+ KL Servis Rumah publishes minimum starting prices for every awning scope — small awnings from RM 380, material rates from RM 18–60 per square foot depending on the material, and outdoor roller blinds from RM 15 per square foot — but the final figure is confirmed per project, because every site differs. The main cost factors are:
 
 - Width, projection and total covered area
 - Roofing material and the sheet or panel profile (tint, twin-wall, insulated)
@@ -235,11 +235,11 @@ Send photos of your porch with rough dimensions on WhatsApp and we will recommen
     slug: "how-awning-pricing-works-malaysia",
     date: "August 22, 2026",
     title: "How Awning Pricing Works in Malaysia",
-    excerpt: "Awning prices in Malaysia start from published minimums — small awnings from RM 380, material rates from RM 18–60 per sq ft — with the final figure quoted per project. This guide breaks down the eight cost factors — size, material, frame, access, drainage, removal and more — and what to send for an accurate itemised quote.",
+    excerpt: "Awning prices start from published minimums — small awnings from RM 380, material rates from RM 18–60 per sq ft — with the final figure quoted per project. This guide breaks down the eight cost factors — size, material, frame, access, drainage, removal and more — and what to send for an accurate itemised quote.",
     category: "Awning",
     coverImage: "/hero-awning.svg",
     metaTitle: "How Awning Pricing Works in Malaysia: Cost Factors",
-    metaDesc: "Awning prices in Malaysia are quoted per project. Learn the eight cost factors — size, material, frame, access, drainage, removal — and how to get an accurate quote.",
+    metaDesc: "Awning prices are quoted per project. Learn the eight cost factors — size, material, frame, access, drainage, removal — and how to get an accurate quote.",
     content: `
 Search "awning price Malaysia" and you will find per-square-foot figures quoted everywhere — but rarely an explanation of what those figures include. In practice, awning work is priced per project: two awnings of the same size can cost meaningfully different amounts depending on material, frame, access and drainage.
 
@@ -260,11 +260,11 @@ Awning prices in Malaysia are quoted per project because eight variables change 
 
 Published starting rates cannot account for these — which is why the final figure is quoted per project after the site is understood.
 
-## Published market rate ranges (for budgeting)
+## Price examples (for budgeting)
 
-Contractors and pricing guides in KL/Selangor commonly publish these indicative installed ranges:
+Indicative installed ranges include:
 
-| System | Published market range |
+| System | Indicative range |
 | --- | --- |
 | Metal deck / zinc | RM 15–45 per sq ft |
 | Polycarbonate | RM 25–80 per sq ft |
@@ -273,7 +273,7 @@ Contractors and pricing guides in KL/Selangor commonly publish these indicative 
 | Tempered glass | RM 60–250 per sq ft |
 | Motorised retractable | RM 150–400+ per sq ft |
 
-These are market reference ranges published by KL/Selangor awning contractors and pricing guides (2024–2026) — not our quotation. Two same-sized awnings can still differ widely by frame quality, sheet profile, access and drainage, which is why every KL Servis Rumah quotation remains project-specific and itemised.
+These are market reference ranges from awning contractors and pricing guides (2024–2026) — not our quotation. Two same-sized awnings can still differ widely by frame quality, sheet profile, access and drainage, which is why every KL Servis Rumah quotation remains project-specific and itemised.
 
 ## The eight cost factors explained
 
@@ -335,7 +335,7 @@ Quotes can differ in what they include — frame gauge, finish, drainage items, 
 
 ### Can I get a rough price before sending photos?
 
-Ballpark figures without site details are unreliable precisely because of the factors above. Sending a few photos with rough dimensions usually gets you a firm, itemised quotation quickly — often without a site visit.
+Ballpark figures without site details are unreliable precisely because of the factors above. Sending a few photos with rough dimensions usually gets you a firm, itemised quotation quicy — often without a site visit.
 
 ### Does a bigger awning cost less per square foot?
 

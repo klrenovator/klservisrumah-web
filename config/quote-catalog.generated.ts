@@ -27,7 +27,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "painting",
     "title": "House Painting Services",
     "startPrice": "RM 650 / room",
-    "tagline": "Interior, exterior and wall repainting for homes, offices and shops across KL & Selangor, with surface preparation, floor and furniture protection, and clean handover. From RM 650 / room.",
+    "tagline": "Interior, exterior and wall repainting for homes, offices and shops, with surface preparation, floor and furniture protection, and clean handover. From RM 650 / room.",
     "warranty": "1-Year Paint Peeling & Craftsmanship Guarantee",
     "subServices": [
       {
@@ -52,7 +52,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       {
         "name": "Condo & Apartment Painting",
-        "price": "From RM 450 / room",
+        "price": "From RM 650 / room",
         "desc": "Full interior painting for condominiums and apartments, including walls, ceilings, and feature areas, with lift access planning and furniture protection."
       },
       {
@@ -99,7 +99,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "Pengecatan Kondominium & Apartmen",
-            "price": "Dari RM 450 / bilik",
+            "price": "Dari RM 650 / bilik",
             "desc": "Pengecatan dalaman penuh untuk kondominium dan apartmen, termasuk dinding, siling dan kawasan ciri, dengan perancangan akses lif serta perlindungan perabot."
           },
           {
@@ -146,7 +146,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "公寓与组屋油漆",
-            "price": "从 RM 450 / 房间起",
+            "price": "从 RM 650 / 房间起",
             "desc": "为公寓与组屋提供完整的室内油漆服务，包括墙面、天花板与特色区域，规划电梯通行并保护家具。"
           },
           {
@@ -172,7 +172,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "plumbing",
     "title": "Plumbing & Leak Repair Services",
     "startPrice": "RM 380",
-    "tagline": "Plumbing and leak repair for pipes, taps, toilets, drains, water heaters and pumps across KL & Selangor, with the scope confirmed before work. From RM 380.",
+    "tagline": "Plumbing and leak repair for pipes, taps, toilets, drains, water heaters and pumps, with the scope confirmed before work. From RM 380.",
     "warranty": "30-Day Joint Seal & Workmanship Warranty",
     "subServices": [
       {
@@ -187,7 +187,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       {
         "name": "Drain Unclogging & Cleaning",
-        "price": "From RM 180",
+        "price": "From RM 380",
         "desc": "Clearing stubborn hair, grease, and debris blockages in kitchen drains, floor traps, and toilets."
       },
       {
@@ -244,7 +244,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "Penyahsumbatan & Pembersihan Saliran",
-            "price": "Dari RM 180",
+            "price": "Dari RM 380",
             "desc": "Membersihkan sumbatan rambut, minyak, dan serpihan yang degil di saliran dapur, perangkap lantai, dan tandas."
           },
           {
@@ -301,7 +301,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "疏通与清洁排水管",
-            "price": "从 RM 180 起",
+            "price": "从 RM 380 起",
             "desc": "清除厨房排水管、地漏与马桶中顽固的毛发、油脂与杂物堵塞。"
           },
           {
@@ -347,7 +347,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "ceiling",
     "title": "Ceiling & Partition Services",
     "startPrice": "RM 450",
-    "tagline": "Plaster ceiling installation and repair, gypsum partitions, cornices, L-box features and skim finishing for homes and commercial spaces across KL & Selangor. From RM 450.",
+    "tagline": "Plaster ceiling installation and repair, gypsum partitions, cornices, L-box features and skim finishing for homes and commercial spaces. From RM 450.",
     "warranty": "90-Day Structural Sagging & Crack-Free Warranty",
     "subServices": [
       {
@@ -357,7 +357,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       {
         "name": "Plaster Ceiling Installation",
-        "price": "From RM 10 / sq ft",
+        "price": "From RM 14 / sq ft",
         "desc": "Elegant flat, tiered, or L-box plaster ceiling setups with custom cutout channels for downlights."
       },
       {
@@ -384,7 +384,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "Pemasangan Siling Plaster",
-            "price": "Dari RM 10 / kaki persegi",
+            "price": "Dari RM 14 / kaki persegi",
             "desc": "Persediaan siling plaster rata, bertingkat, atau L-box yang anggun dengan saluran potongan khas untuk downlight."
           },
           {
@@ -411,7 +411,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "石膏天花板安装",
-            "price": "从 RM 10 / 平方英尺起",
+            "price": "从 RM 14 / 平方英尺起",
             "desc": "优雅的平面、分层或 L 型盒石膏天花板设计，配合定制切口用于安装筒灯。"
           },
           {
@@ -432,7 +432,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "waterproofing",
     "title": "Waterproofing & Leak Repair Services",
     "startPrice": "RM 380 / point",
-    "tagline": "Bathroom, roof, balcony and concrete waterproofing plus PU injection grouting for leaks across KL & Selangor, selected after assessing the cause. From RM 380 / point.",
+    "tagline": "Bathroom, roof, balcony and concrete waterproofing plus PU injection grouting for leaks, selected after assessing the cause. From RM 380 / point.",
     "warranty": "Up to 5-Year Written Leak-Free Guarantee",
     "subServices": [
       {
@@ -457,7 +457,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       {
         "name": "Toilet Waterproofing",
-        "price": "From RM 900",
+        "price": "From RM 1,000",
         "desc": "Toilet and WC floor and wall waterproofing with slope correction, corner reinforcement and 48-hour ponding test."
       },
       {
@@ -514,7 +514,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "Kalis Air Tandas",
-            "price": "Dari RM 900",
+            "price": "Dari RM 1,000",
             "desc": "Kalis air lantai dan dinding tandas/WC dengan pembetulan cerun, pengukuhan sudut dan ujian kolam 48 jam."
           },
           {
@@ -607,7 +607,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "handyman",
     "title": "Handyman Services",
     "startPrice": "RM 280",
-    "tagline": "TV mounting, door and lock repair, furniture assembly, curtain and shelf installation, cabinet adjustments and general maintenance across KL & Selangor. From RM 280.",
+    "tagline": "TV mounting, door and lock repair, furniture assembly, curtain and shelf installation, cabinet adjustments and general maintenance. From RM 280.",
     "warranty": "30-Day Workmanship Safety Warranty",
     "subServices": [
       {
@@ -972,7 +972,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       {
         "name": "Additional Power Points",
-        "price": "From RM 150 / point",
+        "price": "From RM 350 / point",
         "desc": "Extra 13A sockets during renovation — living, bedroom, study and kitchen island points on existing or new circuits."
       },
       {
@@ -1029,7 +1029,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "Power Point Tambahan",
-            "price": "Dari RM 150 / titik",
+            "price": "Dari RM 350 / titik",
             "desc": "Soket 13A tambahan semasa pengubahsuaian — ruang tamu, bilik tidur, bilik belajar dan island dapur pada litar sedia ada atau baru."
           },
           {
@@ -1086,7 +1086,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "新增电源插座",
-            "price": "从 RM 150 / 位起",
+            "price": "从 RM 350 / 位起",
             "desc": "装修期间加装 13A 插座——客厅、卧室、书房与厨房中岛点位，接现有或新回路。"
           },
           {
@@ -1382,7 +1382,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       {
         "name": "Wall Tiling Installation",
-        "price": "From RM 16 / sq ft",
+        "price": "From RM 18 / sq ft",
         "desc": "Kitchen splashback, bathroom wall, and feature wall tiling with straight or brick-bond patterns."
       },
       {
@@ -1392,12 +1392,12 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       {
         "name": "Porcelain Tiles Installation",
-        "price": "From RM 16 / sq ft",
+        "price": "From RM 18 / sq ft",
         "desc": "Homogeneous porcelain tiles in matte, glossy, wood-look and stone-look finishes with rectified edges."
       },
       {
         "name": "Ceramic Tiles Installation",
-        "price": "From RM 14 / sq ft",
+        "price": "From RM 18 / sq ft",
         "desc": "Ceramic wall and floor tiles for bathrooms, kitchens and balconies with colour-matched grout."
       },
       {
@@ -1444,7 +1444,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "Pemasangan Jubin Dinding",
-            "price": "Dari RM 16 / kaki persegi",
+            "price": "Dari RM 18 / kaki persegi",
             "desc": "Splashback dapur, dinding bilik mandi, dan jubin dinding ciri dengan corak lurus atau bata."
           },
           {
@@ -1454,12 +1454,12 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "Pemasangan Jubin Porselin",
-            "price": "Dari RM 16 / kaki persegi",
+            "price": "Dari RM 18 / kaki persegi",
             "desc": "Jubin porselin homogen dalam kemasan matte, berkilat, rupa kayu dan rupa batu dengan tepi rectified."
           },
           {
             "name": "Pemasangan Jubin Seramik",
-            "price": "Dari RM 14 / kaki persegi",
+            "price": "Dari RM 18 / kaki persegi",
             "desc": "Jubin seramik dinding dan lantai untuk bilik mandi, dapur dan balkoni dengan grout sepadan warna."
           },
           {
@@ -1506,7 +1506,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "墙面瓷砖铺贴",
-            "price": "从 RM 16 / 平方英尺起",
+            "price": "从 RM 18 / 平方英尺起",
             "desc": "厨房防溅墙、卫生间墙面、主题墙铺贴，可选直拼或工字拼。"
           },
           {
@@ -1516,12 +1516,12 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "抛光砖铺贴",
-            "price": "从 RM 16 / 平方英尺起",
+            "price": "从 RM 18 / 平方英尺起",
             "desc": "通体抛光砖，哑光、亮光、木纹与石纹饰面，倒角处理。"
           },
           {
             "name": "陶瓷砖铺贴",
-            "price": "从 RM 14 / 平方英尺起",
+            "price": "从 RM 18 / 平方英尺起",
             "desc": "浴室、厨房与阳台墙地陶瓷砖，配色美缝。"
           },
           {
@@ -1572,12 +1572,12 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       {
         "name": "False Ceiling Installation",
-        "price": "From RM 10 / sq ft",
+        "price": "From RM 14 / sq ft",
         "desc": "General false ceiling for homes and offices with GI frame and moisture-resistant boards."
       },
       {
         "name": "Gypsum Ceiling",
-        "price": "From RM 10 / sq ft",
+        "price": "From RM 14 / sq ft",
         "desc": "Gypsum board ceiling with fire-rated and moisture-resistant options from Knauf, BNBM, Gyproc."
       },
       {
@@ -1607,7 +1607,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       {
         "name": "Skim Coat & Wall Plastering",
-        "price": "From RM 5 / sq ft",
+        "price": "From RM 7 / sq ft",
         "desc": "Glass-smooth skim coating and wall plastering for paint-ready finish and crack repair."
       },
       {
@@ -1634,12 +1634,12 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "Pemasangan Siling Palsu",
-            "price": "Dari RM 10 / kaki persegi",
+            "price": "Dari RM 14 / kaki persegi",
             "desc": "Siling palsu umum untuk rumah dan pejabat dengan rangka GI dan papan tahan lembapan."
           },
           {
             "name": "Siling Gipsum",
-            "price": "Dari RM 10 / kaki persegi",
+            "price": "Dari RM 14 / kaki persegi",
             "desc": "Siling papan gipsum dengan pilihan tahan api dan tahan lembapan daripada Knauf, BNBM, Gyproc."
           },
           {
@@ -1669,7 +1669,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "Skim Coat & Melepa Dinding",
-            "price": "Dari RM 5 / kaki persegi",
+            "price": "Dari RM 7 / kaki persegi",
             "desc": "Salutan skim licin seperti kaca dan kerja melepa dinding untuk kemasan siap-cat dan pembaikan retak."
           },
           {
@@ -1696,12 +1696,12 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "假天花安装",
-            "price": "从 RM 10 / 平方英尺起",
+            "price": "从 RM 14 / 平方英尺起",
             "desc": "适用于住宅与办公室的通用假天花，采用 GI 龙骨与防潮板材。"
           },
           {
             "name": "石膏板天花",
-            "price": "从 RM 10 / 平方英尺起",
+            "price": "从 RM 14 / 平方英尺起",
             "desc": "石膏板天花，可选 Knauf、BNBM、Gyproc 防火与防潮板材。"
           },
           {
@@ -1731,7 +1731,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "刮腻子与墙面抹灰",
-            "price": "从 RM 5 / 平方英尺起",
+            "price": "从 RM 7 / 平方英尺起",
             "desc": "镜面光滑刮腻子与墙面抹灰，即可上漆，并修补裂缝。"
           },
           {
@@ -1847,22 +1847,22 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       {
         "name": "Laminate Flooring Install",
-        "price": "From RM 11 / sq ft",
+        "price": "From RM 18 / sq ft",
         "desc": "Budget-friendly HDF laminate with wood-look finish, AC4–AC5 wear rating for residential traffic."
       },
       {
         "name": "Luxury Vinyl Plank (LVP) Install",
-        "price": "From RM 16 / sq ft",
+        "price": "From RM 18 / sq ft",
         "desc": "100% waterproof LVP with realistic wood grain, perfect for wet kitchens, bathrooms, and basement."
       },
       {
         "name": "Vinyl Flooring Installation",
-        "price": "From RM 12 / sq ft",
+        "price": "From RM 18 / sq ft",
         "desc": "Sheet or plank vinyl flooring for wet areas, kitchens and commercial spaces with welded seams."
       },
       {
         "name": "Floor Tile Installation",
-        "price": "From RM 14 / sq ft",
+        "price": "From RM 18 / sq ft",
         "desc": "Porcelain, ceramic, large format and mosaic tile installation for new builds and renovations."
       },
       {
@@ -1872,7 +1872,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       {
         "name": "Porcelain & Ceramic Tiles",
-        "price": "From RM 16 / sq ft",
+        "price": "From RM 18 / sq ft",
         "desc": "Supply and install homogeneous porcelain and ceramic tiles in matte, glossy or wood-look finishes."
       },
       {
@@ -1909,22 +1909,22 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "Pemasangan Lantai Laminate",
-            "price": "Dari RM 11 / kaki persegi",
+            "price": "Dari RM 18 / kaki persegi",
             "desc": "Laminate HDF mesra bajet dengan kemasan rupa kayu, penarafan haus AC4–AC5 untuk trafik kediaman."
           },
           {
             "name": "Pemasangan Papan Vinyl Mewah (LVP)",
-            "price": "Dari RM 16 / kaki persegi",
+            "price": "Dari RM 18 / kaki persegi",
             "desc": "LVP 100% kalis air dengan urat kayu realistik, sesuai untuk dapur basah, bilik mandi dan besmen."
           },
           {
             "name": "Pemasangan Lantai Vinyl",
-            "price": "Dari RM 12 / kaki persegi",
+            "price": "Dari RM 18 / kaki persegi",
             "desc": "Lantai vinyl kepingan atau papan untuk kawasan basah, dapur dan ruang komersial dengan sambungan dikimpal."
           },
           {
             "name": "Pemasangan Jubin Lantai",
-            "price": "Dari RM 14 / kaki persegi",
+            "price": "Dari RM 18 / kaki persegi",
             "desc": "Pemasangan jubin porselin, seramik, format besar dan mozek untuk binaan baru dan pengubahsuaian."
           },
           {
@@ -1934,13 +1934,13 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "Jubin Porselin & Seramik",
-            "price": "Dari RM 16 / kaki persegi",
+            "price": "Dari RM 18 / kaki persegi",
             "desc": "Bekalan dan pemasangan jubin porselin dan seramik homogen dalam kemasan matte, berkilat atau rupa kayu."
           },
           {
             "name": "Jubin Format Besar & Mozek",
             "price": "Dari RM 22 / kaki persegi",
-            "desc": "Pemasangan slab besar 600x1200mm, 800x800mm dan corak mozek dengan klip perata."
+            "desc": "Pemasangan slab besar 600x1200mm, 800x800mm dan corak mozek dengan ip perata."
           },
           {
             "name": "Pemerataan Lantai & Screed",
@@ -1971,22 +1971,22 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "复合地板安装",
-            "price": "从 RM 11 / 平方英尺起",
+            "price": "从 RM 18 / 平方英尺起",
             "desc": "经济实惠的 HDF 复合地板，仿木纹表面处理，AC4–AC5 耐磨等级适合家用。"
           },
           {
             "name": "豪华乙烯基地板 (LVP) 安装",
-            "price": "从 RM 16 / 平方英尺起",
+            "price": "从 RM 18 / 平方英尺起",
             "desc": "100% 防水 LVP，木纹逼真，适合湿厨房、浴室与地下室。"
           },
           {
             "name": "乙烯基地板安装",
-            "price": "从 RM 12 / 平方英尺起",
+            "price": "从 RM 18 / 平方英尺起",
             "desc": "卷材或片材乙烯基地板，用于潮湿区、厨房与商业空间，接缝焊接。"
           },
           {
             "name": "地面瓷砖安装",
-            "price": "从 RM 14 / 平方英尺起",
+            "price": "从 RM 18 / 平方英尺起",
             "desc": "瓷砖、陶瓷、大板与马赛克地面安装，适用于新建与翻新。"
           },
           {
@@ -1996,7 +1996,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "抛光砖与陶瓷砖",
-            "price": "从 RM 16 / 平方英尺起",
+            "price": "从 RM 18 / 平方英尺起",
             "desc": "供应并安装通体抛光砖与陶瓷砖，哑光、亮光或木纹饰面可选。"
           },
           {
@@ -2043,7 +2043,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       {
         "name": "Heavy-Duty Mortar Screed",
         "price": "From RM 38 / sq ft",
-        "desc": "5–10mm trowel-applied epoxy mortar for warehouses, factories, and forklift traffic zones."
+        "desc": "5–10mm trowel-applied epoxy mortar for warehouses, factories, and forift traffic zones."
       },
       {
         "name": "Epoxy Floor Repair & Recoating",
@@ -2070,7 +2070,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           {
             "name": "Mortar Screed Tugas Berat",
             "price": "Dari RM 38 / kaki persegi",
-            "desc": "Mortar epoxy sapuan trowel 5–10mm untuk gudang, kilang dan zon trafik forklift."
+            "desc": "Mortar epoxy sapuan trowel 5–10mm untuk gudang, kilang dan zon trafik forift."
           },
           {
             "name": "Pembaikan & Salutan Semula Lantai Epoxy",
@@ -2828,7 +2828,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       {
         "name": "Emergency Lockout (Landed House)",
         "price": "From RM 180",
-        "desc": "Non-destructive entry to your home or room during lockout, with proof of ownership. Available same-day within KL & Selangor."
+        "desc": "Non-destructive entry to your home or room during lockout, with proof of ownership. Available same-day."
       }
     ],
     "i18n": {
@@ -2855,7 +2855,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           {
             "name": "Kecemasan Terkunci (Rumah Landed)",
             "price": "Dari RM 180",
-            "desc": "Kemasukan tanpa merosakkan ke rumah atau bilik anda semasa terkunci, dengan bukti pemilikan. Tersedia hari sama dalam KL & Selangor."
+            "desc": "Kemasukan tanpa merosakkan ke rumah atau bilik anda semasa terkunci, dengan bukti pemilikan. Perkhidmatan tersedia pada hari yang sama."
           }
         ]
       },
@@ -2882,7 +2882,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           {
             "name": "紧急开锁（有地住宅）",
             "price": "从 RM 180 起",
-            "desc": "被锁门外时无损开启您的家门或房门，需提供所有权证明。吉隆坡与雪兰莪当日可达。"
+            "desc": "被锁门外时无损开启您的家门或房门，需提供所有权证明。当日可达。"
           }
         ]
       }
@@ -2892,7 +2892,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "glass-aluminium",
     "title": "Glass & Aluminium Fabrication",
     "startPrice": "RM 420 / panel",
-    "tagline": "Shower screens, glass partitions, aluminium windows, sliding doors, and mirror installation across KL & Selangor. From RM 420 / panel.",
+    "tagline": "Shower screens, glass partitions, aluminium windows, sliding doors, and mirror installation. From RM 420 / panel.",
     "warranty": "12-Month Leak-Free & Hardware Warranty",
     "subServices": [
       {
@@ -2949,7 +2949,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "i18n": {
       "ms": {
         "title": "Fabrikasi Kaca & Aluminium",
-        "tagline": "Skrin pancuran, partition kaca, tingkap aluminium, pintu gelangsar dan pemasangan cermin di seluruh KL & Selangor. Dari RM 420 / panel.",
+        "tagline": "Skrin pancuran, partition kaca, tingkap aluminium, pintu gelangsar dan pemasangan cermin. Dari RM 420 / panel.",
         "warranty": "Jaminan Bebas Bocor & Perkakasan 12 Bulan",
         "subServices": [
           {
@@ -3006,7 +3006,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       "zh": {
         "title": "玻璃与铝业工程",
-        "tagline": "吉隆坡与雪兰莪的淋浴屏、玻璃隔断、铝合金窗、推拉门与镜子安装。从 RM 420 / 扇。",
+        "tagline": "的淋浴屏、玻璃隔断、铝合金窗、推拉门与镜子安装。从 RM 420 / 扇。",
         "warranty": "12 个月防漏与五金保修",
         "subServices": [
           {
@@ -3152,7 +3152,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "autogate",
     "title": "Auto Gate & Motorised Gate",
     "startPrice": "RM 2,200",
-    "tagline": "Swing, sliding, and folding autogate supply, install, and motor servicing across KL & Selangor. From RM 2,200.",
+    "tagline": "Swing, sliding, and folding autogate supply, install, and motor servicing. From RM 2,200.",
     "warranty": "12-Month Motor & Installation Warranty",
     "subServices": [
       {
@@ -3179,7 +3179,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "i18n": {
       "ms": {
         "title": "Autogate & Pagar Bermotor",
-        "tagline": "Bekalan, pemasangan dan servis motor autogate hayun, gelangsar dan lipat di seluruh KL & Selangor. Dari RM 2,200.",
+        "tagline": "Bekalan, pemasangan dan servis motor autogate hayun, gelangsar dan lipat. Dari RM 2,200.",
         "warranty": "Jaminan Motor & Pemasangan 12 Bulan",
         "subServices": [
           {
@@ -3206,7 +3206,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       "zh": {
         "title": "电动门与自动门系统",
-        "tagline": "吉隆坡与雪兰莪平开、推拉与折叠电动门的供应、安装与电机保养。从 RM 2,200 起。",
+        "tagline": "平开、推拉与折叠电动门的供应、安装与电机保养。从 RM 2,200 起。",
         "warranty": "12 个月电机与安装保修",
         "subServices": [
           {
@@ -3237,7 +3237,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "welding",
     "title": "Welding & Metal Fabrication",
     "startPrice": "RM 42 / sq ft",
-    "tagline": "Custom grilles, gates, structural repair, staircase fabrication, and on-site welding across KL & Selangor. From RM 42 / sq ft.",
+    "tagline": "Custom grilles, gates, structural repair, staircase fabrication, and on-site welding. From RM 42 / sq ft.",
     "warranty": "12-Month Welding & Fabrication Warranty",
     "subServices": [
       {
@@ -3294,13 +3294,13 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "i18n": {
       "ms": {
         "title": "Kimpalan & Fabrikasi Logam",
-        "tagline": "Grilles kustom, pagar, pembaikan struktur, fabrikasi tangga dan kimpalan di tapak di seluruh KL & Selangor. Dari RM 42 / kaki persegi.",
+        "tagline": "Grilles kustom, pagar, pembaikan struktur, fabrikasi tangga dan kimpalan di tapak. Dari RM 42 / kaki persegi.",
         "warranty": "Jaminan Kimpalan & Fabrikasi 12 Bulan",
         "subServices": [
           {
             "name": "Grille Tingkap Kustom",
             "price": "Dari RM 42 / kaki persegi",
-            "desc": "Grille tingkap keluli lembut powder-coated dalam reka bentuk pilihan anda (geometri, klasik atau moden). Termasuk primer anti-karat."
+            "desc": "Grille tingkap keluli lembut powder-coated dalam reka bentuk pilihan anda (geometri, asik atau moden). Termasuk primer anti-karat."
           },
           {
             "name": "Fabrikasi Pagar Utama",
@@ -3351,7 +3351,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       "zh": {
         "title": "焊接与金属加工",
-        "tagline": "吉隆坡与雪兰莪的定制防护格栅、大门、结构维修、楼梯制作与现场焊接。从 RM 42 / 平方英尺。",
+        "tagline": "的定制防护格栅、大门、结构维修、楼梯制作与现场焊接。从 RM 42 / 平方英尺。",
         "warranty": "12 个月焊接与加工保修",
         "subServices": [
           {
@@ -3412,7 +3412,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "aircon",
     "title": "Aircon Service, Repair & Installation",
     "startPrice": "RM 129",
-    "tagline": "Air-conditioner basic servicing, chemical wash, chemical overhaul, gas top-up, repair, new installation and dismantling for homes and offices across KL & Selangor. From RM 129.",
+    "tagline": "Air-conditioner basic servicing, chemical wash, chemical overhaul, gas top-up, repair, new installation and dismantling for homes and offices. From RM 129.",
     "warranty": "1-Month Workmanship Warranty (3-Month Parts Warranty)",
     "subServices": [
       {
@@ -3459,7 +3459,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "i18n": {
       "ms": {
         "title": "Servis, Baiki & Pemasangan Aircond",
-        "tagline": "Servis asas, cucian kimia, overhaul kimia, top-up gas, pembaikan, pemasangan baharu dan pembongkaran penghawa dingin untuk rumah dan pejabat di seluruh KL & Selangor. Dari RM 129.",
+        "tagline": "Servis asas, cucian kimia, overhaul kimia, top-up gas, pembaikan, pemasangan baharu dan pembongkaran penghawa dingin untuk rumah dan pejabat. Dari RM 129.",
         "warranty": "Jaminan Kerja 1 Bulan (Jaminan Alat Ganti 3 Bulan)",
         "subServices": [
           {
@@ -3506,7 +3506,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       "zh": {
         "title": "空调保养、维修与安装",
-        "tagline": "为吉隆坡与雪兰莪的住宅和办公室提供空调基本保养、化学清洗、全面大修、加雪种、维修、新安装与拆除。从 RM 129 起。",
+        "tagline": "为的住宅和办公室提供空调基本保养、化学清洗、全面大修、加雪种、维修、新安装与拆除。从 RM 129 起。",
         "warranty": "1 个月工艺保修（3 个月配件保修）",
         "subServices": [
           {
@@ -3557,7 +3557,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "kitchen-renovation",
     "title": "Kitchen Renovation",
     "startPrice": "RM 8,000",
-    "tagline": "Complete kitchen makeover: hacking, tiling, waterproofing, cabinetry, countertop, plumbing, electrical and lighting across KL & Selangor. From RM 8,000.",
+    "tagline": "Complete kitchen makeover: hacking, tiling, waterproofing, cabinetry, countertop, plumbing, electrical and lighting. From RM 8,000.",
     "warranty": "12-Month Workmanship Warranty",
     "subServices": [
       {
@@ -3609,7 +3609,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "i18n": {
       "ms": {
         "title": "Pengubahsuaian Dapur",
-        "tagline": "Makeover dapur lengkap: pecah, jubin, kalis air, kabinet, countertop, paip, elektrik dan pencahayaan di KL & Selangor. Dari RM 8,000.",
+        "tagline": "Makeover dapur lengkap: pecah, jubin, kalis air, kabinet, countertop, paip, elektrik dan pencahayaan. Dari RM 8,000.",
         "warranty": "Jaminan Kerja 12 Bulan",
         "subServices": [
           {
@@ -3661,7 +3661,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       "zh": {
         "title": "厨房翻新",
-        "tagline": "吉隆坡与雪兰莪全套厨房改造：拆除、贴砖、防水、橱柜、台面、水电与照明。从 RM 8,000 起。",
+        "tagline": "全套厨房改造：拆除、贴砖、防水、橱柜、台面、水电与照明。从 RM 8,000 起。",
         "warranty": "12 个月工艺保修",
         "subServices": [
           {
@@ -3717,7 +3717,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "bathroom-renovation",
     "title": "Bathroom Renovation",
     "startPrice": "RM 6,000",
-    "tagline": "Full bathroom and toilet makeover: hacking, waterproofing, tiling, plumbing, sanitary, electrical and ventilation in KL & Selangor. From RM 6,000.",
+    "tagline": "Full bathroom and toilet makeover: hacking, waterproofing, tiling, plumbing, sanitary, electrical and ventilation. From RM 6,000.",
     "warranty": "12-Month Workmanship + Up to 5-Year Waterproofing Warranty",
     "subServices": [
       {
@@ -3742,12 +3742,12 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       {
         "name": "Bathroom Tiling",
-        "price": "From RM 16 / sq ft",
+        "price": "From RM 18 / sq ft",
         "desc": "Bathroom wall and floor tiling with straight, brick-bond or herringbone patterns, epoxy grout."
       },
       {
         "name": "Bathroom Waterproofing",
-        "price": "From RM 1,200",
+        "price": "From RM 1,000",
         "desc": "Cementitious membrane, 3 coats, with 24–48 hour ponding test and warranty. No-hack PU injection also available."
       },
       {
@@ -3784,7 +3784,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "i18n": {
       "ms": {
         "title": "Pengubahsuaian Bilik Mandi",
-        "tagline": "Makeover bilik mandi dan tandas penuh: pecah, kalis air, jubin, paip, sanitari, elektrik dan pengudaraan di KL & Selangor. Dari RM 6,000.",
+        "tagline": "Makeover bilik mandi dan tandas penuh: pecah, kalis air, jubin, paip, sanitari, elektrik dan pengudaraan. Dari RM 6,000.",
         "warranty": "Jaminan Kerja 12 Bulan + Jaminan Kalis Air Sehingga 5 Tahun",
         "subServices": [
           {
@@ -3809,12 +3809,12 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "Jubin Bilik Mandi",
-            "price": "Dari RM 16 / kaki persegi",
+            "price": "Dari RM 18 / kaki persegi",
             "desc": "Jubin dinding dan lantai bilik mandi dengan corak lurus, brick-bond atau herringbone, grout epoxy."
           },
           {
             "name": "Kalis Air Bilik Mandi",
-            "price": "Dari RM 1,200",
+            "price": "Dari RM 1,000",
             "desc": "Membran simen, 3 lapisan, dengan ujian kolam 24–48 jam dan jaminan. Suntikan PU tanpa pecah juga tersedia."
           },
           {
@@ -3851,7 +3851,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       "zh": {
         "title": "卫生间翻新",
-        "tagline": "吉隆坡与雪兰莪全套卫生间与厕所改造：拆除、防水、贴砖、水管、洁具、电与通风。从 RM 6,000 起。",
+        "tagline": "全套卫生间与厕所改造：拆除、防水、贴砖、水管、洁具、电与通风。从 RM 6,000 起。",
         "warranty": "12 个月工艺保修 + 最长 5 年防水保修",
         "subServices": [
           {
@@ -3876,12 +3876,12 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           },
           {
             "name": "卫生间贴砖",
-            "price": "从 RM 16 / 平方英尺起",
+            "price": "从 RM 18 / 平方英尺起",
             "desc": "卫生间墙地贴砖，直铺、工字或人字拼，环氧美缝。"
           },
           {
             "name": "卫生间防水",
-            "price": "从 RM 1,200 起",
+            "price": "从 RM 1,000 起",
             "desc": "水泥基防水膜，3 遍，配 24–48 小时蓄水测试与保修。也提供免砸砖 PU 注浆。"
           },
           {
@@ -3922,7 +3922,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "awning-installation",
     "title": "Awning Installation Services",
     "startPrice": "RM 1,800",
-    "tagline": "Custom awnings and awning roofing for car porches, entrances, windows, balconies and yards across the Klang Valley (KL & Selangor) — polycarbonate, metal deck, aluminium composite (ACP), glass and fabric systems, plus retractable awnings and outdoor roller blinds, fabricated and installed to suit your site. Starting from RM 1,800 with per-sq-ft rates for every material, project-quoted with a 12-month workmanship warranty.",
+    "tagline": "Custom awnings and awning roofing for car porches, entrances, windows, balconies and yards — polycarbonate, metal deck, aluminium composite (ACP), glass and fabric systems, plus retractable awnings and outdoor roller blinds, fabricated and installed to suit your site. Starting from RM 1,800 with per-sq-ft rates for every material, project-quoted with a 12-month workmanship warranty.",
     "warranty": "12-month workmanship warranty on fabrication & installation, as stated in your quotation",
     "subServices": [
       {
@@ -3974,7 +3974,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "i18n": {
       "ms": {
         "title": "Perkhidmatan Pemasangan Awning",
-        "tagline": "Awning tersuai dan bumbung awning untuk car porch, pintu masuk, tingkap, balkoni dan halaman rumah di seluruh Lembah Klang (KL & Selangor) — sistem polikarbonat, metal deck, panel komposit aluminium (ACP), kaca dan fabrik, serta awning boleh-tarik dan bidai luar (roller blind), difabrikasi dan dipasang mengikut tapak anda. Bermula dari RM 1,800 dengan kadar sekaki persegi untuk setiap bahan, sebut harga projek dengan waranti mutu kerja 12 bulan.",
+        "tagline": "Awning tersuai dan bumbung awning untuk car porch, pintu masuk, tingkap, balkoni dan halaman rumah di seluruh Lembah ang — sistem polikarbonat, metal deck, panel komposit aluminium (ACP), kaca dan fabrik, serta awning boleh-tarik dan bidai luar (roller blind), difabrikasi dan dipasang mengikut tapak anda. Bermula dari RM 1,800 dengan kadar sekaki persegi untuk setiap bahan, sebut harga projek dengan waranti mutu kerja 12 bulan.",
         "warranty": "Waranti mutu kerja 12 bulan untuk fabrikasi & pemasangan, seperti yang dinyatakan dalam sebut harga anda",
         "subServices": [
           {
@@ -4026,7 +4026,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       "zh": {
         "title": "雨棚安装服务",
-        "tagline": "为巴生谷（吉隆坡与雪兰莪）的车棚、入口、窗户、阳台及庭院定制雨棚与雨棚屋顶——聚碳酸酯、金属瓦、铝塑板（ACP）、玻璃与布艺系统，另有伸缩雨棚与户外卷帘，按现场尺寸制作安装。小型工程从 RM 1,800 起，每种材料均公布每平方尺起步价，按项目报价，含12个月工艺保修。",
+        "tagline": "为（）的车棚、入口、窗户、阳台及庭院定制雨棚与雨棚屋顶——聚碳酸酯、金属瓦、铝塑板（ACP）、玻璃与布艺系统，另有伸缩雨棚与户外卷帘，按现场尺寸制作安装。小型工程从 RM 1,800 起，每种材料均公布每平方尺起步价，按项目报价，含12个月工艺保修。",
         "warranty": "12 个月制作与安装工艺保修，以报价单为准",
         "subServices": [
           {

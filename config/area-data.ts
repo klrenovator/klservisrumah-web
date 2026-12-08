@@ -81,7 +81,7 @@ export const areaPages: AreaDetail[] = [
       },
       {
         q: "How much does painting cost for a single room in PJ?",
-        a: "Our premium interior room painting starts from RM 400, including minor wall patching, sanding, and two coats of premium Nippon or Dulux washable paint.",
+        a: "Our premium interior room painting starts from RM 650 per room, including minor wall patching, sanding, and two coats of premium Nippon or Dulux washable paint.",
       },
       {
         q: "Can you fix a leaking ceiling in my Petaling Jaya double-storey terrace?",
@@ -158,7 +158,7 @@ export const areaPages: AreaDetail[] = [
       },
       {
         q: "How much does it cost to assemble IKEA furniture in Puchong?",
-        a: "Our assembly prices start from RM 100, depending on the complexity of the wardrobe, bed frame, or cabinet set.",
+        a: "Our furniture assembly prices start from RM 120, depending on the complexity of the wardrobe, bed frame, or cabinet set.",
       },
     ],
   },
@@ -447,7 +447,7 @@ export const areaPages: AreaDetail[] = [
       },
       {
         q: "Do you take on smaller sub-RM 500 jobs in Damansara?",
-        a: "Absolutely. Minor handyman visits (TV mount, curtain rail, door hinge fix, tap replacement) start from RM 100 with a fixed itemised quote.",
+        a: "Absolutely. Minor handyman visits (TV mount, curtain rail, door hinge fix, tap replacement) start from RM 280 with a fixed itemised quote.",
       },
     ],
   },
@@ -555,7 +555,7 @@ export const areaPages: AreaDetail[] = [
       },
       {
         q: "Do you install ceiling fans and downlights in Sri Petaling condos?",
-        a: "Yes. Ceiling fan install from RM 150, downlight retrofit from RM 120/point — including ST-licensed electrician work and safety testing.",
+        a: "Yes. Ceiling fan installation starts from RM 320, downlight retrofit from RM 120/point — including ST-licensed electrician work and safety testing.",
       },
     ],
   },

@@ -263,9 +263,9 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
     "painting-calculator": {
       name: "Kalkulator Kos Mengecat",
       heading: "Kalkulator Kos Mengecat untuk KL & Selangor",
-      metaTitle: "Kalkulator Kos Cat KL — Anggaran Harga",
+      metaTitle: "Kalkulator Kos Cat — Anggaran Harga",
       metaDesc:
-        "Kalkulator kos mengecat percuma untuk KL & Selangor. Pilih permukaan, saiz, keadaan dan gred cat untuk anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
+        "Kalkulator kos mengecat percuma. Pilih permukaan, saiz, keadaan dan gred cat untuk anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       keywords: [
         "kalkulator kos mengecat Malaysia",
         "harga cat rumah KL",
@@ -275,9 +275,9 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       ],
       eyebrow: "Alat anggaran percuma serta-merta",
       intro:
-        "Satu halaman, tiada butang seterusnya. Pilih apa yang anda mahu cat dan saiznya — harga muncul serta-merta daripada kadar KL & Selangor kami yang diterbitkan.",
+        "Satu halaman, tiada butang seterusnya. Pilih apa yang anda mahu cat dan saiznya — harga muncul serta-merta daripada kadar kami yang diterbitkan.",
       directQuestion: "Berapa kos mengecat rumah di KL dan Selangor?",
-      directAnswer: `Pengecatan dalaman di Kuala Lumpur dan Selangor berharga ${band(RATES.painting.interiorSqft.low, RATES.painting.interiorSqft.high)} sekaki persegi, dengan minimum ${money(RATES.painting.roomMinimum)} setiap bilik. Pengecatan luaran berharga ${band(RATES.painting.exteriorSqft.low, RATES.painting.exteriorSqft.high)} sekaki persegi dan bermula dari ${money(RATES.painting.exteriorMinimum)}. Angka akhir bergantung pada keadaan permukaan, gred cat, pertukaran warna, ketinggian akses dan seberapa cepat anda memerlukannya. Kalkulator ini menggunakan kadar diterbitkan yang sama pada jawapan anda dalam masa lebih kurang 90 saat.`,
+      directAnswer: `Pengecatan dalaman berharga ${band(RATES.painting.interiorSqft.low, RATES.painting.interiorSqft.high)} sekaki persegi, dengan minimum ${money(RATES.painting.roomMinimum)} setiap bilik. Pengecatan luaran berharga ${band(RATES.painting.exteriorSqft.low, RATES.painting.exteriorSqft.high)} sekaki persegi dan bermula dari ${money(RATES.painting.exteriorMinimum)}. Angka akhir bergantung pada keadaan permukaan, gred cat, pertukaran warna, ketinggian akses dan seberapa cepat anda memerlukannya. Kalkulator ini menggunakan kadar diterbitkan yang sama pada jawapan anda dalam masa lebih kurang 90 saat.`,
       heroAlt:
         "Tukang cat profesional KL Servis Rumah mengguling cat premium pada dinding dalaman rumah di Kuala Lumpur sambil tablet memaparkan kalkulator kos mengecat",
       stats: [
@@ -301,7 +301,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
         { scope: "Rawatan kelembapan dinding", note: "Efloresens dan penghalang lembapan" }
       ],
       priceTableNote:
-        "Ini adalah kadar diterbitkan yang sama digunakan oleh kalkulator. Ia mencerminkan harga Lembah Klang yang adil untuk 2026 — tidak dilambungkan, tidak terlalu murah.",
+        "Ini adalah kadar diterbitkan yang sama digunakan oleh kalkulator.",
       faqs: [
         { q: "Berapa kos mengecat satu bilik di KL?", a: `Bilik tidur standard 10 × 12 kaki dengan dinding dalam keadaan baik biasanya berhampiran minimum diterbitkan kami iaitu ${money(RATES.painting.roomMinimum)} setiap bilik. Bilik lebih besar, siling tinggi, pertukaran ke warna gelap atau baik pulih retak teruk menaikkan angka itu — dan itulah yang dimodelkan oleh kalkulator.` },
         { q: "Berapa kos mengecat luaran rumah di Selangor?", a: `Pengecatan luaran berharga ${band(RATES.painting.exteriorSqft.low, RATES.painting.exteriorSqft.high)} sekaki persegi bergantung pada akses dan sistem cat, bermula dari ${money(RATES.painting.exteriorMinimum)} untuk fasad kecil. Perancah atau akses tali menambah kos, dan kalkulator merangkumi kedua-dua pilihan.` },
@@ -347,7 +347,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       intro:
         "Satu halaman, tiada butang seterusnya. Beritahu kami di mana kebocoran dan apa yang anda lihat — punca, kecemasan dan kos baik pulih muncul serta-merta.",
       directQuestion: "Bagaimana saya tahu keseriusan kebocoran air, dan berapa kos pembaikannya?",
-      directAnswer: `Keseriusan kebocoran dinilai pada tiga perkara: sama ada air masih bergerak aktif, seberapa pantas kawasan terjejas merebak, dan berapa lama ia berlarutan. Di Kuala Lumpur dan Selangor, grouting suntikan PU untuk kebocoran papak berharga ${band(RATES.waterproofing.puBand.low, RATES.waterproofing.puPoint)} setiap titik, kalis air bilik air tanpa pecah berharga ${band(RATES.waterproofing.bathroomBand.low, RATES.waterproofing.bathroomBand.high)}, diagnosis dan baik pulih kebocoran bumbung bermula dari ${money(RATES.waterproofing.roofDiagnosis)}, dan pemasangan semula siling rosak air bermula dari ${money(RATES.waterproofing.ceilingRepair)}. Alat trias ini memadankan gejala anda dengan punca yang mungkin, menetapkan tahap kecemasan dan menganggarkan pembaikan menggunakan kadar diterbitkan tersebut.`,
+      directAnswer: `Keseriusan kebocoran dinilai pada tiga perkara: sama ada air masih bergerak aktif, seberapa pantas kawasan terjejas merebak, dan berapa lama ia berlarutan. Grouting suntikan PU untuk kebocoran papak berharga ${band(RATES.waterproofing.puBand.low, RATES.waterproofing.puPoint)} setiap titik, kalis air bilik air tanpa pecah berharga ${band(RATES.waterproofing.bathroomBand.low, RATES.waterproofing.bathroomBand.high)}, diagnosis dan baik pulih kebocoran bumbung bermula dari ${money(RATES.waterproofing.roofDiagnosis)}, dan pemasangan semula siling rosak air bermula dari ${money(RATES.waterproofing.ceilingRepair)}. Alat trias ini memadankan gejala anda dengan punca yang mungkin, menetapkan tahap kecemasan dan menganggarkan pembaikan menggunakan kadar diterbitkan tersebut.`,
       heroAlt:
         "Juruteknik KL Servis Rumah menggunakan meter kelembapan untuk mengesan kebocoran air pada siling berbintik di sebuah apartmen Kuala Lumpur",
       stats: [
@@ -443,7 +443,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       priceTableNote:
         "Kadar pemasangan merangkumi rangka GI kalis karat, papan, penyambungan dan kemasan skim. Mengecat dihargakan berasingan dan boleh ditambah dalam alat anggaran.",
       faqs: [
-        { q: "Berapa harga siling plaster sekaki persegi di Malaysia?", a: `Siling plaster rata diterbitkan dari ${money(RATES.ceiling.flatSqft)} sekaki persegi. Reka bentuk bertingkat dan L-box bermula dari ${money(RATES.ceiling.tieredSqft)} dan kerja cove atau melengkung dari ${money(RATES.ceiling.coveSqft)}, kerana ia memerlukan lebih masa rangka dan perincian.` },
+        { q: "Berapa harga siling plaster sekaki persegi?", a: `Siling plaster rata diterbitkan dari ${money(RATES.ceiling.flatSqft)} sekaki persegi. Reka bentuk bertingkat dan L-box bermula dari ${money(RATES.ceiling.tieredSqft)} dan kerja cove atau melengkung dari ${money(RATES.ceiling.coveSqft)}, kerana ia memerlukan lebih masa rangka dan perincian.` },
         { q: "Patutkah saya baik pulih atau ganti siling rosak air?", a: "Jika papan berbintik tetapi masih padat, tampalan potong dan skim semula biasanya memadai. Jika ia melendut, lembut atau berkulat sepanjang ketebalan, menggantikan bahagian itu lebih murah untuk jangka panjang. Walau apa pun, punca kebocoran mesti ditutup dahulu, jika tidak papan baharu turut rosak." },
         { q: "Bolehkah anda memasang siling tanpa menanggalkan lampu saya?", a: "Untuk skim semula, ya — kami tutup sekitar fitting. Untuk gantian papan, fitting mesti diturunkan dan dipasang semula, yang dihargakan oleh alat anggaran setiap titik lampu." },
         { q: "Berapa lama masa pemasangan siling plaster?", a: "Bilik tidur standard biasanya satu hari untuk rangka dan papan serta hari kedua untuk penyambungan dan skim. Dewan lebih besar dan reka bentuk bertingkat mengambil masa tiga hingga empat hari. Alat anggaran mengira ini daripada jawapan keluasan dan kerosakan anda." },
@@ -485,7 +485,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       intro:
         "Satu halaman, tiada butang seterusnya. Pilih masalah anda dan harga, punca yang mungkin serta kecemasan muncul serta-merta daripada kadar paip kami yang diterbitkan.",
       directQuestion: "Berapa caj tukang paip di KL dan Selangor?",
-      directAnswer: `Baik pulih paip kecil di Lembah Klang diterbitkan dari ${money(RATES.plumbing.minorRepair)}, dengan julat pasaran disahkan ${band(RATES.plumbing.minorBand.low, RATES.plumbing.minorBand.high)} bergantung pada kerumitan. Membersihkan longkang dan tandas tersumbat bermula dari ${money(RATES.plumbing.drain)}, diagnosis dan baik pulih kebocoran air dari ${money(RATES.plumbing.leakDiagnosis)}, pemasangan fitting dari ${money(RATES.plumbing.fixtureInstall)}, dan kerja pemanas air dari ${money(RATES.plumbing.heaterRepair)}. Alat diagnostik ini memadankan gejala anda dengan punca yang mungkin dan menghargakannya daripada kadar diterbitkan tersebut.`,
+      directAnswer: `Baik pulih paip kecil bermula dari ${money(RATES.plumbing.minorRepair)}, dengan anggaran julat ${band(RATES.plumbing.minorBand.low, RATES.plumbing.minorBand.high)} bergantung pada kerumitan. Membersihkan longkang dan tandas tersumbat bermula dari ${money(RATES.plumbing.drain)}, diagnosis dan baik pulih kebocoran air dari ${money(RATES.plumbing.leakDiagnosis)}, pemasangan fitting dari ${money(RATES.plumbing.fixtureInstall)}, dan kerja pemanas air dari ${money(RATES.plumbing.heaterRepair)}. Alat diagnostik ini memadankan gejala anda dengan punca yang mungkin dan menganggarkannya menggunakan kadar diterbitkan tersebut.`,
       heroAlt:
         "Tukang paip berlesen KL Servis Rumah mengetatkan sambungan paip di bawah singki dapur di sebuah rumah di Kuala Lumpur",
       stats: [
@@ -512,8 +512,8 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       priceTableNote:
         "Setiap lawatan merangkumi ujian tekanan selepas pembaikan. Penghantaran kecemasan dan luar waktu membawa kenaikan yang sentiasa ditunjukkan dalam anggaran anda sebelum anda menempah.",
       faqs: [
-        { q: "Berapa caj panggilan tukang paip di KL?", a: `Harga permulaan paip diterbitkan kami ialah ${money(RATES.plumbing.minorRepair)}, dan itulah minimum yang dikenakan untuk sebarang lawatan. Tugas kecil yang disiapkan dalam masa itu tidak dicaj tambahan.` },
-        { q: "Berapa kos mengosongkan tandas atau longkang tersumbat?", a: `Mengosongkan longkang dan tandas bermula dari ${money(RATES.plumbing.drain)}, dalam julat pasaran disahkan ${band(RATES.plumbing.drainBand.low, RATES.plumbing.drainBand.high)}. Sumbatan lebih dalam pada cerucuk kotoran atau lubang benor luar berada di hujung atas.` },
+        { q: "Berapa caj panggilan tukang paip?", a: `Harga permulaan paip kami ialah ${money(RATES.plumbing.minorRepair)}, dan itulah minimum yang dikenakan untuk sebarang lawatan. Tugas kecil yang disiapkan dalam masa itu tidak dicaj tambahan.` },
+        { q: "Berapa kos mengosongkan tandas atau longkang tersumbat?", a: `Mengosongkan longkang dan tandas bermula dari ${money(RATES.plumbing.drain)}, dengan anggaran julat ${band(RATES.plumbing.drainBand.low, RATES.plumbing.drainBand.high)}. Sumbatan lebih dalam pada cerucuk kotoran atau lubang benor luar berada di hujung atas.` },
         { q: "Kenapa tekanan air saya tiba-tiba rendah?", a: "Empat punca biasa ialah stopcock separa tertutup atau tersekat, kerak terkumpul dalam paip bergalvani lama, pam tekanan atau apungan tangki gagal, dan kebocoran tersembunyi yang melepaskan tekanan talian. Alat diagnostik menyenaraikan ini berdasarkan jawapan khusus anda." },
         { q: "Bolehkah saya bekalkan paip dan fitting sendiri?", a: "Ya. Pilih \"Saya sudah beli alat ganti\" dan anggaran menggugurkan bahagian bahan. Kami menjamin mutu kerja kami; fitting itu sendiri membawa waranti pengilangnya." },
         { q: "Adakah anggaran paip ini sebut harga muktamad?", a: "Tidak. Ini adalah sebut harga anggaran berdasarkan maklumat yang diberikan. Harga akhir mungkin berubah selepas pemeriksaan di tapak bergantung pada keadaan sebenar seperti kebolehcapaian paip dan kakisan tersembunyi." },
@@ -540,7 +540,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
     "tv-mount-advisor": {
       name: "Penasihat Pemasangan TV",
       heading: "Penasihat Pemasangan Dinding TV & Kos Pemasangan",
-      metaTitle: "Penasihat Pemasangan TV KL — Braket & Harga",
+      metaTitle: "Penasihat Pemasangan TV — Braket & Harga",
       metaDesc:
         "Cari braket TV dan anchor dinding yang betul untuk dinding konkrit, bata, papan plaster atau kayu di KL & Selangor, dengan anggaran kos pemasangan serta-merta.",
       keywords: [
@@ -554,7 +554,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       intro:
         "Satu halaman, tiada butang seterusnya. Pilih saiz TV dan jenis dinding anda — braket, anchor dan harga yang betul muncul serta-merta.",
       directQuestion: "Berapa kos pemasangan dinding TV di KL dan Selangor?",
-      directAnswer: `Pemasangan dinding TV diterbitkan dari ${money(RATES.handyman.tvMount)}, dalam julat pasaran disahkan ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)} bergantung pada saiz skrin, jenis dinding dan braket. Dinding konkrit dan bata padu mudah; partisi papan plaster memerlukan plat sokongan dipasang merentasi stud, yang lebih mahal. Menambah penyembunyian kabel dalam dinding atau titik kuasa baharu di belakang TV — diterbitkan dari ${money(RATES.handyman.powerPoint)} setiap titik — paling baik dilakukan dalam lawatan yang sama. Penasihat ini mencadangkan kaedah pemasangan dan menghargakan kerja serta-merta.`,
+      directAnswer: `Pemasangan dinding TV bermula dari ${money(RATES.handyman.tvMount)}, dengan anggaran julat ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)} bergantung pada saiz skrin, jenis dinding dan braket. Dinding konkrit dan bata padu mudah; partisi papan plaster memerlukan plat sokongan dipasang merentasi stud, yang lebih mahal. Menambah penyembunyian kabel dalam dinding atau titik kuasa baharu di belakang TV — bermula dari ${money(RATES.handyman.powerPoint)} setiap titik — paling baik dilakukan dalam lawatan yang sama. Penasihat ini mencadangkan kaedah pemasangan dan menganggarkan kerja serta-merta.`,
       heroAlt:
         "Handyman KL Servis Rumah menyamakan kedudukan TV skrin rata besar pada braket dinding di ruang tamu moden Kuala Lumpur",
       stats: [
@@ -579,7 +579,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
         "Setiap pemasangan disamakan, disemak tork dan diuji beban sebelum kami beredar. Jenis dinding disahkan dengan ujian ketukan dan gerudi perintis sebelum penetapan muktamad.",
       faqs: [
         { q: "Bolehkah saya memasang TV 65 inci pada dinding papan plaster?", a: "Bukan pada anchor papan sahaja. Partisi gypsum memerlukan plat sokongan kayu atau keluli dipasang merentasi stud logam untuk menyebarkan beban. Kami sertakan itu dalam anggaran setiap kali anda memilih dinding papan plaster." },
-        { q: "Berapa kos pemasangan TV di Malaysia?", a: `Diterbitkan dari ${money(RATES.handyman.tvMount)}, dalam julat disahkan ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)}. Skrin lebih besar, lengan gerakan penuh, dinding berjubin dan partisi berongga berada di hujung atas.` },
+        { q: "Berapa kos pemasangan TV?", a: `Bermula dari ${money(RATES.handyman.tvMount)}, dengan anggaran julat ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)}. Skrin lebih besar, lengan gerakan penuh, dinding berjubin dan partisi berongga berada di hujung atas.` },
         { q: "Bolehkah anda menyembunyikan kabel di dalam dinding?", a: "Ya. Penyembunyian dalam dinding bermakna memotong saluran, menarik konduit dan membuat kemasan sedia cat. Pada partisi berongga kami selalunya boleh menurunkan kabel di dalam rongga tanpa sebarang pemotongan." },
         { q: "Perlukah titik kuasa di belakang TV?", a: `Itulah hasil paling kemas — jika tidak kabel kuasa kekal kelihatan. Soket baharu diterbitkan dari ${money(RATES.handyman.powerPoint)} setiap titik dan paling baik ditambah dalam lawatan yang sama.` },
         { q: "Braket apa yang patut saya pilih?", a: "Braket tetap paling nipis dan murah, braket condong sesuai untuk pemasangan tinggi di atas konsol, dan lengan gerakan penuh membolehkan anda menarik TV keluar dan memutarnya — tetapi ia meletakkan beban tuasan lebih besar pada dinding. Pilih \"cadangkan untuk saya\" dan alat menasihati." },
@@ -608,13 +608,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Kalkulator kuantiti cat percuma untuk KL & Selangor. Masukkan saiz bilik dan bilangan lapisan untuk dapatkan liter, liputan dan kos serta-merta.",
       keywords: ["kalkulator kuantiti cat Malaysia", "berapa liter cat per bilik", "pengiraan cat dinding KL"],
       eyebrow: "Alat kuantiti cat percuma",
-      intro: "Anggarkan liter cat yang diperlukan untuk sebarang saiz bilik, bilangan lapisan dan pembaziran. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan liter cat yang diperlukan untuk sebarang saiz bilik, bilangan lapisan dan pembaziran. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos kalkulator kuantiti cat di KL dan Selangor?",
-      directAnswer: "Anggarkan liter cat yang diperlukan untuk sebarang saiz bilik, bilangan lapisan dan pembaziran. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan liter cat yang diperlukan untuk sebarang saiz bilik, bilangan lapisan dan pembaziran. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Tin cat dan penggelek dengan ukuran bilik untuk pengiraan kuantiti cat",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -657,13 +657,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Kalkulator keluasan dinding percuma. Masukkan panjang, lebar dan tinggi untuk mendapatkan jumlah keluasan dinding dalam kaki persegi.",
       keywords: ["kalkulator keluasan dinding", "cara kira keluasan dinding", "kaki persegi dinding Malaysia"],
       eyebrow: "Alat keluasan percuma",
-      intro: "Kira keluasan dinding yang boleh dicat menggunakan formula 2×(P+L)×T serta-merta. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Kira keluasan dinding yang boleh dicat menggunakan formula 2×(P+L)×T serta-merta. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos kalkulator keluasan dinding di KL dan Selangor?",
-      directAnswer: "Kira keluasan dinding yang boleh dicat menggunakan formula 2×(P+L)×T serta-merta. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Kira keluasan dinding yang boleh dicat menggunakan formula 2×(P+L)×T serta-merta. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Pita pengukur pada dinding untuk pengiraan keluasan",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -706,13 +706,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Kira keluasan siling dalam kaki persegi daripada ukuran bilik, kemudian gunakan hasilnya untuk merancang kuantiti siling plaster, skim coat, cat atau kerja gantian.",
       keywords: ["kalkulator keluasan siling", "kaki persegi siling", "kira keluasan siling Malaysia"],
       eyebrow: "Alat keluasan percuma",
-      intro: "Kira keluasan siling P×L serta-merta. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Kira keluasan siling P×L serta-merta. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos kalkulator keluasan siling di KL dan Selangor?",
-      directAnswer: "Kira keluasan siling P×L serta-merta. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Kira keluasan siling P×L serta-merta. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Pengukuran siling",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -755,13 +755,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos gantian siling di KL & Selangor mengikut keluasan, jenis papan, kerosakan dan akses. Bandingkan upah, bahan dan julat kos projek serta-merta.",
       keywords: ["kos ganti siling Malaysia", "harga siling plaster"],
       eyebrow: "Kalkulator kos percuma",
-      intro: "Anggarkan kos gantian siling daripada kadar kaki persegi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos gantian siling daripada kadar kaki persegi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos ganti siling di KL dan Selangor?",
-      directAnswer: "Anggarkan kos gantian siling daripada kadar kaki persegi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos gantian siling daripada kadar kaki persegi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Gantian siling",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -801,16 +801,16 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       name: "Kalkulator Baiki Paip Bocor",
       heading: "Kalkulator Baiki Paip Bocor",
       metaTitle: "Kalkulator Baiki Paip Bocor KL",
-      metaDesc: "Anggarkan kos pembaikan kebocoran paip daripada lokasi kebocoran, tahap keterukan, akses paip dan kelengkapan terjejas. Lihat tahap kesegeraan dan julat harga KL & Selangor.",
+      metaDesc: "Anggarkan kos pembaikan kebocoran paip daripada lokasi kebocoran, tahap keterukan, akses paip dan kelengkapan terjejas. Lihat tahap kesegeraan dan julat harga.",
       keywords: ["kos baiki paip bocor Malaysia", "paip air bocor KL"],
       eyebrow: "Alat diagnostik percuma",
-      intro: "Diagnosis punca dan kos paip bocor. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Diagnosis punca dan kos paip bocor. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos baiki paip bocor di KL dan Selangor?",
-      directAnswer: "Diagnosis punca dan kos paip bocor. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Diagnosis punca dan kos paip bocor. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Paip bocor",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -853,13 +853,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Kesan punca tekanan air rendah atau tidak stabil mengikut simptom, pili terjejas, jenis hartanah dan sumber air. Dapatkan punca berkemungkinan dan langkah semakan seterusnya.",
       keywords: ["baiki tekanan air rendah Malaysia", "tekanan air rendah KL"],
       eyebrow: "Penyelesai masalah percuma",
-      intro: "Selesaikan punca dan pembaikan tekanan air rendah. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Selesaikan punca dan pembaikan tekanan air rendah. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos menyelesaikan masalah tekanan air di KL dan Selangor?",
-      directAnswer: "Selesaikan punca dan pembaikan tekanan air rendah. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Selesaikan punca dan pembaikan tekanan air rendah. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Tekanan air rendah",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -902,13 +902,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos menukar paip air daripada panjang paip, bahan, laluan dan akses. Semak upah, bahan dan julat bajet yang praktikal untuk KL & Selangor.",
       keywords: ["kos ganti paip Malaysia", "harga paip semula rumah KL"],
       eyebrow: "Kalkulator kos percuma",
-      intro: "Anggarkan kos ganti paip per kaki linear. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos ganti paip per kaki linear. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos ganti paip di KL dan Selangor?",
-      directAnswer: "Anggarkan kos ganti paip per kaki linear. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos ganti paip per kaki linear. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Gantian paip",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -951,13 +951,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos kalis air untuk bumbung, bilik air, balkoni atau dinding daripada keluasan, sistem dan keadaan. Bandingkan skop dan julat harga sebelum meminta sebut harga.",
       keywords: ["kos kalis air Malaysia", "harga kalis air bilik mandi KL"],
       eyebrow: "Kalkulator kos percuma",
-      intro: "Anggarkan kos kalis air daripada keluasan dan jenis permukaan. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos kalis air daripada keluasan dan jenis permukaan. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos kalis air di KL dan Selangor?",
-      directAnswer: "Anggarkan kos kalis air daripada keluasan dan jenis permukaan. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos kalis air daripada keluasan dan jenis permukaan. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Membran kalis air",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1000,13 +1000,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Kira anggaran keluasan permukaan bumbung daripada panjang, lebar, jenis bumbung dan faktor cerun. Gunakan hasilnya untuk merancang salutan, genting dan kerja pembaikan.",
       keywords: ["kalkulator keluasan bumbung", "kaki persegi bumbung Malaysia"],
       eyebrow: "Alat keluasan percuma",
-      intro: "Kira keluasan bumbung daripada panjang, lebar dan cerun. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Kira keluasan bumbung daripada panjang, lebar dan cerun. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos kalkulator keluasan bumbung di KL dan Selangor?",
-      directAnswer: "Kira keluasan bumbung daripada panjang, lebar dan cerun. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Kira keluasan bumbung daripada panjang, lebar dan cerun. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Pengukuran keluasan bumbung",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1049,13 +1049,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos kalis air bilik air daripada keluasan lantai, simptom kebocoran dan kaedah pembaikan. Bandingkan rawatan tanpa pecah jubin dengan kerja pecah dan pasang semula.",
       keywords: ["kos kalis air bilik mandi Malaysia", "kalis air tandas KL"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos kalis air bilik mandi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos kalis air bilik mandi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos kalis air bilik mandi di KL dan Selangor?",
-      directAnswer: "Anggarkan kos kalis air bilik mandi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos kalis air bilik mandi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Kalis air bilik mandi",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 1,000" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1098,13 +1098,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos kalis air balkoni daripada keluasan dek, kemasan sedia ada, tanda kebocoran dan sistem pilihan. Termasuk julat kerja penyediaan dan pemulihan semula.",
       keywords: ["kos kalis air balkoni Malaysia"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos kalis air balkoni. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos kalis air balkoni. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos kalis air balkoni di KL dan Selangor?",
-      directAnswer: "Anggarkan kos kalis air balkoni. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos kalis air balkoni. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Kalis air balkoni",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1147,13 +1147,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos pemasangan elektrik mengikut kuantiti soket, lampu, titik perkakas dan pendawaian. Semak bilangan titik dan julat bajet untuk KL & Selangor.",
       keywords: ["kos pemasangan elektrik Malaysia", "harga titik kuasa KL"],
       eyebrow: "Kalkulator kos percuma",
-      intro: "Anggarkan kos pemasangan titik elektrik. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos pemasangan titik elektrik. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos pemasangan elektrik di KL dan Selangor?",
-      directAnswer: "Anggarkan kos pemasangan titik elektrik. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos pemasangan titik elektrik. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Pemasangan elektrik",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1196,13 +1196,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Rancang bilangan soket kuasa yang sesuai untuk sesebuah bilik berdasarkan kegunaan, saiz dan beban perkakas. Susun titik am dan titik khusus sebelum berbincang kerja pendawaian.",
       keywords: ["berapa soket per bilik", "kalkulator kuantiti soket"],
       eyebrow: "Alat kuantiti percuma",
-      intro: "Kira kuantiti soket yang disyorkan per bilik. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Kira kuantiti soket yang disyorkan per bilik. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos kalkulator kuantiti soket di KL dan Selangor?",
-      directAnswer: "Kira kuantiti soket yang disyorkan per bilik. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Kira kuantiti soket yang disyorkan per bilik. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Soket elektrik",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1245,13 +1245,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kuantiti dan kos pemasangan lampu daripada saiz bilik, jenis lekapan dan bilangan titik. Bandingkan susun atur downlight dan lampu biasa yang lain.",
       keywords: ["kos pasang downlight Malaysia", "harga titik lampu KL"],
       eyebrow: "Alat kos percuma",
-      intro: "Anggarkan kos titik lampu dan downlight. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos titik lampu dan downlight. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos pemasangan lampu di KL dan Selangor?",
-      directAnswer: "Anggarkan kos titik lampu dan downlight. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos titik lampu dan downlight. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Pemasangan downlight",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1294,13 +1294,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos pemasangan kipas siling daripada bilangan kipas, jenis siling, kesediaan titik dan akses. Kenal pasti bila titik atau sokongan baharu diperlukan.",
       keywords: ["kos pasang kipas siling Malaysia"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos pemasangan kipas siling. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos pemasangan kipas siling. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos pasang kipas siling di KL dan Selangor?",
-      directAnswer: "Anggarkan kos pemasangan kipas siling. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos pemasangan kipas siling. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Kipas siling",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1343,13 +1343,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan upah handyman untuk kerja pemasangan, pembaikan dan kerja kecil mengikut jenis tugas, kuantiti, kerumitan dan akses. Bina permintaan berbilang tugas yang lebih jelas.",
       keywords: ["kos handyman Malaysia", "harga kerja kecil KL"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos kerja handyman. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos kerja handyman. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos handyman di KL dan Selangor?",
-      directAnswer: "Anggarkan kos kerja handyman. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos kerja handyman. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Handyman",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1392,13 +1392,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos pemasangan perabot mengikut jenis, saiz dan kuantiti item — termasuk almari, katil, meja dan kabinet flat-pack yang lazim di KL & Selangor.",
       keywords: ["kos pasang perabot Malaysia", "harga pasang IKEA KL"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos pemasangan perabot seperti IKEA dan lain-lain. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos pemasangan perabot seperti IKEA dan lain-lain. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos pasang perabot di KL dan Selangor?",
-      directAnswer: "Anggarkan kos pemasangan perabot seperti IKEA dan lain-lain. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos pemasangan perabot seperti IKEA dan lain-lain. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Pemasangan perabot",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1441,13 +1441,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos pemasangan rel atau rod langsir daripada lebar bukaan, jenis rel, kuantiti dan kaedah pemasangan pada dinding atau siling. Rancang lekapan dan upah lebih awal.",
       keywords: ["kos pasang langsir Malaysia"],
       eyebrow: "Alat kos percuma",
-      intro: "Anggarkan kos rel dan pemasangan langsir. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos rel dan pemasangan langsir. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos pasang langsir di KL dan Selangor?",
-      directAnswer: "Anggarkan kos rel dan pemasangan langsir. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos rel dan pemasangan langsir. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Pemasangan langsir",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1490,13 +1490,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos pemasangan pintu daripada jenis pintu, keadaan bingkai, ironmongery dan kuantiti. Bandingkan skop tukar daun sahaja dengan set pintu lengkap.",
       keywords: ["kos pasang pintu Malaysia"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos pemasangan pintu. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos pemasangan pintu. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos pasang pintu di KL dan Selangor?",
-      directAnswer: "Anggarkan kos pemasangan pintu. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos pemasangan pintu. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Pemasangan pintu",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1539,13 +1539,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos gantian tingkap mengikut saiz bukaan, sistem bingkai, pilihan kaca dan bilangan panel. Semak julat bajet bekalan-dan-pasang untuk KL & Selangor.",
       keywords: ["kos ganti tingkap Malaysia"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos gantian tingkap. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos gantian tingkap. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos ganti tingkap di KL dan Selangor?",
-      directAnswer: "Anggarkan kos gantian tingkap. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos gantian tingkap. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Gantian tingkap",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1588,13 +1588,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan keluasan dan kos gantian kaca daripada ukuran panel, jenis kaca, ketebalan dan kuantiti. Sesuai untuk tingkap, pintu dan panel kaca tetap di KL & Selangor.",
       keywords: ["kos ganti kaca Malaysia"],
       eyebrow: "Alat kos percuma",
-      intro: "Anggarkan kos gantian kaca per kaki persegi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos gantian kaca per kaki persegi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos ganti kaca di KL dan Selangor?",
-      directAnswer: "Anggarkan kos gantian kaca per kaki persegi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos gantian kaca per kaki persegi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Gantian kaca",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1637,13 +1637,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Kira keluasan lantai dan kuantiti bahan daripada ukuran bilik, dengan elaun pembaziran boleh laras untuk vinyl, SPC, laminate, jubin atau lantai lain.",
       keywords: ["kalkulator keluasan lantai", "berapa keluasan lantai"],
       eyebrow: "Alat keluasan percuma",
-      intro: "Kira keluasan lantai dan pembaziran. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Kira keluasan lantai dan pembaziran. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos kalkulator keluasan lantai di KL dan Selangor?",
-      directAnswer: "Kira keluasan lantai dan pembaziran. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Kira keluasan lantai dan pembaziran. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Keluasan lantai",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1686,13 +1686,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Kira bilangan jubin lantai atau dinding yang perlu dibeli daripada ukuran permukaan dan jubin, susun atur grout dan elaun pembaziran. Memberi keping, kotak dan jumlah keluasan.",
       keywords: ["kalkulator jubin", "berapa keping jubin diperlukan"],
       eyebrow: "Alat kuantiti percuma",
-      intro: "Kira kuantiti jubin yang diperlukan termasuk pembaziran. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Kira kuantiti jubin yang diperlukan termasuk pembaziran. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos kalkulator kuantiti jubin di KL dan Selangor?",
-      directAnswer: "Kira kuantiti jubin yang diperlukan termasuk pembaziran. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Kira kuantiti jubin yang diperlukan termasuk pembaziran. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Jubin",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1735,13 +1735,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos lantai vinyl atau SPC daripada keluasan lantai, pilihan bahan, keadaan lantai asas dan skirting. Lihat kuantiti, upah dan julat bajet serta-merta.",
       keywords: ["kos lantai vinyl Malaysia", "harga lantai SPC KL"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos lantai vinyl per kaki persegi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos lantai vinyl per kaki persegi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos lantai vinyl di KL dan Selangor?",
-      directAnswer: "Anggarkan kos lantai vinyl per kaki persegi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos lantai vinyl per kaki persegi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Lantai vinyl",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1784,13 +1784,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos pembaikan bumbung daripada jenis bumbung, simptom kebocoran, keluasan terjejas dan akses. Bandingkan skop genting, flashing, rabung, longkang atau salutan.",
       keywords: ["kos baiki bumbung Malaysia", "harga bumbung bocor KL"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos pembaikan bumbung bocor. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos pembaikan bumbung bocor. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos baiki bumbung di KL dan Selangor?",
-      directAnswer: "Anggarkan kos pembaikan bumbung bocor. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos pembaikan bumbung bocor. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Pembaikan bumbung",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1833,13 +1833,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos gantian bumbung penuh daripada keluasan bumbung, jenis penutup, kerja pembongkaran dan akses. Semak peruntukan bahan dan upah sebelum penilaian tapak.",
       keywords: ["kos ganti bumbung Malaysia"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos gantian bumbung per kaki persegi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos gantian bumbung per kaki persegi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos ganti bumbung di KL dan Selangor?",
-      directAnswer: "Anggarkan kos gantian bumbung per kaki persegi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos gantian bumbung per kaki persegi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Gantian bumbung",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1882,13 +1882,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Rancang bajet renovasi rumah daripada saiz hartanah, skop bilik dan tahap kemasan. Lihat peruntukan setiap kategori dan julat keseluruhan yang praktikal untuk KL & Selangor.",
       keywords: ["kalkulator bajet renovasi Malaysia", "kos renovasi rumah per kps KL"],
       eyebrow: "Alat bajet percuma",
-      intro: "Anggarkan bajet renovasi penuh per kaki persegi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan bajet renovasi penuh per kaki persegi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos bajet renovasi di KL dan Selangor?",
-      directAnswer: "Anggarkan bajet renovasi penuh per kaki persegi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan bajet renovasi penuh per kaki persegi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Bajet renovasi",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1931,13 +1931,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos renovasi bilik tidur atau ruang tamu daripada saiz bilik serta kerja cat, siling, lantai, elektrik dan pertukangan yang dipilih. Lihat julat bajet serta-merta.",
       keywords: ["kos renovasi bilik Malaysia"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos renovasi per bilik. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos renovasi per bilik. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos renovasi bilik di KL dan Selangor?",
-      directAnswer: "Anggarkan kos renovasi per bilik. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos renovasi per bilik. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Renovasi bilik",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -1980,13 +1980,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos renovasi dapur daripada susun atur, panjang kabinet, permukaan meja, kelengkapan, elektrik dan paip. Bina bajet yang lebih jelas sebelum kerja reka bentuk.",
       keywords: ["kos renovasi dapur Malaysia", "harga kabinet dapur KL"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos renovasi dapur. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos renovasi dapur. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos renovasi dapur di KL dan Selangor?",
-      directAnswer: "Anggarkan kos renovasi dapur. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos renovasi dapur. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Renovasi dapur",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -2029,13 +2029,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "Anggarkan kos renovasi bilik air daripada saiz, kerja pecah, kalis air, jubin, kelengkapan sanitari dan paip. Bandingkan skop pilihan dan julat bajet sebelum menempah.",
       keywords: ["kos renovasi bilik air Malaysia"],
       eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos renovasi bilik air. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar KL & Selangor 2026 kami yang diterbitkan.",
+      intro: "Anggarkan kos renovasi bilik air. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
       directQuestion: "Berapa kos renovasi bilik air di KL dan Selangor?",
-      directAnswer: "Anggarkan kos renovasi bilik air. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan untuk KL & Selangor. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      directAnswer: "Anggarkan kos renovasi bilik air. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
       heroAlt: "Renovasi bilik air",
       stats: [
         { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 150" },
+        { label: "Dari", value: "RM 280" },
         { label: "Liputan", value: "KL & Selangor" }
       ],
       howTo: [
@@ -2077,12 +2077,12 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       name: "Kalkulator Kos Pemasangan Aircond",
       heading: "Kalkulator Kos Pemasangan Aircond untuk KL & Selangor",
       metaTitle: "Kalkulator Kos Pemasangan Aircond KL",
-      metaDesc: "Kalkulator kos pemasangan aircond percuma untuk KL & Selangor. Unit dinding dari RM 259, kaset dari RM 377. Pemasangan sahaja — unit tidak termasuk.",
+      metaDesc: "Kalkulator kos pemasangan aircond percuma. Unit dinding dari RM 259, kaset dari RM 377. Pemasangan sahaja — unit tidak termasuk.",
       keywords: ["kos pemasangan aircond Malaysia", "harga pasang aircond KL", "pasang aircond Selangor"],
       eyebrow: "Anggaran percuma serta-merta",
-      intro: "Satu halaman, tiada butang seterusnya. Pilih jenis unit dan kuasa kuda — harga pemasangan muncul serta-merta daripada kadar KL & Selangor kami yang diterbitkan.",
+      intro: "Satu halaman, tiada butang seterusnya. Pilih jenis unit dan kuasa kuda — harga pemasangan muncul serta-merta daripada kadar kami yang diterbitkan.",
       directQuestion: "Berapa kos pemasangan aircond di KL dan Selangor?",
-      directAnswer: "Pemasangan aircond di KL & Selangor bermula dari RM 259 untuk unit dinding 1.0–1.5 HP, sehingga RM 584 untuk unit 5.0 HP. Pemasangan kaset siling bermula dari RM 377 dan unit tingkap dari RM 259. Harga adalah pemasangan sahaja — unit aircond tidak termasuk. Setiap pemasangan termasuk paip tembaga 7 kaki, penebat, pendawaian elektrik, paip saliran, braket, pentauliahan pam vakum dan ujian penyejukan.",
+      directAnswer: "Pemasangan aircond bermula dari RM 259 untuk unit dinding 1.0–1.5 HP, sehingga RM 584 untuk unit 5.0 HP. Pemasangan kaset siling bermula dari RM 377 dan unit tingkap dari RM 259. Harga adalah pemasangan sahaja — unit aircond tidak termasuk. Setiap pemasangan termasuk paip tembaga 7 kaki, penebat, pendawaian elektrik, paip saliran, braket, pentauliahan pam vakum dan ujian penyejukan.",
       heroAlt: "Kalkulator kos pemasangan aircond untuk rumah di KL dan Selangor",
       stats: [
         { label: "Unit dinding, dari", value: "RM 259" },
@@ -2379,9 +2379,9 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       ],
       eyebrow: "免费即时估价工具",
       intro:
-        "单页操作，没有下一步按钮。选择要油漆的部位与面积——价格立即按本网站公开的吉隆坡与雪兰莪价格计算。",
-      directQuestion: "在吉隆坡与雪兰莪，房屋油漆需要多少钱？",
-      directAnswer: `吉隆坡与雪兰莪的室内油漆为每平方英尺 ${band(RATES.painting.interiorSqft.low, RATES.painting.interiorSqft.high)}，每间房最低 ${money(RATES.painting.roomMinimum)}。外墙油漆为每平方英尺 ${band(RATES.painting.exteriorSqft.low, RATES.painting.exteriorSqft.high)}，最低 ${money(RATES.painting.exteriorMinimum)} 起。最终价格取决于表面状况、涂料等级、颜色变化、施工高度与工期要求。本计算器约 90 秒即可按同样的公开价格为您估价。`,
+        "单页操作，没有下一步按钮。选择要油漆的部位与面积——价格立即按本网站公开价格计算。",
+      directQuestion: "，房屋油漆需要多少钱？",
+      directAnswer: `室内油漆为每平方英尺 ${band(RATES.painting.interiorSqft.low, RATES.painting.interiorSqft.high)}，每间房最低 ${money(RATES.painting.roomMinimum)}。外墙油漆为每平方英尺 ${band(RATES.painting.exteriorSqft.low, RATES.painting.exteriorSqft.high)}，最低 ${money(RATES.painting.exteriorMinimum)} 起。最终价格取决于表面状况、涂料等级、颜色变化、施工高度与工期要求。本计算器约 90 秒即可按同样的公开价格为您估价。`,
       heroAlt: "KL Servis Rumah 专业油漆师傅在吉隆坡住宅内墙涂刷优质涂料，平板显示油漆费用计算器",
       stats: [
         { label: "室内价格", value: `${money(RATES.painting.interiorSqft.low)}–${money(RATES.painting.interiorSqft.high)} / 平方英尺` },
@@ -2404,10 +2404,10 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
         { scope: "墙面防潮处理", note: "泛碱处理与防潮层" }
       ],
       priceTableNote:
-        "以上与本计算器使用的是同一套公开价格，反映 2026 年巴生谷标准公道价格——不虚高，也不低价误导。",
+        "以上与本计算器使用的是同一套 2026 年公开价格。",
       faqs: [
-        { q: "在吉隆坡油漆一间房需要多少钱？", a: `一间状况良好的标准 10 × 12 英尺卧室通常接近我们公开的每间房最低 ${money(RATES.painting.roomMinimum)}。房间更大、层高更高、改深色或大量裂缝修补会推高价格——这正是计算器所模拟的。` },
-        { q: "雪兰莪外墙油漆需要多少钱？", a: `外墙油漆按施工条件与涂料系统为每平方英尺 ${band(RATES.painting.exteriorSqft.low, RATES.painting.exteriorSqft.high)}，小型立面 ${money(RATES.painting.exteriorMinimum)} 起。脚手架或吊绳施工会增加费用，计算器已包含两种选项。` },
+        { q: "油漆一间房需要多少钱？", a: `一间状况良好的标准 10 × 12 英尺卧室通常接近我们公开的每间房最低 ${money(RATES.painting.roomMinimum)}。房间更大、层高更高、改深色或大量裂缝修补会推高价格——这正是计算器所模拟的。` },
+        { q: "外墙油漆需要多少钱？", a: `外墙油漆按施工条件与涂料系统为每平方英尺 ${band(RATES.painting.exteriorSqft.low, RATES.painting.exteriorSqft.high)}，小型立面 ${money(RATES.painting.exteriorMinimum)} 起。脚手架或吊绳施工会增加费用，计算器已包含两种选项。` },
         { q: "计算器的估价是最终报价吗？", a: "不是。这是根据您提供的信息作出的估算报价。最终价格可能因隐藏损坏、基层质量或施工限制等现场实际状况，于上门勘查后调整。" },
         { q: "估价是否包含涂料与材料？", a: "包含，除非您选择“我自购涂料”。结果页会把金额拆分为预估人工与预估材料，两项都清晰可见。" },
         { q: "你们使用立邦（Nippon）还是多乐士（Dulux）？", a: "都用。四个等级全部使用正品立邦、多乐士与佐敦产品：经济级采用其平价乳胶漆；高端与豪华级采用耐擦洗、低 VOC 与耐候系列。" },
@@ -2450,7 +2450,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       intro:
         "单页操作，没有下一步按钮。告诉我们漏水位置与您看到的现象——可能原因、紧急程度与维修费用即时显示。",
       directQuestion: "如何判断漏水的严重程度？维修需要多少钱？",
-      directAnswer: `漏水严重程度看三点：水是否仍在流动、受影响面积扩散多快、已持续多久。在吉隆坡与雪兰莪，楼板漏水 PU 高压灌浆每点 ${band(RATES.waterproofing.puBand.low, RATES.waterproofing.puPoint)}，免砸砖浴室防水 ${band(RATES.waterproofing.bathroomBand.low, RATES.waterproofing.bathroomBand.high)}，屋顶漏水检测维修 ${money(RATES.waterproofing.roofDiagnosis)} 起，水损天花板修复 ${money(RATES.waterproofing.ceilingRepair)} 起。本分诊工具将您的症状匹配到可能原因、给出紧急程度，并按这些公开价格估算维修费用。`,
+      directAnswer: `漏水严重程度看三点：水是否仍在流动、受影响面积扩散多快、已持续多久。楼板漏水 PU 高压灌浆每点 ${band(RATES.waterproofing.puBand.low, RATES.waterproofing.puPoint)}，免砸砖浴室防水 ${band(RATES.waterproofing.bathroomBand.low, RATES.waterproofing.bathroomBand.high)}，屋顶漏水检测维修 ${money(RATES.waterproofing.roofDiagnosis)} 起，水损天花板修复 ${money(RATES.waterproofing.ceilingRepair)} 起。本分诊工具将您的症状匹配到可能原因、给出紧急程度，并按这些公开价格估算维修费用。`,
       heroAlt: "KL Servis Rumah 技师在吉隆坡公寓用湿度仪检测有污渍的天花板漏水点",
       stats: [
         { label: "PU 灌浆", value: `${money(RATES.waterproofing.puBand.low)}–${money(RATES.waterproofing.puPoint)} / 点` },
@@ -2477,7 +2477,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
         "维修报价始终先覆盖漏水源头。瓷砖、油漆、天花板等饰面工程单独列项，让您清楚每一笔费用。",
       faqs: [
         { q: "天花板漏水有多紧急？", a: "鼓泡或下垂的天花板属于紧急情况——积水就在板材上方，随时可能塌下。请关闭该区域的照明电路，并在 24 至 48 小时内预约。数月没有变化的干褐色污渍则相对不紧急。" },
-        { q: "在吉隆坡修漏水天花板要多少钱？", a: `PU 注浆封堵源头每点 ${band(RATES.waterproofing.puBand.low, RATES.waterproofing.puPoint)}，受损天花板修复 ${money(RATES.waterproofing.ceilingRepair)} 起。本工具会把两项合并估算，因为只换板不堵源头，损坏只会重演。` },
+        { q: "修漏水天花板要多少钱？", a: `PU 注浆封堵源头每点 ${band(RATES.waterproofing.puBand.low, RATES.waterproofing.puPoint)}，受损天花板修复 ${money(RATES.waterproofing.ceilingRepair)} 起。本工具会把两项合并估算，因为只换板不堵源头，损坏只会重演。` },
         { q: "不砸砖能找到隐藏的漏水点吗？", a: "可以。我们使用声波漏水检测仪与热成像定位渗漏点，然后只开最小面积的瓷砖。全部砸砖是最后手段，不是起点。" },
         { q: "所有水龙头关掉后水表还在走，说明什么？", a: "这确认供水侧存在隐藏漏水。它是本工具权重最高的症状之一，因为水在持续流失，通常在楼板下或墙体内。" },
         { q: "漏水估价是最终报价吗？", a: "不是。这是根据所提供信息作出的估算报价。最终价格可能因现场实际状况于上门勘查后调整——漏水源头常常与水渍出现的位置不同。" },
@@ -2504,7 +2504,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
     "ceiling-calculator": {
       name: "天花板维修估价器",
       heading: "天花板维修与安装费用估价器",
-      metaTitle: "吉隆坡天花维修估价——价格",
+      metaTitle: "天花维修估价 — 价格",
       metaDesc:
         "按公开的每平方英尺价格，估算吉隆坡与雪兰莪的石膏天花维修、换板、L-box 造型与石膏板隔墙费用。",
       keywords: [
@@ -2517,7 +2517,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       eyebrow: "免费即时估价工具",
       intro:
         "单页操作，没有下一步按钮。选择天花类型、所需工程与面积——估价立即按公开的每平方英尺价格显示。",
-      directQuestion: "在吉隆坡与雪兰莪，石膏天花工程需要多少钱？",
+      directQuestion: "，石膏天花工程需要多少钱？",
       directAnswer: `平面石膏天花安装公开价每平方英尺 ${money(RATES.ceiling.flatSqft)} 起，层级与 L-box 造型 ${money(RATES.ceiling.tieredSqft)} 起，弧形与灯槽天花 ${money(RATES.ceiling.coveSqft)} 起，旧天花维修或重新批灰每平方英尺 ${money(RATES.ceiling.reskimSqft)} 起。石膏板隔墙每平方英尺 ${money(RATES.ceiling.partitionSqft)} 起，水损天花维修 ${money(RATES.ceiling.repairMinimum)} 起。本估价器将这些价格应用于您的天花类型、面积、损坏程度、层高与附加项目。`,
       heroAlt: "KL Servis Rumah 安装师傅在雪兰莪住宅将石膏板固定到镀锌轻钢龙骨上",
       stats: [
@@ -2544,7 +2544,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       priceTableNote:
         "安装价格包含防锈轻钢龙骨、板材、接缝处理与批灰饰面。油漆单独计价，可在估价器内添加。",
       faqs: [
-        { q: "马来西亚石膏天花每平方英尺多少钱？", a: `平面石膏天花公开价每平方英尺 ${money(RATES.ceiling.flatSqft)} 起。层级与 L-box 造型 ${money(RATES.ceiling.tieredSqft)} 起，灯槽或弧形工程 ${money(RATES.ceiling.coveSqft)} 起，因为需要更多龙骨工时与细节处理。` },
+        { q: "石膏天花每平方英尺多少钱？", a: `平面石膏天花公开价每平方英尺 ${money(RATES.ceiling.flatSqft)} 起。层级与 L-box 造型 ${money(RATES.ceiling.tieredSqft)} 起，灯槽或弧形工程 ${money(RATES.ceiling.coveSqft)} 起，因为需要更多龙骨工时与细节处理。` },
         { q: "水损天花应该修还是换？", a: "板材有污渍但仍结实，通常局部切割修补加批灰即可。若已下垂、发软或霉透，局部更换长期来看更划算。无论哪种，都必须先封堵漏水源头，否则新板也会坏。" },
         { q: "安装天花可以不拆我的灯吗？", a: "重新批灰可以——我们会遮盖保护灯具。换板则必须拆下再装回，估价器按每个灯位计价。" },
         { q: "石膏天花安装需要多久？", a: "标准卧室通常一天做龙骨与封板，第二天接缝与批灰。大厅与层级造型需三至四天。估价器会根据面积与损坏情况计算工期。" },
@@ -2585,8 +2585,8 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       eyebrow: "免费引导式诊断",
       intro:
         "单页操作，没有下一步按钮。选择您的问题，价格、可能原因与紧急程度立即按公开的水管工程价格显示。",
-      directQuestion: "在吉隆坡与雪兰莪，水管工收费多少？",
-      directAnswer: `巴生谷小型水管维修公开价 ${money(RATES.plumbing.minorRepair)} 起，经验证的市场区间为 ${band(RATES.plumbing.minorBand.low, RATES.plumbing.minorBand.high)}（视复杂程度）。下水道与马桶疏通 ${money(RATES.plumbing.drain)} 起，漏水检测维修 ${money(RATES.plumbing.leakDiagnosis)} 起，洁具安装 ${money(RATES.plumbing.fixtureInstall)} 起，热水器工程 ${money(RATES.plumbing.heaterRepair)} 起。本诊断工具将您的症状匹配到可能原因，并按这些公开价格报价。`,
+      directQuestion: "，水管工收费多少？",
+      directAnswer: `小型水管维修公开价 ${money(RATES.plumbing.minorRepair)} 起，常见范围为 ${band(RATES.plumbing.minorBand.low, RATES.plumbing.minorBand.high)}（视复杂程度）。下水道与马桶疏通 ${money(RATES.plumbing.drain)} 起，漏水检测维修 ${money(RATES.plumbing.leakDiagnosis)} 起，洁具安装 ${money(RATES.plumbing.fixtureInstall)} 起，热水器工程 ${money(RATES.plumbing.heaterRepair)} 起。本诊断工具将您的症状匹配到可能原因，并按这些公开价格报价。`,
       heroAlt: "KL Servis Rumah 持证水管工在吉隆坡住宅厨房水槽下方紧固管接头",
       stats: [
         { label: "小修起价", value: money(RATES.plumbing.minorRepair) },
@@ -2600,8 +2600,8 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
         { title: "查看诊断并预约", desc: "可能原因、紧急程度、预估费用与区间、现场工时，以及全屋水管体检等附加项目——全部在同一页面。" }
       ],
       priceTable: [
-        { scope: "小型水管维修", note: `市场区间 ${band(RATES.plumbing.minorBand.low, RATES.plumbing.minorBand.high)}` },
-        { scope: "下水道与马桶疏通", note: `市场区间 ${band(RATES.plumbing.drainBand.low, RATES.plumbing.drainBand.high)}` },
+        { scope: "小型水管维修", note: `参考范围 ${band(RATES.plumbing.minorBand.low, RATES.plumbing.minorBand.high)}` },
+        { scope: "下水道与马桶疏通", note: `参考范围 ${band(RATES.plumbing.drainBand.low, RATES.plumbing.drainBand.high)}` },
         { scope: "漏水检测与维修", note: "声波与热成像检测" },
         { scope: "马桶、水龙头与水槽安装", note: "SIRIM 认证配件" },
         { scope: "热水器与水泵安装", note: "含隔离开关与打压测试" },
@@ -2612,8 +2612,8 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       priceTableNote:
         "每次维修后都包含打压测试。紧急与夜间派单有附加费，始终在您预约前列明于估价中。",
       faqs: [
-        { q: "吉隆坡水管工上门费多少？", a: `我们公开的水管工程起价为 ${money(RATES.plumbing.minorRepair)}，这是每次上门的最低收费。在该时间内完成的小活不再另收费。` },
-        { q: "疏通马桶或下水道要多少钱？", a: `下水道与马桶疏通 ${money(RATES.plumbing.drain)} 起，经验证的市场区间为 ${band(RATES.plumbing.drainBand.low, RATES.plumbing.drainBand.high)}。排污立管或室外检查井的深层堵塞属上限情况。` },
+        { q: "水管工上门费多少？", a: `我们公开的水管工程起价为 ${money(RATES.plumbing.minorRepair)}，这是每次上门的最低收费。在该时间内完成的小活不再另收费。` },
+        { q: "疏通马桶或下水道要多少钱？", a: `下水道与马桶疏通 ${money(RATES.plumbing.drain)} 起，常见范围为 ${band(RATES.plumbing.drainBand.low, RATES.plumbing.drainBand.high)}。排污立管或室外检查井的深层堵塞属上限情况。` },
         { q: "为什么水压突然变低？", a: "四个常见原因：总阀半关或卡死、旧镀锌管内结垢、增压泵或水箱浮球故障，以及隐藏漏水泄掉管路压力。诊断工具会按您的具体答案逐项列出。" },
         { q: "可以自购水龙头和洁具吗？", a: "可以。选择“我已购买配件”，估价会去掉材料部分。我们保修施工工艺；洁具本身享有厂家保修。" },
         { q: "水管估价是最终报价吗？", a: "不是。这是根据所提供信息作出的估算报价。最终价格可能因管路可达性、隐藏腐蚀等现场实际状况于上门勘查后调整。" },
@@ -2640,7 +2640,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
     "tv-mount-advisor": {
       name: "电视挂装估价",
       heading: "电视挂墙顾问与安装费用估价",
-      metaTitle: "吉隆坡电视挂装估价——价格",
+      metaTitle: "电视挂装估价 — 价格",
       metaDesc:
       "为吉隆坡与雪兰莪的水泥墙、砖墙、石膏板隔墙或木墙选择合适的电视支架与锚栓，并即时获得安装费用估价。",
       keywords: [
@@ -2653,8 +2653,8 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       eyebrow: "免费即时顾问",
       intro:
         "单页操作，没有下一步按钮。选择电视尺寸与墙体类型——合适的支架、锚栓与价格即时显示。",
-      directQuestion: "在吉隆坡与雪兰莪，电视挂墙安装需要多少钱？",
-      directAnswer: `电视挂墙安装公开价 ${money(RATES.handyman.tvMount)} 起，经验证的市场区间为 ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)}（视屏幕尺寸、墙体与支架而定）。水泥墙与实心砖墙最直接；石膏板隔墙需要横跨龙骨安装背板分散受力，费用更高。加做墙内隐藏走线或在电视后方新增电源插座——公开价每点 ${money(RATES.handyman.powerPoint)} 起——最好同一次上门完成。本顾问会推荐固定方式并即时报价。`,
+      directQuestion: "，电视挂墙安装需要多少钱？",
+      directAnswer: `电视挂墙安装公开价 ${money(RATES.handyman.tvMount)} 起，常见范围为 ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)}（视屏幕尺寸、墙体与支架而定）。水泥墙与实心砖墙最直接；石膏板隔墙需要横跨龙骨安装背板分散受力，费用更高。加做墙内隐藏走线或在电视后方新增电源插座——公开价每点 ${money(RATES.handyman.powerPoint)} 起——最好同一次上门完成。本顾问会推荐固定方式并即时报价。`,
       heroAlt: "KL Servis Rumah 师傅在吉隆坡现代客厅为大屏电视挂墙支架调平",
       stats: [
         { label: "安装起价", value: money(RATES.handyman.tvMount) },
@@ -2668,8 +2668,8 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
         { title: "查看建议并预约", desc: "具体固定方式、载荷安全检查、预估费用与区间、现场工时与附加项目——全部在同一页面。" }
       ],
       priceTable: [
-        { scope: "电视挂墙安装", note: `市场区间 ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)}` },
-        { scope: "一般杂工任务", note: `市场区间 ${band(RATES.handyman.generalBand.low, RATES.handyman.generalBand.high)}` },
+        { scope: "电视挂墙安装", note: `参考范围 ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)}` },
+        { scope: "一般杂工任务", note: `参考范围 ${band(RATES.handyman.generalBand.low, RATES.handyman.generalBand.high)}` },
         { scope: "新增电源插座", note: "持证电工施工" },
         { scope: "回音壁、搁板或支架安装", note: "调平并检查载荷" },
         { scope: "LED 筒灯点位", note: "电视周围氛围照明" }
@@ -2678,7 +2678,7 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
         "每次安装离场前都会调平、扭矩检查并做载荷测试。墙体类型经敲击测试与试探性钻孔确认后才最终固定。",
       faqs: [
         { q: "65 英寸电视可以挂石膏板墙吗？", a: "不能只靠板材锚栓。石膏板隔墙需要横跨金属龙骨安装木质或钢质背板分散受力。只要您选择石膏板墙，估价就会自动包含这部分。" },
-        { q: "马来西亚电视挂装多少钱？", a: `公开价 ${money(RATES.handyman.tvMount)} 起，经验证的区间为 ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)}。大屏、全旋转臂、瓷砖墙与空心隔墙属上限情况。` },
+        { q: "电视挂装多少钱？", a: `公开价 ${money(RATES.handyman.tvMount)} 起，经验证的区间为 ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)}。大屏、全旋转臂、瓷砖墙与空心隔墙属上限情况。` },
         { q: "可以把线藏进墙里吗？", a: "可以。墙内隐藏需要开槽、穿管并修补到可上漆状态。空心隔墙常常可以直接在空腔内走线，完全不用开槽。" },
         { q: "电视后面需要留电源插座吗？", a: `这样最整洁——否则电源线会外露。新插座公开价每点 ${money(RATES.handyman.powerPoint)} 起，最好同一次上门加装。` },
         { q: "应该选哪种支架？", a: "固定支架最薄最便宜，俯仰支架适合高挂，全旋转臂可以拉出并转动电视——但对墙体施加的杠杆力大得多。选“帮我推荐”，工具会给建议。" },
@@ -2707,13 +2707,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "吉隆坡与雪兰莪免费油漆用量计算器。输入房间尺寸和涂刷遍数，立即获得升数、覆盖面积和费用。",
       keywords: ["油漆用量计算器 马来西亚", "每平方英尺需要多少油漆", "油漆覆盖计算器 KL"],
       eyebrow: "免费油漆用量工具",
-      intro: "估算任何房间尺寸、涂刷遍数和损耗所需的油漆升数。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算任何房间尺寸、涂刷遍数和损耗所需的油漆升数。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪的油漆用量计算器收费多少？",
-      directAnswer: "估算任何房间尺寸、涂刷遍数和损耗所需的油漆升数。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算任何房间尺寸、涂刷遍数和损耗所需的油漆升数。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "油漆罐和滚筒以及用于计算油漆用量的房间尺寸",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -2756,13 +2756,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据房间长、宽、高计算墙面面积（平方英尺），并扣除门窗开口，适用于油漆、批灰与墙纸用量规划。",
       keywords: ["墙面面积计算器", "如何计算墙面面积", "马来西亚墙面平方英尺"],
       eyebrow: "免费面积工具",
-      intro: "使用 2×(长+宽)×高 公式即时计算可涂刷的墙面面积。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "使用 2×(长+宽)×高 公式即时计算可涂刷的墙面面积。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪的墙面面积计算器收费多少？",
-      directAnswer: "使用 2×(长+宽)×高 公式即时计算可涂刷的墙面面积。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "使用 2×(长+宽)×高 公式即时计算可涂刷的墙面面积。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "用于面积计算的墙面卷尺",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -2805,13 +2805,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据房间尺寸计算天花面积（平方英尺），并用结果规划石膏天花、批灰、油漆或更换工程的用量。",
       keywords: ["天花面积计算器", "天花平方英尺"],
       eyebrow: "免费面积工具",
-      intro: "即时计算天花面积（长×宽）。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "即时计算天花面积（长×宽）。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪的天花面积计算器收费多少？",
-      directAnswer: "即时计算天花面积（长×宽）。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "即时计算天花面积（长×宽）。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "天花测量",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -2854,13 +2854,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据面积、板材类型、损坏程度与施工难度估算吉隆坡与雪兰莪的天花更换费用，即时比较工费、材料与项目区间。",
       keywords: ["马来西亚天花更换费用", "石膏天花价格"],
       eyebrow: "免费费用计算器",
-      intro: "根据每平方英尺费率估算天花更换费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "根据每平方英尺费率估算天花更换费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪更换天花要多少钱？",
-      directAnswer: "根据每平方英尺费率估算天花更换费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "根据每平方英尺费率估算天花更换费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "天花更换",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -2900,16 +2900,16 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       name: "水管漏水维修估价",
       heading: "水管漏水维修估价",
       metaTitle: "水管漏水维修估价 KL",
-      metaDesc: "根据漏水位置、严重程度、水管可及性与受影响洁具估算维修费用，查看紧急程度与吉隆坡、雪兰莪价格区间。",
+      metaDesc: "根据漏水位置、严重程度、水管可及性与受影响洁具估算维修费用，查看紧急程度与参考价格范围。",
       keywords: ["马来西亚水管漏水维修费用", "吉隆坡水管漏水"],
       eyebrow: "免费诊断工具",
-      intro: "诊断水管漏水的原因和费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "诊断水管漏水的原因和费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪的水管漏水维修估价收费多少？",
-      directAnswer: "诊断水管漏水的原因和费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "诊断水管漏水的原因和费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "水管漏水",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -2952,13 +2952,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "按症状、受影响出水口、房产类型与供水方式排查水压过低或不稳的原因，获得可能成因与下一步检查建议。",
       keywords: ["马来西亚水压过低维修", "水压低 KL"],
       eyebrow: "免费排查工具",
-      intro: "排查水压过低的原因和维修方案。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "排查水压过低的原因和维修方案。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪排查水压问题收费多少？",
-      directAnswer: "排查水压过低的原因和维修方案。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "排查水压过低的原因和维修方案。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "水压过低",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3001,13 +3001,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据水管长度、材质、走线与施工难度估算更换水管的费用，查看工费、材料与吉隆坡、雪兰莪的实际预算区间。",
       keywords: ["马来西亚水管更换费用", "吉隆坡全屋换管价格"],
       eyebrow: "免费费用计算器",
-      intro: "按每英尺估算水管更换费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "按每英尺估算水管更换费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪更换水管要多少钱？",
-      directAnswer: "按每英尺估算水管更换费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "按每英尺估算水管更换费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "水管更换",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3050,13 +3050,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据面积、防水系统与现况估算屋顶、浴室、阳台或墙面的防水费用，在索取报价前先比较施工范围与价格区间。",
       keywords: ["马来西亚防水费用", "吉隆坡浴室防水价格"],
       eyebrow: "免费费用计算器",
-      intro: "根据面积和类型估算防水费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "根据面积和类型估算防水费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪做防水要多少钱？",
-      directAnswer: "根据面积和类型估算防水费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "根据面积和类型估算防水费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "防水膜",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3099,13 +3099,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据建筑长度、宽度、屋顶类型与坡度系数计算屋顶表面面积，用于规划防水涂层、瓦片与维修工程用量。",
       keywords: ["屋顶面积计算器", "马来西亚屋顶平方英尺"],
       eyebrow: "免费面积工具",
-      intro: "根据长、宽和坡度计算屋顶面积。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "根据长、宽和坡度计算屋顶面积。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪的屋顶面积计算器收费多少？",
-      directAnswer: "根据长、宽和坡度计算屋顶面积。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "根据长、宽和坡度计算屋顶面积。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "屋顶面积测量",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3148,13 +3148,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据地面面积、漏水症状与维修方式估算浴室防水费用，并比较免砸砖处理与全面拆除重铺两种方案。",
       keywords: ["马来西亚浴室防水费用", "吉隆坡厕所防水"],
       eyebrow: "免费估价工具",
-      intro: "估算浴室防水费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算浴室防水费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪浴室防水要多少钱？",
-      directAnswer: "估算浴室防水费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算浴室防水费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "浴室防水",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 1,000" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3197,13 +3197,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据阳台面积、现有饰面、渗漏迹象与所选防水系统估算费用，并包含常见的基层处理与复原工程范围。",
       keywords: ["阳台防水费用"],
       eyebrow: "免费估价工具",
-      intro: "估算阳台防水费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算阳台防水费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪阳台防水要多少钱？",
-      directAnswer: "估算阳台防水费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算阳台防水费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "阳台防水",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3246,13 +3246,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "按插座、灯位、电器专用点与布线数量估算电工安装费用，查看点位统计与吉隆坡、雪兰莪的预算区间。",
       keywords: ["马来西亚电工安装费用", "吉隆坡插座价格"],
       eyebrow: "免费费用计算器",
-      intro: "估算电工点位安装费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算电工点位安装费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪电工安装要多少钱？",
-      directAnswer: "估算电工点位安装费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算电工点位安装费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "电工安装",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3295,13 +3295,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据房间用途、面积与电器负载规划所需插座数量，在讨论布线工程前先整理通用插座与专用点位。",
       keywords: ["每间房几个插座", "插座数量计算器"],
       eyebrow: "免费数量工具",
-      intro: "计算每个房间的建议插座数量。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "计算每个房间的建议插座数量。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪的插座数量计算器收费多少？",
-      directAnswer: "计算每个房间的建议插座数量。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "计算每个房间的建议插座数量。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "电源插座",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3344,13 +3344,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据房间面积、灯具类型与灯点数量估算照明安装数量与费用，并比较筒灯及其他常见照明布局方案。",
       keywords: ["马来西亚筒灯安装费用", "吉隆坡灯位价格"],
       eyebrow: "免费费用工具",
-      intro: "估算灯位和筒灯安装费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算灯位和筒灯安装费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪安装灯具要多少钱？",
-      directAnswer: "估算灯位和筒灯安装费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算灯位和筒灯安装费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "筒灯安装",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3393,13 +3393,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据风扇数量、天花类型、电源点状况与施工难度估算吊扇安装费用，并判断是否需要加装电源点或加固支撑。",
       keywords: ["马来西亚吊扇安装费用"],
       eyebrow: "免费估价工具",
-      intro: "估算吊扇安装费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算吊扇安装费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪安装吊扇要多少钱？",
-      directAnswer: "估算吊扇安装费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算吊扇安装费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "吊扇",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3442,13 +3442,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "按任务类型、数量、复杂度与施工难度估算安装、维修与零散工作的杂工工费，整理出更清晰的多项目需求。",
       keywords: ["马来西亚杂工费用", "吉隆坡零工价格"],
       eyebrow: "免费估价工具",
-      intro: "估算杂工工作费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算杂工工作费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪请杂工要多少钱？",
-      directAnswer: "估算杂工工作费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算杂工工作费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "杂工",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3491,13 +3491,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "按家具类型、尺寸与数量估算组装费用，涵盖吉隆坡与雪兰莪常见的平板包装衣柜、床架、书桌与柜体。",
       keywords: ["马来西亚家具组装费用", "吉隆坡宜家组装价格"],
       eyebrow: "免费估价工具",
-      intro: "估算宜家等家具的组装费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算宜家等家具的组装费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪组装家具要多少钱？",
-      directAnswer: "估算宜家等家具的组装费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算宜家等家具的组装费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "家具组装",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3540,13 +3540,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据窗洞宽度、轨道类型、数量以及墙装或天花安装方式，估算窗帘轨道或杆的安装配件与工费。",
       keywords: ["马来西亚窗帘安装费用"],
       eyebrow: "免费费用工具",
-      intro: "估算窗帘轨道和安装费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算窗帘轨道和安装费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪安装窗帘要多少钱？",
-      directAnswer: "估算窗帘轨道和安装费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算窗帘轨道和安装费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "窗帘安装",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3589,13 +3589,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据门的类型、门框状况、五金配件与数量估算安装费用，并比较只换门扇与整套门框更换的施工范围。",
       keywords: ["马来西亚门安装费用"],
       eyebrow: "免费估价工具",
-      intro: "估算门安装费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算门安装费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪安装门要多少钱？",
-      directAnswer: "估算门安装费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算门安装费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "门安装",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3638,13 +3638,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据窗洞尺寸、窗框系统、玻璃选择与扇数估算窗户更换费用，并查看吉隆坡与雪兰莪的供货连安装预算区间。",
       keywords: ["马来西亚窗户更换费用"],
       eyebrow: "免费估价工具",
-      intro: "估算窗户更换费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算窗户更换费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪更换窗户要多少钱？",
-      directAnswer: "估算窗户更换费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算窗户更换费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "窗户更换",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3687,13 +3687,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据玻璃尺寸、种类、厚度与数量估算更换玻璃的面积与费用，适用于窗户、玻璃门与固定玻璃板。",
       keywords: ["马来西亚玻璃更换费用"],
       eyebrow: "免费费用工具",
-      intro: "按每平方英尺估算玻璃更换费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "按每平方英尺估算玻璃更换费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪更换玻璃要多少钱？",
-      directAnswer: "按每平方英尺估算玻璃更换费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "按每平方英尺估算玻璃更换费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "玻璃更换",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3736,13 +3736,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据房间尺寸计算地板面积与材料用量，损耗率可自行调整，适用于乙烯基、SPC、复合地板与瓷砖等材料。",
       keywords: ["地板面积计算器", "需要多少地板"],
       eyebrow: "免费面积工具",
-      intro: "计算地板面积和损耗。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "计算地板面积和损耗。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪的地板面积计算器收费多少？",
-      directAnswer: "计算地板面积和损耗。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "计算地板面积和损耗。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "地板面积",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3785,13 +3785,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据铺贴面积与瓷砖尺寸、填缝布局及损耗率计算需要购买的地砖或墙砖数量，输出片数、箱数与总面积。",
       keywords: ["瓷砖计算器", "需要多少瓷砖"],
       eyebrow: "免费数量工具",
-      intro: "计算所需瓷砖数量（含损耗）。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "计算所需瓷砖数量（含损耗）。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪的瓷砖数量计算器收费多少？",
-      directAnswer: "计算所需瓷砖数量（含损耗）。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "计算所需瓷砖数量（含损耗）。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "瓷砖",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3834,13 +3834,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据地面面积、材料选择、基层状况与踢脚线估算乙烯基或 SPC 地板费用，即时查看用量、工费与预算区间。",
       keywords: ["马来西亚塑胶地板费用", "吉隆坡 SPC 地板价格"],
       eyebrow: "免费估价工具",
-      intro: "按每平方英尺估算塑胶地板费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "按每平方英尺估算塑胶地板费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪铺塑胶地板要多少钱？",
-      directAnswer: "按每平方英尺估算塑胶地板费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "按每平方英尺估算塑胶地板费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "塑胶地板",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3883,13 +3883,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据屋顶类型、漏水症状、受影响面积与施工难度估算屋顶维修费用，并比较瓦片、泛水板、屋脊、排水槽与涂层方案。",
       keywords: ["马来西亚屋顶维修费用", "吉隆坡屋顶漏水价格"],
       eyebrow: "免费估价工具",
-      intro: "估算屋顶漏水维修费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算屋顶漏水维修费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪维修屋顶要多少钱？",
-      directAnswer: "估算屋顶漏水维修费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算屋顶漏水维修费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "屋顶维修",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3932,13 +3932,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据屋顶面积、覆盖材料、拆除需求与施工难度估算整体翻新屋顶的费用，在现场勘查前先了解材料与工费预算。",
       keywords: ["马来西亚屋顶更换费用"],
       eyebrow: "免费估价工具",
-      intro: "按每平方英尺估算屋顶更换费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "按每平方英尺估算屋顶更换费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪更换屋顶要多少钱？",
-      directAnswer: "按每平方英尺估算屋顶更换费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "按每平方英尺估算屋顶更换费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "屋顶更换",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -3981,13 +3981,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据房产面积、装修范围与饰面等级规划全屋装修预算，查看各分项拨款与吉隆坡、雪兰莪的实际总价区间。",
       keywords: ["马来西亚装修预算计算器", "吉隆坡房屋装修每平方英尺费用"],
       eyebrow: "免费预算工具",
-      intro: "按每平方英尺估算整体装修预算。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "按每平方英尺估算整体装修预算。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪的装修预算计算器收费多少？",
-      directAnswer: "按每平方英尺估算整体装修预算。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "按每平方英尺估算整体装修预算。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "装修预算",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -4030,13 +4030,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据房间面积以及所选的油漆、天花、地板、电气与木工项目，估算卧室或客厅的装修费用与预算区间。",
       keywords: ["马来西亚房间装修费用"],
       eyebrow: "免费估价工具",
-      intro: "估算每间房的装修费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算每间房的装修费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪装修房间要多少钱？",
-      directAnswer: "估算每间房的装修费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算每间房的装修费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "房间装修",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -4079,13 +4079,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据布局、橱柜长度、台面、五金配件、电气与水管范围估算厨房装修费用，在设计开始前先厘清预算。",
       keywords: ["马来西亚厨房装修费用", "吉隆坡厨房橱柜价格"],
       eyebrow: "免费估价工具",
-      intro: "估算厨房装修费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算厨房装修费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪装修厨房要多少钱？",
-      directAnswer: "估算厨房装修费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算厨房装修费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "厨房装修",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -4128,13 +4128,13 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       metaDesc: "根据面积、拆除、防水、瓷砖、卫浴洁具与水管工程估算浴室装修费用，并比较所选范围与预算区间。",
       keywords: ["马来西亚浴室装修费用"],
       eyebrow: "免费估价工具",
-      intro: "估算浴室装修费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 吉隆坡与雪兰莪费率立即获得估算。",
+      intro: "估算浴室装修费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
       directQuestion: "吉隆坡和雪兰莪装修浴室要多少钱？",
-      directAnswer: "估算浴室装修费用。 这款免费计算器根据我们已发布的 2026 吉隆坡与雪兰莪费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      directAnswer: "估算浴室装修费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
       heroAlt: "浴室装修",
       stats: [
         { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 150" },
+        { label: "起", value: "RM 280" },
         { label: "覆盖区域", value: "KL & Selangor" }
       ],
       howTo: [
@@ -4175,12 +4175,12 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
       name: "空调安装费用计算器",
       heading: "吉隆坡与雪兰莪空调安装费用计算器",
       metaTitle: "空调安装费用计算器",
-      metaDesc: "吉隆坡与雪兰莪免费空调安装费用计算器。挂壁机从 RM 259 起、卡式从 RM 377 起。仅含安装，不含主机。",
+      metaDesc: "免费空调安装费用计算器。挂壁机从 RM 259 起、卡式从 RM 377 起。仅含安装，不含主机。",
       keywords: ["马来西亚空调安装费用", "吉隆坡空调安装价格", "雪兰莪装空调"],
       eyebrow: "免费即时估价",
-      intro: "一个页面，无需下一步。选择机型和匹数——安装价格即刻按我们已发布的吉隆坡与雪兰莪费率显示。",
+      intro: "一个页面，无需下一步。选择机型和匹数——安装价格即刻按我们已发布的费率显示。",
       directQuestion: "吉隆坡与雪兰莪装空调要多少钱？",
-      directAnswer: "吉隆坡与雪兰莪空调安装从 RM 259 起（1.0–1.5 HP 挂壁机）至 RM 584（5.0 HP）。天花卡式安装从 RM 377 起，窗式机从 RM 259 起。价格仅含安装——空调主机不包含在内。每次安装包含 7 英尺铜管、保温棉、电线、排水管、支架、真空泵调试与制冷运行测试。",
+      directAnswer: "空调安装从 RM 259 起（1.0–1.5 HP 挂壁机）至 RM 584（5.0 HP）。天花卡式安装从 RM 377 起，窗式机从 RM 259 起。价格仅含安装——空调主机不包含在内。每次安装包含 7 英尺铜管、保温棉、电线、排水管、支架、真空泵调试与制冷运行测试。",
       heroAlt: "吉隆坡与雪兰莪空调安装费用计算器",
       stats: [
         { label: "挂壁机起", value: "RM 259" },
@@ -4564,7 +4564,7 @@ export const toolShellCopy: Record<SiteLocale, ToolShellCopy> = {
     howToHeading: (name) => `How to use the ${name}`,
     ratesEyebrow: "Published rates used by this tool",
     ratesHeading: "2026 price list behind every estimate",
-    ratesCaption: (name) => `Published 2026 rates used by the ${name} for Kuala Lumpur and Selangor`,
+    ratesCaption: (name) => `Published 2026 rates used by the ${name}`,
     thScope: "Scope",
     thRate: "Published rate",
     thNotes: "Notes",
@@ -4598,7 +4598,7 @@ export const toolShellCopy: Record<SiteLocale, ToolShellCopy> = {
     howToHeading: (name) => `Cara menggunakan ${name}`,
     ratesEyebrow: "Kadar diterbitkan yang digunakan alat ini",
     ratesHeading: "Senarai harga 2026 di sebalik setiap anggaran",
-    ratesCaption: (name) => `Kadar 2026 diterbitkan yang digunakan oleh ${name} untuk Kuala Lumpur dan Selangor`,
+    ratesCaption: (name) => `Kadar 2026 yang digunakan oleh ${name}`,
     thScope: "Skop",
     thRate: "Kadar diterbitkan",
     thNotes: "Nota",
@@ -4631,7 +4631,7 @@ export const toolShellCopy: Record<SiteLocale, ToolShellCopy> = {
     howToHeading: (name) => `如何使用${name}`,
     ratesEyebrow: "本工具采用的公开价格",
     ratesHeading: "每份估价背后的 2026 年价格表",
-    ratesCaption: (name) => `${name}采用的吉隆坡与雪兰莪 2026 年公开价格`,
+    ratesCaption: (name) => `${name}采用的 2026 年公开价格`,
     thScope: "项目范围",
     thRate: "公开价格",
     thNotes: "备注",
@@ -4753,7 +4753,7 @@ export const toolsIndexCopy: Record<SiteLocale, ToolsIndexCopy> = {
       },
       {
         q: "Where do the prices come from?",
-        a: "Every figure is derived from the same published 2026 price list on this website — the service pages, the pricing page and our validated Klang Valley fair-price baseline. Nothing is invented for the calculator."
+        a: "Every figure is derived from the same published 2026 price list on this website — the service pages, the pricing page and our published rate list. Nothing is invented for the calculator."
       },
       { q: "Is the estimate a final quotation?", a: ESTIMATE_DISCLAIMER },
       {
@@ -4831,7 +4831,7 @@ export const toolsIndexCopy: Record<SiteLocale, ToolsIndexCopy> = {
       },
       {
         q: "Dari manakah harga ini diperoleh?",
-        a: "Setiap angka diperoleh daripada senarai harga 2026 yang sama diterbitkan di laman web ini — halaman perkhidmatan, halaman harga dan garis dasar harga adil Lembah Klang kami yang disahkan. Tiada apa yang direka untuk kalkulator."
+        a: "Setiap angka diperoleh daripada senarai harga 2026 yang sama diterbitkan di laman web ini — halaman perkhidmatan, halaman harga dan senarai harga kami. Tiada apa yang direka untuk kalkulator."
       },
       { q: "Adakah anggaran ini sebut harga muktamad?", a: msDisclaimer },
       {
@@ -4909,7 +4909,7 @@ export const toolsIndexCopy: Record<SiteLocale, ToolsIndexCopy> = {
       },
       {
         q: "价格从哪里来？",
-        a: "每个数字都来自本网站公开的 2026 年价格表——服务页面、价格页面，以及我们经验证的巴生谷公道价基准。计算器不虚构任何数字。"
+        a: "每个数字都来自本网站公开的 2026 年价格表——服务页面、价格页面，以及我们公开价格表。计算器不虚构任何数字。"
       },
       { q: "估价是最终报价吗？", a: zhDisclaimer },
       {
