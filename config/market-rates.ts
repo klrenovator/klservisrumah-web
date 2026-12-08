@@ -1,5 +1,3 @@
-import { RATE_YEAR_LABEL } from "./rate-year";
-
 export type MarketRateItem = {
   serviceSlug: "painting" | "plumbing" | "ceiling" | "waterproofing" | "handyman" | "aircon";
   label: string;
@@ -17,7 +15,7 @@ export const marketRateBaseline: MarketRateItem[] = [
     publishedRate: "From RM 650 / room",
     marketRange: "RM 300–RM 900 / room or RM 1.50–RM 6.80 / sq ft",
     pricingUnit: "room / sq ft",
-    validationNote: `Aligned to typical Klang Valley ${RATE_YEAR_LABEL} room-painting ranges; final quote depends on wall repair, ceiling height, paint grade, and protection scope.`,
+    validationNote: `Final quote depends on wall repair, ceiling height, paint grade, and protection scope.`,
     lastReviewed: "2026-07-25"
   },
   {
@@ -41,10 +39,10 @@ export const marketRateBaseline: MarketRateItem[] = [
   {
     serviceSlug: "plumbing",
     label: "Drain unclogging",
-    publishedRate: "From RM 180",
-    marketRange: "RM 150–RM 500 depending on blockage depth",
+    publishedRate: "From RM 380",
+    marketRange: "RM 380–RM 700 depending on blockage depth and clearing method",
     pricingUnit: "task",
-    validationNote: "Aligned with local drain and toilet choke rates; severe main drain cases quoted separately.",
+    validationNote: "The published drain-unclogging minimum is RM 380; higher bands reflect deeper blockages and jetting or main-line work.",
     lastReviewed: "2026-07-25"
   },
   {
@@ -59,26 +57,26 @@ export const marketRateBaseline: MarketRateItem[] = [
   {
     serviceSlug: "ceiling",
     label: "Plaster ceiling installation",
-    publishedRate: "From RM 10 / sq ft",
+    publishedRate: "From RM 14 / sq ft",
     marketRange: "RM 6–RM 15 / sq ft depending on design",
     pricingUnit: "sq ft",
-    validationNote: "Within standard Klang Valley rates for plain gypsum ceiling; L-box and tiered designs cost more.",
-    lastReviewed: "2026-07-25"
+    validationNote: "The listed starting rate is RM 14 / sq ft. ",
+    lastReviewed: "2026-12-06"
   },
   {
     serviceSlug: "waterproofing",
     label: "PU injection grouting",
     publishedRate: "From RM 380 / point",
-    marketRange: "RM 80–RM 350 / point depending on leak severity",
+    marketRange: "RM 80–RM 250 / point for residential slab leaks; RM 120–RM 300 / point for deep structures",
     pricingUnit: "injection point",
-    validationNote: "Fits the typical range for active concrete slab leaks where point count and access vary.",
-    lastReviewed: "2026-07-25"
+    validationNote: "Final amount depends on the diagnosed scope and injection-point count.",
+    lastReviewed: "2026-12-06"
   },
   {
     serviceSlug: "waterproofing",
     label: "Bathroom / wet-area waterproofing",
     publishedRate: "From RM 1,000",
-    marketRange: "RM 800–RM 3,500 no-hack or RM 4,500–RM 9,000 with hacking",
+    marketRange: "RM 1,000–RM 3,500 no-hack or RM 4,500–RM 9,000 with hacking",
     pricingUnit: "bathroom / area",
     validationNote: "Starting point is for limited treatment; full hacking and retile scope needs site quotation.",
     lastReviewed: "2026-07-25"
@@ -95,11 +93,11 @@ export const marketRateBaseline: MarketRateItem[] = [
   {
     serviceSlug: "handyman",
     label: "TV wall mounting",
-    publishedRate: "From RM 150",
-    marketRange: "RM 80–RM 300+ depending on TV size and wall type",
+    publishedRate: "From RM 280",
+    marketRange: "RM 150–RM 500 depending on TV size, bracket, and wall material",
     pricingUnit: "task",
-    validationNote: "Quote adjusts for TV size, bracket type, wall material, cable trunking, and anchor requirements.",
-    lastReviewed: "2026-07-25"
+    validationNote: "The RM 280 handyman rate is the listed starting price; full-motion mounts and concealed wiring need scope confirmation.",
+    lastReviewed: "2026-12-06"
   },
   {
     serviceSlug: "aircon",

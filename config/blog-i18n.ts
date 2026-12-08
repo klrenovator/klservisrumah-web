@@ -60,7 +60,7 @@ Cat premium pun boleh mengelupas, berbuih atau bersisik jika disapu terus pada p
 ### Perlukan pengecat profesional di KL dan Selangor?
 Elakkan garis tidak lurus, percikan pada perabot atau cat yang mengelupas. KL Servis Rumah menyediakan pengecatan rumah dengan harga telus dan jaminan kerja.
 
-* Pengecatan bilik dari RM450
+* Pengecatan bilik dari RM650
 * Jenama premium Nippon Paint dan Dulux
 * Perlindungan perabot dengan penutupan kemas
 
@@ -114,7 +114,7 @@ KL Servis Rumah 的油漆团队已为吉隆坡和雪兰莪数百个住宅翻新�
 ### 吉隆坡和雪兰莪需要专业油漆服务？
 避免边线不直、油漆溅到家具或日后脱皮。KL Servis Rumah 提供价格透明并附施工保修的住宅油漆服务。
 
-* 单间油漆 RM450 起
+* 单间油漆 RM650 起
 * 使用 Nippon Paint 与 Dulux 优质产品
 * 提供整洁的家具遮蔽保护
 
@@ -268,7 +268,7 @@ Berikut cara pakar cat kami di **KL Servis Rumah** menentukan bersama pelanggan 
 
 ### Bajet cat semula realistik 2026 di KL & Selangor
 
-- Satu bilik dalaman (2 lapis + penyediaan kecil): dari **RM 450**.
+- Satu bilik dalaman (2 lapis + penyediaan kecil): dari **RM 650**.
 - Penuh dalaman kondominium 3 bilik: **RM 3,500–RM 6,500**.
 - Luar teres satu tingkat: **RM 5,000–RM 9,000**.
 - Luar teres dua tingkat (dengan perancah): **RM 8,500–RM 15,500**.
@@ -330,7 +330,7 @@ Elakkan cat "kedai tinting" tanpa jenama untuk apa-apa selain sewa sementara —
 
 ### 2026年吉隆坡和雪兰莪真实重刷预算
 
-- 单间室内（2层面漆+少量基层处理）：**RM 450** 起。
+- 单间室内（2层面漆+少量基层处理）：**RM 650** 起。
 - 900平方英尺公寓全屋室内：**RM 3,500–RM 6,500**。
 - 单层排屋外墙：**RM 5,000–RM 9,000**。
 - 双层排屋外墙（含脚手架）：**RM 8,500–RM 15,500**。
@@ -408,8 +408,8 @@ Kami hanya membuka dinding atau plat di tempat yang ditandai — biasanya pembai
 ### Kos
 
 - Panggilan pengesanan kebocoran: dari **RM 250** (dikreditkan ke pembaikan jika anda tempah).
-- Pembaikan paip tersembunyi (satu sendi): **RM 350–RM 850**.
-- Paip semula penuh (10–20 kaki): **RM 900–RM 2,400**.
+- Kebocoran paip tersembunyi (pengesanan + satu bukaan dan pembaikan bersasar): **RM 600–RM 2,000**, tidak termasuk jubin dan kalis air semula (indikatif Lembah ang).
+- Penggantian sebahagian paip (kira-kira 10–20 kaki): **RM 800–RM 3,000+**, bergantung pada laluan, akses dan kemasan kotak paip (indikatif Lembah ang).
 
 ---
 
@@ -464,8 +464,8 @@ WhatsApp kami bacaan meter dan foto tompok lembap — kami akan nasihatkan cara 
 ### 费用
 
 - 漏水检测上门：**RM 250** 起（如委托维修可抵扣）。
-- 暗管修补（单个接头）：**RM 350–RM 850**。
-- 整段换管（10–20英尺）：**RM 900–RM 2,400**。
+- 隐蔽墙内漏水（检测 + 一个精准开口及维修）：**RM 600–RM 2,000**，不含重新贴砖及重做防水（参考价）。
+- 局部换管（约 10–20 英尺）：**RM 800–RM 3,000+**，视管线路径、施工通道及包管收口而定（参考价）。
 
 ---
 
@@ -499,7 +499,7 @@ Berikut cara pakar siling kami di **KL Servis Rumah** menjelaskannya kepada pela
 
 ---
 
-### Perbandingan kos (purata Klang Valley 2026)
+### Perbandingan kos (purata 2026)
 
 | Item | Siling Gypsum | Siling Plaster |
 |------|--------------|---------------|
@@ -562,7 +562,7 @@ WhatsApp kami pelan lantai anda untuk nasihat siling dan sebut harga tetap.
 
 ---
 
-### 费用对比（2026巴生谷均价）
+### 费用对比（2026年均价）
 
 | 项目 | 石膏板吊顶 | 粉刷天花板 |
 |------|-----------|-----------|
@@ -625,7 +625,7 @@ Berikut cara **KL Servis Rumah** menentukan mana satu yang pelanggan perlukan.
 
 - Sesuai untuk kebocoran titik tertentu antara tingkat.
 - 2–4 jam kerja.
-- Kos: RM 350–RM 2,500 bergantung bilangan retak.
+- Suntikan PU: RM 380 setiap titik suntikan. Jumlah bergantung pada bilangan dan lokasi titik yang disahkan selepas diagnosis; ini bukan harga rata setiap bilik air.
 - Jaminan: 1–5 tahun.
 - Tidak perlu pecah jubin.
 
@@ -633,7 +633,7 @@ Berikut cara **KL Servis Rumah** menentukan mana satu yang pelanggan perlukan.
 
 - Sesuai untuk balki, bumbung rata, atau kawasan basah yang meluas.
 - 2–5 hari kerja.
-- Kos: RM 15–RM 35 per kaki persegi.
+- Kos: RM 6–RM 18 per kaki persegi untuk sistem membran terpasang; sistem dan keadaan tapak mempengaruhi harga.
 - Jaminan: 5–10 tahun.
 - Perlu keluarkan jubin atau letak membran atas jubin sedia ada.
 
@@ -677,7 +677,7 @@ Kami tidak pernah menjual membran penuh jika PU grouting sudah memadai — dan k
 
 - 适用于层间特定点漏水。
 - 工期2–4小时。
-- 费用：RM 350–RM 2,500，视裂缝数量。
+- PU 注浆：每个注浆点 RM 380。总价按诊断确认的点位数量与位置计算，并非每间浴室的固定价。
 - 保修：1–5年。
 - 无需砸砖。
 
@@ -685,7 +685,7 @@ Kami tidak pernah menjual membran penuh jika PU grouting sudah memadai — dan k
 
 - 适用于阳台、平屋顶或大面积潮湿区域。
 - 工期2–5天。
-- 费用：每平方英尺 RM 15–RM 35。
+- 参考价：已安装防水膜系统每平方英尺 RM 6–RM 18；价格因系统和现场状况而异。
 - 保修：5–10年。
 - 需要拆除瓷砖或在现有瓷砖上覆盖防水膜。
 
@@ -758,12 +758,13 @@ Sentiasa pastikan bracket ditauliah untuk saiz dan berat TV anda.
 
 ---
 
-### Kos pemasangan profesional
+### Harga pemasangan KL Servis Rumah
 
-- Pemasangan dinding konkrit/bricks (TV sehingga 65 inci): **RM 120–RM 200**.
-- Pemasangan drywall dengan pencarian stud (TV sehingga 65 inci): **RM 180–RM 300**.
-- TV besar 75–85 inci: tambah RM 80–RM 150.
-- Pengurusan kabel tersembunyi: **RM 150–RM 350** tambahan.
+- Pemasangan TV dinding bermula dari **RM 280**, selaras dengan harga mula perkhidmatan handyman kami.
+- Harga akhir bergantung pada saiz TV, jenis dinding dan bracket, tetulang yang diperlukan serta laluan kabel.
+- TV besar, pemasangan full-motion dan pendawaian tersembunyi memerlukan skop serta sebut harga bertulis yang disahkan sebelum kerja bermula.
+
+Sebagai perbandingan, Recommend.my menerbitkan julat RM 150–RM 500 untuk pemasangan TV; skop dan bahan yang disertakan berbeza mengikut kerja.
 
 ---
 
@@ -812,12 +813,13 @@ Setiap pemasangan TV kami datang dengan jaminan 30 hari terhadap sebarang kelong
 
 ---
 
-### 专业安装费用
+### KL Servis Rumah 安装价格
 
-- 混凝土/砖墙安装（电视≤65英寸）：**RM 120–RM 200**。
-- 干墙安装含找龙骨（电视≤65英寸）：**RM 180–RM 300**。
-- 75–85英寸大电视：加收 RM 80–RM 150。
-- 隐藏式走线管理：额外 **RM 150–RM 350**。
+- 电视挂墙服务从 **RM 280** 起，与我们的 handyman 服务表起步价一致。
+- 最终费用取决于电视尺寸、墙体与支架类型、是否需要加固以及走线方式。
+- 大尺寸电视、全活动支架和墙内走线须先确认施工范围并提供书面报价。
+
+作为市场参考，Recommend.my 公布的电视挂墙价格区间为 RM 150–RM 500；具体包含的工作与材料会因项目而异。
 
 ---
 
@@ -835,7 +837,7 @@ Setiap pemasangan TV kami datang dengan jaminan 30 hari terhadap sebarang kelong
       title: "Kos Renovasi Penuh Rumah di KL & Selangor (Panduan 2026)", category: "Pengubahsuaian",
       excerpt: "Berapa kos sebenar renovasi penuh rumah teres atau kondominium di Klang Valley? Pecahan jujur untuk setiap kategori kerja.",
       metaTitle: "Kos Renovasi Penuh Rumah di KL — Panduan 2026", metaDesc: "Kos sebenar renovasi penuh rumah di Klang Valley? Pecahan telus untuk cat, paip, siling, lantai dan banyak lagi.",
-      content: `Renovasi penuh di Klang Valley boleh menelan belanja dari RM 30,000 hingga RM 250,000+ bergantung pada saiz rumah, kualiti bahan dan skop kerja.
+ content: `Renovasi penuh di boleh menelan belanja dari RM 30,000 hingga RM 250,000+ bergantung pada saiz rumah, kualiti bahan dan skop kerja.
 
 Berikut pecahan jujur **KL Servis Rumah** berdasarkan ratusan projek yang kami selesaikan di KL dan Selangor.
 
@@ -859,13 +861,13 @@ Berikut pecahan jujur **KL Servis Rumah** berdasarkan ratusan projek yang kami s
 - Teres dua tingkat: RM 12,000 – RM 22,000
 
 **Lantai:**
-- SPC/vinyl klik-lock (seluruh rumah): RM 4,000 – RM 10,000
+- SPC/vinyl ik-lock (seluruh rumah): RM 4,000 – RM 10,000
 - Tiles seramik (termasuk bahan + pasang): RM 8 – RM 18 per kps
 - Epoxy (garaj atau ruang utiliti): RM 12 – RM 25 per kps
 
 **Kalis air:**
-- Bilik air (PU grouting): RM 800 – RM 2,500
-- Balki/rata luar (membran penuh): RM 15 – RM 35 per kps
+- Bilik air (jumlah kerja PU grouting berbilang titik; RM 380 setiap titik): RM 800 – RM 2,500
+- Balki/rata luar (membran penuh): RM 6 – RM 18 per kps
 
 **Elektrik:**
 - Naik taraf DB box: RM 400 – RM 1,800
@@ -904,7 +906,7 @@ Kami menawarkan sebut harga berpecah untuk setiap kategori kerja, supaya anda bo
       slug: "ji-long-quan-wu-fang-wu-zheng-xiu-fei-yong", title: "吉隆坡和雪兰莪全屋翻新费用（2026指南）", category: "装修工程",
       excerpt: "在巴生谷全面翻新排屋或公寓到底花多少钱？每个工种的诚实费用分解。",
       metaTitle: "吉隆坡全屋翻新费用——2026指南", metaDesc: "巴生谷全屋翻新实际花费？油漆、水管、天花板、地板等每个类别的透明分解。",
-      content: `巴生谷的全屋翻新费用从 RM 30,000 到 RM 250,000+ 不等，取决于房屋面积、材料质量和工程范围。
+ content: `的全屋翻新费用从 RM 30,000 到 RM 250,000+ 不等，取决于房屋面积、材料质量和工程范围。
 
 以下是 **KL Servis Rumah** 基于我们在吉隆坡和雪兰莪完成的数百个项目的诚实分解。
 
@@ -933,8 +935,8 @@ Kami menawarkan sebut harga berpecah untuk setiap kategori kerja, supaya anda bo
 - 环氧树脂（车库或功能间）：每平方英尺 RM 12 – RM 25
 
 **防水：**
-- 浴室（PU注浆）：RM 800 – RM 2,500
-- 阳台/平屋顶（全面防水膜）：每平方英尺 RM 15 – RM 35
+- 浴室（多点 PU 注浆的项目总价；每点 RM 380）：RM 800 – RM 2,500
+- 阳台/平屋顶（全面防水膜）：每平方英尺 RM 6 – RM 18
 
 **电气：**
 - 配电箱升级：RM 400 – RM 1,800
@@ -1202,7 +1204,7 @@ Berikut panduan **KL Servis Rumah** untuk mengenal pasti dan membaiki kebocoran 
 
 - **Jubin:** Gantikan jubin rosak, periksa dan betulkan underlayment. Kos: RM 250 – RM 800.
 - **Flashing:** Buang sealant lama, pasang flashing baharu dengan sealant poliuretana berkualiti. Kos: RM 350 – RM 1,200.
-- **Membran bumbung rata:** Bersihkan, keringkan, sapu primer, pasang membran baharu (PU atau bitumen). Kos: RM 15 – RM 35 per kps.
+- **Membran bumbung rata:** Bersihkan, keringkan, sapu primer, pasang membran baharu (PU atau bitumen). Kos: RM 8 – RM 20 per kps.
 - **Longkang:** Bersihkan, periksa kemiringan, pasang jaring daun jika perlu. Kos: RM 150 – RM 500.
 
 ---
@@ -1238,7 +1240,7 @@ Jangan tunggu siling runtuh. **WhatsApp kami foto kawasan yang terjejas untuk na
 
 - **瓦片：** 更换损坏瓦片，检查和修复底层。费用：RM 250 – RM 800。
 - **泛水：** 清除旧密封材料，安装新泛水并使用优质聚氨酯密封胶。费用：RM 350 – RM 1,200。
-- **平屋顶防水层：** 清洁、干燥、涂底漆、安装新防水膜（PU或沥青）。费用：每平方英尺 RM 15 – RM 35。
+- **平屋顶防水层：** 清洁、干燥、涂底漆、安装新防水膜（PU或沥青）。费用：每平方英尺 RM 8 – RM 20。
 - **排水沟：** 清理、检查坡度、必要时安装防叶网。费用：RM 150 – RM 500。
 
 ---
@@ -1267,7 +1269,7 @@ Berikut panduan **KL Servis Rumah** untuk memilih bahan kabinet yang betul.
 
 ### Bahan badan kabinet
 
-- **Plywood (kayu lapis):** Pilihan terbaik untuk dapur Malaysia. Tahan kelembapan lebih baik daripada MDF, memegang skru dengan kuat. Kos: RM 400 – RM 800 per kaki lari.
+- **Plywood (kayu lapis):** Pilihan terbaik untuk dapur. Tahan kelembapan lebih baik daripada MDF, memegang skru dengan kuat. Kos: RM 400 – RM 800 per kaki lari.
 - **Melamin pada MDF:** Lebih murah tetapi mengembang jika basah. Sesuai untuk dapur kering atau rumah sewa. Kos: RM 250 – RM 500 per kaki lari.
 - **Stainless steel:** Paling tahan lama, paling mudah dibersihkan, paling mahal. Sesuai untuk dapur komersial atau serius. Kos: RM 1,200 – RM 2,500 per kaki lari.
 - **PVC foam board:** Kalis air 100%, ringan, tidak sekuat plywood. Kos: RM 350 – RM 650 per kaki lari.
@@ -1312,7 +1314,7 @@ Berikut panduan **KL Servis Rumah** untuk memilih bahan kabinet yang betul.
 
 ### 柜体材料
 
-- **胶合板：** 马来西亚厨房的最佳选择。耐潮性优于MDF，握钉力强。费用：每英尺 RM 400 – RM 800。
+- **胶合板：** 厨房的最佳选择。耐潮性优于MDF，握钉力强。费用：每英尺 RM 400 – RM 800。
 - **MDF贴三聚氰胺：** 更便宜但遇水膨胀。适合干燥厨房或出租房。费用：每英尺 RM 250 – RM 500。
 - **不锈钢：** 最耐用、最易清洁、最贵。适合商业厨房或重度烹饪。费用：每英尺 RM 1,200 – RM 2,500。
 - **PVC发泡板：** 100%防水、轻便、强度不如胶合板。费用：每英尺 RM 350 – RM 650。
@@ -1391,7 +1393,7 @@ Berikut senarai semak **KL Servis Rumah** untuk memastikan rumah anda selamat se
 - Pemeriksaan bumbung + longkang: **RM 150 – RM 350**
 - Pembersihan longkang menyeluruh: **RM 200 – RM 500**
 - Pembaikan flashing: **RM 350 – RM 1,200**
-- Kalis air balki / bumbung rata: **RM 15 – RM 35 per kps**
+- Kalis air balki / bumbung rata: **RM 6 – RM 18 per kps**
 
 **WhatsApp kami untuk tempahan pemeriksaan sebelum musim tengkujuh.**`
     },
@@ -1437,7 +1439,7 @@ Berikut senarai semak **KL Servis Rumah** untuk memastikan rumah anda selamat se
 - 屋顶+排水沟检查：**RM 150 – RM 350**
 - 排水沟全面清理：**RM 200 – RM 500**
 - 泛水修复：**RM 350 – RM 1,200**
-- 阳台/平屋顶防水：每平方英尺 **RM 15 – RM 35**
+- 阳台/平屋顶防水：每平方英尺 **RM 6 – RM 18（参考价）**
 
 **WhatsApp 我们预约季风前检查。**`
     }
@@ -1857,7 +1859,7 @@ WhatsApp 我们您的门照片+从路上拍摄的 driveway 照片。我们会在
 
 ---
 
-### Perbandingan kos (Klang Valley 2026)
+### Perbandingan kos (2026)
 
 | Kerja | Kos |
 |-------|-----|
@@ -2100,9 +2102,9 @@ Sedia mengupah seseorang yang memenuhi semua ini? WhatsApp kami dan kami akan ba
     ms: {
       slug: "reka-bina-siling-plaster-kl",
       title: "Reka Bentuk & Bina Siling Plaster di Kuala Lumpur & Selangor", category: "Siling",
-      excerpt: "Siling plaster rata, bertingkat, L-box, cekung dan melengkung dengan lampu tersembunyi, direka dan dibina di seluruh KL & Selangor dari RM 10 / kaki persegi.",
+ excerpt: "Siling plaster rata, bertingkat, L-box, cekung dan melengkung dengan lampu tersembunyi, direka dan dibina di seluruh dari RM 14 / kaki persegi.",
       metaTitle: "Reka Bentuk & Bina Siling Plaster di KL & Selangor",
-      metaDesc: "Reka bentuk & bina siling plaster di KL & Selangor — rata, bertingkat, L-box, cekung dan melengkung dengan lampu tersembunyi. Dari RM 10 / kaki persegi.",
+ metaDesc: "Reka bentuk & bina siling plaster — rata, bertingkat, L-box, cekung dan melengkung dengan lampu tersembunyi. Dari RM 14 / kaki persegi.",
       content: `Siling plaster mengubah bilik biasa menjadi ruang moden yang kemas — dan ia ialah salah satu naik taraf rumah paling popular di Kuala Lumpur dan Selangor. KL Servis Rumah menyediakan reka bentuk dan bina siling plaster di seluruh Lembah Klang, daripada siling rata ringkas hingga reka bentuk L-box bertingkat dengan lampu tersembunyi.
 
 ## Pilihan siling plaster
@@ -2123,7 +2125,7 @@ Sedia mengupah seseorang yang memenuhi semua ini? WhatsApp kami dan kami akan ba
 
 | Jenis siling | Harga permulaan |
 |---|---|
-| Siling plaster rata | Dari RM 10 / kaki persegi |
+| Siling plaster rata | Dari RM 14 / kaki persegi |
 | Siling bertingkat & L-box | Dari RM 14 / kaki persegi |
 | Siling cekung & melengkung | Dari RM 22 / kaki persegi |
 | Pembaikan & re-skim siling | Dari RM 8 / kaki persegi |
@@ -2135,9 +2137,9 @@ KL Servis Rumah menyediakan reka bentuk dan bina siling plaster profesional di s
     zh: {
       slug: "ji-long-po-xue-lang-e-shi-gao-tian-hua-ban-fu-wu",
       title: "吉隆坡与雪兰莪石膏板天花板设计与施工", category: "天花板工程",
-      excerpt: "在吉隆坡与雪兰莪设计并施工平面、阶梯式、L形、凹圆和弧形石膏板天花板，带隐藏式照明，每平方英尺RM 10起。",
+ excerpt: "设计并施工平面、阶梯式、L形、凹圆和弧形石膏板天花板，带隐藏式照明，每平方英尺RM 14起。",
       metaTitle: "吉隆坡与雪兰莪石膏板天花板设计与施工",
-      metaDesc: "吉隆坡与雪兰莪石膏板天花板设计与施工——平面、阶梯式、L形、凹圆和弧形，带隐藏式照明。每平方英尺RM 10起。",
+ metaDesc: "石膏板天花板设计与施工——平面、阶梯式、L形、凹圆和弧形，带隐藏式照明。每平方英尺RM 14起。",
       content: `石膏板天花板能将普通的房间变成一个精致、现代的空间——它是吉隆坡和雪兰莪最受欢迎的住宅升级项目之一。KL Servis Rumah 在巴生谷提供石膏板天花板设计与施工服务，从简单的平面吊顶到带隐藏式照明的阶梯式L形设计。
 
 ## 石膏板天花板选项
@@ -2158,7 +2160,7 @@ KL Servis Rumah menyediakan reka bentuk dan bina siling plaster profesional di s
 
 | 天花板类型 | 起步价 |
 |---|---|
-| 平面石膏板天花板 | 每平方英尺 RM 10 起 |
+| 平面石膏板天花板 | 每平方英尺 RM 14 起 |
 | 阶梯式与L形吊顶 | 每平方英尺 RM 14 起 |
 | 凹圆与弧形天花板 | 每平方英尺 RM 22 起 |
 | 天花板修复与重新批灰 | 每平方英尺 RM 8 起 |
@@ -2172,10 +2174,10 @@ KL Servis Rumah 在吉隆坡和雪兰莪全境提供专业的石膏板天花板�
     ms: {
       slug: "siling-plaster-rata",
       title: "Pemasangan Siling Plaster Rata di KL & Selangor", category: "Siling",
-      excerpt: "Siling plaster rata yang licin dan bersih di seluruh KL & Selangor — menyembunyikan pendawaian, meratakan permukaan dan memberikan rupa moden, dari RM 10 / kaki persegi.",
+ excerpt: "Siling plaster rata yang licin dan bersih di seluruh — menyembunyikan pendawaian, meratakan permukaan dan memberikan rupa moden, dari RM 14 / kaki persegi.",
       metaTitle: "Pemasangan Siling Plaster Rata di KL & Selangor",
-      metaDesc: "Pasang siling plaster rata yang licin dan bersih di KL & Selangor — menyembunyikan pendawaian, meratakan permukaan dan memberikan rupa moden. Dari RM 10 / kaki persegi.",
-      content: `Siling plaster rata ialah pilihan siling bersih dan ringkas yang digunakan kebanyakan rumah Malaysia. Ia menyembunyikan pendawaian dan permukaan tidak rata, meratakan siling lama, dan memberikan sebarang bilik kemasan licin dan moden. KL Servis Rumah menyediakan pemasangan siling plaster rata di seluruh Kuala Lumpur dan Selangor, dari RM 10 / kaki persegi.
+ metaDesc: "Pasang siling plaster rata yang licin dan bersih — menyembunyikan pendawaian, meratakan permukaan dan memberikan rupa moden. Dari RM 14 / kaki persegi.",
+ content: `Siling plaster rata ialah pilihan siling bersih dan ringkas yang digunakan kebanyakan rumah. Ia menyembunyikan pendawaian dan permukaan tidak rata, meratakan siling lama, dan memberikan sebarang bilik kemasan licin dan moden. KL Servis Rumah menyediakan pemasangan siling plaster rata dari RM 14 / kaki persegi.
 
 ## Apa itu siling plaster rata?
 
@@ -2190,7 +2192,7 @@ Ia ialah siling satu aras yang dibina dengan gypsum board pada rangka logam, dik
 
 ## Berapa kos siling rata?
 
-Siling plaster rata bermula dari RM 10 / kaki persegi. Kos akhir bergantung pada luas siling, keadaan permukaan, dan akses.
+Siling plaster rata bermula dari RM 14 / kaki persegi. Kos akhir bergantung pada luas siling, keadaan permukaan, dan akses.
 
 ## Dapatkan sebut harga siling plaster rata
 
@@ -2199,10 +2201,10 @@ Untuk siling bersih dan moden yang menyembunyikan kecacatan dan pendawaian, sili
     zh: {
       slug: "ping-mian-shi-gao-tian-hua-ban",
       title: "吉隆坡与雪兰莪平面石膏板天花板安装", category: "天花板工程",
-      excerpt: "在吉隆坡与雪兰莪安装干净平滑的平面石膏板天花板——隐藏电线、平整表面并让房间呈现现代感，每平方英尺RM 10起。",
+ excerpt: "安装干净平滑的平面石膏板天花板——隐藏电线、平整表面并让房间呈现现代感，每平方英尺RM 14起。",
       metaTitle: "吉隆坡与雪兰莪平面石膏板天花板安装",
-      metaDesc: "在吉隆坡与雪兰莪安装干净平滑的平面石膏板天花板——隐藏电线、平整表面并让房间呈现现代感。每平方英尺RM 10起。",
-      content: `平面石膏板天花板是大多数马来西亚家庭使用的干净、简洁的天花板选择。它隐藏电线和不平整的表面，平整旧天花板，并让任何房间呈现平滑、现代的外观。KL Servis Rumah 在吉隆坡和雪兰莪全境提供平面石膏板天花板安装服务，每平方英尺RM 10起。
+ metaDesc: "安装干净平滑的平面石膏板天花板——隐藏电线、平整表面并让房间呈现现代感。每平方英尺RM 14起。",
+ content: `平面石膏板天花板是大多数家庭使用的干净、简洁的天花板选择。它隐藏电线和不平整的表面，平整旧天花板，并让任何房间呈现平滑、现代的外观。 KL Servis Rumah 提供平面石膏板天花板安装服务，每平方英尺RM 14起。
 
 ## 什么是平面石膏板天花板？
 
@@ -2217,7 +2219,7 @@ Untuk siling bersih dan moden yang menyembunyikan kecacatan dan pendawaian, sili
 
 ## 平面天花板费用多少？
 
-平面石膏板天花板每平方英尺RM 10起。最终费用取决于天花板面积、现有表面状况和施工条件。
+平面石膏板天花板每平方英尺RM 14起。最终费用取决于天花板面积、现有表面状况和施工条件。
 
 ## 获取平面石膏板天花板报价
 
@@ -2228,10 +2230,10 @@ Untuk siling bersih dan moden yang menyembunyikan kecacatan dan pendawaian, sili
     ms: {
       slug: "siling-bertingkat-dan-l-box",
       title: "Pemasangan Siling Bertingkat & L-Box di KL & Selangor", category: "Siling",
-      excerpt: "Tambahkan kedalaman dan keanggunan pada bilik dengan siling bertingkat atau L-box dan lampu tersembunyi di seluruh KL & Selangor, dari RM 14 / kaki persegi.",
+ excerpt: "Tambahkan kedalaman dan keanggunan pada bilik dengan siling bertingkat atau L-box dan lampu tersembunyi di seluruh, dari RM 14 / kaki persegi.",
       metaTitle: "Pemasangan Siling Bertingkat & L-Box di KL & Selangor",
-      metaDesc: "Tambahkan kedalaman dan keanggunan dengan siling bertingkat atau L-box dan lampu tersembunyi di KL & Selangor. Pemasangan profesional dari RM 14 / kaki persegi.",
-      content: `Siling bertingkat atau L-box ialah salah satu cara paling popular untuk memberikan ruang tamu atau bilik utama rupa premium dan moden. Reka bentuk bertingkat menambah kedalaman dan dimensi, dan apabila digabungkan dengan ceruk lampu tersembunyi, ia mencipta pencahayaan tidak langsung yang lembut dan elegan. KL Servis Rumah menyediakan pemasangan siling bertingkat dan L-box di seluruh Kuala Lumpur dan Selangor, dari RM 14 / kaki persegi.
+ metaDesc: "Tambahkan kedalaman dan keanggunan dengan siling bertingkat atau L-box dan lampu tersembunyi. Pemasangan profesional dari RM 14 / kaki persegi.",
+ content: `Siling bertingkat atau L-box ialah salah satu cara paling popular untuk memberikan ruang tamu atau bilik utama rupa premium dan moden. Reka bentuk bertingkat menambah kedalaman dan dimensi, dan apabila digabungkan dengan ceruk lampu tersembunyi, ia mencipta pencahayaan tidak langsung yang lembut dan elegan. KL Servis Rumah menyediakan pemasangan siling bertingkat dan L-box dari RM 14 / kaki persegi.
 
 ## Apa itu siling L-box / bertingkat?
 
@@ -2259,7 +2261,7 @@ Tambahkan kedalaman, keanggunan, dan lampu tersembunyi lembut pada rumah anda. W
       excerpt: "用阶梯式或L形吊顶配合隐藏式照明，为房间增添层次感和优雅气质，每平方英尺RM 14起。",
       metaTitle: "吉隆坡与雪兰莪阶梯式与L形吊顶安装",
       metaDesc: "用阶梯式或L形吊顶配合隐藏式照明，为房间增添层次感和优雅气质。专业安装，每平方英尺RM 14起。",
-      content: `阶梯式或L形吊顶是让客厅或主卧呈现高端现代感的最受欢迎方式之一。分层设计增加层次感和立体感，配合隐藏式灯槽，营造柔和、优雅的间接照明。KL Servis Rumah 在吉隆坡和雪兰莪全境提供阶梯式和L形吊顶安装服务，每平方英尺RM 14起。
+ content: `阶梯式或L形吊顶是让客厅或主卧呈现高端现代感的最受欢迎方式之一。分层设计增加层次感和立体感，配合隐藏式灯槽，营造柔和、优雅的间接照明。 KL Servis Rumah 提供阶梯式和L形吊顶安装服务，每平方英尺RM 14起。
 
 ## 什么是L形/阶梯式吊顶？
 
@@ -2286,10 +2288,10 @@ Tambahkan kedalaman, keanggunan, dan lampu tersembunyi lembut pada rumah anda. W
     ms: {
       slug: "perkhidmatan-skim-coat-kl",
       title: "Skim Coat Dinding & Siling di Kuala Lumpur & Selangor", category: "Skim Coat",
-      excerpt: "Dinding dan siling licin serta sekata dengan skim coating profesional di seluruh KL & Selangor — skim coat dinding dan siling, pembaikan retak dan re-skim kondominium penuh, dari RM 5 / kaki persegi.",
+ excerpt: "Dinding dan siling licin serta sekata dengan skim coating profesional di seluruh — skim coat dinding dan siling, pembaikan retak dan re-skim kondominium penuh, dari RM 7 / kaki persegi.",
       metaTitle: "Skim Coat Dinding & Siling di KL & Selangor",
-      metaDesc: "Dinding dan siling licin serta sekata dengan skim coating profesional di KL & Selangor — skim coat dinding & siling, pembaikan retak dan re-skim kondominium penuh. Dari RM 5 / kaki persegi.",
-      content: `Jika dinding anda kasar, berombak, atau bertompok akibat cat lama, kesan, atau pembaikan sebelumnya, skim coat memberikan kemasan licin dan sekata. KL Servis Rumah menyediakan skim coating dinding dan siling profesional di seluruh Kuala Lumpur dan Selangor, dari RM 5 / kaki persegi.
+ metaDesc: "Dinding dan siling licin serta sekata dengan skim coating profesional — skim coat dinding & siling, pembaikan retak dan re-skim kondominium penuh. Dari RM 7 / kaki persegi.",
+ content: `Jika dinding anda kasar, berombak, atau bertompok akibat cat lama, kesan, atau pembaikan sebelumnya, skim coat memberikan kemasan licin dan sekata. KL Servis Rumah menyediakan skim coating dinding dan siling profesional dari RM 7 / kaki persegi.
 
 ## Perkhidmatan skim coating
 
@@ -2306,7 +2308,7 @@ Skim coating ialah aplikasi lapisan nipis plaster atau sebatian sendi ke seluruh
 
 | Perkhidmatan | Harga permulaan |
 |---|---|
-| Skim coating dinding | Dari RM 5 / kaki persegi |
+| Skim coating dinding | Dari RM 7 / kaki persegi |
 | Skim coating siling | Dari RM 6 / kaki persegi |
 | Pembaikan retak & sambungan | Dari RM 22 / kaki linier |
 | Pakej re-skim kondominium penuh | Dari RM 4,200 |
@@ -2318,10 +2320,10 @@ Beri dinding dan siling anda kemasan licin dan sempurna. WhatsApp kami untuk pen
     zh: {
       slug: "ji-long-po-xue-lang-e-gua-sha-fu-wu",
       title: "吉隆坡与雪兰莪墙面与天花板批灰", category: "批灰工程",
-      excerpt: "在吉隆坡与雪兰莪通过专业批灰获得平滑均匀的墙面与天花板——墙面和天花板批灰、裂缝修补和全公寓重新批灰，每平方英尺RM 5起。",
+ excerpt: "通过专业批灰获得平滑均匀的墙面与天花板——墙面和天花板批灰、裂缝修补和全公寓重新批灰，每平方英尺RM 7起。",
       metaTitle: "吉隆坡与雪兰莪墙面与天花板批灰",
-      metaDesc: "在吉隆坡与雪兰莪通过专业批灰获得平滑均匀的墙面与天花板——墙面与天花板批灰、裂缝修补和全公寓重新批灰。每平方英尺RM 5起。",
-      content: `如果您的墙面因旧漆、污渍或先前修补而粗糙、起伏或斑驳，批灰能带来平滑均匀的饰面。KL Servis Rumah 在吉隆坡和雪兰莪全境提供专业墙面与天花板批灰服务，每平方英尺RM 5起。
+ metaDesc: "通过专业批灰获得平滑均匀的墙面与天花板——墙面与天花板批灰、裂缝修补和全公寓重新批灰。每平方英尺RM 7起。",
+ content: `如果您的墙面因旧漆、污渍或先前修补而粗糙、起伏或斑驳，批灰能带来平滑均匀的饰面。 KL Servis Rumah 提供专业墙面与天花板批灰服务，每平方英尺RM 7起。
 
 ## 我们提供的批灰服务
 
@@ -2338,7 +2340,7 @@ Beri dinding dan siling anda kemasan licin dan sempurna. WhatsApp kami untuk pen
 
 | 服务 | 起步价 |
 |---|---|
-| 墙面批灰 | 每平方英尺 RM 5 起 |
+| 墙面批灰 | 每平方英尺 RM 7 起 |
 | 天花板批灰 | 每平方英尺 RM 6 起 |
 | 裂缝与接缝修补 | 每直线英尺 RM 22 起 |
 | 全公寓重新批灰套餐 | RM 4,200 起 |
@@ -2352,10 +2354,10 @@ Beri dinding dan siling anda kemasan licin dan sempurna. WhatsApp kami untuk pen
     ms: {
       slug: "skim-coat-dinding",
       title: "Skim Coat Dinding di KL & Selangor", category: "Skim Coat",
-      excerpt: "Dinding licin dan sekata dengan skim coating dinding profesional di seluruh KL & Selangor — meratakan permukaan kasar atau bertompok, dari RM 5 / kaki persegi.",
+ excerpt: "Dinding licin dan sekata dengan skim coating dinding profesional di seluruh — meratakan permukaan kasar atau bertompok, dari RM 7 / kaki persegi.",
       metaTitle: "Skim Coat Dinding di KL & Selangor",
-      metaDesc: "Dinding licin dan sekata dengan skim coating dinding profesional di KL & Selangor — meratakan permukaan kasar atau bertompok. Dari RM 5 / kaki persegi.",
-      content: `Dinding kasar, berombak, atau bertompok merosakkan kerja cat yang sebaliknya baik. Skim coating dinding meratakan permukaan supaya kemasan cat akhir kelihatan licin dan profesional. KL Servis Rumah menyediakan skim coating dinding profesional di seluruh Kuala Lumpur dan Selangor, dari RM 5 / kaki persegi.
+ metaDesc: "Dinding licin dan sekata dengan skim coating dinding profesional — meratakan permukaan kasar atau bertompok. Dari RM 7 / kaki persegi.",
+ content: `Dinding kasar, berombak, atau bertompok merosakkan kerja cat yang sebaliknya baik. Skim coating dinding meratakan permukaan supaya kemasan cat akhir kelihatan licin dan profesional. KL Servis Rumah menyediakan skim coating dinding profesional dari RM 7 / kaki persegi.
 
 ## Apa itu skim coating dinding?
 
@@ -2370,7 +2372,7 @@ Ia ialah aplikasi lapisan nipis plaster atau sebatian sendi ke seluruh permukaan
 
 ## Berapa kos skim coating dinding?
 
-Skim coating dinding bermula dari RM 5 / kaki persegi. Kos akhir bergantung pada luas dinding dan keadaannya.
+Skim coating dinding bermula dari RM 7 / kaki persegi. Kos akhir bergantung pada luas dinding dan keadaannya.
 
 ## Dapatkan sebut harga skim coat dinding
 
@@ -2379,10 +2381,10 @@ Untuk dinding licin dan sekata serta kemasan cat yang sempurna, skim coating din
     zh: {
       slug: "qiang-mian-pi-hui",
       title: "吉隆坡与雪兰莪墙面批灰", category: "批灰工程",
-      excerpt: "在吉隆坡与雪兰莪通过专业墙面批灰获得平滑均匀的墙面——抚平粗糙或斑驳的表面，打造完美可上漆的饰面，每平方英尺RM 5起。",
+ excerpt: "通过专业墙面批灰获得平滑均匀的墙面——抚平粗糙或斑驳的表面，打造完美可上漆的饰面，每平方英尺RM 7起。",
       metaTitle: "吉隆坡与雪兰莪墙面批灰",
-      metaDesc: "在吉隆坡与雪兰莪通过专业墙面批灰获得平滑均匀的墙面——抚平粗糙或斑驳的表面，打造完美可上漆的饰面。每平方英尺RM 5起。",
-      content: `粗糙、起伏或斑驳的墙面会毁掉本来不错的油漆工程。墙面批灰能抚平表面，使最终的油漆饰面看起来平滑专业。KL Servis Rumah 在吉隆坡和雪兰莪全境提供专业墙面批灰服务，每平方英尺RM 5起。
+ metaDesc: "通过专业墙面批灰获得平滑均匀的墙面——抚平粗糙或斑驳的表面，打造完美可上漆的饰面。每平方英尺RM 7起。",
+ content: `粗糙、起伏或斑驳的墙面会毁掉本来不错的油漆工程。墙面批灰能抚平表面，使最终的油漆饰面看起来平滑专业。 KL Servis Rumah 提供专业墙面批灰服务，每平方英尺RM 7起。
 
 ## 什么是墙面批灰？
 
@@ -2397,7 +2399,7 @@ Untuk dinding licin dan sekata serta kemasan cat yang sempurna, skim coating din
 
 ## 墙面批灰费用多少？
 
-墙面批灰每平方英尺RM 5起。最终费用取决于墙面面积及其状况。
+墙面批灰每平方英尺RM 7起。最终费用取决于墙面面积及其状况。
 
 ## 获取墙面批灰报价
 
@@ -2408,10 +2410,10 @@ Untuk dinding licin dan sekata serta kemasan cat yang sempurna, skim coating din
     ms: {
       slug: "skim-coat-siling",
       title: "Skim Coat Siling di KL & Selangor", category: "Skim Coat",
-      excerpt: "Ratakan dan licinkan siling anda dengan skim coating siling profesional di seluruh KL & Selangor — meratakan sambungan, retak dan permukaan tidak rata, dari RM 6 / kaki persegi.",
+ excerpt: "Ratakan dan licinkan siling anda dengan skim coating siling profesional di seluruh — meratakan sambungan, retak dan permukaan tidak rata, dari RM 6 / kaki persegi.",
       metaTitle: "Skim Coat Siling di KL & Selangor",
-      metaDesc: "Ratakan dan licinkan siling anda dengan skim coating siling profesional di KL & Selangor — meratakan sambungan, retak dan permukaan tidak rata. Dari RM 6 / kaki persegi.",
-      content: `Siling yang tidak rata atau retak sangat kelihatan dan menjejaskan keseluruhan bilik. Skim coating siling meratakan permukaan, meratakan sambungan dan retak kecil, serta memberikan siling bersih dan licin sedia cat. KL Servis Rumah menyediakan skim coating siling profesional di seluruh Kuala Lumpur dan Selangor, dari RM 6 / kaki persegi.
+ metaDesc: "Ratakan dan licinkan siling anda dengan skim coating siling profesional — meratakan sambungan, retak dan permukaan tidak rata. Dari RM 6 / kaki persegi.",
+ content: `Siling yang tidak rata atau retak sangat kelihatan dan menjejaskan keseluruhan bilik. Skim coating siling meratakan permukaan, meratakan sambungan dan retak kecil, serta memberikan siling bersih dan licin sedia cat. KL Servis Rumah menyediakan skim coating siling profesional dari RM 6 / kaki persegi.
 
 ## Bila anda perlu skim coating siling?
 
@@ -2438,10 +2440,10 @@ Beri siling anda kemasan bersih dan licin. WhatsApp kami untuk sebut harga percu
     zh: {
       slug: "tian-hua-ban-pi-hui",
       title: "吉隆坡与雪兰莪天花板批灰", category: "批灰工程",
-      excerpt: "在吉隆坡与雪兰莪通过专业天花板批灰找平和抚平您的天花板——抚平接缝、裂缝和不平整表面，每平方英尺RM 6起。",
+ excerpt: "通过专业天花板批灰找平和抚平您的天花板——抚平接缝、裂缝和不平整表面，每平方英尺RM 6起。",
       metaTitle: "吉隆坡与雪兰莪天花板批灰",
-      metaDesc: "在吉隆坡与雪兰莪通过专业天花板批灰找平和抚平您的天花板——抚平接缝、裂缝和不平整表面。每平方英尺RM 6起。",
-      content: `不平整或开裂的天花板非常显眼，会破坏整个房间的效果。天花板批灰能找平表面、抚平接缝和小裂缝，并带来干净、平滑、可上漆的天花板。KL Servis Rumah 在吉隆坡和雪兰莪全境提供专业天花板批灰服务，每平方英尺RM 6起。
+ metaDesc: "通过专业天花板批灰找平和抚平您的天花板——抚平接缝、裂缝和不平整表面。每平方英尺RM 6起。",
+ content: `不平整或开裂的天花板非常显眼，会破坏整个房间的效果。天花板批灰能找平表面、抚平接缝和小裂缝，并带来干净、平滑、可上漆的天花板。 KL Servis Rumah 提供专业天花板批灰服务，每平方英尺RM 6起。
 
 ## 何时需要天花板批灰？
 
@@ -2470,10 +2472,10 @@ Beri siling anda kemasan bersih dan licin. WhatsApp kami untuk sebut harga percu
     ms: {
       slug: "perkhidmatan-lantai-kl",
       title: "Lantai Vinil, SPC & Laminate di Kuala Lumpur & Selangor", category: "Lantai",
-      excerpt: "Pemasangan lantai profesional di seluruh KL & Selangor — lantai SPC click-lock, laminate dan luxury vinyl plank serta skirting & peralihan, dari RM 14 / kaki persegi.",
+ excerpt: "Pemasangan lantai profesional di seluruh — lantai SPC click-lock, laminate dan luxury vinyl plank serta skirting & peralihan, dari RM 18 / kaki persegi.",
       metaTitle: "Lantai Vinil, SPC & Laminate di KL & Selangor",
-      metaDesc: "Pemasangan lantai profesional di KL & Selangor — SPC click-lock, laminate dan luxury vinyl plank serta skirting & peralihan. Dari RM 14 / kaki persegi.",
-      content: `Lantai vinil, SPC, dan laminate telah menjadi pilihan lantai paling popular untuk rumah Malaysia — ia kelihatan hebat, tahan kelembapan, dan jauh lebih murah daripada kayu pepejal. KL Servis Rumah menyediakan pemasangan lantai profesional di seluruh Kuala Lumpur dan Selangor, dari RM 14 / kaki persegi.
+ metaDesc: "Pemasangan lantai profesional — SPC click-lock, laminate dan luxury vinyl plank serta skirting & peralihan. Dari RM 18 / kaki persegi.",
+ content: `Lantai vinil, SPC, dan laminate telah menjadi pilihan lantai paling popular untuk rumah — ia kelihatan hebat, tahan kelembapan, dan jauh lebih murah daripada kayu pepejal. KL Servis Rumah menyediakan pemasangan lantai profesional dari RM 18 / kaki persegi.
 
 ## Jenis lantai yang kami pasang
 
@@ -2486,9 +2488,9 @@ Beri siling anda kemasan bersih dan licin. WhatsApp kami untuk sebut harga percu
 
 | Jenis lantai | Harga permulaan |
 |---|---|
-| Pemasangan lantai SPC click-lock | Dari RM 14 / kaki persegi |
-| Pemasangan lantai laminate | Dari RM 11 / kaki persegi |
-| Pemasangan luxury vinyl plank (LVP) | Dari RM 16 / kaki persegi |
+| Pemasangan lantai SPC click-lock | Dari RM 18 / kaki persegi |
+| Pemasangan lantai laminate | Dari RM 18 / kaki persegi |
+| Pemasangan luxury vinyl plank (LVP) | Dari RM 18 / kaki persegi |
 | Pemasangan skirting & jalur peralihan | Dari RM 8 / kaki linier |
 
 ## Dapatkan sebut harga lantai
@@ -2498,10 +2500,10 @@ Sama ada anda lebih suka SPC, laminate, atau papan vinil, KL Servis Rumah menyed
     zh: {
       slug: "ji-long-po-xue-lang-e-di-ban-fu-wu",
       title: "吉隆坡与雪兰莪SPC、复合与强化地板", category: "地板工程",
-      excerpt: "在吉隆坡与雪兰莪提供专业地板安装——SPC卡扣地板、强化地板和石塑锁扣地板以及踢脚线和过渡条安装，每平方英尺RM 14起。",
+ excerpt: "提供专业地板安装——SPC卡扣地板、强化地板和石塑锁扣地板以及踢脚线和过渡条安装，每平方英尺RM 18起。",
       metaTitle: "吉隆坡与雪兰莪SPC、复合与强化地板",
-      metaDesc: "吉隆坡与雪兰莪专业地板安装——SPC卡扣、强化和石塑锁扣地板以及踢脚线与过渡条安装。每平方英尺RM 14起。",
-      content: `SPC、强化和石塑地板已成为马来西亚家庭最受欢迎的地板选择——它们外观出色、耐潮，且比实木便宜得多。KL Servis Rumah 在吉隆坡和雪兰莪全境提供专业地板安装服务，每平方英尺RM 14起。
+ metaDesc: "专业地板安装——SPC卡扣、强化和石塑锁扣地板以及踢脚线与过渡条安装。每平方英尺RM 18起。",
+ content: `SPC、强化和石塑地板已成为家庭最受欢迎的地板选择——它们外观出色、耐潮，且比实木便宜得多。 KL Servis Rumah 提供专业地板安装服务，每平方英尺RM 18起。
 
 ## 我们安装的地板类型
 
@@ -2514,9 +2516,9 @@ Sama ada anda lebih suka SPC, laminate, atau papan vinil, KL Servis Rumah menyed
 
 | 地板类型 | 起步价 |
 |---|---|
-| SPC卡扣地板安装 | 每平方英尺 RM 14 起 |
-| 强化地板安装 | 每平方英尺 RM 11 起 |
-| 石塑锁扣地板（LVP）安装 | 每平方英尺 RM 16 起 |
+| SPC卡扣地板安装 | 每平方英尺 RM 18 起 |
+| 强化地板安装 | 每平方英尺 RM 18 起 |
+| 石塑锁扣地板（LVP）安装 | 每平方英尺 RM 18 起 |
 | 踢脚线与过渡条安装 | 每直线英尺 RM 8 起 |
 
 ## 获取地板报价
@@ -2528,10 +2530,10 @@ Sama ada anda lebih suka SPC, laminate, atau papan vinil, KL Servis Rumah menyed
     ms: {
       slug: "pemasangan-lantai-spc-click-lock",
       title: "Pemasangan Lantai SPC Click-Lock di KL & Selangor", category: "Lantai",
-      excerpt: "Lantai SPC click-lock yang tahan lama dan kalis air dipasang di seluruh KL & Selangor — sesuai untuk dapur dan kawasan basah, dari RM 14 / kaki persegi.",
+ excerpt: "Lantai SPC click-lock yang tahan lama dan kalis air dipasang di seluruh — sesuai untuk dapur dan kawasan basah, dari RM 18 / kaki persegi.",
       metaTitle: "Pemasangan Lantai SPC Click-Lock di KL & Selangor",
-      metaDesc: "Lantai SPC click-lock yang tahan lama dan kalis air dipasang di KL & Selangor — sesuai untuk dapur dan kawasan basah. Dari RM 14 / kaki persegi.",
-      content: `Lantai SPC (komposit plastik-batu) click-lock ialah salah satu pilihan lantai paling popular di rumah Malaysia kerana ia tahan lama, kalis air, dan kelihatan seperti kayu sebenar. KL Servis Rumah menyediakan pemasangan lantai SPC click-lock profesional di seluruh Kuala Lumpur dan Selangor, dari RM 14 / kaki persegi.
+ metaDesc: "Lantai SPC click-lock yang tahan lama dan kalis air dipasang untuk kediaman — sesuai untuk dapur dan kawasan basah. Dari RM 18 / kaki persegi.",
+ content: `Lantai SPC (komposit plastik-batu) click-lock ialah salah satu pilihan lantai paling popular di rumah kerana ia tahan lama, kalis air, dan kelihatan seperti kayu sebenar. KL Servis Rumah menyediakan pemasangan lantai SPC click-lock profesional dari RM 18 / kaki persegi.
 
 ## Mengapa pilih lantai SPC?
 
@@ -2549,7 +2551,7 @@ Sama ada anda lebih suka SPC, laminate, atau papan vinil, KL Servis Rumah menyed
 
 ## Berapa kos lantai SPC?
 
-Pemasangan lantai SPC click-lock bermula dari RM 14 / kaki persegi. Kos akhir bergantung pada kawasan, produk SPC, dan keadaan lantai bawah.
+Pemasangan lantai SPC click-lock bermula dari RM 18 / kaki persegi. Kos akhir bergantung pada kawasan, produk SPC, dan keadaan lantai bawah.
 
 ## Dapatkan sebut harga lantai SPC
 
@@ -2558,10 +2560,10 @@ Nikmati lantai tahan lama dan kalis air dengan rupa kayu yang realistik. WhatsAp
     zh: {
       slug: "spc-ka-kou-di-ban-an-zhuang",
       title: "吉隆坡与雪兰莪SPC卡扣地板安装", category: "地板工程",
-      excerpt: "在吉隆坡与雪兰莪安装耐用防水的SPC卡扣地板——非常适合厨房和湿区，每平方英尺RM 14起。",
+ excerpt: "安装耐用防水的SPC卡扣地板——非常适合厨房和湿区，每平方英尺RM 18起。",
       metaTitle: "吉隆坡与雪兰莪SPC卡扣地板安装",
-      metaDesc: "在吉隆坡与雪兰莪安装耐用防水的SPC卡扣地板——非常适合厨房和湿区。每平方英尺RM 14起。",
-      content: `SPC（石塑复合）卡扣地板是马来西亚家庭最受欢迎的地板选择之一，因为它耐用、防水且外观像真实木材。KL Servis Rumah 在吉隆坡和雪兰莪全境提供专业SPC卡扣地板安装服务，每平方英尺RM 14起。
+ metaDesc: "安装耐用防水的SPC卡扣地板——非常适合厨房和湿区。每平方英尺RM 18起。",
+ content: `SPC（石塑复合）卡扣地板是家庭最受欢迎的地板选择之一，因为它耐用、防水且外观像真实木材。 KL Servis Rumah 提供专业SPC卡扣地板安装服务，每平方英尺RM 18起。
 
 ## 为什么选择SPC地板？
 
@@ -2579,7 +2581,7 @@ Nikmati lantai tahan lama dan kalis air dengan rupa kayu yang realistik. WhatsAp
 
 ## SPC地板费用多少？
 
-SPC卡扣地板安装每平方英尺RM 14起。最终费用取决于面积、所选产品、基层状况。
+SPC卡扣地板安装每平方英尺RM 18起。最终费用取决于面积、所选产品、基层状况。
 
 ## 获取SPC地板报价
 
@@ -2590,10 +2592,10 @@ SPC卡扣地板安装每平方英尺RM 14起。最终费用取决于面积、所
     ms: {
       slug: "pemasangan-lantai-laminate",
       title: "Pemasangan Lantai Laminate di KL & Selangor", category: "Lantai",
-      excerpt: "Lantai laminate rupa kayu yang menjimatkan dipasang di seluruh KL & Selangor — sesuai untuk bilik tidur dan ruang tamu, dari RM 11 / kaki persegi.",
+ excerpt: "Lantai laminate rupa kayu yang menjimatkan dipasang di seluruh — sesuai untuk bilik tidur dan ruang tamu, dari RM 18 / kaki persegi.",
       metaTitle: "Pemasangan Lantai Laminate di KL & Selangor",
-      metaDesc: "Lantai laminate rupa kayu yang menjimatkan dipasang di KL & Selangor — sesuai untuk bilik tidur dan ruang tamu. Dari RM 11 / kaki persegi.",
-      content: `Lantai laminate memberikan rumah anda rupa kayu yang hangat dengan kos yang jauh lebih rendah. Ia ialah pilihan popular dan berpatutan untuk bilik tidur dan ruang tamu di seluruh Kuala Lumpur dan Selangor. KL Servis Rumah menyediakan pemasangan lantai laminate profesional, dari RM 11 / kaki persegi.
+ metaDesc: "Lantai laminate rupa kayu yang menjimatkan dipasang untuk kediaman — sesuai untuk bilik tidur dan ruang tamu. Dari RM 18 / kaki persegi.",
+ content: `Lantai laminate memberikan rumah anda rupa kayu yang hangat dengan kos yang jauh lebih rendah. Ia ialah pilihan popular dan berpatutan untuk bilik tidur dan ruang tamu. KL Servis Rumah menyediakan pemasangan lantai laminate profesional, dari RM 18 / kaki persegi.
 
 ## Mengapa pilih lantai laminate?
 
@@ -2611,7 +2613,7 @@ SPC卡扣地板安装每平方英尺RM 14起。最终费用取决于面积、所
 
 ## Berapa kos lantai laminate?
 
-Pemasangan lantai laminate bermula dari RM 11 / kaki persegi. Kos akhir bergantung pada kawasan, produk, dan keadaan lantai bawah.
+Pemasangan lantai laminate bermula dari RM 18 / kaki persegi. Kos akhir bergantung pada kawasan, produk, dan keadaan lantai bawah.
 
 ## Dapatkan sebut harga lantai laminate
 
@@ -2620,10 +2622,10 @@ Tambahkan rupa kayu yang hangat pada harga yang berpatutan. WhatsApp kami untuk 
     zh: {
       slug: "fu-he-di-ban-an-zhuang",
       title: "吉隆坡与雪兰莪强化地板安装", category: "地板工程",
-      excerpt: "在吉隆坡与雪兰莪安装经济实惠的木纹强化地板——非常适合卧室和客厅，每平方英尺RM 11起。",
+ excerpt: "安装经济实惠的木纹强化地板——非常适合卧室和客厅，每平方英尺RM 18起。",
       metaTitle: "吉隆坡与雪兰莪强化地板安装",
-      metaDesc: "在吉隆坡与雪兰莪安装经济实惠的木纹强化地板——非常适合卧室和客厅。每平方英尺RM 11起。",
-      content: `强化地板以实木价格的一小部分为您的家带来温暖的木纹外观。它是吉隆坡和雪兰莪全境卧室和客厅的热门实惠选择。KL Servis Rumah 提供专业强化地板安装服务，每平方英尺RM 11起。
+ metaDesc: "安装经济实惠的木纹强化地板——非常适合卧室和客厅。每平方英尺RM 18起。",
+ content: `强化地板以实木价格的一小部分为您的家带来温暖的木纹外观。它是卧室和客厅的热门实惠选择。 KL Servis Rumah 提供专业强化地板安装服务，每平方英尺RM 18起。
 
 ## 为什么选择强化地板？
 
@@ -2641,7 +2643,7 @@ Tambahkan rupa kayu yang hangat pada harga yang berpatutan. WhatsApp kami untuk 
 
 ## 强化地板费用多少？
 
-强化地板安装每平方英尺RM 11起。最终费用取决于面积、产品和基层状况。
+强化地板安装每平方英尺RM 18起。最终费用取决于面积、产品和基层状况。
 
 ## 获取强化地板报价
 
@@ -2652,10 +2654,10 @@ Tambahkan rupa kayu yang hangat pada harga yang berpatutan. WhatsApp kami untuk 
     ms: {
       slug: "perkhidmatan-lantai-epoksi-kl",
       title: "Lantai Epoksi & Poliuretana di Kuala Lumpur & Selangor", category: "Lantai",
-      excerpt: "Lantai epoksi dan poliuretana profesional di seluruh KL & Selangor — self-levelling, flake/kuarza broadcast dan mortar screed tugas berat serta pembaikan, dari RM 22 / kaki persegi.",
+ excerpt: "Lantai epoksi dan poliuretana profesional di seluruh — self-levelling, flake/kuarza broadcast dan mortar screed tugas berat serta pembaikan, dari RM 22 / kaki persegi.",
       metaTitle: "Lantai Epoksi & Poliuretana di KL & Selangor",
-      metaDesc: "Lantai epoksi & poliuretana profesional di KL & Selangor — self-levelling, flake/kuarza broadcast dan mortar screed tugas berat serta pembaikan. Dari RM 22 / kaki persegi.",
-      content: `Lantai epoksi ialah pilihan utama untuk garaj, balkoni, car porch, pejabat, dan ruang industri kerana ia kukuh, tanpa sambungan, dan mudah dibersihkan. KL Servis Rumah menyediakan lantai epoksi dan poliuretana profesional di seluruh Kuala Lumpur dan Selangor, dari RM 22 / kaki persegi.
+ metaDesc: "Lantai epoksi & poliuretana profesional — self-levelling, flake/kuarza broadcast dan mortar screed tugas berat serta pembaikan. Dari RM 22 / kaki persegi.",
+ content: `Lantai epoksi ialah pilihan utama untuk garaj, balkoni, car porch, pejabat, dan ruang industri kerana ia kukuh, tanpa sambungan, dan mudah dibersihkan. KL Servis Rumah menyediakan lantai epoksi dan poliuretana profesional dari RM 22 / kaki persegi.
 
 ## Jenis lantai epoksi
 
@@ -2687,10 +2689,10 @@ Beri garaj, balkoni, atau ruang komersial anda lantai yang kukuh, tanpa sambunga
     zh: {
       slug: "ji-long-po-xue-lang-e-huan-yang-di-ban-fu-wu",
       title: "吉隆坡与雪兰莪环氧与聚氨酯地板", category: "地板工程",
-      excerpt: "在吉隆坡与雪兰莪提供专业环氧与聚氨酯地板——自流平、薄片/石英撒播和重载砂浆找平以及修补，每平方英尺RM 22起。",
+ excerpt: "提供专业环氧与聚氨酯地板——自流平、薄片/石英撒播和重载砂浆找平以及修补，每平方英尺RM 22起。",
       metaTitle: "吉隆坡与雪兰莪环氧与聚氨酯地板",
-      metaDesc: "吉隆坡与雪兰莪专业环氧与聚氨酯地板——自流平、薄片/石英撒播和重载砂浆找平以及修补。每平方英尺RM 22起。",
-      content: `环氧地板是车库、阳台、停车棚、办公室和工业空间的首选，因为它坚固、无缝且易于清洁。KL Servis Rumah 在吉隆坡和雪兰莪全境提供专业环氧与聚氨酯地板服务，每平方英尺RM 22起。
+ metaDesc: "专业环氧与聚氨酯地板——自流平、薄片/石英撒播和重载砂浆找平以及修补。每平方英尺RM 22起。",
+ content: `环氧地板是车库、阳台、停车棚、办公室和工业空间的首选，因为它坚固、无缝且易于清洁。 KL Servis Rumah 提供专业环氧与聚氨酯地板服务，每平方英尺RM 22起。
 
 ## 我们提供的环氧地板类型
 
@@ -2724,10 +2726,10 @@ Beri garaj, balkoni, atau ruang komersial anda lantai yang kukuh, tanpa sambunga
     ms: {
       slug: "lantai-epoksi-self-levelling",
       title: "Lantai Epoksi Self-Levelling di KL & Selangor", category: "Lantai",
-      excerpt: "Lantai epoksi self-levelling yang licin, tanpa sambungan dipasang di seluruh KL & Selangor — sesuai untuk garaj, pejabat, balkoni dan ruang pameran, dari RM 22 / kaki persegi.",
+ excerpt: "Lantai epoksi self-levelling yang licin, tanpa sambungan dipasang di seluruh — sesuai untuk garaj, pejabat, balkoni dan ruang pameran, dari RM 22 / kaki persegi.",
       metaTitle: "Lantai Epoksi Self-Levelling di KL & Selangor",
-      metaDesc: "Lantai epoksi self-levelling yang licin dan tanpa sambungan dipasang di KL & Selangor — sesuai untuk garaj, pejabat, balkoni dan ruang pameran. Dari RM 22 / kaki persegi.",
-      content: `Lantai epoksi self-levelling ialah sistem lantai licin, tanpa sambungan, dan tahan lama yang merebak untuk mencipta permukaan rata dan sekata. Ia ialah pilihan popular untuk garaj, car porch, pejabat, balkoni, dan ruang pameran di seluruh Kuala Lumpur dan Selangor. KL Servis Rumah menyediakan lantai epoksi self-levelling profesional, dari RM 22 / kaki persegi.
+ metaDesc: "Lantai epoksi self-levelling yang licin dan tanpa sambungan dipasang untuk kediaman — sesuai untuk garaj, pejabat, balkoni dan ruang pameran. Dari RM 22 / kaki persegi.",
+ content: `Lantai epoksi self-levelling ialah sistem lantai licin, tanpa sambungan, dan tahan lama yang merebak untuk mencipta permukaan rata dan sekata. Ia ialah pilihan popular untuk garaj, car porch, pejabat, balkoni, dan ruang pameran. KL Servis Rumah menyediakan lantai epoksi self-levelling profesional, dari RM 22 / kaki persegi.
 
 ## Mengapa pilih epoksi self-levelling?
 
@@ -2754,10 +2756,10 @@ Beri garaj, pejabat, atau balkoni anda lantai licin, tanpa sambungan, dan tahan 
     zh: {
       slug: "zi-liu-ping-huan-yang-di-ban",
       title: "吉隆坡与雪兰莪自流平环氧地板", category: "地板工程",
-      excerpt: "在吉隆坡与雪兰莪安装平滑无缝的自流平环氧地板——非常适合车库、办公室、阳台和展厅，每平方英尺RM 22起。",
+ excerpt: "安装平滑无缝的自流平环氧地板——非常适合车库、办公室、阳台和展厅，每平方英尺RM 22起。",
       metaTitle: "吉隆坡与雪兰莪自流平环氧地板",
-      metaDesc: "在吉隆坡与雪兰莪安装平滑无缝的自流平环氧地板——非常适合车库、办公室、阳台和展厅。每平方英尺RM 22起。",
-      content: `自流平环氧地板是一种平滑、无缝、耐用的地面系统，会摊开形成平坦均匀的表面。它是吉隆坡和雪兰莪全境车库、停车棚、办公室、阳台和展厅的热门选择。KL Servis Rumah 提供专业自流平环氧地板服务，每平方英尺RM 22起。
+ metaDesc: "安装平滑无缝的自流平环氧地板——非常适合车库、办公室、阳台和展厅。每平方英尺RM 22起。",
+ content: `自流平环氧地板是一种平滑、无缝、耐用的地面系统，会摊开形成平坦均匀的表面。它是车库、停车棚、办公室、阳台和展厅的热门选择。 KL Servis Rumah 提供专业自流平环氧地板服务，每平方英尺RM 22起。
 
 ## 为什么选择自流平环氧地板？
 
@@ -2786,10 +2788,10 @@ Beri garaj, pejabat, atau balkoni anda lantai licin, tanpa sambungan, dan tahan 
     ms: {
       slug: "epoksi-broadcast-flake-kuarza",
       title: "Epoksi Broadcast Flake / Kuarza di KL & Selangor", category: "Lantai",
-      excerpt: "Lantai epoksi broadcast flake atau kuarza yang hiasan dan tahan licin dipasang di seluruh KL & Selangor — sesuai untuk garaj, balkoni dan kawasan lalu lintas tinggi, dari RM 26 / kaki persegi.",
+ excerpt: "Lantai epoksi broadcast flake atau kuarza yang hiasan dan tahan licin dipasang di seluruh — sesuai untuk garaj, balkoni dan kawasan lalu lintas tinggi, dari RM 26 / kaki persegi.",
       metaTitle: "Epoksi Broadcast Flake / Kuarza di KL & Selangor",
-      metaDesc: "Lantai epoksi broadcast flake atau kuarza yang hiasan dan tahan licin dipasang di KL & Selangor — sesuai untuk garaj, balkoni dan kawasan lalu lintas tinggi. Dari RM 26 / kaki persegi.",
-      content: `Lantai epoksi broadcast flake atau kuarza menggabungkan ketahanan dengan kemasan hiasan dan tahan licin. Ia ialah pilihan sangat baik untuk garaj, car porch, balkoni, dan kawasan lalu lintas tinggi di seluruh Kuala Lumpur dan Selangor. KL Servis Rumah menyediakan lantai epoksi broadcast flake dan kuarza profesional, dari RM 26 / kaki persegi.
+ metaDesc: "Lantai epoksi broadcast flake atau kuarza yang hiasan dan tahan licin dipasang untuk kediaman — sesuai untuk garaj, balkoni dan kawasan lalu lintas tinggi. Dari RM 26 / kaki persegi.",
+ content: `Lantai epoksi broadcast flake atau kuarza menggabungkan ketahanan dengan kemasan hiasan dan tahan licin. Ia ialah pilihan sangat baik untuk garaj, car porch, balkoni, dan kawasan lalu lintas tinggi. KL Servis Rumah menyediakan lantai epoksi broadcast flake dan kuarza profesional, dari RM 26 / kaki persegi.
 
 ## Mengapa pilih epoksi broadcast?
 
@@ -2816,10 +2818,10 @@ Gabungkan ketahanan dengan kemasan hiasan dan tahan licin. WhatsApp kami untuk s
     zh: {
       slug: "bao-pian-shi-ying-sa-bo-huan-yang",
       title: "吉隆坡与雪兰莪薄片/石英撒播环氧地板", category: "地板工程",
-      excerpt: "在吉隆坡与雪兰莪安装装饰性、防滑的薄片或石英撒播环氧地板——非常适合车库、阳台和高人流区域，每平方英尺RM 26起。",
+ excerpt: "安装装饰性、防滑的薄片或石英撒播环氧地板——非常适合车库、阳台和高人流区域，每平方英尺RM 26起。",
       metaTitle: "吉隆坡与雪兰莪薄片/石英撒播环氧地板",
-      metaDesc: "在吉隆坡与雪兰莪安装装饰性、防滑的薄片或石英撒播环氧地板——非常适合车库、阳台和高人流区域。每平方英尺RM 26起。",
-      content: `薄片或石英撒播环氧地板结合了耐用性与装饰性、防滑的饰面。它是吉隆坡和雪兰莪全境车库、停车棚、阳台和高人流区域的绝佳选择。KL Servis Rumah 提供专业薄片和石英撒播环氧地板服务，每平方英尺RM 26起。
+ metaDesc: "安装装饰性、防滑的薄片或石英撒播环氧地板——非常适合车库、阳台和高人流区域。每平方英尺RM 26起。",
+ content: `薄片或石英撒播环氧地板结合了耐用性与装饰性、防滑的饰面。它是车库、停车棚、阳台和高人流区域的绝佳选择。 KL Servis Rumah 提供专业薄片和石英撒播环氧地板服务，每平方英尺RM 26起。
 
 ## 为什么选择撒播环氧地板？
 
@@ -2873,7 +2875,7 @@ Gabungkan ketahanan dengan kemasan hiasan dan tahan licin. WhatsApp kami untuk s
 | Diagnosis & pembaikan bocor bumbung | Dari RM 380 |
 | Re-bedding & re-pointing permatang | Dari RM 22 / kaki linier |
 | Pembersihan & penjajaran semula longkang | Dari RM 320 |
-| Kalis air membran torch-on penuh | Dari RM 26 / kaki persegi |
+| Kalis air membran torch-on penuh (dua lapisan, bumbung rata dengan persediaan penuh) | RM 10–20 / kaki persegi |
 
 ## Dapatkan sebut harga pembaikan bumbung
 
@@ -2907,7 +2909,7 @@ Lindungi rumah anda daripada kerosakan bumbung dengan pembaikan dan kalis air pr
 | 屋顶漏水诊断与维修 | RM 380 起 |
 | 屋脊重铺与勾缝 | 每直线英尺 RM 22 起 |
 | 排水沟清洁与校正 | RM 320 起 |
-| 全热熔卷材防水 | 每平方英尺 RM 26 起 |
+| 全热熔卷材防水（双层系统，平屋顶含完整基层处理） | 每平方英尺 RM 10–20 |
 
 ## 获取屋顶维修报价
 
@@ -2918,10 +2920,10 @@ Lindungi rumah anda daripada kerosakan bumbung dengan pembaikan dan kalis air pr
     ms: {
       slug: "diagnosis-dan-pembaikan-bocor-bumbung",
       title: "Diagnosis & Pembaikan Bocor Bumbung di KL & Selangor", category: "Pembaikan Bumbung",
-      excerpt: "Cari dan baiki punca bocor bumbung anda di seluruh KL & Selangor — diagnosis profesional jubin, permatang, flashing dan longkang, dengan pembaikan bersasar dari RM 380.",
+ excerpt: "Cari dan baiki punca bocor bumbung anda di seluruh — diagnosis profesional jubin, permatang, flashing dan longkang, dengan pembaikan bersasar dari RM 380.",
       metaTitle: "Diagnosis & Pembaikan Bocor Bumbung di KL & Selangor",
-      metaDesc: "Cari dan baiki punca bocor bumbung anda di KL & Selangor — diagnosis profesional jubin, permatang, flashing dan longkang, dengan pembaikan bersasar. Dari RM 380.",
-      content: `Bumbung bocor merosakkan siling, dinding, penebat, dan juga struktur dari masa ke masa. KL Servis Rumah menyediakan diagnosis dan pembaikan bocor bumbung profesional di seluruh Kuala Lumpur dan Selangor, dari RM 380.
+ metaDesc: "Cari dan baiki punca bocor bumbung anda dengan diagnosis profesional jubin, permatang, flashing dan longkang, dengan pembaikan bersasar. Dari RM 380.",
+ content: `Bumbung bocor merosakkan siling, dinding, penebat, dan juga struktur dari masa ke masa. KL Servis Rumah menyediakan diagnosis dan pembaikan bocor bumbung profesional dari RM 380.
 
 ## Mengapa bocor bumbung sukar ditemui
 
@@ -2946,10 +2948,10 @@ Jika bumbung anda bocor, diagnosis yang betul mencari punca dan pembaikan bersas
     zh: {
       slug: "wu-ding-lou-shui-jian-ce-yu-xiu-fu",
       title: "吉隆坡与雪兰莪屋顶漏水诊断与维修", category: "屋顶维修",
-      excerpt: "在吉隆坡与雪兰莪找到并修复屋顶漏水来源——对瓦片、屋脊、防水板和排水沟进行专业诊断，针对性维修RM 380起。",
+ excerpt: "找到并修复屋顶漏水来源——对瓦片、屋脊、防水板和排水沟进行专业诊断，针对性维修RM 380起。",
       metaTitle: "吉隆坡与雪兰莪屋顶漏水诊断与维修",
-      metaDesc: "在吉隆坡与雪兰莪找到并修复屋顶漏水来源——对瓦片、屋脊、防水板和排水沟进行专业诊断，针对性维修。RM 380起。",
-      content: `屋顶漏水会随时间损坏天花板、墙壁、保温层甚至结构。KL Servis Rumah 在吉隆坡和雪兰莪全境提供专业屋顶漏水诊断与维修服务，RM 380起。
+ metaDesc: "找到并修复屋顶漏水来源——对瓦片、屋脊、防水板和排水沟进行专业诊断，针对性维修。RM 380起。",
+ content: `屋顶漏水会随时间损坏天花板、墙壁、保温层甚至结构。 KL Servis Rumah 提供专业屋顶漏水诊断与维修服务，RM 380起。
 
 ## 为什么屋顶漏水难以发现
 
@@ -2976,10 +2978,10 @@ Jika bumbung anda bocor, diagnosis yang betul mencari punca dan pembaikan bersas
     ms: {
       slug: "re-bedding-dan-re-pointing-permatang",
       title: "Re-Bedding & Re-Pointing Permatang di KL & Selangor", category: "Pembaikan Bumbung",
-      excerpt: "Segel semula jubin permatang bumbung yang retak atau longgar untuk menghentikan bocor di seluruh KL & Selangor — re-bedding dan re-pointing permatang profesional, dari RM 22 / kaki linier.",
+ excerpt: "Segel semula jubin permatang bumbung yang retak atau longgar untuk menghentikan bocor di seluruh — re-bedding dan re-pointing permatang profesional, dari RM 22 / kaki linier.",
       metaTitle: "Re-Bedding & Re-Pointing Permatang di KL & Selangor",
-      metaDesc: "Segel semula jubin permatang bumbung yang retak atau longgar untuk menghentikan bocor di KL & Selangor — re-bedding dan re-pointing permatang profesional. Dari RM 22 / kaki linier.",
-      content: `Permatang ialah titik tertinggi bumbung anda — dan salah satu tempat paling biasa bocor bermula. Apabila mortar antara jubin permatang retak atau hanyut, air boleh masuk. Re-bedding dan re-pointing permatang menyegel semula permatang untuk menghentikan bocor. KL Servis Rumah menyediakan perkhidmatan ini di seluruh Kuala Lumpur dan Selangor, dari RM 22 / kaki linier.
+ metaDesc: "Segel semula jubin permatang bumbung yang retak atau longgar untuk menghentikan kebocoran — re-bedding dan re-pointing permatang profesional. Dari RM 22 / kaki linier.",
+ content: `Permatang ialah titik tertinggi bumbung anda — dan salah satu tempat paling biasa bocor bermula. Apabila mortar antara jubin permatang retak atau hanyut, air boleh masuk. Re-bedding dan re-pointing permatang menyegel semula permatang untuk menghentikan bocor. KL Servis Rumah menyediakan perkhidmatan ini dari RM 22 / kaki linier.
 
 ## Apa itu re-bedding & re-pointing permatang?
 
@@ -3010,10 +3012,10 @@ Hentikan bocor bumbung di punca dengan re-bedding dan re-pointing permatang prof
     zh: {
       slug: "wu-ji-zhong-pu-yu-gou-feng",
       title: "吉隆坡与雪兰莪屋脊重铺与勾缝", category: "屋顶维修",
-      excerpt: "重新密封开裂或松动的屋顶屋脊瓦以阻止漏水——在吉隆坡与雪兰莪提供专业屋脊重铺与勾缝，每直线英尺RM 22起。",
+ excerpt: "重新密封开裂或松动的屋顶屋脊瓦以阻止漏水——提供专业屋脊重铺与勾缝，每直线英尺RM 22起。",
       metaTitle: "吉隆坡与雪兰莪屋脊重铺与勾缝",
       metaDesc: "重新密封开裂或松动的屋顶屋脊瓦以阻止漏水——专业屋脊重铺与勾缝，每直线英尺RM 22起。",
-      content: `屋脊是您屋顶的最高点——也是最常见的漏水起始点之一。当屋脊瓦之间的灰浆开裂或被冲走时，水就会进入。屋脊重铺与勾缝可重新密封屋脊以阻止漏水。KL Servis Rumah 在吉隆坡和雪兰莪全境提供此项服务，每直线英尺RM 22起。
+ content: `屋脊是您屋顶的最高点——也是最常见的漏水起始点之一。当屋脊瓦之间的灰浆开裂或被冲走时，水就会进入。屋脊重铺与勾缝可重新密封屋脊以阻止漏水。 KL Servis Rumah 提供此项服务，每直线英尺RM 22起。
 
 ## 什么是屋脊重铺与勾缝？
 
@@ -3049,9 +3051,9 @@ Hentikan bocor bumbung di punca dengan re-bedding dan re-pointing permatang prof
       slug: "harga-servis-aircond-malaysia-2026",
       title: "Harga Servis Aircond Malaysia 2026: Panduan Harga Lengkap",
       category: "Aircond",
-      excerpt: "Servis asas dari RM 129, cucian kimia dari RM 156, overhaul dari RM 286 dan pemasangan dari RM 259 — senarai harga aircond KL & Selangor yang lengkap, beserta apa yang disertakan setiap servis.",
+      excerpt: "Servis asas dari RM 129, cucian kimia dari RM 156, overhaul dari RM 286 dan pemasangan dari RM 259 — senarai harga aircond yang lengkap, beserta apa yang disertakan setiap servis.",
       metaTitle: "Harga Servis Aircond Malaysia 2026 — Panduan Harga Lengkap",
-      metaDesc: "Senarai harga servis aircond 2026 yang lengkap untuk KL & Selangor. Servis asas dari RM 129, cucian kimia dari RM 156, overhaul dari RM 286, pemasangan dari RM 259.",
+      metaDesc: "Senarai harga servis aircond 2026 yang lengkap. Servis asas dari RM 129, cucian kimia dari RM 156, overhaul dari RM 286, pemasangan dari RM 259.",
       content: `Setiap harga aircond di bawah adalah harga permulaan minimum, bukan angka tetap. Kos sebenar bergantung pada sifat dan skop kerja anda, dan pasukan teknikal kami mengesahkan harga akhir selepas lawatan tapak atau selepas menyemak foto anda.
 
 ## Pembersihan — Unit Dinding
@@ -3086,9 +3088,9 @@ Lihat [halaman servis aircond](/ms/services/aircon) kami untuk pecahan penuh dan
       slug: "aircon-service-price-malaysia-2026",
       title: "马来西亚空调保养价格 2026：完整价格指南",
       category: "空调",
-      excerpt: "基本保养从 RM 129 起、化学清洗从 RM 156 起、大修从 RM 286 起、安装从 RM 259 起——吉隆坡与雪兰莪完整空调价格表，附每项服务内容。",
+      excerpt: "基本保养从 RM 129 起、化学清洗从 RM 156 起、大修从 RM 286 起、安装从 RM 259 起——完整空调价格表，附每项服务内容。",
       metaTitle: "马来西亚空调保养价格 2026 — 完整价格指南",
-      metaDesc: "吉隆坡与雪兰莪 2026 完整空调保养价格表。基本保养从 RM 129 起、化学清洗从 RM 156 起、大修从 RM 286 起、安装从 RM 259 起。",
+      metaDesc: "2026 完整空调保养价格表。基本保养从 RM 129 起、化学清洗从 RM 156 起、大修从 RM 286 起、安装从 RM 259 起。",
       content: `以下所有空调价格都是最低起价，而非固定价。实际费用取决于您工程的性质与范围，我们的技术团队会在现场勘查或查看您的照片后确认最终价格。
 
 ## 清洁 — 挂壁机
@@ -3127,7 +3129,7 @@ Lihat [halaman servis aircond](/ms/services/aircon) kami untuk pecahan penuh dan
       category: "Aircond",
       excerpt: "Cucian kimia membersihkan gegelung dan blower tanpa menanggalkan unit; overhaul membuka unit sepenuhnya. Beginilah cara memilih yang sesuai untuk aircond dan bajet anda.",
       metaTitle: "Cucian Kimia vs Overhaul Kimia — Servis Aircond Mana?",
-      metaDesc: "Cucian kimia vs overhaul kimia untuk aircond anda di KL & Selangor. Bandingkan kos, proses dan bila setiap satu adalah penyelesaian yang betul. Cucian kimia dari RM 156, overhaul dari RM 286.",
+ metaDesc: "Cucian kimia vs overhaul kimia untuk aircond anda. Bandingkan kos, proses dan bila setiap satu adalah penyelesaian yang betul. Cucian kimia dari RM 156, overhaul dari RM 286.",
       content: `Memilih antara cucian kimia dan overhaul kimia bergantung kepada sejauh mana masalahnya.
 
 ## Apa yang Cucian Kimia Lakukan
@@ -3155,7 +3157,7 @@ Kedua-duanya dilindungi jaminan kerja 1 bulan kami. Bandingkan harga penuh di [h
       category: "空调",
       excerpt: "化学清洗无需拆机即可清洁蒸发器和风轮；大修则整机拆下。以下是如何为您的空调和预算选择正确方案。",
       metaTitle: "化学清洗 vs 化学大修 — 选哪种空调保养？",
-      metaDesc: "吉隆坡与雪兰莪空调的化学清洗 vs 化学大修。对比费用、流程以及各自适用的场景。化学清洗从 RM 156 起，大修从 RM 286 起。",
+ metaDesc: "空调的化学清洗 vs 化学大修。对比费用、流程以及各自适用的场景。化学清洗从 RM 156 起，大修从 RM 286 起。",
       content: `选择化学清洗还是化学大修，取决于问题的严重程度。
 
 ## 化学清洗做什么
@@ -3185,7 +3187,7 @@ Kedua-duanya dilindungi jaminan kerja 1 bulan kami. Bandingkan harga penuh di [h
       category: "Aircond",
       excerpt: "R22 ialah RM 2.50 setiap PSI, R410A dan R32 ialah RM 3.00 setiap PSI. Ketahui cara top-up gas dikenakan, mengapa pemeriksaan kebocoran penting, dan bila top-up bukan penyelesaian sebenar.",
       metaTitle: "Panduan Top-Up Gas Aircond — Harga R22, R410A & R32",
-      metaDesc: "Harga top-up gas aircond di Malaysia: R22 RM 2.50/PSI, R410A RM 3.00/PSI, R32 RM 3.00/PSI. Cara caj dikira dan mengapa pemeriksaan kebocoran sentiasa disertakan.",
+ metaDesc: "Harga top-up gas aircond : R22 RM 2.50/PSI, R410A RM 3.00/PSI, R32 RM 3.00/PSI. Cara caj dikira dan mengapa pemeriksaan kebocoran sentiasa disertakan.",
       content: `Top-up gas ialah salah satu servis aircond yang paling kerap disalahfahami, jadi beginilah cara ia berfungsi.
 
 ## Harga Gas Setiap PSI
@@ -3212,7 +3214,7 @@ Tempah top-up gas atau diagnosis di [halaman servis aircond](/ms/services/aircon
       category: "空调",
       excerpt: "R22 为每 PSI RM 2.50，R410A 与 R32 为每 PSI RM 3.00。了解加雪种如何收费、为何检漏很重要，以及何时加雪种并非真正的解决方案。",
       metaTitle: "空调加雪种指南 — R22、R410A 与 R32 价格",
-      metaDesc: "马来西亚空调加雪种价格：R22 每 PSI RM 2.50、R410A 每 PSI RM 3.00、R32 每 PSI RM 3.00。计费方式及为何始终包含检漏。",
+ metaDesc: "空调加雪种价格：R22 每 PSI RM 2.50、R410A 每 PSI RM 3.00、R32 每 PSI RM 3.00。计费方式及为何始终包含检漏。",
       content: `加雪种是最常被误解的空调服务之一，以下是它的真实运作方式。
 
 ## 每 PSI 雪种价格
@@ -3241,7 +3243,7 @@ Tempah top-up gas atau diagnosis di [halaman servis aircond](/ms/services/aircon
       category: "Aircond",
       excerpt: "Pemasangan unit dinding dari RM 259, kaset siling dari RM 377. Beginilah apa yang disertakan — dan mengapa unit aircond itu sendiri bukan sebahagian daripada harga.",
       metaTitle: "Kos Pemasangan Aircond Malaysia 2026 — Apa Yang Disertakan",
-      metaDesc: "Kos pemasangan aircond di KL & Selangor: unit dinding dari RM 259, kaset siling dari RM 377. Pemasangan sahaja — unit tidak termasuk. Paip tembaga 7 kaki disertakan.",
+ metaDesc: "Kos pemasangan aircond : unit dinding dari RM 259, kaset siling dari RM 377. Pemasangan sahaja — unit tidak termasuk. Paip tembaga 7 kaki disertakan.",
       content: `Harga pemasangan yang anda lihat adalah untuk pemasangan sahaja — unit aircond tidak termasuk, dan anda membekalkan unit sendiri.
 
 ## Harga Pemasangan
@@ -3273,7 +3275,7 @@ Lihat pecahan penuh di [halaman servis aircond](/ms/services/aircon) kami.`
       category: "空调",
       excerpt: "挂壁机安装从 RM 259 起、天花卡式从 RM 377 起。以下是具体包含内容——以及为何空调主机本身不计入价格。",
       metaTitle: "马来西亚空调安装费用 2026 — 包含哪些内容",
-      metaDesc: "吉隆坡与雪兰莪空调安装费用：挂壁机从 RM 259 起、天花卡式从 RM 377 起。仅含安装——不含主机。含 7 英尺铜管。",
+ metaDesc: "空调安装费用：挂壁机从 RM 259 起、天花卡式从 RM 377 起。仅含安装——不含主机。含 7 英尺铜管。",
       content: `您看到的价格仅为安装费——空调主机不包含在内，主机由您自备。
 
 ## 安装价格
@@ -3437,7 +3439,7 @@ Khusus untuk car porch, polikarbonat tinted, ACP dan metal deck berinsulasi iala
 
 ## Apa yang menjejaskan harga awning
 
-KL Servis Rumah menerbitkan harga mula minimum untuk setiap skop awning — awning kecil dari RM 380, kadar bahan dari RM 18–60 sekaki persegi mengikut bahan, dan bidai luar dari RM 15 sekaki persegi — tetapi angka akhir disahkan mengikut projek kerana setiap tapak berbeza. Faktor kos utama:
+ KL Servis Rumah menerbitkan harga mula minimum untuk setiap skop awning — awning kecil dari RM 380, kadar bahan dari RM 18–60 sekaki persegi mengikut bahan, dan bidai luar dari RM 15 sekaki persegi — tetapi angka akhir disahkan mengikut projek kerana setiap tapak berbeza. Faktor kos utama:
 
 - Lebar, unjuran dan jumlah kawasan yang dilindungi
 - Bahan bumbung dan profil lembaran atau panel (tint, twin-wall, berinsulasi)
@@ -3551,7 +3553,7 @@ ACP 雨棚使用坚硬的铝面复合板，呈现干净、现代、不透光的�
 
 ## 雨棚价格受什么影响
 
-KL Servis Rumah 为每项雨棚工程公布最低起步价——小型雨棚从 RM 380 起、材料价按材料每平方尺从 RM 18–60 起、户外卷帘每平方尺从 RM 15 起——但最终价格仍按项目确认，因为每个现场都不同。主要成本因素包括：
+ KL Servis Rumah 为每项雨棚工程公布最低起步价——小型雨棚从 RM 380 起、材料价按材料每平方尺从 RM 18–60 起、户外卷帘每平方尺从 RM 15 起——但最终价格仍按项目确认，因为每个现场都不同。主要成本因素包括：
 
 - 宽度、悬挑和总覆盖面积
 - 屋面材料和板材型号（有色、中空、保温）
@@ -3757,9 +3759,9 @@ KL Servis Rumah 在吉隆坡与雪兰莪测量、加工并安装[车棚雨棚](/
     ms: {
       slug: "bagaimana-harga-awning-dikira-di-malaysia",
       title: "Bagaimana Harga Awning Dikira di Malaysia", category: "Awning",
-      excerpt: "Harga awning di Malaysia bermula dari harga minimum yang diterbitkan — awning kecil dari RM 380, kadar bahan dari RM 18–60 sekaki persegi — dengan angka akhir disebut mengikut projek. Panduan ini mengupas lapan faktor kos — saiz, bahan, rangka, akses, saliran, pembongkaran dan lagi — serta apa yang perlu dihantar untuk sebut harga tepat.",
+ excerpt: "Harga awning di bermula dari harga minimum yang diterbitkan — awning kecil dari RM 380, kadar bahan dari RM 18–60 sekaki persegi — dengan angka akhir disebut mengikut projek. Panduan ini mengupas lapan faktor kos — saiz, bahan, rangka, akses, saliran, pembongkaran dan lagi — serta apa yang perlu dihantar untuk sebut harga tepat.",
       metaTitle: "Bagaimana Harga Awning Dikira di Malaysia",
-      metaDesc: "Harga awning di Malaysia bermula dari RM 380 (bahan dari RM 18 sekaki persegi). Kenali lapan faktor kos — saiz, bahan, rangka, akses, saliran, pembongkaran — dan cara mendapatkan sebut harga tepat.",
+ metaDesc: "Harga awning di bermula dari RM 380 (bahan dari RM 18 sekaki persegi). Kenali lapan faktor kos — saiz, bahan, rangka, akses, saliran, pembongkaran — dan cara mendapatkan sebut harga tepat.",
       content: `Cari "harga awning Malaysia" dan anda akan jumpa angka per kaki persegi di merata tempat — tetapi jarang penjelasan apa yang termasuk dalam angka itu. Sebenarnya, kerja awning disebut harga mengikut projek: dua awning bersaiz sama boleh berbeza harga bergantung pada bahan, rangka, akses dan saliran.
 
 Panduan ini menerangkan bagaimana sebut harga awning disusun, apa yang menggerakkan harga, dan maklumat tepat yang perlu dihantar supaya sebut harga anda tepat dari kali pertama. KL Servis Rumah memasang [awning tersuai di seluruh KL & Selangor](/ms/services/awning-installation); setiap sebut harga kami adalah khusus projek dan berperincian.
@@ -3779,9 +3781,9 @@ Harga awning di Malaysia disebut mengikut projek kerana lapan pemboleh ubah meng
 
 Kadar umum yang diterbitkan tidak dapat mengambil kira semua ini — sebab itulah kami menyebut harga mengikut projek.
 
-## Julat kadar pasaran yang diterbitkan (untuk bajet)
+## Julat harga rujukan (untuk bajet)
 
-Kontraktor dan panduan harga di KL/Selangor lazimnya menerbitkan julat pemasangan anggaran seperti berikut:
+Julat pemasangan anggaran adalah seperti berikut:
 
 | Sistem | Julat pasaran diterbitkan |
 | --- | --- |
@@ -3792,7 +3794,7 @@ Kontraktor dan panduan harga di KL/Selangor lazimnya menerbitkan julat pemasanga
 | Kaca tempered | RM 60–250 sekaki persegi |
 | Retractable bermotor | RM 150–400+ sekaki persegi |
 
-Julat di atas ialah rujukan pasaran yang diterbitkan oleh kontraktor awning dan panduan harga KL/Selangor (2024–2026) — bukan sebut harga kami. Dua awning bersaiz sama masih boleh berbeza ketara mengikut kualiti rangka, profil kepingan, akses dan saliran; sebab itulah setiap sebut harga KL Servis Rumah kekal khusus projek dan diperincikan.
+Julat di atas ialah rujukan harga (2024–2026), bukan sebut harga kami. Dua awning bersaiz sama masih boleh berbeza ketara mengikut kualiti rangka, profil kepingan, akses dan saliran; sebab itulah setiap sebut harga KL Servis Rumah kekal khusus projek dan diperincikan.
 
 ## Lapan faktor kos diterangkan
 
@@ -3867,9 +3869,9 @@ Hantar lokasi, foto dan dimensi anggaran anda di WhatsApp dan kami akan menyedia
     zh: {
       slug: "yu-peng-jia-ge-ru-he-ji-suan-ma-lai-xi-ya",
       title: "马来西亚雨棚价格如何计算", category: "雨棚",
-      excerpt: "马来西亚的雨棚从公布的起步价开始——小型雨棚从 RM 380 起、材料价每平方尺从 RM 18–60 起——最终价格按项目报价。本文拆解八大成本因素——面积、材料、骨架、进场、排水、拆旧等——以及如何一次就拿到准确的分项报价。",
+ excerpt: "的雨棚从公布的起步价开始——小型雨棚从 RM 380 起、材料价每平方尺从 RM 18–60 起——最终价格按项目报价。本文拆解八大成本因素——面积、材料、骨架、进场、排水、拆旧等——以及如何一次就拿到准确的分项报价。",
       metaTitle: "马来西亚雨棚价格如何计算",
-      metaDesc: "马来西亚雨棚从 RM 380 起（材料价每平方尺从 RM 18 起）。了解八大成本因素——面积、材料、骨架、进场、排水与拆旧——以及如何获得准确报价。",
+ metaDesc: "雨棚从 RM 380 起（材料价每平方尺从 RM 18 起）。了解八大成本因素——面积、材料、骨架、进场、排水与拆旧——以及如何获得准确报价。",
       content: `搜索"马来西亚雨棚价格"，到处都能看到每平方英尺的报价——却很少有人解释这些数字包含什么。实际上，雨棚工程按项目报价：同样大小的两个雨棚，因材料、骨架、进场条件和排水不同，价格可能相差明显。
 
 本文解释雨棚报价单是如何构成的、哪些因素影响价格，以及第一次询价就拿到准确报价需要准备什么。KL Servis Rumah 在吉隆坡与雪兰莪安装[定制雨棚](/zh/services/awning-installation)；我们发出的每份报价单都针对具体项目并列明细项。
@@ -3891,7 +3893,7 @@ Hantar lokasi, foto dan dimensi anggaran anda di WhatsApp dan kami akan menyedia
 
 ## 公开市场价格区间（预算参考）
 
-吉隆坡/雪兰莪的承包商与价格指南通常公布以下安装参考区间：
+以下为安装参考区间：
 
 | 系统 | 公开市场区间 |
 | --- | --- |
@@ -3902,7 +3904,7 @@ Hantar lokasi, foto dan dimensi anggaran anda di WhatsApp dan kami akan menyedia
 | 钢化玻璃 | 每平方尺 RM 60–250 |
 | 电动伸缩雨棚 | 每平方尺 RM 150–400 起 |
 
-以上区间为吉隆坡/雪兰莪雨棚承包商与价格指南公开发布的行情参考（2024–2026）——并非我们的报价。同样尺寸的两个雨棚，仍会因骨架质量、板材型材、施工通道与排水而价格差异很大；因此 KL Servis Rumah 的每份报价始终保持按项目、分项列明。
+以上区间为参考行情（2024–2026），并非我们的报价。同样尺寸的两个雨棚，仍会因骨架质量、板材型材、施工通道与排水而价格差异很大；因此 KL Servis Rumah 的每份报价始终保持按项目、分项列明。
 
 ## 八大成本因素详解
 
@@ -4089,7 +4091,7 @@ Ketahanan lebih bergantung pada saiz profil rangka, kemasan anti-karat, keceruna
 
 ### Boleh anda pasang awning di balkoni kondominium?
 
-Selalunya ya, tertakluk pada peraturan bangunan anda. Kebanyakan JMB/MC mempunyai garis panduan untuk awning balkoni — unjuran, warna dan kadangkala jenis yang dibenarkan . Semak dengan pejabat pengurusan anda dahulu; kami boleh membekalkan skop, dimensi dan spesifikasi untuk perbincangan anda dengan pengurusan.
+Selalunya ya, tertakluk pada peraturan bangunan anda. Kebanyakan JMB/MC mempunyai garis panduan untuk awning balkoni — unjuran, warna dan kadangkala jenis yang dibenarkan. Semak dengan pejabat pengurusan anda dahulu; kami boleh membekalkan skop, dimensi dan spesifikasi untuk perbincangan anda dengan pengurusan.
 
 ## Dapatkan cadangan awning untuk rumah anda
 

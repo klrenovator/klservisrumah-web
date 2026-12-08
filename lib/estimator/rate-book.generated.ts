@@ -40,7 +40,7 @@ export const RATES = {
     "reskimSqft": 8,
     "partitionSqft": 11,
     "repairMinimum": 450,
-    "installPublished": 10,
+    "installPublished": 14,
     "repairBand": {
       "low": 180,
       "high": 1500
@@ -60,10 +60,10 @@ export const RATES = {
       "high": 500
     },
     "leakDiagnosis": 380,
-    "drain": 180,
+    "drain": 380,
     "drainBand": {
-      "low": 150,
-      "high": 500
+      "low": 380,
+      "high": 700
     },
     "fixtureInstall": 150,
     "heaterService": 180,
@@ -75,11 +75,11 @@ export const RATES = {
     "puPoint": 380,
     "puBand": {
       "low": 80,
-      "high": 350
+      "high": 250
     },
     "bathroom": 1000,
     "bathroomBand": {
-      "low": 800,
+      "low": 1000,
       "high": 3500
     },
     "bathroomHackBand": {
@@ -96,8 +96,8 @@ export const RATES = {
     "callOut": 280,
     "tvMount": 280,
     "tvBand": {
-      "low": 80,
-      "high": 300
+      "low": 150,
+      "high": 500
     },
     "generalBand": {
       "low": 60,
@@ -124,7 +124,7 @@ export const PRICE_LABELS = {
   "plasterCeiling.cove": "From RM 22 / sq ft",
   "plasterCeiling.reskim": "From RM 8 / sq ft",
   "plumbing.leak": "From RM 380",
-  "plumbing.drain": "From RM 180",
+  "plumbing.drain": "From RM 380",
   "plumbing.fixture": "From RM 150",
   "waterHeater.repair": "From RM 180",
   "waterHeater.instant": "From RM 350",
@@ -193,9 +193,9 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
       },
       {
         "name": "Condo & Apartment Painting",
-        "amount": 450,
+        "amount": 650,
         "unit": "room",
-        "published": "From RM 450 / room",
+        "published": "From RM 650 / room",
         "desc": "Full interior painting for condominiums and apartments, including walls, ceilings, and feature areas, with lift access planning and furniture protection."
       }
     ],
@@ -237,9 +237,9 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
       },
       {
         "name": "Drain Unclogging & Cleaning",
-        "amount": 180,
+        "amount": 380,
         "unit": "job",
-        "published": "From RM 180",
+        "published": "From RM 380",
         "desc": "Clearing stubborn hair, grease, and debris blockages in kitchen drains, floor traps, and toilets."
       },
       {
@@ -292,9 +292,9 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
       },
       {
         "name": "Plaster Ceiling Installation",
-        "amount": 10,
+        "amount": 14,
         "unit": "sqft",
-        "published": "From RM 10 / sq ft",
+        "published": "From RM 14 / sq ft",
         "desc": "Elegant flat, tiered, or L-box plaster ceiling setups with custom cutout channels for downlights."
       },
       {
@@ -338,9 +338,9 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
       },
       {
         "name": "Toilet Waterproofing",
-        "amount": 900,
+        "amount": 1000,
         "unit": "job",
-        "published": "From RM 900",
+        "published": "From RM 1,000",
         "desc": "Toilet and WC floor and wall waterproofing with slope correction, corner reinforcement and 48-hour ponding test."
       },
       {
@@ -548,9 +548,9 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
       },
       {
         "name": "Additional Power Points",
-        "amount": 150,
+        "amount": 350,
         "unit": "point",
-        "published": "From RM 150 / point",
+        "published": "From RM 350 / point",
         "desc": "Extra 13A sockets during renovation — living, bedroom, study and kitchen island points on existing or new circuits."
       },
       {
@@ -696,9 +696,9 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
       },
       {
         "name": "Wall Tiling Installation",
-        "amount": 16,
+        "amount": 18,
         "unit": "sqft",
-        "published": "From RM 16 / sq ft",
+        "published": "From RM 18 / sq ft",
         "desc": "Kitchen splashback, bathroom wall, and feature wall tiling with straight or brick-bond patterns."
       },
       {
@@ -710,16 +710,16 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
       },
       {
         "name": "Porcelain Tiles Installation",
-        "amount": 16,
+        "amount": 18,
         "unit": "sqft",
-        "published": "From RM 16 / sq ft",
+        "published": "From RM 18 / sq ft",
         "desc": "Homogeneous porcelain tiles in matte, glossy, wood-look and stone-look finishes with rectified edges."
       },
       {
         "name": "Ceramic Tiles Installation",
-        "amount": 14,
+        "amount": 18,
         "unit": "sqft",
-        "published": "From RM 14 / sq ft",
+        "published": "From RM 18 / sq ft",
         "desc": "Ceramic wall and floor tiles for bathrooms, kitchens and balconies with colour-matched grout."
       },
       {
@@ -779,16 +779,16 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
       },
       {
         "name": "False Ceiling Installation",
-        "amount": 10,
+        "amount": 14,
         "unit": "sqft",
-        "published": "From RM 10 / sq ft",
+        "published": "From RM 14 / sq ft",
         "desc": "General false ceiling for homes and offices with GI frame and moisture-resistant boards."
       },
       {
         "name": "Gypsum Ceiling",
-        "amount": 10,
+        "amount": 14,
         "unit": "sqft",
-        "published": "From RM 10 / sq ft",
+        "published": "From RM 14 / sq ft",
         "desc": "Gypsum board ceiling with fire-rated and moisture-resistant options from Knauf, BNBM, Gyproc."
       },
       {
@@ -828,9 +828,9 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
       },
       {
         "name": "Skim Coat & Wall Plastering",
-        "amount": 5,
+        "amount": 7,
         "unit": "sqft",
-        "published": "From RM 5 / sq ft",
+        "published": "From RM 7 / sq ft",
         "desc": "Glass-smooth skim coating and wall plastering for paint-ready finish and crack repair."
       },
       {
@@ -896,30 +896,30 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
       },
       {
         "name": "Laminate Flooring Install",
-        "amount": 11,
+        "amount": 18,
         "unit": "sqft",
-        "published": "From RM 11 / sq ft",
+        "published": "From RM 18 / sq ft",
         "desc": "Budget-friendly HDF laminate with wood-look finish, AC4–AC5 wear rating for residential traffic."
       },
       {
         "name": "Luxury Vinyl Plank (LVP) Install",
-        "amount": 16,
+        "amount": 18,
         "unit": "sqft",
-        "published": "From RM 16 / sq ft",
+        "published": "From RM 18 / sq ft",
         "desc": "100% waterproof LVP with realistic wood grain, perfect for wet kitchens, bathrooms, and basement."
       },
       {
         "name": "Vinyl Flooring Installation",
-        "amount": 12,
+        "amount": 18,
         "unit": "sqft",
-        "published": "From RM 12 / sq ft",
+        "published": "From RM 18 / sq ft",
         "desc": "Sheet or plank vinyl flooring for wet areas, kitchens and commercial spaces with welded seams."
       },
       {
         "name": "Floor Tile Installation",
-        "amount": 14,
+        "amount": 18,
         "unit": "sqft",
-        "published": "From RM 14 / sq ft",
+        "published": "From RM 18 / sq ft",
         "desc": "Porcelain, ceramic, large format and mosaic tile installation for new builds and renovations."
       },
       {
@@ -931,9 +931,9 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
       },
       {
         "name": "Porcelain & Ceramic Tiles",
-        "amount": 16,
+        "amount": 18,
         "unit": "sqft",
-        "published": "From RM 16 / sq ft",
+        "published": "From RM 18 / sq ft",
         "desc": "Supply and install homogeneous porcelain and ceramic tiles in matte, glossy or wood-look finishes."
       },
       {
@@ -989,7 +989,7 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
         "amount": 38,
         "unit": "sqft",
         "published": "From RM 38 / sq ft",
-        "desc": "5–10mm trowel-applied epoxy mortar for warehouses, factories, and forklift traffic zones."
+        "desc": "5–10mm trowel-applied epoxy mortar for warehouses, factories, and forift traffic zones."
       },
       {
         "name": "Epoxy Floor Repair & Recoating",
@@ -1275,7 +1275,7 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
         "amount": 180,
         "unit": "job",
         "published": "From RM 180",
-        "desc": "Non-destructive entry to your home or room during lockout, with proof of ownership. Available same-day within KL & Selangor."
+        "desc": "Non-destructive entry to your home or room during lockout, with proof of ownership. Available same-day."
       }
     ],
     "quoteOnly": []
@@ -1628,16 +1628,16 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
       },
       {
         "name": "Bathroom Tiling",
-        "amount": 16,
+        "amount": 18,
         "unit": "sqft",
-        "published": "From RM 16 / sq ft",
+        "published": "From RM 18 / sq ft",
         "desc": "Bathroom wall and floor tiling with straight, brick-bond or herringbone patterns, epoxy grout."
       },
       {
         "name": "Bathroom Waterproofing",
-        "amount": 1200,
+        "amount": 1000,
         "unit": "job",
-        "published": "From RM 1,200",
+        "published": "From RM 1,000",
         "desc": "Cementitious membrane, 3 coats, with 24–48 hour ponding test and warranty. No-hack PU injection also available."
       },
       {

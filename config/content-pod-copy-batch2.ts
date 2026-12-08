@@ -74,7 +74,7 @@ export const brandCopy: Record<string, Batch2PodCopy> = {
       { q: "Which Joven model suits a condo bathroom?", a: "For a single shower point, the Joven instant range on a 20A dedicated circuit works well — for a bathtub or rain shower needing higher flow, a storage model sized to your draw pattern is the better fit." },
       { q: "Is Joven safer than other brands?", a: "Joven's built-in ELCB and thermal cutout are standard across their range, matching the safety features of Jumbo, Panasonic and Rinnai — correct wiring matters more than the brand badge." },
       { q: "Why does my Joven heater trip the breaker?", a: "Usually a failing heating element or a shared circuit that is under-rated — Joven instant heaters need a dedicated 20A circuit, and sharing it with other appliances causes nuisance tripping." },
-      { q: "How often should a Joven heater be descaled?", a: "In hard-water areas of Klang Valley, annually — scale builds on the element, reduces efficiency and eventually causes premature failure, which a RM 80–120 descale visit prevents." }
+      { q: "How often should a Joven heater be descaled?", a: "Annually in hard-water areas — scale builds on the element, reduces efficiency and eventually causes premature failure, which a RM 80–120 descale visit prevents." }
     ]
   },
   "rinnai-water-heater-installation": {

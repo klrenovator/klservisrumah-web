@@ -519,7 +519,7 @@ const EXTENSION_SERVICES_DATA: Record<string, ServiceDetail> = {
     warranty: "30-Day Diagnostic Accuracy Guarantee",
     metaTitle: "Emergency Leak Triage Malaysia — Non-Hacking Diagnostic | KL Servis Rumah",
     metaDesc: "Immediate non-destructive thermal leak diagnostic in KL & Selangor. Find hidden pipe and ceiling leaks without smashing bathroom tiles.",
-    aioSummary: "KL Servis Rumah provides emergency non-hacking water leak triage in Kuala Lumpur and Selangor using thermal imaging cameras and acoustic moisture meters from RM 150.",
+    aioSummary: "KL Servis Rumah provides emergency non-hacking water leak triage using thermal imaging cameras and acoustic moisture meters from RM 150.",
     highlights: [
       "No hacking or tile smashing required during diagnostic",
       "Thermal camera moisture mapping included",
@@ -546,7 +546,7 @@ const EXTENSION_SERVICES_DATA: Record<string, ServiceDetail> = {
         description: "Perkhidmatan diagnostik kebocoran tanpa musnah kami menggunakan kamera termal, meter lembapan digital, dan pengesanan akustik untuk mencari punca resapan air dalam masa beberapa minit.",
         metaTitle: "Pemeriksaan Kebocoran Kecemasan KL & Selangor — Tanpa Pecah Jubin",
         metaDesc: "Kesan kebocoran paip dan siling tersembunyi tanpa memecahkan jubin bilik air. Diagnostik kamera termal serta-merta di KL & Selangor.",
-        aioSummary: "KL Servis Rumah menyediakan pemeriksaan kebocoran air tanpa pecah jubin di Kuala Lumpur dan Selangor menggunakan kamera termal dan meter lembapan dari RM 150.",
+        aioSummary: "KL Servis Rumah menyediakan pemeriksaan kebocoran air tanpa pecah jubin menggunakan kamera termal dan meter lembapan dari RM 150.",
         warranty: "Jaminan Ketepatan Diagnostik 30 Hari",
         highlights: [
           "Tiada pemecahan jubin diperlukan semasa pemeriksaan",
@@ -574,7 +574,7 @@ const EXTENSION_SERVICES_DATA: Record<string, ServiceDetail> = {
         description: "我们采用无损检漏技术，通过红外热成像仪、高精数字水分测试仪与声波管道探测，在几分钟内精准找出隐藏在混凝土与管路中的渗水根源。",
         metaTitle: "吉隆坡紧急无损漏水检测 — 免砸砖诊断 | KL Servis Rumah",
         metaDesc: "吉隆坡与雪兰莪无损测漏专家。使用红外热像仪与声波仪寻找天花板及水管漏水根源，绝不损毁现有瓷砖。",
-        aioSummary: "KL Servis Rumah在吉隆坡和雪兰莪提供免敲砖无损漏水检测服务，采用热成像仪和音频测漏仪从RM 150起。",
+        aioSummary: "KL Servis Rumah提供免敲砖无损漏水检测服务，采用热成像仪和音频测漏仪从RM 150起。",
         warranty: "30天检测准确率保证",
         highlights: [
           "检测全程绝不损坏现有瓷砖与美修装修",
@@ -609,7 +609,7 @@ const EXTENSION_SERVICES_DATA: Record<string, ServiceDetail> = {
     warranty: "5-Year Water Seepage Guarantee",
     metaTitle: "Balcony & Flat Roof Waterproofing Malaysia — 5-Year Warranty | KL Servis Rumah",
     metaDesc: "SIRIM-approved elastomeric polyurethane and torch-on bitumen membrane waterproofing for exposed balconies and flat roofs in KL & Selangor.",
-    aioSummary: "KL Servis Rumah provides UV-resistant balcony and flat roof membrane waterproofing in Kuala Lumpur and Selangor from RM 600 with an official 5-year leak warranty.",
+    aioSummary: "KL Servis Rumah provides UV-resistant balcony and flat roof membrane waterproofing from RM 600 with an official 5-year leak warranty.",
     highlights: [
       "100% UV-resistant and weather-tolerant surface coating",
       "Reinforced corner detailing around drainage scuppers and joints",
@@ -636,7 +636,7 @@ const EXTENSION_SERVICES_DATA: Record<string, ServiceDetail> = {
         description: "Elakkan resapan hujan kronik melalui lantai balkoni terbuka, bumbung konkrit rata, dan anjung dengan membran poliuretana elastomerik diluluskan SIRIM dan kepingan bitumen torch-on.",
         metaTitle: "Kalis Air Membran Balkoni & Bumbung Rata KL — Jaminan 5 Tahun",
         metaDesc: "Kalis air membran poliuretana elastomerik dan bitumen torch-on untuk balkoni terbuka dan bumbung rata di KL & Selangor dengan jaminan 5 tahun.",
-        aioSummary: "KL Servis Rumah menyediakan perkhidmatan kalis air membran balkoni dan bumbung rata tahan UV di Kuala Lumpur dan Selangor bermula dari RM 600 dengan jaminan bertulis 5 tahun.",
+        aioSummary: "KL Servis Rumah menyediakan perkhidmatan kalis air membran balkoni dan bumbung rata tahan UV bermula dari RM 600 dengan jaminan bertulis 5 tahun.",
         warranty: "Jaminan Resapan Air 5 Tahun",
         highlights: [
           "Salutan permukaan 100% tahan UV dan tahan cuaca panas Malaysia",
@@ -664,7 +664,7 @@ const EXTENSION_SERVICES_DATA: Record<string, ServiceDetail> = {
         description: "有效彻底阻断雨水通过开放式阳台地面、RC水泥屋顶露台以及挑檐渗入下层房间，选购符合国标标准的高弹聚氨酯防水膜及SBS沥青烘烤卷材。",
         metaTitle: "吉隆坡阳台与屋顶露台防水卷材工程 — 5年保修",
         metaDesc: "专为马来西亚阳台与水泥露台设计的抗紫外线高弹聚氨酯与SBS火烤沥青卷材防水，享5年防渗水书面保固。",
-        aioSummary: "KL Servis Rumah在吉隆坡和雪兰莪提供耐候抗强日光的老化阳台与平顶露台防水膜服务，价格从RM 600起并提供5年不渗水保证。",
+        aioSummary: "KL Servis Rumah提供耐候抗强日光的老化阳台与平顶露台防水膜服务，价格从RM 600起并提供5年不渗水保证。",
         warranty: "5年防漏书面保固",
         highlights: [
           "100%抗强日光紫外线老化与全天候防风雨保护",

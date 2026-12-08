@@ -40,7 +40,7 @@
     "contact": "Contact Us",
     "areas": "Service Areas",
     "problems": "Problems",
-    "topbar": "Same-Day Home Services Across KL & Selangor — From RM 5",
+    "topbar": "Same-Day Home Services Across KL & Selangor",
     "renovation": "Renovation"
   },
   "footer": {
@@ -346,8 +346,8 @@
     "detailsPlaceholder": "Example: bathroom ceiling is dripping after shower, stain is about 1 meter wide…"
   },
   "pricing": {
-    "pageTitle": "Home Services Pricing in KL & Selangor",
-    "pageSubtitle": "Honest, upfront pricing for all home services across KL & Selangor. No hidden charges, no surprise fees.",
+    "pageTitle": "Home Services Pricing",
+    "pageSubtitle": "Clear, upfront prices for home services. No hidden charges or surprise fees.",
     "compareHeading": "Compare service pricing",
     "compareSubheading": "Side-by-side pricing for our most-requested services so you can budget before booking."
   },
@@ -513,7 +513,7 @@
     "principles": {
       "marketRate": {
         "title": "Fair, honest pricing",
-        "body": "You see the real price before you call. Never inflated, never a cut-price shortcut — just the fair Klang Valley rate for proper work."
+        "body": "See the service price before you call. The listed rate and scope are shown clearly, with no hidden charges."
       },
       "itemized": {
         "title": "Itemized before work",
@@ -558,7 +558,7 @@
     "faqs": {
       "0": {
         "q": "How do you set your prices?",
-        "a": "We follow fair Klang Valley rates. Prices are not inflated and not underpriced. Final quotes are confirmed only after scope, access, materials and urgency are checked."
+        "a": "We publish service prices and explain the scope, access, materials and urgency that can affect a final quote."
       },
       "1": {
         "q": "Do you charge hidden fees later?",
@@ -675,7 +675,7 @@
     "insuredOps": "Insured Operations",
     "sameDayAvail": "Same-Day Available",
     "ssmRegistered": "SSM Registered",
-    "pricingHeading": "{name} price list in KL & Selangor",
+    "pricingHeading": "{name} price list",
     "pricingSub": "Every rate below is itemised and published upfront. No hidden charges, no weekend surcharge, no transport fee.",
     "pricingNote": "Rates vary slightly with actual on-site dimensions, difficult access, or premium material upgrades. Your final price is confirmed and approved by you before any work begins.",
     "processHeading": "How we deliver {name} — step by step",
@@ -740,7 +740,7 @@
     "pricing": "Pricing",
     "warranty": "Warranty",
     "faqs": "FAQs",
-    "howMuchCost": "How much does {name} cost in KL & Selangor?",
+    "howMuchCost": "How much does {name} cost?",
     "includedItems": {
       "1": "Initial site inspection and scope confirmation",
       "2": "Surface or fixture preparation work",
@@ -1319,24 +1319,24 @@
     "servicesCrumb": "Services",
     "costCrumb": "Cost",
     "badge": "2026 pricing guide",
-    "h1": "How much does {name} cost in KL & Selangor?",
-    "metaTitle": "{name} Cost in KL & Selangor — 2026 Pricing Guide",
-    "metaDesc": "How much does {name} cost in KL & Selangor? Review published price ranges, cost factors, examples and WhatsApp quote options.",
+    "h1": "How much does {name} cost?",
+    "metaTitle": "{name} Cost — 2026 Pricing Guide",
+    "metaDesc": "How much does {name} cost? Review listed prices, cost factors, examples and WhatsApp quote options.",
     "directAnswer": {
-      "question": "How much does {name} cost in KL & Selangor?",
-      "answer": "{name} in KL & Selangor starts from {startPrice}; the {scopeCount} published rates below are priced {unitBasis}. Every figure is confirmed in writing before work starts, while access, materials and site condition move the final number — run the {name} estimator for an instant ballpark, then send photos and measurements for a fixed written quote.",
-      "answerQuoteOnly": "{name} in KL & Selangor is quoted per project: no generic starting price is published because every job is designed and fabricated for the site. The {quoteOnlyCount} scopes below are priced after measurements and site photos. Send your location, drawings or photos and we will confirm scope, materials and price in writing before fabrication begins.",
+      "question": "How much does {name} cost?",
+      "answer": "{name} starts from {startPrice}; the {scopeCount} listed rates below are priced {unitBasis}. Access, materials and site condition can affect the final amount — use the {name} estimator for a quick estimate, then send photos and measurements for a fixed written quote.",
+      "answerQuoteOnly": "{name} is quoted per project: no generic starting price is listed because each job is designed for the site. The {quoteOnlyCount} scopes below are priced after measurements and site photos. Send your drawings or photos and we will confirm scope, materials and price in writing before work begins.",
       "perUnit": "per {unit}",
       "unitSeparator": ", ",
       "pill1": "Published rate book",
       "pill2": "Fixed quote in writing",
       "pill3": "No hidden fees"
     },
-    "intro": "Use this guide to understand fair Klang Valley pricing before requesting a fixed quote. Final cost depends on measurements, access, materials and the actual site condition.",
+    "intro": "Use this guide to review {name} prices and understand the factors that affect a final quote.",
     "tableCaption": "{name} price ranges",
     "scope": "Scope",
-    "publishedRate": "Our published rate",
-    "typicalRange": "Typical local range",
+    "publishedRate": "Rate",
+    "typicalRange": "Typical range",
     "notes": "Notes",
     "confirmedAfterScope": "Confirmed after scope",
     "factorsEyebrow": "Cost factors",
@@ -1355,10 +1355,10 @@
       "painting": {
         "0": {
           "label": "Interior room painting",
-          "publishedRate": "From RM 450 / room",
+          "publishedRate": "From RM 650 / room",
           "unit": "room / sq ft",
           "range": "RM 300–RM 900 / room or RM 1.50–RM 6.80 / sq ft",
-          "note": "Typical Klang Valley 2026 room-painting ranges; final quote depends on wall repair, ceiling height, paint grade and protection scope."
+          "note": "Final quote depends on wall repair, ceiling height, paint grade and protection scope."
         },
         "1": {
           "label": "Exterior house painting",
@@ -1371,7 +1371,7 @@
       "plumbing": {
         "0": {
           "label": "Minor plumbing repair",
-          "publishedRate": "From RM 280",
+          "publishedRate": "From RM 380",
           "unit": "task",
           "range": "RM 80–RM 500 depending on repair complexity",
           "note": "Fits common tap, valve, sink, minor pipe and troubleshooting tasks."
@@ -1381,29 +1381,29 @@
           "publishedRate": "From RM 180",
           "unit": "task",
           "range": "RM 150–RM 500 depending on blockage depth",
-          "note": "Aligned with local drain and toilet choke rates; severe main drain cases are quoted separately."
+          "note": "Severe main drain cases are quoted separately."
         }
       },
       "ceiling": {
         "0": {
           "label": "Plaster ceiling repair",
-          "publishedRate": "From RM 220",
+          "publishedRate": "From RM 450",
           "unit": "task / area",
           "range": "RM 180–RM 1,500+ depending on board and frame damage",
           "note": "Small patch repairs start at standard callout scope; larger replacement is priced by measured area."
         },
         "1": {
           "label": "Plaster ceiling installation",
-          "publishedRate": "From RM 10 / sq ft",
+          "publishedRate": "From RM 14 / sq ft",
           "unit": "sq ft",
           "range": "RM 6–RM 15 / sq ft depending on design",
-          "note": "Within typical Klang Valley rates for plain gypsum ceiling; L-box and tiered designs cost more."
+          "note": "L-box and tiered designs cost more than plain gypsum ceilings."
         }
       },
       "waterproofing": {
         "0": {
           "label": "PU injection grouting",
-          "publishedRate": "From RM 300 / point",
+          "publishedRate": "From RM 380 / point",
           "unit": "injection point",
           "range": "RM 80–RM 350 / point depending on leak severity",
           "note": "A typical range for active concrete slab leaks where point count and access vary."
@@ -1426,7 +1426,7 @@
         },
         "1": {
           "label": "TV wall mounting",
-          "publishedRate": "From RM 150",
+          "publishedRate": "From RM 280",
           "unit": "task",
           "range": "RM 80–RM 300+ depending on TV size and wall type",
           "note": "Quote adjusts for TV size, bracket type, wall material, cable trunking and anchor requirements."
@@ -1493,15 +1493,15 @@
     "rateBookEyebrow": "Published rates",
     "rateBookHeading": "{name} price list",
     "rateBookSub": "Every figure in this table is the same published rate our estimators and written quotes use — one rate book, three surfaces, no drift.",
-    "marketEyebrow": "Market context",
-    "marketHeading": "Typical {name} prices in KL & Selangor",
-    "marketSub": "Verified baseline ranges, last reviewed {reviewed}. Your final quote is confirmed after scope and a site visit.",
-    "noMarketRange": "We don't publish third-party market averages for {name}. Every figure above is a rate we actually charge and confirm in writing before work starts.",
+    "marketEyebrow": "Price details",
+    "marketHeading": "{name} price details",
+    "marketSub": "Rates shown below are for reference; final scope and amount depend on the job.",
+    "noMarketRange": "Rates are shown above. Final cost depends on scope, access, materials and site conditions.",
     "methodEyebrow": "How we price",
     "methodHeading": "Where these {name} prices come from",
     "method1": "One rate book. The table above, the instant calculator and the written quote all read the same published rates, so the price you see here is the price you are quoted.",
     "method2": "Published, not advertised. We publish the lowest real price we charge for each scope. Where a job needs site measurement, we say so instead of inventing a number.",
-    "method3": "Fair Klang Valley standard. Ranges beside our rates show what the same job typically costs locally, so you can judge the quote against real market pricing.",
+    "method3": "Rates are shown with their applicable scope and units. Confirm the final work details before booking.",
     "method4": "No hidden fees. If site conditions add work, we explain and get your approval before continuing — the written quote never changes behind your back.",
     "measureEyebrow": "Get an accurate quote",
     "measureHeading": "What to measure before you call",
@@ -1523,8 +1523,8 @@
         "a": "{name} starts from {startPrice}. Final cost depends on dimensions, access, materials and the actual site condition."
       },
       "1": {
-        "q": "Are your prices fair for KL & Selangor?",
-        "a": "Yes. KL Servis Rumah prices are the fair Klang Valley standard: not inflated, not underpriced, and confirmed before work starts."
+        "q": "How is the final price determined?",
+        "a": "The final quote depends on the confirmed scope, access, materials and site conditions."
       },
       "2": {
         "q": "Can I get a quote from photos?",

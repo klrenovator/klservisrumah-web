@@ -64,7 +64,7 @@ export default async function CostPage(props: { params: Promise<{ slug: string }
   if (!service) notFound();
   const data = buildServiceCostPageData(slug);
 
-  // P3-04 — the literal "how much does {service} cost in KL & Selangor?" card
+  // P3-04 — the literal "how much does {service} cost?" card
   // is both rendered (shared body) and marked up (below), so the
   // highest-intent query for this business is answered in the extractable
   // format on all 29 money pages. Built here from the same pure builder the
@@ -99,14 +99,13 @@ export default async function CostPage(props: { params: Promise<{ slug: string }
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getFAQSchema(faqs)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getOfferCatalogSchema(service.subServices)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getArticleSchema({ title: `${service.title} Cost in KL & Selangor`, slug: `${slug}/cost`, excerpt: service.metaDesc, path: `/services/${slug}/cost`, category: "Pricing" })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getArticleSchema({ title: `${service.title} Cost`, slug: `${slug}/cost`, excerpt: service.metaDesc, path: `/services/${slug}/cost`, category: "Pricing" })) }} />
 
       <LocaleServiceCostView
         slug={slug}
         bundle={data.bundle}
         detail={data.detail}
         scopeBook={data.scopeBook}
-        rates={data.rates}
         startPrice={data.startPrice}
         estimatorHref={data.estimatorHref}
         related={data.related}

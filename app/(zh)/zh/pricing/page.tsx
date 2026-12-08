@@ -7,9 +7,9 @@ import { PricingHeroHeading } from "@/components/sections/pricing-hero-heading";
 import { LocalePricingContent } from "@/components/sections/locale-pricing-content";
 
 export const metadata = buildMetadata({
-  title: "吉隆坡与雪兰莪家居服务价格表 — 2026指南",
+  title: "家居服务价格表 — 2026指南",
   description:
-    "2026年吉隆坡与雪兰莪油漆、水管、石膏天花板、防水与杂工服务透明价格。无隐藏费用。",
+    "2026年油漆、水管、石膏天花板、防水与杂工服务透明价格。无隐藏费用。",
   path: "/zh/pricing",
   languageUrls: {
     en: "/pricing",
@@ -30,7 +30,7 @@ export const metadata = buildMetadata({
 const pricingFaqsZh = [
   {
     q: "你们是如何制定价格的？",
-    a: "我们遵循巴生谷公平透明的市场价格。价格绝不虚高。最终报价将在确认工作范围、现场环境、材料及紧急程度后书面确认。"
+    a: "我们列出服务价格，并说明影响最终报价的施工范围、出入条件、材料与紧急程度。"
   },
   {
     q: "之后会有隐藏费用吗？",

@@ -76,7 +76,7 @@ export const areaI18n: Record<string, Partial<Record<Exclude<Locale, "en">, Loca
         },
         {
           q: "Berapakah kos mengecat satu bilik di PJ?",
-          a: "Mengecat bilik dalaman premium kami bermula dari RM 400, termasuk tampalan dinding kecil, pengamplasan dan dua lapisan cat premium yang boleh dibasuh."
+          a: "Mengecat bilik dalaman premium kami bermula dari RM 650 setiap bilik, termasuk tampalan dinding kecil, pengamplasan dan dua lapisan cat premium yang boleh dibasuh."
         },
         {
           q: "Bolehkah anda membaiki siling bocor di rumah teres dua tingkat saya di Petaling Jaya?",
@@ -98,7 +98,7 @@ export const areaI18n: Record<string, Partial<Record<Exclude<Locale, "en">, Loca
         },
         {
           q: "在 PJ 粉刷一个房间需要多少钱？",
-          a: "我们的优质室内房间粉刷从 RM 400 起，包含小面积墙面修补、打磨以及两层可水洗优质漆。"
+          a: "我们的优质室内房间粉刷从每间 RM 650 起，包含小面积墙面修补、打磨以及两层可水洗优质漆。"
         },
         {
           q: "你们能修复我在八打灵再也双层排屋的漏水天花板吗？",
@@ -172,7 +172,7 @@ export const areaI18n: Record<string, Partial<Record<Exclude<Locale, "en">, Loca
         },
         {
           q: "Berapakah kos memasang perabot pasang siap di Puchong?",
-          a: "Harga pemasangan kami bermula dari RM 100, bergantung pada kerumitan set almari, katil atau kabinet."
+          a: "Harga pemasangan perabot kami bermula dari RM 120, bergantung pada kerumitan set almari, katil atau kabinet."
         }
       ]
     },
@@ -194,7 +194,7 @@ export const areaI18n: Record<string, Partial<Record<Exclude<Locale, "en">, Loca
         },
         {
           q: "在蒲种组装家具需要多少钱？",
-          a: "我们的组装服务从 RM 100 起，具体视衣柜、床架或橱柜组合的复杂程度而定。"
+          a: "我们的家具组装服务从 RM 120 起，具体视衣柜、床架或橱柜组合的复杂程度而定。"
         }
       ]
     }

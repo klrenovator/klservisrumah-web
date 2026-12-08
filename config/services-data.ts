@@ -112,7 +112,7 @@ export const servicesData: Record<string, ServiceDetail> = {
   "painting": {
     slug: "painting",
     title: "House Painting Services",
-    tagline: "Interior, exterior and wall repainting for homes, offices and shops across KL & Selangor, with surface preparation, floor and furniture protection, and clean handover. From RM 650 / room.",
+ tagline: "Interior, exterior and wall repainting for homes, offices and shops, with surface preparation, floor and furniture protection, and clean handover. From RM 650 / room.",
     description:
       "KL Servis Rumah provides high-end painting services across Kuala Lumpur and Selangor. Our professional painters specialize in interior wall painting, exterior weatherproof coating, ceiling restoration, and commercial shopfront branding. We use only premium paint brands like Nippon Paint and Dulux to ensure long-lasting durability, exceptional depth of color, and high scrub resistance. Before applying a single drop of paint, our team undergoes extensive preparation work, including filling wall cracks, treating water marks, sanding surfaces to a perfectly smooth finish, and sealing damp masonry. We protect your home, furniture, and flooring completely using heavy-duty plastic drop sheets and specialized masking tapes, guaranteeing a zero-mess handover. Let our certified painters revitalize your home or commercial office with a modern, flawless aesthetic that adds real value to your property.",
     startPrice: "RM 650 / room",
@@ -130,7 +130,7 @@ export const servicesData: Record<string, ServiceDetail> = {
       { name: "Exterior House Painting", price: "From RM 2,200", desc: "Weatherproof, anti-fungal, and UV-resistant exterior coatings for ultimate protection." },
       { name: "Commercial & Office Painting", price: "On Quote", desc: "Corporate office layouts, shopfronts, and retail spaces painted on tight schedules with minimal business disruption." },
       { name: "Wall Crack & Moisture Repair", price: "From RM 180", desc: "Sanding, skimming, structural crack filling, and applying premium moisture sealer primers." },
-      { name: "Condo & Apartment Painting", price: "From RM 450 / room", desc: "Full interior painting for condominiums and apartments, including walls, ceilings, and feature areas, with lift access planning and furniture protection." },
+      { name: "Condo & Apartment Painting", price: "From RM 650 / room", desc: "Full interior painting for condominiums and apartments, including walls, ceilings, and feature areas, with lift access planning and furniture protection." },
       { name: "Ceiling Painting", price: "On Quote", desc: "Repainting interior ceilings with stain-blocking primers, mould treatment, and washable ceiling paint for a clean, bright finish." },
       { name: "Wall Preparation & Priming", price: "On Quote", desc: "Professional surface preparation — cleaning, crack filling, sanding, sealing and priming — so topcoat paint adheres evenly and lasts longer." },
       { name: "Feature Wall Painting", price: "On Quote", desc: "Designer feature wall finishes — accent colours, two-tone effects, textured and faux finishes — for living rooms, bedrooms, and accent areas." }
@@ -151,7 +151,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     heroImage: "/hero/home-services-painters-kl.jpg",
     metaTitle: "Premium House Painting Services Kuala Lumpur & Selangor",
     metaDesc: "Professional house painting services in KL & Selangor by KL Servis Rumah. Elegant interior/exterior painting using Nippon Paint & Dulux. Get your free quote today!",
-    aioSummary: "KL Servis Rumah provides high-end interior, exterior, and commercial painting services in KL & Selangor. Using premium paints (Nippon, Dulux) with strict wall prepping (skimming, sealant). From RM450/room with zero mess and warranty.",
+ aioSummary: "KL Servis Rumah provides interior, exterior, and commercial painting with premium Nippon and Dulux paints and careful wall preparation. From RM 650 per room, with a clean handover and written workmanship cover.",
     warranty: "1-Year Paint Peeling & Craftsmanship Guarantee",
     i18n: {
       ms: {
@@ -172,7 +172,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { name: "Pengecatan Rumah Eksterior", price: "Dari RM 2,200", desc: "Salutan eksterior tahan cuaca, anti-kulat, dan tahan UV untuk perlindungan optimum." },
           { name: "Pengecatan Komersial & Pejabat", price: "Atas Sebut Harga", desc: "Susun atur pejabat korporat, kedai depan, dan ruang runcit dicat mengikut jadual ketat dengan gangguan perniagaan minimum." },
           { name: "Pembaikan Retak & Lembapan Dinding", price: "Dari RM 180", desc: "Pengamplasan, pengapan, pengisian retak struktur, dan penyapuan primer penyekat lembapan premium." },
-          { name: "Pengecatan Kondominium & Apartmen", price: "Dari RM 450 / bilik", desc: "Pengecatan dalaman penuh untuk kondominium dan apartmen, termasuk dinding, siling dan kawasan ciri, dengan perancangan akses lif serta perlindungan perabot." },
+          { name: "Pengecatan Kondominium & Apartmen", price: "Dari RM 650 / bilik", desc: "Pengecatan dalaman penuh untuk kondominium dan apartmen, termasuk dinding, siling dan kawasan ciri, dengan perancangan akses lif serta perlindungan perabot." },
           { name: "Pengecatan Siling", price: "Atas Sebut Harga", desc: "Mengecat semula siling dalaman dengan primer penyekat kesan air, rawatan kulat dan cat siling boleh basuh untuk kemasan yang bersih dan cerah." },
           { name: "Persediaan & Primer Dinding", price: "Atas Sebut Harga", desc: "Persediaan permukaan profesional—membersihkan, mengisi retakan, mengamplas, menyekat dan menyapu primer—supaya cat topcoat melekat sekata dan tahan lama." },
           { name: "Pengecatan Dinding Ciri", price: "Atas Sebut Harga", desc: "Kemasan dinding ciri berpereka—warna aksen, kesan dua nada, tekstur dan kemasan tiruan—untuk ruang tamu, bilik tidur dan kawasan aksen." }
@@ -192,7 +192,7 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         metaTitle: "Perkhidmatan Pengecatan Rumah Premium Kuala Lumpur & Selangor",
         metaDesc: "Perkhidmatan pengecatan rumah profesional di KL & Selangor oleh KL Servis Rumah. Pengecatan interior/eksterior elegan menggunakan Nippon Paint & Dulux. Dapatkan sebut harga percuma hari ini!",
-        aioSummary: "KL Servis Rumah menyediakan perkhidmatan pengecatan interior, eksterior, dan komersial bertaraf tinggi di KL & Selangor. Menggunakan cat premium (Nippon, Dulux) dengan persediaan dinding yang ketat (pengapan, penyekat). Dari RM450/bilik tanpa kekotoran dan berjaminan.",
+ aioSummary: "KL Servis Rumah menyediakan pengecatan dalaman, luaran dan komersial menggunakan cat premium Nippon dan Dulux serta persediaan dinding yang teliti. Bermula RM 650 setiap bilik, dengan serahan bersih dan perlindungan kerja bertulis.",
         warranty: "Jaminan Pengelupasan Cat & Kerja 1 Tahun"
       },
       zh: {
@@ -213,7 +213,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { name: "室外房屋油漆", price: "从 RM 2,200 起", desc: "防风雨、防霉菌、抗紫外线的外墙涂层，提供终极保护。" },
           { name: "商业与办公室油漆", price: "依报价", desc: "在紧凑的时间表内为企业办公室布局、店面和零售空间上漆，将业务干扰降至最低。" },
           { name: "墙面裂缝与防潮修复", price: "从 RM 180 起", desc: "打磨、批灰、结构性裂缝填补，以及涂抹优质防潮密封底漆。" },
-          { name: "公寓与组屋油漆", price: "从 RM 450 / 房间起", desc: "为公寓与组屋提供完整的室内油漆服务，包括墙面、天花板与特色区域，规划电梯通行并保护家具。" },
+          { name: "公寓与组屋油漆", price: "从 RM 650 / 房间起", desc: "为公寓与组屋提供完整的室内油漆服务，包括墙面、天花板与特色区域，规划电梯通行并保护家具。" },
           { name: "天花板油漆", price: "依报价", desc: "重新粉刷室内天花板，使用防污封闭底漆、霉菌处理与可擦洗天花板涂料，带来干净明亮的效果。" },
           { name: "墙面处理与底漆", price: "依报价", desc: "专业表面处理——清洁、填补裂缝、打磨、封闭并涂刷底漆——让面漆附着均匀且更持久。" },
           { name: "特色墙面油漆", price: "依报价", desc: "设计师特色墙面饰面——强调色、双色效果、质感与仿真饰面——适用于客厅、卧室与重点区域。" }
@@ -233,7 +233,7 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         metaTitle: "吉隆坡与雪兰莪优质房屋油漆服务",
         metaDesc: "KL Servis Rumah 在吉隆坡与雪兰莪提供专业房屋油漆服务。使用 Nippon Paint 与 Dulux 打造优雅的室内外粉刷效果。立即获取免费报价！",
-        aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪提供高端室内、室外及商业油漆服务。使用优质涂料（Nippon、Dulux），配合严谨的墙面预备（批灰、密封）。从每间房 RM450 起，全程无尘且提供保修。",
+ aioSummary: "KL Servis Rumah 提供高端室内、室外及商业油漆服务，使用 Nippon、Dulux 优质涂料，并做好批灰与封闭底漆等墙面处理。每间房 RM 650 起，完工整洁并提供书面工艺保障。",
         warranty: "1 年油漆剥落与工艺保修"
       }
     }
@@ -243,9 +243,9 @@ export const servicesData: Record<string, ServiceDetail> = {
   "plumbing": {
     slug: "plumbing",
     title: "Plumbing & Leak Repair Services",
-    tagline: "Plumbing and leak repair for pipes, taps, toilets, drains, water heaters and pumps across KL & Selangor, with the scope confirmed before work. From RM 380.",
+ tagline: "Plumbing and leak repair for pipes, taps, toilets, drains, water heaters and pumps, with the scope confirmed before work. From RM 380.",
     description:
-      "At KL Servis Rumah, we provide fast, licensed, and transparent plumbing services for residential and commercial properties across Kuala Lumpur and Selangor. From frustrating water leakage behind bathroom walls to blocked toilet drains and burst water pipes, our experienced plumbers diagnose and resolve issues with long-term, SIRIM-certified solutions. We utilize advanced electronic pipe-leak detectors to pinpoint hidden pipe damage beneath concrete slabs without unnecessary wall smashing. Whether you need a simple tap replacement, kitchen sink unclogging, water heater installation, or a heavy-duty booster pump setup, we guarantee professional craftsmanship, transparent upfront pricing, and clean, sanitary executions.",
+ "At KL Servis Rumah, we provide fast, licensed, and transparent plumbing services for residential and commercial properties. From frustrating water leakage behind bathroom walls to blocked toilet drains and burst water pipes, our experienced plumbers diagnose and resolve issues with long-term, SIRIM-certified solutions. We utilize advanced electronic pipe-leak detectors to pinpoint hidden pipe damage beneath concrete slabs without unnecessary wall smashing. Whether you need a simple tap replacement, kitchen sink unclogging, water heater installation, or a heavy-duty booster pump setup, we guarantee professional craftsmanship, transparent upfront pricing, and clean, sanitary executions.",
     startPrice: "RM 380",
     icon: "droplet",
     highlights: [
@@ -259,7 +259,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     subServices: [
       { name: "Water Leakage Diagnosis & Repair", price: "From RM 380", desc: "Detection of hidden pipe leaks behind walls or underground, followed by precise repair." },
       { name: "Toilet, Tap & Sink Installation", price: "From RM 150", desc: "Fitting new toilet bowls, modern kitchen faucets, basins, and heavy-duty sink plumbing." },
-      { name: "Drain Unclogging & Cleaning", price: "From RM 180", desc: "Clearing stubborn hair, grease, and debris blockages in kitchen drains, floor traps, and toilets." },
+      { name: "Drain Unclogging & Cleaning", price: "From RM 380", desc: "Clearing stubborn hair, grease, and debris blockages in kitchen drains, floor traps, and toilets." },
       { name: "Water Heater & Pump Installation", price: "From RM 180", desc: "Setting up modern instant/storage water heaters and home water pressure booster pumps." },
       { name: "Bathroom Plumbing Renovation", price: "On Quote", desc: "Full water supply and drain rerouting for bathroom renovations — new pipe layouts, concealed piping and fixture positioning per the new design." },
       { name: "Kitchen Plumbing Renovation", price: "On Quote", desc: "Sink relocation, wet-kitchen pipework and new water/drain points coordinated with cabinet, countertop and appliance layouts." },
@@ -303,7 +303,7 @@ export const servicesData: Record<string, ServiceDetail> = {
         subServices: [
           { name: "Diagnosis & Pembaikan Kebocoran Air", price: "Dari RM 380", desc: "Pengesanan kebocoran paip tersembunyi di sebalik dinding atau bawah tanah, diikuti pembaikan tepat." },
           { name: "Pemasangan Tandas, Paip Air & Singki", price: "Dari RM 150", desc: "Memasang mangkuk tandas baru, paip air dapur moden, besen, dan paip singki tugas berat." },
-          { name: "Penyahsumbatan & Pembersihan Saliran", price: "Dari RM 180", desc: "Membersihkan sumbatan rambut, minyak, dan serpihan yang degil di saliran dapur, perangkap lantai, dan tandas." },
+          { name: "Penyahsumbatan & Pembersihan Saliran", price: "Dari RM 380", desc: "Membersihkan sumbatan rambut, minyak, dan serpihan yang degil di saliran dapur, perangkap lantai, dan tandas." },
           { name: "Pemasangan Pemanas Air & Pam", price: "Dari RM 180", desc: "Menyediakan pemanas air segera/simpanan moden dan pam penambah tekanan air rumah." },
           { name: "Kerja Paip Pengubahsuaian Bilik Mandi", price: "Atas Sebut Harga", desc: "Penyusunan semula penuh bekalan air dan saliran untuk pengubahsuaian bilik mandi — susun atur paip baharu, paip tersembunyi dan kedudukan lekapan mengikut reka bentuk baharu." },
           { name: "Kerja Paip Pengubahsuaian Dapur", price: "Atas Sebut Harga", desc: "Pemindahan singki, kerja paip dapur basah dan titik air/saliran baharu diselaraskan dengan susun atur kabinet, countertop dan perkakas." },
@@ -346,7 +346,7 @@ export const servicesData: Record<string, ServiceDetail> = {
         subServices: [
           { name: "漏水诊断与修复", price: "从 RM 380 起", desc: "检测墙内或地下隐藏的管道漏水，随后进行精确修复。" },
           { name: "马桶、水龙头与水槽安装", price: "从 RM 150 起", desc: "安装新马桶、现代厨房水龙头、洗手盆与重型水槽管道。" },
-          { name: "疏通与清洁排水管", price: "从 RM 180 起", desc: "清除厨房排水管、地漏与马桶中顽固的毛发、油脂与杂物堵塞。" },
+          { name: "疏通与清洁排水管", price: "从 RM 380 起", desc: "清除厨房排水管、地漏与马桶中顽固的毛发、油脂与杂物堵塞。" },
           { name: "热水器与水泵安装", price: "从 RM 180 起", desc: "安装现代即热式/储水式热水器与家用增压泵。" },
           { name: "卫生间水管翻新", price: "依报价", desc: "卫生间翻新时全面重新布置供水与排水管——按新设计规划新管路、暗管与洁具位置。" },
           { name: "厨房水管翻新", price: "依报价", desc: "水槽移位、湿区厨房管道，以及配合橱柜、台面与电器布局新增供水/排水点位。" },
@@ -380,7 +380,7 @@ export const servicesData: Record<string, ServiceDetail> = {
   "ceiling": {
     slug: "ceiling",
     title: "Ceiling & Partition Services",
-    tagline: "Plaster ceiling installation and repair, gypsum partitions, cornices, L-box features and skim finishing for homes and commercial spaces across KL & Selangor. From RM 450.",
+ tagline: "Plaster ceiling installation and repair, gypsum partitions, cornices, L-box features and skim finishing for homes and commercial spaces. From RM 450.",
     description:
       "KL Servis Rumah specializes in high-quality plaster ceiling installations, water-damaged ceiling repair, structural gypsum board partitions, and architectural office walls across Kuala Lumpur and Selangor. Whether you are dividing a large commercial office space into private rooms, installing a modern residential plaster ceiling with warm concealed LED light troughs, or repairing a sagging plaster ceiling damaged by an upper-floor water leak, our expert craftsmen guarantee flawless, flat, and structurally sound finishes. We use lightweight, fire-rated, and moisture-resistant gypsum boards supported by sturdy galvanized iron (GI) metal grids to prevent future sagging or cracking, delivering an immaculate, paint-ready surface.",
     startPrice: "RM 450",
@@ -395,7 +395,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     subServices: [
       { name: "Water-Damaged Ceiling Repair", price: "From RM 450", desc: "Removing moldy, rotting plasterboard, addressing the leak source, and fitting a clean moisture-resistant panel." },
-      { name: "Plaster Ceiling Installation", price: "From RM 10 / sq ft", desc: "Elegant flat, tiered, or L-box plaster ceiling setups with custom cutout channels for downlights." },
+      { name: "Plaster Ceiling Installation", price: "From RM 14 / sq ft", desc: "Elegant flat, tiered, or L-box plaster ceiling setups with custom cutout channels for downlights." },
       { name: "Gypsum Board Partition Wall", price: "From RM 11 / sq ft", desc: "Durable, paint-ready partition walls to divide office rooms, bedrooms, or storage areas." },
       { name: "Cornice & L-Box Concealed Light Trough", price: "On Quote", desc: "Custom decorative moldings and ambient indirect LED lighting plaster designs." }
     ],
@@ -433,7 +433,7 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         subServices: [
           { name: "Pembaikan Siling Rosak Air", price: "Dari RM 450", desc: "Menanggalkan papan plaster berkulat dan reput, menangani punca kebocoran, dan memasang panel tahan lembapan yang bersih." },
-          { name: "Pemasangan Siling Plaster", price: "Dari RM 10 / kaki persegi", desc: "Persediaan siling plaster rata, bertingkat, atau L-box yang anggun dengan saluran potongan khas untuk downlight." },
+          { name: "Pemasangan Siling Plaster", price: "Dari RM 14 / kaki persegi", desc: "Persediaan siling plaster rata, bertingkat, atau L-box yang anggun dengan saluran potongan khas untuk downlight." },
           { name: "Dinding Partition Papan Gypsum", price: "Dari RM 11 / kaki persegi", desc: "Dinding partition tahan lasak, sedia dicat untuk membahagikan bilik pejabat, bilik tidur, atau kawasan simpanan." },
           { name: "Kornis & Lekuk Lampu Tersembunyi L-Box", price: "Atas Sebut Harga", desc: "Moulding hiasan khas dan reka bentuk plaster pencahayaan LED tidak langsung ambien." }
         ],
@@ -445,7 +445,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { step: "05", title: "Serahan Sempurna", desc: "Siling atau partition disedut habuk plaster, dilap bersih, dan diprima sedia untuk warna cat topcoat." }
         ],
         faqs: [
-          { q: "Mengapa siling plaster saya retak atau melendut?", a: "Melendut atau retak biasanya disebabkan oleh: (1) Kebocoran air dari tingkat atas atau penyaman udara yang merendamkan papan plaster, (2) Kerja buruk menggunakan rangka kayu lemah dan bukannya grid Keluli Bergalvani, atau (3) Penetapan bangunan. Kami mengukuhkan penggantung struktur, menggantikan papan lemah dengan gypsum bertaraf tahan api/lembapan, dan mengedap sendi dengan jaringan gentian kaca." },
+          { q: "Mengapa siling plaster saya retak atau melendut?", a: "Melendut atau retak biasanya disebabkan oleh: (1) Kebocoran air dari tingkat atas atau penyaman udara yang merendamkan papan plaster, (2) Kerja buruk menggunakan rangka kayu lemah dan bukannya grid Keluli Bergalvani, atau (3) Penetapan bangunan. Kami mengukuhkan penggantung struktur, menggantikan papan lemah dengan gypsum bertaraf tahan api/lembapan, dan mengedap sendengan jaringan gentian kaca." },
           { q: "Adakah anda memasang penebat bunyi di dalam dinding partition?", a: "Ya! Untuk bilik mesyuarat pejabat peribadi, bilik belajar, atau bilik tidur, kami boleh memampatkan rongga dalaman partition gypsum dengan bulu penebat rockwool berketumpatan tinggi atau gentian kaca sebelum menskrukan papan luar. Ini mengurangkan penghantaran bunyi bilik-ke-bilik secara mendadak." },
           { q: "Adakah pemasangan siling plaster bersih, atau rumah saya akan dipenuhi habuk putih?", a: "Pengamplasan plaster memang menghasilkan habuk putih halus. Walau bagaimanapun, pasukan kami menutup kawasan kerja dengan kepingan pengurungan plastik tebal, menutup semua perabot, dan menggunakan pengamplas pengekstrakan habuk dengan vacuum untuk mengurangkan habuk sebanyak 80%. Kami menjalankan penyapuan dan pembersihan vacuum menyeluruh sebelum meninggalkan tapak." },
           { q: "Bolehkah anda memotong lubang untuk downlight dan kipas LED baru saya?", a: "Sudah tentu! Kami bekerjasama rapat dengan jurutera elektrik anda. Kami memotong lubang bulat yang tepat dan bersih untuk downlight, memasang pengukuhan kayu pejal tugas berat (cangkuk kipas) di belakang siling supaya kipas siling anda 100% selamat, dan membuat lubang kemas untuk kaset penyaman udara." }
@@ -470,7 +470,7 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         subServices: [
           { name: "水损天花板维修", price: "从 RM 450 起", desc: "拆除发霉腐烂的石膏板，处理漏水源头，并安装干净的防潮板材。" },
-          { name: "石膏天花板安装", price: "从 RM 10 / 平方英尺起", desc: "优雅的平面、分层或 L 型盒石膏天花板设计，配合定制切口用于安装筒灯。" },
+          { name: "石膏天花板安装", price: "从 RM 14 / 平方英尺起", desc: "优雅的平面、分层或 L 型盒石膏天花板设计，配合定制切口用于安装筒灯。" },
           { name: "石膏板隔墙", price: "从 RM 11 / 平方英尺起", desc: "耐用、可直接上漆的隔墙，用于划分办公室、卧室或储物区域。" },
           { name: "线板与 L 型盒暗藏灯槽", price: "依报价", desc: "定制装饰线板与氛围间接 LED 照明石膏设计。" }
         ],
@@ -499,7 +499,7 @@ export const servicesData: Record<string, ServiceDetail> = {
   "waterproofing": {
     slug: "waterproofing",
     title: "Waterproofing & Leak Repair Services",
-    tagline: "Bathroom, roof, balcony and concrete waterproofing plus PU injection grouting for leaks across KL & Selangor, selected after assessing the cause. From RM 380 / point.",
+ tagline: "Bathroom, roof, balcony and concrete waterproofing plus PU injection grouting for leaks, selected after assessing the cause. From RM 380 / point.",
     description:
       "Prevent structural damage, concrete cancer, and hazardous mold growth with expert waterproofing and leak containment services from KL Servis Rumah. Serving residential and commercial properties in Kuala Lumpur and Selangor, we specialize in high-tech leak repairs and durable membrane systems. Over time, bathroom floor tiles, balcony concrete slabs, and clay roof tiles develop minor cracks, letting water seep slowly into the ceiling below. We offer cutting-edge non-destructive Polyurethane (PU) High-Pressure Grouting, which injects specialized expanding foam directly into cracks to seal leaks instantly from the inside without hacking up your luxury tiles. For long-term protection, we install heavy-duty multi-layered cementitious, acrylic, and torch-on membrane systems designed to withstand the tropical weather and structural expansion of Malaysia.",
     startPrice: "RM 380 / point",
@@ -517,7 +517,7 @@ export const servicesData: Record<string, ServiceDetail> = {
       { name: "Bathroom & Wet Area Waterproofing", price: "From RM 1,000", desc: "Chemical waterproofing membrane application for showers, toilets, and wet commercial washrooms." },
       { name: "Roof & Concrete Slab Waterproofing", price: "On Quote", desc: "Heavy-duty elastomeric UV-resistant acrylic or torch-on bituminous membranes for roof slabs and balconies." },
       { name: "Wall Dampness & Efflorescence Repair", price: "From RM 350", desc: "Sanding off salt scaling, sanitizing mold, and applying commercial moisture-blocking barriers." },
-      { name: "Toilet Waterproofing", price: "From RM 900", desc: "Toilet and WC floor and wall waterproofing with slope correction, corner reinforcement and 48-hour ponding test." },
+      { name: "Toilet Waterproofing", price: "From RM 1,000", desc: "Toilet and WC floor and wall waterproofing with slope correction, corner reinforcement and 48-hour ponding test." },
       { name: "Balcony Waterproofing", price: "From RM 1,200", desc: "Open balcony, planter box and roof terrace waterproofing with UV-resistant membrane and drainage check." },
       { name: "Concrete Slab & Car Porch Waterproofing", price: "On Quote", desc: "Car porch, driveway and exposed slab waterproofing with crack sealing, membrane and protective topcoat." },
       { name: "Water Leakage Repair", price: "From RM 350", desc: "Thermal-imaging leak diagnosis and targeted repair for active wall, floor, pipe or slab leaks." },
@@ -561,7 +561,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { name: "Kalis Air Bilik Air & Kawasan Basah", price: "Dari RM 1,000", desc: "Aplikasi membran kalis air kimia untuk pancuran, tandas, dan bilik mandi komersial basah." },
           { name: "Kalis Air Bumbung & Slab Konkrit", price: "Atas Sebut Harga", desc: "Membran akrilik tahan UV elastomerik tugas berat atau bituminus torch-on untuk slab bumbung dan balkoni." },
           { name: "Pembaikan Lembapan Dinding & Kesan Garam", price: "Dari RM 350", desc: "Mengamplas kerak garam, mensanitasi kulat, dan menyapu penghadang penyekat lembapan komersial." },
-          { name: "Kalis Air Tandas", price: "Dari RM 900", desc: "Kalis air lantai dan dinding tandas/WC dengan pembetulan cerun, pengukuhan sudut dan ujian kolam 48 jam." },
+          { name: "Kalis Air Tandas", price: "Dari RM 1,000", desc: "Kalis air lantai dan dinding tandas/WC dengan pembetulan cerun, pengukuhan sudut dan ujian kolam 48 jam." },
           { name: "Kalis Air Balkoni", price: "Dari RM 1,200", desc: "Kalis air balkoni terbuka, kotak penanam dan teres bumbung dengan membran tahan UV dan semakan saliran." },
           { name: "Kalis Air Slab Konkrit & Porch Kereta", price: "Atas Sebut Harga", desc: "Kalis air porch kereta, laluan dan slab terdedah dengan pengedapan retak, membran dan topcoat pelindung." },
           { name: "Pembaikan Kebocoran Air", price: "Dari RM 350", desc: "Diagnosis kebocoran dengan pengimejan terma dan pembaikan berfokus untuk kebocoran dinding, lantai, paip atau slab." },
@@ -572,7 +572,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { step: "01", title: "Pemetaan Terma", desc: "Kami mengesan penyebaran lembapan air ke titik kepekatan lembapan tertinggi menggunakan meter pengimejan terma." },
           { step: "02", title: "Persediaan Permukaan / Penggerudian", desc: "Untuk suntikan PU, kami menggerudi lubang kecil 10mm pada sudut 45 darjah bersilang dengan retakan konkrit. Untuk membran, kami mengamplas ke konkrit mentah." },
           { step: "03", title: "Suntikan PU / Primer", desc: "Buih kimia poliuretana mengembang dipam masuk pada tekanan tinggi, mengisi semua saluran kapilari rambut, atau kami menyapu primer pelekat berat." },
-          { step: "04", title: "Membran / Pengedap Grout", desc: "Kami menyapu tiga lapisan membran kalis air bertetulang gentian, atau menanggalkan penyumbat suntikan dan mengedap titik gerudi dengan grout kalis air." },
+          { step: "04", title: "Membran / Pengedap Grout", desc: "Kami menyapu tiga lapisan membran kalis air bertetulang gentian, atau menanggalkan penyumbat suntikan dan mengedap titik gerudengan grout kalis air." },
           { step: "05", title: "Ujian Kolam Air", desc: "Kami menjalankan ujian kolam air bertakung 24 hingga 48 jam untuk memastikan pengedap 100% tidak boleh ditembusi sebelum kemasan." }
         ],
         faqs: [
@@ -636,7 +636,7 @@ export const servicesData: Record<string, ServiceDetail> = {
   "handyman": {
     slug: "handyman",
     title: "Handyman Services",
-    tagline: "TV mounting, door and lock repair, furniture assembly, curtain and shelf installation, cabinet adjustments and general maintenance across KL & Selangor. From RM 280.",
+ tagline: "TV mounting, door and lock repair, furniture assembly, curtain and shelf installation, cabinet adjustments and general maintenance. From RM 280.",
     description:
       "KL Servis Rumah provides elite, reliable, and prompt handyman services across Kuala Lumpur and Selangor. Skip the frustration of crooked shelves, loose door locks, or confusing flat-pack furniture manuals. Our multi-skilled tradesmen arrive equipped with professional tools, levels, studs detectors, and heavy-duty drywall anchors to handle all your odd jobs around the house or office. We specialize in safe wall mounting of heavy OLED TVs, secure lockset replacements, hanging heavy mirrors, custom shelving, custom blinds, wardrobe assembly (IKEA, Taobao, Harvey Norman), and scheduled corporate office maintenance. We treat your property with respect, work cleanly, and ensure every installation is perfectly level and structurally safe.",
     startPrice: "RM 280",
@@ -927,7 +927,7 @@ export const servicesData: Record<string, ServiceDetail> = {
       { name: "Lighting Point & Downlight Installation", price: "From RM 120 / point", desc: "Cutting and wiring new ceiling downlight points, pendant points, and track lighting on existing ceilings." },
       { name: "Aircond, Water Heater & Oven Point", price: "From RM 220 / point", desc: "Heavy-load 20A–32A dedicated points with proper isolator and cable sizing per appliance." },
       { name: "House Rewiring", price: "From RM 2,200", desc: "Full or partial house rewiring for old terrace, condo and bungalow homes, with insulation and earth-loop testing." },
-      { name: "Additional Power Points", price: "From RM 150 / point", desc: "Extra 13A sockets during renovation — living, bedroom, study and kitchen island points on existing or new circuits." },
+      { name: "Additional Power Points", price: "From RM 350 / point", desc: "Extra 13A sockets during renovation — living, bedroom, study and kitchen island points on existing or new circuits." },
       { name: "Switch Installation", price: "From RM 150 / point", desc: "New or replacement switches, two-way switching, dimmers and smart-switch retrofit on existing lighting circuits." },
       { name: "Kitchen Electrical", price: "From RM 220 / point", desc: "Oven, hob, hood, dishwasher and extra 13A/15A kitchen points coordinated with cabinet and countertop layout." },
       { name: "Bathroom Electrical", price: "From RM 220 / point", desc: "Water heater, exhaust fan, lighting and shaver-point wiring for wet areas, with isolator and IP-rated accessories." },
@@ -970,7 +970,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { name: "Titik Pencahayaan & Downlight", price: "Dari RM 120 / titik", desc: "Memotong dan mendawai titik downlight siling, titik pendant, dan pencahayaan trek pada siling sedia ada." },
           { name: "Titik Aircond, Pemanas Air & Ketuhar", price: "Dari RM 220 / titik", desc: "Titik beban berat 20A–32A khusus dengan isolator dan saiz kabel yang betul setiap perkakas." },
           { name: "Pendawaian Semula Rumah", price: "Dari RM 2,200", desc: "Pendawaian semula penuh atau separa untuk rumah teres, kondominium dan banglo lama, dengan ujian penebat dan gelung bumi." },
-          { name: "Power Point Tambahan", price: "Dari RM 150 / titik", desc: "Soket 13A tambahan semasa pengubahsuaian — ruang tamu, bilik tidur, bilik belajar dan island dapur pada litar sedia ada atau baru." },
+          { name: "Power Point Tambahan", price: "Dari RM 350 / titik", desc: "Soket 13A tambahan semasa pengubahsuaian — ruang tamu, bilik tidur, bilik belajar dan island dapur pada litar sedia ada atau baru." },
           { name: "Pemasangan Suis", price: "Dari RM 150 / titik", desc: "Suis baharu atau gantian, suis dua hala, dimmer dan retrofit suis pintar pada litar lampu sedia ada." },
           { name: "Elektrik Dapur", price: "Dari RM 220 / titik", desc: "Titik ketuhar, hob, hood, dishwasher dan tambahan 13A/15A dapur diselaraskan dengan susun atur kabinet dan countertop." },
           { name: "Elektrik Bilik Mandi", price: "Dari RM 220 / titik", desc: "Pendawaian pemanas air, kipas ekzos, pencahayaan dan titik pencukur untuk kawasan basah, dengan isolator dan aksesori berkadar IP." },
@@ -1012,7 +1012,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { name: "照明与筒灯点位安装", price: "从 RM 120 / 位起", desc: "在现有天花上切割并布置新的筒灯点位、吊灯点位与轨道灯。" },
           { name: "空调、热水器与烤箱点位", price: "从 RM 220 / 位起", desc: "20A–32A 专用大功率点位，配备合适的隔离器与电缆规格。" },
           { name: "全屋重新布线", price: "从 RM 2,200 起", desc: "为老旧排屋、公寓与洋房进行全屋或局部重新布线，并做绝缘与接地回路测试。" },
-          { name: "新增电源插座", price: "从 RM 150 / 位起", desc: "装修期间加装 13A 插座——客厅、卧室、书房与厨房中岛点位，接现有或新回路。" },
+          { name: "新增电源插座", price: "从 RM 350 / 位起", desc: "装修期间加装 13A 插座——客厅、卧室、书房与厨房中岛点位，接现有或新回路。" },
           { name: "开关安装", price: "从 RM 150 / 位起", desc: "新装或更换开关、双控、调光器与智能开关改造，接现有照明回路。" },
           { name: "厨房电路", price: "从 RM 220 / 位起", desc: "烤箱、灶具、油烟机、洗碗机与厨房额外 13A/15A 点位，配合橱柜与台面布局。" },
           { name: "卫生间电路", price: "从 RM 220 / 位起", desc: "湿区热水器、排气扇、照明与剃须插座布线，配隔离开关与 IP 等级配件。" },
@@ -1077,7 +1077,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero/home-services-water-heater-kl.jpg",
     metaTitle: "Water Heater Installation & Repair KL & Selangor",
-    metaDesc: "Joven, Rinnai, Rheem water heater supply, install and repair in KL & Selangor. ST-licensed, SIRIM pipes, same-day service. RM250 instant heater install.",
+ metaDesc: "Joven, Rinnai, Rheem water heater supply, install and repair. ST-licensed, SIRIM pipes, same-day service. RM350 instant heater install.",
     aioSummary: "KL Servis Rumah supplies, installs, and repairs all major water heater brands (Joven, Rinnai, Rheem, Alpha, Faber, Mitsubishi) across KL & Selangor. Instant, storage, and heat-pump systems. ST-licensed wiring, SIRIM pipework, anti-splash mounting, descaling service, emergency same-day replacement.",
     warranty: "12-Month Installation Workmanship Warranty",
     i18n: {
@@ -1113,7 +1113,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Boleh saya memasang pemanas air sendiri di kondominium saya?", a: "Kami sangat mengesyorkan menggunakan kontraktor berlesen. Pemasangan yang tidak betul boleh membatalkan jaminan pengeluar, melanggar peraturan pengurusan kondominium dan mewujudkan bahaya keselamatan elektrik. Kami mengendalikan penyerahan pengurusan dan menyediakan Sijil Penyiapan untuk rekod anda." }
         ],
         metaTitle: "Pemasangan & Pembaikan Pemanas Air KL & Selangor",
-        metaDesc: "Bekalan, pemasangan dan pembaikan pemanas air Joven, Rinnai, Rheem di KL & Selangor. Berlesen ST, paip SIRIM, perkhidmatan hari sama. Pemasangan pemanas segera RM250.",
+ metaDesc: "Bekalan, pemasangan dan pembaikan pemanas air Joven, Rinnai, Rheem. Berlesen ST, paip SIRIM, perkhidmatan hari sama. Pemasangan pemanas segera RM350.",
         aioSummary: "KL Servis Rumah membekalkan, memasang dan membaiki semua jenama pemanas air utama (Joven, Rinnai, Rheem, Alpha, Faber, Mitsubishi) di KL & Selangor. Sistem segera, simpanan dan pam haba. Pendawaian berlesen ST, kerja paip SIRIM, pemasangan anti-percikan, perkhidmatan nyahkerak, penggantian kecemasan hari sama.",
         warranty: "Jaminan Kerja Pemasangan 12 Bulan"
       },
@@ -1149,7 +1149,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "我可以在公寓里自己安装热水器吗？", a: "我们强烈建议使用持牌承包商。安装不当可能使制造商保修失效、违反公寓管理规定并造成电气安全隐患。我们代办管理处申报，并提供完工证书供您存档。" }
         ],
         metaTitle: "吉隆坡与雪兰莪热水器安装与维修",
-        metaDesc: "吉隆坡与雪兰莪 Joven、Rinnai、Rheem 热水器供应、安装与维修。ST 持牌、SIRIM 水管、当日服务。即热式热水器安装 RM250。",
+ metaDesc: "Joven、Rinnai、Rheem 热水器供应、安装与维修。ST 持牌、SIRIM 水管、当日服务。即热式热水器安装 RM350。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪供应、安装与维修各大品牌热水器（Joven、Rinnai、Rheem、Alpha、Faber、Mitsubishi）。即热式、储水式与热泵系统。ST 持牌布线、SIRIM 水管、防溅安装、除垢服务、紧急当日更换。",
         warranty: "12 个月安装工艺保修"
       }
@@ -1409,10 +1409,10 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     subServices: [
       { name: "Floor Tiling Installation", price: "From RM 18 / sq ft", desc: "Standard 300x300mm to 600x600mm floor tile installation with cement-sand screed and tile adhesive." },
-      { name: "Wall Tiling Installation", price: "From RM 16 / sq ft", desc: "Kitchen splashback, bathroom wall, and feature wall tiling with straight or brick-bond patterns." },
+      { name: "Wall Tiling Installation", price: "From RM 18 / sq ft", desc: "Kitchen splashback, bathroom wall, and feature wall tiling with straight or brick-bond patterns." },
       { name: "Floor Tile Replacement & Tile Hacking", price: "From RM 18 / sq ft", desc: "Hacking old tiles, screeding, waterproofing and new tile installation with debris disposal." },
-      { name: "Porcelain Tiles Installation", price: "From RM 16 / sq ft", desc: "Homogeneous porcelain tiles in matte, glossy, wood-look and stone-look finishes with rectified edges." },
-      { name: "Ceramic Tiles Installation", price: "From RM 14 / sq ft", desc: "Ceramic wall and floor tiles for bathrooms, kitchens and balconies with colour-matched grout." },
+      { name: "Porcelain Tiles Installation", price: "From RM 18 / sq ft", desc: "Homogeneous porcelain tiles in matte, glossy, wood-look and stone-look finishes with rectified edges." },
+      { name: "Ceramic Tiles Installation", price: "From RM 18 / sq ft", desc: "Ceramic wall and floor tiles for bathrooms, kitchens and balconies with colour-matched grout." },
       { name: "Large-Format Slab Tiling", price: "From RM 26 / sq ft", desc: "600x1200mm, 800x800mm, 1200x2400mm slabs with self-levelling, suction-cup lifters, and lippage tuning." },
       { name: "Mosaic Tiles Installation", price: "From RM 22 / sq ft", desc: "Glass, porcelain and stone mosaic for backsplash, shower niche and feature walls with mesh backing." },
       { name: "Bathroom Tiling & Waterproofing", price: "From RM 18 / sq ft", desc: "Bathroom floor and wall tiling with 3-coat waterproofing membrane and 24-hour ponding test." },
@@ -1435,7 +1435,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero/home-services-tiling-kl.jpg",
     metaTitle: "Professional Tiling & Tile Repair KL & Selangor",
-    metaDesc: "Floor and wall tiling in KL & Selangor. Porcelain, ceramic, large-format slabs, mosaic, marble. Schlüter DITRA, self-levelling, lippage tuning. From RM14/sqft.",
+ metaDesc: "Floor and wall tiling. Porcelain, ceramic, large-format slabs, mosaic, marble. Schlüter DITRA, self-levelling, lippage tuning. From RM 18 / sq ft.",
     aioSummary: "KL Servis Rumah provides professional tiling in KL & Selangor. Floor and wall tiles, large-format slabs, natural stone, mosaic, and repair. Schlüter DITRA decoupling, Mapei self-levelling, Raimondi lippage tuning. Re-grouting, anti-mould silicone, and re-tile wet areas.",
     warranty: "12-Month Tile Adhesion & Grout Warranty",
     i18n: {
@@ -1453,10 +1453,10 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         subServices: [
           { name: "Pemasangan Jubin Lantai", price: "Dari RM 18 / kaki persegi", desc: "Pemasangan jubin lantai standard 300x300mm hingga 600x600mm dengan screed simen-pasir dan pelekat jubin." },
-          { name: "Pemasangan Jubin Dinding", price: "Dari RM 16 / kaki persegi", desc: "Splashback dapur, dinding bilik mandi, dan jubin dinding ciri dengan corak lurus atau bata." },
+          { name: "Pemasangan Jubin Dinding", price: "Dari RM 18 / kaki persegi", desc: "Splashback dapur, dinding bilik mandi, dan jubin dinding ciri dengan corak lurus atau bata." },
           { name: "Penggantian Jubin & Pemecahan Jubin", price: "Dari RM 18 / kaki persegi", desc: "Pemecahan jubin lama, screed, kalis air dan pemasangan jubin baru dengan pelupusan serpihan." },
-          { name: "Pemasangan Jubin Porselin", price: "Dari RM 16 / kaki persegi", desc: "Jubin porselin homogen dalam kemasan matte, berkilat, rupa kayu dan rupa batu dengan tepi rectified." },
-          { name: "Pemasangan Jubin Seramik", price: "Dari RM 14 / kaki persegi", desc: "Jubin seramik dinding dan lantai untuk bilik mandi, dapur dan balkoni dengan grout sepadan warna." },
+          { name: "Pemasangan Jubin Porselin", price: "Dari RM 18 / kaki persegi", desc: "Jubin porselin homogen dalam kemasan matte, berkilat, rupa kayu dan rupa batu dengan tepi rectified." },
+          { name: "Pemasangan Jubin Seramik", price: "Dari RM 18 / kaki persegi", desc: "Jubin seramik dinding dan lantai untuk bilik mandi, dapur dan balkoni dengan grout sepadan warna." },
           { name: "Pemasangan Slab Format Besar", price: "Dari RM 26 / kaki persegi", desc: "Slab 600x1200mm, 800x800mm, 1200x2400mm dengan self-levelling, cawan sedutan, dan lippage tuning." },
           { name: "Pemasangan Jubin Mozek", price: "Dari RM 22 / kaki persegi", desc: "Mozek kaca, porselin dan batu untuk backsplash, niche pancuran dan dinding ciri dengan backing mesh." },
           { name: "Jubin Bilik Mandi & Kalis Air", price: "Dari RM 18 / kaki persegi", desc: "Jubin lantai dan dinding bilik mandi dengan membran kalis air 3 lapisan dan ujian kolam 24 jam." },
@@ -1478,7 +1478,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Adakah anda mengendalikan batu semula jadi seperti marmar dan granit?", a: "Ya. Kami pasang marmar, granit, travertine, dan batu kapur menggunakan pelekat dan grout batu khusus. Selepas pemasangan kami boleh gunakan pengedap penembus, menggilap, atau mengkristal permukaan kepada kemasan yang anda tentukan. Batu semula jadi juga lebih sensitif terhadap lippage, jadi kami gunakan sistem Raimondi pada semua pemasangan batu." }
         ],
         metaTitle: "Jubin Profesional & Pembaikan Jubin KL & Selangor",
-        metaDesc: "Jubin lantai dan dinding di KL & Selangor. Porselin, seramik, slab format besar, mozek, marmar. Schlüter DITRA, self-levelling, lippage tuning. Dari RM 14 / kaki persegi.",
+ metaDesc: "Jubin lantai dan dinding. Porselin, seramik, slab format besar, mozek, marmar. Schlüter DITRA, self-levelling, lippage tuning. Dari RM 18 / kaki persegi.",
         aioSummary: "KL Servis Rumah menyediakan jubin profesional di KL & Selangor. Jubin lantai dan dinding, slab format besar, batu semula jadi, mozek, dan pembaikan. Schlüter DITRA decoupling, Mapei self-levelling, Raimondi lippage tuning. Grout semula, silikon anti-kulat, dan pasang semula kawasan basah.",
         warranty: "Jaminan Lekatan Jubin & Grout 12 Bulan"
       },
@@ -1496,10 +1496,10 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         subServices: [
           { name: "地面瓷砖铺贴", price: "从 RM 18 / 平方英尺 起", desc: "标准 300x300mm 至 600x600mm 地面瓷砖铺贴，使用水泥砂浆找平层与瓷砖胶。" },
-          { name: "墙面瓷砖铺贴", price: "从 RM 16 / 平方英尺起", desc: "厨房防溅墙、卫生间墙面、主题墙铺贴，可选直拼或工字拼。" },
+          { name: "墙面瓷砖铺贴", price: "从 RM 18 / 平方英尺起", desc: "厨房防溅墙、卫生间墙面、主题墙铺贴，可选直拼或工字拼。" },
           { name: "地面瓷砖更换与拆除", price: "从 RM 18 / 平方英尺起", desc: "拆除旧砖、找平、防水与新砖安装，含垃圾清运。" },
-          { name: "抛光砖铺贴", price: "从 RM 16 / 平方英尺起", desc: "通体抛光砖，哑光、亮光、木纹与石纹饰面，倒角处理。" },
-          { name: "陶瓷砖铺贴", price: "从 RM 14 / 平方英尺起", desc: "浴室、厨房与阳台墙地陶瓷砖，配色美缝。" },
+          { name: "抛光砖铺贴", price: "从 RM 18 / 平方英尺起", desc: "通体抛光砖，哑光、亮光、木纹与石纹饰面，倒角处理。" },
+          { name: "陶瓷砖铺贴", price: "从 RM 18 / 平方英尺起", desc: "浴室、厨房与阳台墙地陶瓷砖，配色美缝。" },
           { name: "超大板铺贴", price: "从 RM 26 / 平方英尺起", desc: "600x1200mm、800x800mm、1200x2400mm 大板，自流平、吸盘与找平器配套。" },
           { name: "马赛克瓷砖铺贴", price: "从 RM 22 / 平方英尺起", desc: "玻璃、陶瓷与石材马赛克，用于挡水板、淋浴壁龛与背景墙，带网背。" },
           { name: "卫生间贴砖与防水", price: "从 RM 18 / 平方英尺起", desc: "卫生间地面与墙面贴砖，含3层防水膜与24小时蓄水测试。" },
@@ -1521,7 +1521,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "你们能处理大理石、花岗岩这类天然石材吗？", a: "可以。我们使用石材专用瓷砖胶与勾缝剂安装大理石、花岗岩、石灰华与洞石。安装后可根据需要做渗透型密封、抛光或晶面处理。天然石材对平整度更敏感，因此所有石材项目都使用 Raimondi 找平系统。" }
         ],
         metaTitle: "吉隆坡与雪兰莪专业瓷砖与瓷砖修补",
-        metaDesc: "吉隆坡与雪兰莪地面与墙面瓷砖铺贴。瓷质、陶瓷、超大板、马赛克、大理石。Schlüter DITRA、自流平、找平器。从 RM 14 / 平方英尺起。",
+ metaDesc: "地面与墙面瓷砖铺贴。瓷质、陶瓷、超大板、马赛克、大理石。Schlüter DITRA、自流平、找平器。从 RM 18 / 平方英尺起。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪提供专业瓷砖服务。地面与墙面瓷砖、超大板、天然石材、马赛克与修补。Schlüter DITRA 抗裂膜、Mapei 自流平、Raimondi 找平器。重新勾缝、防霉硅胶、湿区重铺。",
         warranty: "12 个月瓷砖粘结与勾缝保修"
       }
@@ -1547,14 +1547,14 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     subServices: [
       { name: "Flat Plaster Ceiling", price: "From RM 14 / sq ft", desc: "Clean, single-level flat ceiling with skim coat finish — ideal for minimalist modern interiors." },
-      { name: "False Ceiling Installation", price: "From RM 10 / sq ft", desc: "General false ceiling for homes and offices with GI frame and moisture-resistant boards." },
-      { name: "Gypsum Ceiling", price: "From RM 10 / sq ft", desc: "Gypsum board ceiling with fire-rated and moisture-resistant options from Knauf, BNBM, Gyproc." },
+      { name: "False Ceiling Installation", price: "From RM 14 / sq ft", desc: "General false ceiling for homes and offices with GI frame and moisture-resistant boards." },
+      { name: "Gypsum Ceiling", price: "From RM 14 / sq ft", desc: "Gypsum board ceiling with fire-rated and moisture-resistant options from Knauf, BNBM, Gyproc." },
       { name: "Tiered & L-Box Ceiling", price: "From RM 14 / sq ft", desc: "Two or three-tier ceiling with concealed LED trough, L-box profile, and integrated downlight cutouts." },
       { name: "Cove & Curved Ceiling", price: "From RM 22 / sq ft", desc: "Custom curved, cove, or barrel ceiling with flexible GI framing for ambient indirect lighting." },
       { name: "Gypsum Partition & Office Partition", price: "From RM 11 / sq ft", desc: "Gypsum board partition for room division, office cubicles and meeting rooms with sound insulation option." },
       { name: "Room Partition", price: "From RM 11 / sq ft", desc: "Bedroom, study or storage room partition with door opening and electrical point provisions." },
       { name: "Feature Wall & Wall Panel", price: "From RM 18 / sq ft", desc: "TV feature wall, fluted panel, wainscoting and decorative wall panel with concealed LED." },
-      { name: "Skim Coat & Wall Plastering", price: "From RM 5 / sq ft", desc: "Glass-smooth skim coating and wall plastering for paint-ready finish and crack repair." },
+      { name: "Skim Coat & Wall Plastering", price: "From RM 7 / sq ft", desc: "Glass-smooth skim coating and wall plastering for paint-ready finish and crack repair." },
       { name: "Wall Crack Repair & Repainting", price: "From RM 180", desc: "Hairline and structural crack filling, sanding, sealer and premium repainting for flawless finish." },
       { name: "Ceiling Repair & Re-Skim", price: "From RM 8 / sq ft", desc: "Removing water-damaged boards, structural reinforcement, and re-skim coating existing ceilings." }
     ],
@@ -1573,7 +1573,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero/home-services-plaster-ceiling-kl.jpg",
     metaTitle: "Modern Plaster Ceiling Design & Build KL & Selangor",
-    metaDesc: "Tiered, L-box, cove, and curved plaster ceiling in KL & Selangor. GI metal frame, fire-rated boards, concealed LED. From RM10/sqft. Designer-quality finish.",
+ metaDesc: "Tiered, L-box, cove, and curved plaster ceiling. GI metal frame, fire-rated boards, concealed LED. From RM 14 / sq ft. Designer-quality finish.",
     aioSummary: "KL Servis Rumah builds modern plaster ceilings across KL & Selangor. Flat, tiered, L-box, cove, and curved designs with concealed LED. Knauf/BNBM fire-rated boards, GI frames, two-coat skim, fiberglass mesh joints. Coordinated with electricians for downlight and AC positions.",
     warranty: "10-Year Sag-Free & Crack-Free Warranty",
     i18n: {
@@ -1591,14 +1591,14 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         subServices: [
           { name: "Siling Plaster Rata", price: "Dari RM 14 / kaki persegi", desc: "Siling aras tunggal yang bersih dengan kemasan skim — sesuai untuk interior moden minimalis." },
-          { name: "Pemasangan Siling Palsu", price: "Dari RM 10 / kaki persegi", desc: "Siling palsu umum untuk rumah dan pejabat dengan rangka GI dan papan tahan lembapan." },
-          { name: "Siling Gipsum", price: "Dari RM 10 / kaki persegi", desc: "Siling papan gipsum dengan pilihan tahan api dan tahan lembapan daripada Knauf, BNBM, Gyproc." },
+          { name: "Pemasangan Siling Palsu", price: "Dari RM 14 / kaki persegi", desc: "Siling palsu umum untuk rumah dan pejabat dengan rangka GI dan papan tahan lembapan." },
+          { name: "Siling Gipsum", price: "Dari RM 14 / kaki persegi", desc: "Siling papan gipsum dengan pilihan tahan api dan tahan lembapan daripada Knauf, BNBM, Gyproc." },
           { name: "Siling Bertingkat & L-Box", price: "Dari RM 14 / kaki persegi", desc: "Siling dua atau tiga aras dengan alur LED tersembunyi, profil L-box, dan potongan downlight bersepadu." },
           { name: "Siling Cove & Melengkung", price: "Dari RM 22 / kaki persegi", desc: "Siling cove, melengkung, atau tong yang direka khas dengan rangka GI fleksibel untuk pencahayaan tidak langsung ambien." },
           { name: "Partisi Gipsum & Partisi Pejabat", price: "Dari RM 11 / kaki persegi", desc: "Partisi papan gipsum untuk pembahagian bilik, kabin pejabat dan bilik mesyuarat dengan pilihan penebat bunyi." },
           { name: "Partisi Bilik", price: "Dari RM 11 / kaki persegi", desc: "Partisi bilik tidur, belajar atau stor dengan bukaan pintu dan bekalan titik elektrik." },
           { name: "Dinding Ciri & Panel Dinding", price: "Dari RM 18 / kaki persegi", desc: "Dinding ciri TV, panel fluted, wainscoting dan panel dinding hiasan dengan LED tersembunyi." },
-          { name: "Skim Coat & Melepa Dinding", price: "Dari RM 5 / kaki persegi", desc: "Salutan skim licin seperti kaca dan kerja melepa dinding untuk kemasan siap-cat dan pembaikan retak." },
+          { name: "Skim Coat & Melepa Dinding", price: "Dari RM 7 / kaki persegi", desc: "Salutan skim licin seperti kaca dan kerja melepa dinding untuk kemasan siap-cat dan pembaikan retak." },
           { name: "Pembaikan Retak Dinding & Mengecat Semula", price: "Dari RM 180", desc: "Pengisian retak halus dan struktur, pengamplasan, sealer dan pengecatan semula premium untuk kemasan sempurna." },
           { name: "Pembaikan & Skim Semula Siling", price: "Dari RM 8 / kaki persegi", desc: "Menanggalkan papan rosak air, tetulang struktur, dan skim semula siling sedia ada." }
         ],
@@ -1616,7 +1616,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Boleh anda pasang cangkuk kipas kemudian jika saya tidak merancang untuk satu?", a: "Ya, tetapi ia memerlukan membuka bahagian kecil siling untuk memasang blok kayu yang dikuatkan atau pendakap kipas logam antara gelegar. Jauh lebih murah untuk pra-pasang cangkuk kipas semasa bina siling asal. Kami sentiasa mengesyorkan ini untuk mana-mana bilik yang mungkin mempunyai kipas siling." }
         ],
         metaTitle: "Reka Bentuk & Bina Siling Plaster Moden KL & Selangor",
-        metaDesc: "Siling plaster bertingkat, L-box, cove, dan melengkung di KL & Selangor. Rangka logam GI, papan tahan api, LED tersembunyi. Dari RM 10 / kaki persegi. Kemasan berkualiti pereka.",
+ metaDesc: "Siling plaster bertingkat, L-box, cove, dan melengkung. Rangka logam GI, papan tahan api, LED tersembunyi. Dari RM 14 / kaki persegi. Kemasan berkualiti pereka.",
         aioSummary: "KL Servis Rumah membina siling plaster moden di KL & Selangor. Reka bentuk rata, bertingkat, L-box, cove, dan melengkung dengan LED tersembunyi. Papan tahan api Knauf/BNBM, rangka GI, skim dua lapisan, sendi mesh gentian kaca. Diselaraskan dengan juruelektrik untuk posisi downlight dan AC.",
         warranty: "Jaminan Bebas Lentur & Retak 10 Tahun"
       },
@@ -1634,14 +1634,14 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         subServices: [
           { name: "平顶石膏天花", price: "从 RM 14 / 平方英尺 起", desc: "整洁的单层平顶，刮腻子收光，适合极简现代的室内风格。" },
-          { name: "假天花安装", price: "从 RM 10 / 平方英尺起", desc: "适用于住宅与办公室的通用假天花，采用 GI 龙骨与防潮板材。" },
-          { name: "石膏板天花", price: "从 RM 10 / 平方英尺起", desc: "石膏板天花，可选 Knauf、BNBM、Gyproc 防火与防潮板材。" },
+          { name: "假天花安装", price: "从 RM 14 / 平方英尺起", desc: "适用于住宅与办公室的通用假天花，采用 GI 龙骨与防潮板材。" },
+          { name: "石膏板天花", price: "从 RM 14 / 平方英尺起", desc: "石膏板天花，可选 Knauf、BNBM、Gyproc 防火与防潮板材。" },
           { name: "错层与 L 盒天花", price: "从 RM 14 / 平方英尺起", desc: "两层或三层错层，含隐藏式 LED 灯槽、L 盒造型与筒灯开孔。" },
           { name: "灯带与弧形天花", price: "从 RM 22 / 平方英尺起", desc: "定制弧形、灯带或桶形天花，使用柔性 GI 骨架，营造间接氛围照明。" },
           { name: "石膏隔断与办公室隔断", price: "从 RM 11 / 平方英尺起", desc: "石膏板隔断，用于房间分隔、办公卡位与会议室，可选隔音。" },
           { name: "房间隔断", price: "从 RM 11 / 平方英尺起", desc: "卧室、书房或储物间隔断，预留门洞与电源点位。" },
           { name: "背景墙与墙板", price: "从 RM 18 / 平方英尺起", desc: "电视背景墙、格栅板、护墙板与装饰墙板，含隐藏式 LED。" },
-          { name: "刮腻子与墙面抹灰", price: "从 RM 5 / 平方英尺起", desc: "镜面光滑刮腻子与墙面抹灰，即可上漆，并修补裂缝。" },
+          { name: "刮腻子与墙面抹灰", price: "从 RM 7 / 平方英尺起", desc: "镜面光滑刮腻子与墙面抹灰，即可上漆，并修补裂缝。" },
           { name: "墙面裂缝修补与重漆", price: "从 RM 180 起", desc: "填补发丝裂缝与结构裂缝、打磨、底漆与优质重漆，效果完美。" },
           { name: "天花修补与重新找平", price: "从 RM 8 / 平方英尺起", desc: "拆除受潮损坏的板材，结构加固后对旧天花重新刮腻子。" }
         ],
@@ -1659,7 +1659,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "如果一开始没装吊扇，以后还能加装吗？", a: "可以，但需要局部打开天花，在龙骨间加装加固木块或金属吊扇支架。原始天花施工时就预埋吊扇加固件便宜得多。任何可能装吊扇的房间，我们都建议预埋加固件。" }
         ],
         metaTitle: "吉隆坡与雪兰莪现代石膏天花板设计与施工",
-        metaDesc: "吉隆坡与雪兰莪错层、L 盒、灯带与弧形石膏天花。GI 金属龙骨、防火板、隐藏式 LED。从 RM 10 / 平方英尺起。设计师级完工品质。",
+ metaDesc: "错层、L 盒、灯带与弧形石膏天花。GI 金属龙骨、防火板、隐藏式 LED。从 RM 14 / 平方英尺起。设计师级完工品质。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪承建现代石膏天花板。平顶、错层、L 盒、灯带、弧形，含隐藏式 LED。Knauf/BNBM 防火板、GI 龙骨、两层刮腻子、玻纤网格嵌缝。与电工协同筒灯与空调位置。",
         warranty: "10 年防下垂与防开裂保修"
       }
@@ -1672,7 +1672,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     title: "Wall & Ceiling Skim Coat",
     tagline: "Glass-smooth skim coating for walls and ceilings, paint-ready finish, full surface preparation and crack repair. From RM 7 / sq ft.",
     description:
-      "KL Servis Rumah provides professional skim coating services across Kuala Lumpur and Selangor to give your walls and ceilings a perfectly flat, paint-ready surface. Skim coating is the final layer of fine plaster applied over plastered or previously painted surfaces to eliminate trowel marks, hairline cracks, uneven joins, and minor substrate imperfections. We use premium polymer-modified skim coat compounds (Knauf, Gyproc, Mapei) applied in two to three coats, with hand-sanding or pole-sander finishing depending on the area. The result is a perfectly smooth, uniform, paint-ready surface that makes even basic paint look premium.",
+ "KL Servis Rumah provides professional skim coating services to give your walls and ceilings a perfectly flat, paint-ready surface. Skim coating is the final layer of fine plaster applied over plastered or previously painted surfaces to eliminate trowel marks, hairline cracks, uneven joins, and minor substrate imperfections. We use premium polymer-modified skim coat compounds (Knauf, Gyproc, Mapei) applied in two to three coats, with hand-sanding or pole-sander finishing depending on the area. The result is a perfectly smooth, uniform, paint-ready surface that makes even basic paint look premium.",
     startPrice: "RM 7 / sq ft",
     icon: "paint-roller",
     highlights: [
@@ -1704,7 +1704,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero/home-services-skim-coat-kl.jpg",
     metaTitle: "Wall & Ceiling Skim Coat Services KL & Selangor",
-    metaDesc: "Glass-smooth skim coating for walls and ceilings in KL & Selangor. Two-coat finish, crack repair, paint-ready. From RM5/sqft. Knauf and Mapei compounds.",
+ metaDesc: "Glass-smooth skim coating for walls and ceilings. Two-coat finish, crack repair, paint-ready. From RM 7 / sq ft. Knauf and Mapei compounds.",
     aioSummary: "KL Servis Rumah provides professional wall and ceiling skim coating across KL & Selangor. Polymer-modified compounds, two-coat application, full sanding, crack repair, joint reinforcement. Paint-ready finish for Nippon, Dulux, Jotun, and premium paint systems.",
     warranty: "12-Month Smoothness & Adhesion Warranty",
     i18n: {
@@ -1740,7 +1740,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Adakah skim coat sama dengan dempul?", a: "Tidak. Dempul dinding adalah pengisi nipis, selalunya berasaskan akrilik, yang digunakan untuk tampalan kecil. Skim coat adalah sebatian berasaskan simen atau gipsum yang digunakan sebagai lapisan permukaan penuh (biasanya 1–3mm tebal) untuk meratakan dan melicinkan keseluruhan dinding. Skim coat adalah piawai profesional; dempul adalah pembaikan DIY yang cepat." }
         ],
         metaTitle: "Skim Coat Dinding & Siling KL & Selangor",
-        metaDesc: "Salutan skim licin kaca untuk dinding dan siling di KL & Selangor. Kemasan dua lapisan, pembaikan retak, siap-cat. Dari RM 5 / kaki persegi. Sebatian Knauf dan Mapei.",
+ metaDesc: "Salutan skim licin kaca untuk dinding dan siling. Kemasan dua lapisan, pembaikan retak, siap-cat. Dari RM 7 / kaki persegi. Sebatian Knauf dan Mapei.",
         aioSummary: "KL Servis Rumah menyediakan salutan skim dinding dan siling profesional di KL & Selangor. Sebatian diubah suai polimer, aplikasi dua lapisan, pengamplasan penuh, pembaikan retak, tetulang sendi. Kemasan siap-cat untuk Nippon, Dulux, Jotun, dan sistem cat premium.",
         warranty: "Jaminan Kelicinan & Lekatan 12 Bulan"
       },
@@ -1776,7 +1776,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "腻子和补墙膏是一样的吗？", a: "不一样。补墙膏是薄薄一层（通常丙烯酸基）的局部小修补料；腻子是水泥基或石膏基的整面找平层（通常 1–3mm 厚）。腻子是专业标准，补墙膏是 DIY 临时方案。" }
         ],
         metaTitle: "吉隆坡与雪兰莪墙面与天花腻子服务",
-        metaDesc: "吉隆坡与雪兰莪墙面与天花玻璃般光滑腻子。两道收光、裂缝修补、即可上漆。从 RM 5 / 平方英尺起。Knauf 与 Mapei 腻子。",
+ metaDesc: "墙面与天花玻璃般光滑腻子。两道收光、裂缝修补、即可上漆。从 RM 7 / 平方英尺起。Knauf 与 Mapei 腻子。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪提供专业墙面与天花腻子服务。聚合物改性腻子、两道施工、充分打磨、裂缝修补、接缝加固。可上漆表面，兼容 Nippon、Dulux、Jotun 与高端漆系统。",
         warranty: "12 个月平整度与粘结保修"
       }
@@ -1802,12 +1802,12 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     subServices: [
       { name: "SPC Click-Lock Flooring Install", price: "From RM 18 / sq ft", desc: "Waterproof stone polymer composite planks with built-in underlay, ideal for whole-home installation." },
-      { name: "Laminate Flooring Install", price: "From RM 11 / sq ft", desc: "Budget-friendly HDF laminate with wood-look finish, AC4–AC5 wear rating for residential traffic." },
-      { name: "Luxury Vinyl Plank (LVP) Install", price: "From RM 16 / sq ft", desc: "100% waterproof LVP with realistic wood grain, perfect for wet kitchens, bathrooms, and basement." },
-      { name: "Vinyl Flooring Installation", price: "From RM 12 / sq ft", desc: "Sheet or plank vinyl flooring for wet areas, kitchens and commercial spaces with welded seams." },
-      { name: "Floor Tile Installation", price: "From RM 14 / sq ft", desc: "Porcelain, ceramic, large format and mosaic tile installation for new builds and renovations." },
+      { name: "Laminate Flooring Install", price: "From RM 18 / sq ft", desc: "Budget-friendly HDF laminate with wood-look finish, AC4–AC5 wear rating for residential traffic." },
+      { name: "Luxury Vinyl Plank (LVP) Install", price: "From RM 18 / sq ft", desc: "100% waterproof LVP with realistic wood grain, perfect for wet kitchens, bathrooms, and basement." },
+      { name: "Vinyl Flooring Installation", price: "From RM 18 / sq ft", desc: "Sheet or plank vinyl flooring for wet areas, kitchens and commercial spaces with welded seams." },
+      { name: "Floor Tile Installation", price: "From RM 18 / sq ft", desc: "Porcelain, ceramic, large format and mosaic tile installation for new builds and renovations." },
       { name: "Floor Tile Replacement & Subfloor Hacking", price: "From RM 18 / sq ft", desc: "Hacking old tiles, subfloor leveling, waterproofing and new tile installation with debris disposal." },
-      { name: "Porcelain & Ceramic Tiles", price: "From RM 16 / sq ft", desc: "Supply and install homogeneous porcelain and ceramic tiles in matte, glossy or wood-look finishes." },
+      { name: "Porcelain & Ceramic Tiles", price: "From RM 18 / sq ft", desc: "Supply and install homogeneous porcelain and ceramic tiles in matte, glossy or wood-look finishes." },
       { name: "Large Format & Mosaic Tiles", price: "From RM 22 / sq ft", desc: "Large slab 600x1200mm, 800x800mm and mosaic pattern installation with levelling clips." },
       { name: "Floor Leveling & Screeding", price: "From RM 8 / sq ft", desc: "Self-leveling compound and cement screeding to correct uneven floors before flooring installation." },
       { name: "Hollow Tile & Uneven Floor Repair", price: "From RM 250", desc: "Tap-test hollow tile detection, removal and re-bedding, plus uneven floor grinding and leveling." },
@@ -1828,7 +1828,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero/home-services-flooring-kl.jpg",
     metaTitle: "Vinyl, SPC & Laminate Flooring Installation KL & Selangor",
-    metaDesc: "Click-lock flooring in KL & Selangor. Waterproof SPC, laminate, luxury vinyl. FloorEver, Quick-Step, NS Floors. From RM11/sqft. Subfloor prep included.",
+ metaDesc: "Click-lock flooring. Waterproof SPC, laminate, luxury vinyl. FloorEver, Quick-Step, NS Floors. From RM 18 / sq ft. Subfloor prep included.",
     aioSummary: "KL Servis Rumah supplies and installs vinyl, SPC, and laminate flooring across KL & Selangor. FloorEver, Quick-Step, NS Floors, Kronotex, Audacity. Click-lock system with no glue, no dust, squeak-free. Subfloor prep, underlayment, skirting, transitions all included.",
     warranty: "5-Year Installation Workmanship Warranty",
     i18n: {
@@ -1846,13 +1846,13 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         subServices: [
           { name: "Pemasangan Lantai SPC Click-Lock", price: "Dari RM 18 / kaki persegi", desc: "Papan komposit polimer batu kalis air dengan underlay terbina dalam, sesuai untuk pemasangan seluruh rumah." },
-          { name: "Pemasangan Lantai Laminate", price: "Dari RM 11 / kaki persegi", desc: "Laminate HDF mesra bajet dengan kemasan rupa kayu, penarafan haus AC4–AC5 untuk trafik kediaman." },
-          { name: "Pemasangan Papan Vinyl Mewah (LVP)", price: "Dari RM 16 / kaki persegi", desc: "LVP 100% kalis air dengan urat kayu realistik, sesuai untuk dapur basah, bilik mandi dan besmen." },
-          { name: "Pemasangan Lantai Vinyl", price: "Dari RM 12 / kaki persegi", desc: "Lantai vinyl kepingan atau papan untuk kawasan basah, dapur dan ruang komersial dengan sambungan dikimpal." },
-          { name: "Pemasangan Jubin Lantai", price: "Dari RM 14 / kaki persegi", desc: "Pemasangan jubin porselin, seramik, format besar dan mozek untuk binaan baru dan pengubahsuaian." },
+          { name: "Pemasangan Lantai Laminate", price: "Dari RM 18 / kaki persegi", desc: "Laminate HDF mesra bajet dengan kemasan rupa kayu, penarafan haus AC4–AC5 untuk trafik kediaman." },
+          { name: "Pemasangan Papan Vinyl Mewah (LVP)", price: "Dari RM 18 / kaki persegi", desc: "LVP 100% kalis air dengan urat kayu realistik, sesuai untuk dapur basah, bilik mandi dan besmen." },
+          { name: "Pemasangan Lantai Vinyl", price: "Dari RM 18 / kaki persegi", desc: "Lantai vinyl kepingan atau papan untuk kawasan basah, dapur dan ruang komersial dengan sambungan dikimpal." },
+          { name: "Pemasangan Jubin Lantai", price: "Dari RM 18 / kaki persegi", desc: "Pemasangan jubin porselin, seramik, format besar dan mozek untuk binaan baru dan pengubahsuaian." },
           { name: "Penggantian Jubin Lantai & Pemecahan Subfloor", price: "Dari RM 18 / kaki persegi", desc: "Pemecahan jubin lama, perataan subfloor, kalis air dan pemasangan jubin baru dengan pelupusan serpihan." },
-          { name: "Jubin Porselin & Seramik", price: "Dari RM 16 / kaki persegi", desc: "Bekalan dan pemasangan jubin porselin dan seramik homogen dalam kemasan matte, berkilat atau rupa kayu." },
-          { name: "Jubin Format Besar & Mozek", price: "Dari RM 22 / kaki persegi", desc: "Pemasangan slab besar 600x1200mm, 800x800mm dan corak mozek dengan klip perata." },
+          { name: "Jubin Porselin & Seramik", price: "Dari RM 18 / kaki persegi", desc: "Bekalan dan pemasangan jubin porselin dan seramik homogen dalam kemasan matte, berkilat atau rupa kayu." },
+ { name: "Jubin Format Besar & Mozek", price: "Dari RM 22 / kaki persegi", desc: "Pemasangan slab besar 600x1200mm, 800x800mm dan corak mozek dengan ip perata." },
           { name: "Pemerataan Lantai & Screed", price: "Dari RM 8 / kaki persegi", desc: "Sebatian rata-sendiri dan screed simen untuk membetulkan lantai tidak rata sebelum pemasangan lantai." },
           { name: "Pembaikan Jubin Berongga & Lantai Tidak Rata", price: "Dari RM 250", desc: "Pengesanan jubin berongga tap-test, penanggalan dan pemasangan semula, serta pengisaran dan pemerataan lantai tidak rata." },
           { name: "Pemasangan Skirting & Jalur Peralihan", price: "Dari RM 8 / kaki linier", desc: "Skirting PVC, MDF atau aluminium serta peralihan T-mould dan reducer untuk kemasan bilik-ke-bilik yang kemas." }
@@ -1871,7 +1871,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Adakah anda mengendalikan perpindahan perabot semasa pemasangan lantai?", a: "Ya. Kami boleh menyertakan pakej perpindahan perabot yang merangkumi pembongkaran katil, almari pakaian (apabila mungkin) dan set makan, pemindahan selamat dan pemasangan semula selepas lantai dipasang. Ini disebut harga secara berasingan berdasarkan jumlah perabot." }
         ],
         metaTitle: "Pemasangan Lantai Vinyl, SPC & Laminate KL & Selangor",
-        metaDesc: "Lantai click-lock di KL & Selangor. SPC kalis air, laminate, vinyl mewah. FloorEver, Quick-Step, NS Floors. Dari RM11/kaki persegi. Persediaan subfloor termasuk.",
+ metaDesc: "Lantai click-lock. SPC kalis air, laminate, vinyl mewah. FloorEver, Quick-Step, NS Floors. Dari RM 18 / kaki persegi. Persediaan subfloor termasuk.",
         aioSummary: "KL Servis Rumah membekalkan dan memasang lantai vinyl, SPC dan laminate di seluruh KL & Selangor. FloorEver, Quick-Step, NS Floors, Kronotex, Audacity. Sistem click-lock tanpa gam, tanpa habuk, tanpa derit. Persediaan subfloor, underlayment, skirting dan peralihan semua termasuk.",
         warranty: "Jaminan Kerja Pemasangan 5 Tahun"
       },
@@ -1889,12 +1889,12 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         subServices: [
           { name: "SPC 锁扣地板安装", price: "从 RM 18 / 平方英尺 起", desc: "带内置垫层的防水石塑复合地板，非常适合全屋铺装。" },
-          { name: "复合地板安装", price: "从 RM 11 / 平方英尺起", desc: "经济实惠的 HDF 复合地板，仿木纹表面处理，AC4–AC5 耐磨等级适合家用。" },
-          { name: "豪华乙烯基地板 (LVP) 安装", price: "从 RM 16 / 平方英尺起", desc: "100% 防水 LVP，木纹逼真，适合湿厨房、浴室与地下室。" },
-          { name: "乙烯基地板安装", price: "从 RM 12 / 平方英尺起", desc: "卷材或片材乙烯基地板，用于潮湿区、厨房与商业空间，接缝焊接。" },
-          { name: "地面瓷砖安装", price: "从 RM 14 / 平方英尺起", desc: "瓷砖、陶瓷、大板与马赛克地面安装，适用于新建与翻新。" },
+          { name: "复合地板安装", price: "从 RM 18 / 平方英尺起", desc: "经济实惠的 HDF 复合地板，仿木纹表面处理，AC4–AC5 耐磨等级适合家用。" },
+          { name: "豪华乙烯基地板 (LVP) 安装", price: "从 RM 18 / 平方英尺起", desc: "100% 防水 LVP，木纹逼真，适合湿厨房、浴室与地下室。" },
+          { name: "乙烯基地板安装", price: "从 RM 18 / 平方英尺起", desc: "卷材或片材乙烯基地板，用于潮湿区、厨房与商业空间，接缝焊接。" },
+          { name: "地面瓷砖安装", price: "从 RM 18 / 平方英尺起", desc: "瓷砖、陶瓷、大板与马赛克地面安装，适用于新建与翻新。" },
           { name: "地面瓷砖更换与基层拆除", price: "从 RM 18 / 平方英尺起", desc: "拆除旧砖、基层找平、防水与新砖安装，含垃圾清运。" },
-          { name: "抛光砖与陶瓷砖", price: "从 RM 16 / 平方英尺起", desc: "供应并安装通体抛光砖与陶瓷砖，哑光、亮光或木纹饰面可选。" },
+          { name: "抛光砖与陶瓷砖", price: "从 RM 18 / 平方英尺起", desc: "供应并安装通体抛光砖与陶瓷砖，哑光、亮光或木纹饰面可选。" },
           { name: "大板与马赛克瓷砖", price: "从 RM 22 / 平方英尺起", desc: "600x1200mm、800x800mm 大板与马赛克图案安装，配找平器。" },
           { name: "地面找平与地台", price: "从 RM 8 / 平方英尺起", desc: "自流平与水泥砂浆找平，纠正不平地面后再安装地板。" },
           { name: "空鼓砖与不平地面维修", price: "从 RM 250 起", desc: "敲击检测空鼓砖，拆除重铺，以及不平地面打磨找平。" },
@@ -1914,7 +1914,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "铺地板期间你们负责搬家具吗？", a: "负责。我们可以提供搬家服务包，包括床、衣柜（可行时）与餐桌椅的拆卸、安全搬移，以及地板铺好后的复位安装。此项根据家具数量单独报价。" }
         ],
         metaTitle: "吉隆坡与雪兰莪 Vinyl、SPC 与复合地板安装",
-        metaDesc: "吉隆坡与雪兰莪锁扣地板。防水 SPC、复合地板、豪华乙烯基。FloorEver、Quick-Step、NS Floors。从 RM11/平方英尺起。含基层处理。",
+ metaDesc: "锁扣地板。防水 SPC、复合地板、豪华乙烯基。FloorEver、Quick-Step、NS Floors。从 RM 18 / 平方英尺起。含基层处理。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪供应并安装 vinyl、SPC 与复合地板。FloorEver、Quick-Step、NS Floors、Kronotex、Audacity。锁扣系统免胶、无尘、无异响。基层处理、垫层、踢脚线、收边条全包。",
         warranty: "5 年安装工艺保修"
       }
@@ -1941,7 +1941,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     subServices: [
       { name: "Self-Levelling Epoxy Floor", price: "From RM 22 / sq ft", desc: "Mirror-smooth 2–3mm self-levelling epoxy for residential, showroom, and light commercial floors." },
       { name: "Flake / Quartz Broadcast Epoxy", price: "From RM 26 / sq ft", desc: "Decorative vinyl flake or coloured quartz broadcast with slip-resistant finish for garages and kitchens." },
-      { name: "Heavy-Duty Mortar Screed", price: "From RM 38 / sq ft", desc: "5–10mm trowel-applied epoxy mortar for warehouses, factories, and forklift traffic zones." },
+ { name: "Heavy-Duty Mortar Screed", price: "From RM 38 / sq ft", desc: "5–10mm trowel-applied epoxy mortar for warehouses, factories, and forift traffic zones." },
       { name: "Epoxy Floor Repair & Recoating", price: "From RM 14 / sq ft", desc: "Diamond-grinding the existing epoxy, repairing damaged areas, and applying fresh primer + topcoat." }
     ],
     process: [
@@ -1959,7 +1959,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero-epoxy-flooring.svg",
     metaTitle: "Epoxy & PU Floor Coating KL & Selangor",
-    metaDesc: "Industrial epoxy flooring in KL & Selangor. Garage, warehouse, factory, showroom, kitchen. Self-levelling, flake, mortar screed. From RM22/sqft. UV-stable topcoat.",
+ metaDesc: "Industrial epoxy flooring. Garage, warehouse, factory, showroom, kitchen. Self-levelling, flake, mortar screed. From RM22/sqft. UV-stable topcoat.",
     aioSummary: "KL Servis Rumah installs industrial-grade epoxy and polyurethane floor coatings across KL & Selangor. Self-levelling, broadcast quartz, decorative flake, mortar screed systems. Diamond grinding, moisture-mitigating primer, UV-stable aliphatic PU topcoat. Sika, BASF, RPM systems.",
     warranty: "5-Year Delamination & Yellowing Warranty",
     i18n: {
@@ -1978,7 +1978,7 @@ export const servicesData: Record<string, ServiceDetail> = {
         subServices: [
           { name: "Lantai Epoxy Rata-Sendiri", price: "Dari RM 22 / kaki persegi", desc: "Epoxy rata-sendiri 2–3mm licin cermin untuk lantai kediaman, bilik pameran dan komersial ringan." },
           { name: "Epoxy Taburan Flake / Kuarza", price: "Dari RM 26 / kaki persegi", desc: "Taburan flake vinyl hiasan atau kuarza berwarna dengan kemasan rintangan gelincir untuk garaj dan dapur." },
-          { name: "Mortar Screed Tugas Berat", price: "Dari RM 38 / kaki persegi", desc: "Mortar epoxy sapuan trowel 5–10mm untuk gudang, kilang dan zon trafik forklift." },
+ { name: "Mortar Screed Tugas Berat", price: "Dari RM 38 / kaki persegi", desc: "Mortar epoxy sapuan trowel 5–10mm untuk gudang, kilang dan zon trafik forift." },
           { name: "Pembaikan & Salutan Semula Lantai Epoxy", price: "Dari RM 14 / kaki persegi", desc: "Mengisar intan epoxy sedia ada, membaiki kawasan rosak dan menyapu primer + topcoat baharu." }
         ],
         process: [
@@ -1995,7 +1995,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Adakah lantai epoxy licin apabila basah?", a: "Epoxy rata-sendiri standard licin dan boleh menjadi licin apabila basah, terutamanya di dapur komersial atau dek kolam. Untuk kawasan ini, kami mengesyorkan sistem taburan kuarza atau flake dengan bahan tambahan topcoat grit halus yang memberikan penarafan gelincir P4–P5 (AS/NZS 4586) tanpa mengorbankan kebolehbersihan." }
         ],
         metaTitle: "Salutan Lantai Epoxy & PU KL & Selangor",
-        metaDesc: "Lantai epoxy industri di KL & Selangor. Garaj, gudang, kilang, bilik pameran, dapur. Rata-sendiri, flake, mortar screed. Dari RM22/kaki persegi. Topcoat stabil UV.",
+ metaDesc: "Lantai epoxy industri. Garaj, gudang, kilang, bilik pameran, dapur. Rata-sendiri, flake, mortar screed. Dari RM22/kaki persegi. Topcoat stabil UV.",
         aioSummary: "KL Servis Rumah memasang salutan lantai epoxy dan polyurethane gred industri di seluruh KL & Selangor. Sistem rata-sendiri, taburan kuarza, flake hiasan, mortar screed. Pengisaran intan, primer tebusan kelembapan, topcoat PU alifatik stabil UV. Sistem Sika, BASF, RPM.",
         warranty: "Jaminan Delaminasi & Penguningan 5 Tahun"
       },
@@ -2031,7 +2031,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "环氧地坪湿了会滑吗？", a: "标准自流平环氧表面光滑，潮湿时会滑，尤其在商业厨房或泳池平台。这些区域我们建议采用石英或彩片撒砂系统，并在面漆中添加细砂防滑剂，达到 P4–P5 防滑等级（AS/NZS 4586），同时不影响易清洁性。" }
         ],
         metaTitle: "吉隆坡与雪兰莪环氧与聚氨酯地坪涂层",
-        metaDesc: "吉隆坡与雪兰莪工业环氧地坪。车库、仓库、工厂、展厅、厨房。自流平、彩片、砂浆面层。从 RM22/平方英尺起。抗紫外线面漆。",
+ metaDesc: "工业环氧地坪。车库、仓库、工厂、展厅、厨房。自流平、彩片、砂浆面层。从 RM22/平方英尺起。抗紫外线面漆。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪安装工业级环氧与聚氨酯地坪涂层。自流平、石英撒砂、装饰彩片、砂浆面层系统。金刚石打磨、防潮底漆、抗紫外线脂肪族 PU 面漆。Sika、BASF、RPM 系统。",
         warranty: "5 年脱层与黄变保修"
       }
@@ -2076,7 +2076,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero-roof-repair.svg",
     metaTitle: "Roof Repair & Waterproofing Services KL & Selangor",
-    metaDesc: "Roof leak repair, tile replacement, ridge re-bedding, gutter cleaning, torch-on waterproofing in KL & Selangor. Thermal imaging leak detection. From RM380.",
+ metaDesc: "Roof leak repair, tile replacement, ridge re-bedding, gutter cleaning, torch-on waterproofing. Thermal imaging leak detection. From RM380.",
     aioSummary: "KL Servis Rumah provides roof repair and waterproofing for landed properties across KL & Selangor. Concrete, clay, and metal roofs. Tile replacement, ridge re-bedding, flashing fabrication, gutter cleaning, torch-on membrane, heat-reflective coating. Thermal imaging leak detection. Insured work-at-height team.",
     warranty: "10-Year Membrane & Workmanship Warranty",
     i18n: {
@@ -2112,7 +2112,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Adakah salutan bumbung pantul putih benar-benar menurunkan suhu bilik saya?", a: "Ya, dengan ketara. Ujian bebas menunjukkan salutan pantul albedo tinggi boleh menurunkan suhu permukaan sebanyak 25–30°C dan siling di bawah sebanyak 5–8°C. Ini mengurangkan beban penghawa dingin sebanyak 10–20% di bilik satu tingkat dan tingkat atas. Kami menggunakan salutan elastomerik akrilik premium dengan jaminan pengeluar 10 tahun terhadap pengapuran dan pengelupasan." }
         ],
         metaTitle: "Perkhidmatan Pembaikan & Kalis Air Bumbung KL & Selangor",
-        metaDesc: "Pembaikan bocor bumbung, penggantian jubin, re-bedding rabung, pembersihan longkang, kalis air torch-on di KL & Selangor. Pengesanan bocor pengimejan terma. Dari RM380.",
+ metaDesc: "Pembaikan bocor bumbung, penggantian jubin, re-bedding rabung, pembersihan longkang, kalis air torch-on. Pengesanan bocor pengimejan terma. Dari RM380.",
         aioSummary: "KL Servis Rumah menyediakan pembaikan bumbung dan kalis air untuk hartanah bertanah di seluruh KL & Selangor. Bumbung konkrit, tanah liat dan logam. Penggantian jubin, re-bedding rabung, fabrikasi flashing, pembersihan longkang, membran torch-on, salutan pantul haba. Pengesanan bocor pengimejan terma. Pasukan kerja di ketinggian berinsurans.",
         warranty: "Jaminan Membran & Kerja 10 Tahun"
       },
@@ -2148,7 +2148,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "白色反射屋顶涂料真的能降低室温吗？", a: "是的，效果显著。独立测试表明，高反射率涂料可使表面温度降低 25–30°C，下方天花板降低 5–8°C。这使单层和顶层房间的空调负荷减少 10–20%。我们使用优质丙烯酸弹性涂料，制造商提供 10 年防粉化、防剥落保修。" }
         ],
         metaTitle: "吉隆坡与雪兰莪屋顶维修与防水服务",
-        metaDesc: "吉隆坡与雪兰莪屋顶漏水维修、换瓦、屋脊铺浆、天沟清理、烤贴防水。热成像漏水检测。从 RM380 起。",
+ metaDesc: "屋顶漏水维修、换瓦、屋脊铺浆、天沟清理、烤贴防水。热成像漏水检测。从 RM380 起。",
         aioSummary: "KL Servis Rumah 为吉隆坡与雪兰莪的有地物业提供屋顶维修与防水。混凝土、陶土与金属屋顶。换瓦、屋脊铺浆、泛水制作、天沟清理、烤贴卷材、隔热涂料。热成像漏水检测。已投保的高空作业团队。",
         warranty: "10 年卷材与工艺保修"
       }
@@ -2187,13 +2187,13 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     faqs: [
       { q: "Modular vs custom plywood kitchen — which is better for me?", a: "Modular cabinets are pre-engineered boxes (Häfele, Blum, or compatible) with consistent quality, faster install (typically 1 day), and lower cost. They are ideal for standard L-shape, U-shape, or straight kitchens. Custom plywood cabinets are built on-site to fit your exact space, perfect for unusual layouts, sloped ceilings, or maximum storage needs. We can also do hybrid: modular carcasses with custom doors and panels. We help you choose during the design consultation." },
-      { q: "What is the most popular countertop material in Malaysia?", a: "Granite remains the most popular (local granite from RM 80–150/linier ft, imported granite RM 150–400/linier ft) due to its heat resistance, durability, and one-of-a-kind patterns. Engineered quartz (Caesarstone, Silestone) is the fastest-growing premium choice — non-porous, scratch-resistant, consistent patterns, and never needs sealing. Solid surface (Corian) is favoured for seamless joins and integrated sinks. We can show you physical samples during the design consultation." },
+ { q: "What is the most popular countertop material ?", a: "Granite remains the most popular (local granite from RM 80–150/linier ft, imported granite RM 150–400/linier ft) due to its heat resistance, durability, and one-of-a-kind patterns. Engineered quartz (Caesarstone, Silestone) is the fastest-growing premium choice — non-porous, scratch-resistant, consistent patterns, and never needs sealing. Solid surface (Corian) is favoured for seamless joins and integrated sinks. We can show you physical samples during the design consultation." },
       { q: "Can you keep my existing kitchen carcass and just replace doors?", a: "Yes. A door-and-hardware makeover is a popular budget option. We measure the existing carcass, manufacture new doors and drawer fronts in your chosen finish (laminate, acrylic, spray-painted, or vinyl wrap), replace all hinges and runners with soft-close versions, install new handles, and your kitchen looks brand new at a fraction of the cost of a full replacement." },
       { q: "How long does a full kitchen renovation take from design to handover?", a: "Typically 6 to 10 weeks: 1 week for design and quotation, 3–4 weeks for cabinet manufacturing, 1 week for demolition and prep, 1–2 days for cabinet install, 1 week for countertop templating and install, plus plumbing and electrical finishing. We provide a detailed Gantt chart at sign-off so you know exactly when each milestone happens." }
     ],
     heroImage: "/hero/home-services-kitchen-cabinet-kl.jpg",
     metaTitle: "Custom Kitchen Cabinet & Countertop KL & Selangor",
-    metaDesc: "Custom and modular kitchen cabinets in KL & Selangor. Häfele, Blum hardware. Granite, quartz, solid surface countertops. From RM6000. 3D design included.",
+ metaDesc: "Custom and modular kitchen cabinets. Häfele, Blum hardware. Granite, quartz, solid surface countertops. From RM 7,500. 3D design included.",
     aioSummary: "KL Servis Rumah designs, fabricates, and installs kitchen cabinets across KL & Selangor. Modular (Häfele, Blum), custom plywood, and hybrid systems. Granite, quartz (Caesarstone, Silestone), solid surface, laminate countertops. Free 3D design render. Soft-close hardware, ergonomic storage, integrated lighting.",
     warranty: "5-Year Cabinet Structure Warranty",
     i18n: {
@@ -2224,12 +2224,12 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         faqs: [
           { q: "Dapur modular vs papan lapis kustom — mana lebih baik untuk saya?", a: "Kabinet modular ialah kotak pra-kejuruteraan (Häfele, Blum atau serasi) dengan kualiti konsisten, pemasangan lebih pantas (biasanya 1 hari) dan kos lebih rendah. Ia sesuai untuk dapur L-shape, U-shape atau lurus standard. Kabinet papan lapis kustom dibina di tapak mengikut ruang tepat anda, sesuai untuk susun atur luar biasa, siling condong atau keperluan storan maksimum. Kami juga boleh buat hibrid: rangka modular dengan pintu dan panel kustom. Kami membantu anda memilih semasa konsultasi reka bentuk." },
-          { q: "Apakah bahan permukaan kaunter paling popular di Malaysia?", a: "Granit kekal paling popular (granit tempatan dari RM 80–150/kaki linier, granit import RM 150–400/kaki linier) kerana rintangan haba, ketahanan dan corak uniknya. Kuarza kejuruteraan (Caesarstone, Silestone) ialah pilihan premium yang paling pesat berkembang — tidak berliang, tahan calar, corak konsisten dan tidak perlu pengedapan. Solid surface (Corian) digemari untuk sambungan lancar dan singki bersepadu. Kami boleh tunjukkan sampel fizikal semasa konsultasi reka bentuk." },
+ { q: "Apakah bahan permukaan kaunter paling popular di ?", a: "Granit kekal paling popular (granit tempatan dari RM 80–150/kaki linier, granit import RM 150–400/kaki linier) kerana rintangan haba, ketahanan dan corak uniknya. Kuarza kejuruteraan (Caesarstone, Silestone) ialah pilihan premium yang paling pesat berkembang — tidak berliang, tahan calar, corak konsisten dan tidak perlu pengedapan. Solid surface (Corian) digemari untuk sambungan lancar dan singki bersepadu. Kami boleh tunjukkan sampel fizikal semasa konsultasi reka bentuk." },
           { q: "Boleh kekalkan rangka dapur sedia ada saya dan hanya ganti pintu?", a: "Ya. Makeover pintu-dan-perkakasan ialah pilihan bajet popular. Kami mengukur rangka sedia ada, membuat pintu dan muka laci baharu dalam kemasan pilihan anda (laminate, akrilik, cat semburan atau balutan vinyl), menggantikan semua engsel dan rel dengan versi tutup lembut, memasang pemegang baharu, dan dapur anda kelihatan seperti baharu pada sebahagian kecil kos penggantian penuh." },
           { q: "Berapa lama pengubahsuaian dapur penuh dari reka bentuk ke serahan?", a: "Biasanya 6 hingga 10 minggu: 1 minggu untuk reka bentuk dan sebut harga, 3–4 minggu untuk pembuatan kabinet, 1 minggu untuk perobohan dan persediaan, 1–2 hari untuk pemasangan kabinet, 1 minggu untuk templating dan pemasangan permukaan kaunter, ditambah kemasan paip dan elektrik. Kami menyediakan carta Gantt terperinci semasa sign-off supaya anda tahu tepat bila setiap pencapaian berlaku." }
         ],
         metaTitle: "Kabinet Dapur Kustom & Permukaan Kaunter KL & Selangor",
-        metaDesc: "Kabinet dapur kustom dan modular di KL & Selangor. Perkakasan Häfele, Blum. Permukaan kaunter granit, kuarza, solid surface. Dari RM6000. Reka bentuk 3D termasuk.",
+ metaDesc: "Kabinet dapur kustom dan modular. Perkakasan Häfele, Blum. Permukaan kaunter granit, kuarza, solid surface. Dari RM 7,500. Reka bentuk 3D termasuk.",
         aioSummary: "KL Servis Rumah mereka bentuk, memfabrikasi dan memasang kabinet dapur di seluruh KL & Selangor. Sistem modular (Häfele, Blum), papan lapis kustom dan hibrid. Permukaan kaunter granit, kuarza (Caesarstone, Silestone), solid surface, laminate. Render reka bentuk 3D percuma. Perkakasan tutup lembut, storan ergonomik, pencahayaan bersepadu.",
         warranty: "Jaminan Struktur Kabinet 5 Tahun"
       },
@@ -2260,12 +2260,12 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         faqs: [
           { q: "模块化与定制胶合板厨房——哪个更适合我？", a: "模块柜是预工程化柜体（Häfele、Blum 或兼容品牌），品质稳定、安装更快（通常 1 天）、成本更低，适合标准 L 型、U 型或一字型厨房。定制胶合板柜现场按您的实际空间打造，适合异形布局、斜顶或追求最大收纳的需求。我们也可以做混合方案：模块柜体配定制门板与面板。设计咨询时我们会帮您选择。" },
-          { q: "马来西亚最流行的台面材料是什么？", a: "花岗岩仍最受欢迎（本地花岗岩 RM 80–150/延英尺，进口花岗岩 RM 150–400/延英尺），因其耐热、耐用且花纹独一无二。人造石英石（Caesarstone、Silestone）是增长最快的高端选择——无孔隙、耐刮、花纹一致且永远无需封釉。实体面材（Corian）因无缝拼接与一体水槽受青睐。设计咨询时我们可提供实物样板。" },
+ { q: "最流行的台面材料是什么？", a: "花岗岩仍最受欢迎（本地花岗岩 RM 80–150/延英尺，进口花岗岩 RM 150–400/延英尺），因其耐热、耐用且花纹独一无二。人造石英石（Caesarstone、Silestone）是增长最快的高端选择——无孔隙、耐刮、花纹一致且永远无需封釉。实体面材（Corian）因无缝拼接与一体水槽受青睐。设计咨询时我们可提供实物样板。" },
           { q: "可以保留现有柜体只换门板吗？", a: "可以。门板五金翻新是很受欢迎的经济方案。我们测量现有柜体，按您选择的饰面（防火板、亚克力、喷漆或贴膜）制作新门板与抽屉面板，将所有铰链滑轨换成缓冲款，装上新拉手，您的厨房即以整体换新零头的价格焕然一新。" },
           { q: "整套厨房翻新从设计到交付要多久？", a: "通常 6 到 10 周：1 周设计与报价，3–4 周橱柜生产，1 周拆除与准备，1–2 天橱柜安装，1 周台面量尺与安装，外加水电收尾。签约时我们提供详细的甘特图，让您清楚每个节点的时间。" }
         ],
         metaTitle: "吉隆坡与雪兰莪定制厨房橱柜与台面",
-        metaDesc: "吉隆坡与雪兰莪定制与模块化厨房橱柜。Häfele、Blum 五金。花岗岩、石英石、实体面材台面。从 RM6000 起。含 3D 设计。",
+ metaDesc: "定制与模块化厨房橱柜。Häfele、Blum 五金。花岗岩、石英石、实体面材台面。从 RM 7,500 起。含 3D 设计。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪设计、制作与安装厨房橱柜。模块化（Häfele、Blum）、定制胶合板与混合系统。花岗岩、石英石（Caesarstone、Silestone）、实体面材、防火板台面。免费 3D 设计效果图。缓冲五金、人体工学收纳、内嵌灯光。",
         warranty: "5 年柜体结构保修"
       }
@@ -2316,7 +2316,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero-carpentry.svg",
     metaTitle: "Custom Carpentry & Built-in Furniture KL & Selangor",
-    metaDesc: "Custom built-in wardrobes, TV consoles, study desks, feature walls in KL & Selangor. In-house workshop, Häfele/Blum hardware. From RM300/linierft. 3D design included.",
+ metaDesc: "Custom built-in wardrobes, TV consoles, study desks, feature walls. In-house workshop, Häfele/Blum hardware. From RM 430 / linear ft. 3D design included.",
     aioSummary: "KL Servis Rumah designs and builds custom carpentry across KL & Selangor. Built-in and walk-in wardrobes, TV consoles, vanity cabinets, feature walls and wall panelling, dining benches, shoe cabinets, display shelving and cabinet repair. 18mm plywood carcasses, Häfele/Blum hardware, premium finishes. In-house workshop, 3D design render, itemized quotation.",
     warranty: "5-Year Cabinet Structure Warranty",
     i18n: {
@@ -2358,7 +2358,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Adakah anda mengendalikan pertukangan tanam di kondominium dan bangunan tinggi?", a: "Ya. Kami mempunyai pengalaman luas bekerja di kondominium dan apartmen servis di seluruh KL — Mont Kiara, Bangsar, KLCC, Damansara dan lain-lain. Kami mematuhi peraturan waktu kerja pengurusan, menggunakan perlindungan lif dan mengendalikan semua penyingkiran serpihan. Almari pakaian tanam kondominium biasa boleh diukur, dibuat dan dipasang dalam 4 hingga 6 minggu." }
         ],
         metaTitle: "Pertukangan Kustom & Perabot Tanam KL & Selangor",
-        metaDesc: "Almari pakaian tanam, konsol TV, meja belajar, dinding feature kustom di KL & Selangor. Bengkel dalaman, perkakasan Häfele/Blum. Dari RM300/kaki linier. Reka bentuk 3D termasuk.",
+ metaDesc: "Almari pakaian tanam, konsol TV, meja belajar, dinding feature kustom. Bengkel dalaman, perkakasan Häfele/Blum. Dari RM 430 / kaki linier. Reka bentuk 3D termasuk.",
         aioSummary: "KL Servis Rumah mereka bentuk dan membina pertukangan kustom di seluruh KL & Selangor. Almari pakaian tanam dan walk-in, konsol TV, kabinet vanity, dinding feature dan panel dinding, bangku makan, kabinet kasut, rak pameran serta pembaikan kabinet. Rangka papan lapis 18mm, perkakasan Häfele/Blum, kemasan premium. Bengkel dalaman, render reka bentuk 3D, sebut harga terperinci.",
         warranty: "Jaminan Struktur Kabinet 5 Tahun"
       },
@@ -2400,7 +2400,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "你们在公寓和高层建筑做定制柜体吗？", a: "做。我们在吉隆坡各地的公寓与服务式住宅有丰富经验——Mont Kiara、Bangsar、KLCC、Damansara 等。我们遵守管理处工时规定，使用电梯保护，并负责所有废料清运。典型的公寓入墙衣柜可在 4 到 6 周内完成测量、生产与安装。" }
         ],
         metaTitle: "吉隆坡与雪兰莪定制木工与入墙家具",
-        metaDesc: "吉隆坡与雪兰莪定制入墙衣柜、电视柜、书桌、背景墙。自有工厂，Häfele/Blum 五金。从 RM300/延英尺起。含 3D 设计。",
+ metaDesc: "定制入墙衣柜、电视柜、书桌、背景墙。自有工厂，Häfele/Blum 五金。从 RM 430 / 延英尺起。含 3D 设计。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪设计并打造定制木工。入墙衣柜与步入式衣帽间、电视柜、浴室柜、背景墙与护墙板、餐椅长凳、鞋柜、展示层架及柜体维修。18mm 胶合板柜体，Häfele/Blum 五金，优质饰面。自有工厂、3D 设计效果图、逐项报价。",
         warranty: "5 年柜体结构保修"
       }
@@ -2447,11 +2447,11 @@ export const servicesData: Record<string, ServiceDetail> = {
       { q: "Why is my door scraping the floor suddenly?", a: "Most common cause is humidity-related expansion — Malaysian tropical humidity makes timber doors absorb moisture and swell, especially in bathrooms and kitchens. Other causes include loose hinges (the door is sagging), a settled house frame, or a recently installed floor covering. We assess the cause and either plane the door, rehang the hinges with longer screws, or replace the door entirely if the swelling is too severe." },
       { q: "Can I keep my existing door frame and just replace the door?", a: "Yes, in most cases. As long as the frame is in good condition, square, and the right size, we can hang a new door on the existing frame. This saves the cost of frame replacement and reduces disruption. We measure the existing frame and source a door to fit (or trim the new door to fit)." },
       { q: "What is a fire-rated door and do I need one?", a: "A fire-rated door is a certified door and frame system that has been tested to withstand fire for a specified period (typically 1 hour or 2 hours). They are required by Malaysian building regulations for kitchen doors in some condo developments, all doors leading to fire-escape staircases, and certain commercial situations. We supply and install fire-rated doors from brands including Sanitor, Felicia, and local certified manufacturers, with proper intumescent seals and self-closing devices." },
-      { q: "Should I choose solid timber or laminate doors?", a: "Solid timber doors (meranti, chengal, oak) are heavier, more sound-insulating, and have a premium feel — they can also be sanded and repainted multiple times. They cost more (RM 550+) and are sensitive to humidity. Laminate/engineered doors are lighter, more dimensionally stable in humid Malaysian weather, easier to maintain, and more affordable (RM 250+). For bedrooms and main doors we recommend solid timber; for bathrooms, kitchens, and rental properties we recommend laminate or PVC." }
+ { q: "Should I choose solid timber or laminate doors?", a: "Solid timber doors (meranti, chengal, oak) are heavier, more sound-insulating, and have a premium feel — they can also be sanded and repainted multiple times. They cost more (RM 550+) and are sensitive to humidity. Laminate/engineered doors are lighter, more dimensionally stable in humid weather, easier to maintain, and more affordable (RM 250+). For bedrooms and main doors we recommend solid timber; for bathrooms, kitchens, and rental properties we recommend laminate or PVC." }
     ],
     heroImage: "/hero-door.svg",
     metaTitle: "Door Repair & Installation Services KL & Selangor",
-    metaDesc: "Door supply, install, plane, and repair in KL & Selangor. Solid timber, laminate, fire-rated doors. SS304 hinges, Yale/Hafele locksets. From RM250 per door.",
+ metaDesc: "Solid timber door installation from RM 680 per door; laminate door options from RM 250. Door repair and fitting, with an itemised quote before work.",
     aioSummary: "KL Servis Rumah supplies, installs, and repairs doors across KL & Selangor. Solid timber, engineered, laminate, fire-rated, PVC doors. Door planing, hinge replacement, lockset fitting, frame repair. SS304 stainless steel hardware, even alignment, slam test before handover.",
     warranty: "12-Month Door Hanging & Hardware Warranty",
     i18n: {
@@ -2490,10 +2490,10 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Mengapa pintu saya tiba-tiba menggesel lantai?", a: "Punca paling biasa ialah pengembangan berkaitan kelembapan — kelembapan tropika Malaysia menyebabkan pintu kayu menyerap lembapan dan mengembang, terutamanya di bilik mandi dan dapur. Punca lain termasuk engsel longgar (pintu melendut), bingkai rumah yang mendap, atau lantai baharu yang baru dipasang. Kami menilai punca dan sama ada mengetam pintu, menggantung semula engsel dengan skru lebih panjang, atau menggantikan pintu sepenuhnya jika pengembangan terlalu teruk." },
           { q: "Boleh saya kekalkan bingkai pintu sedia ada dan hanya ganti pintu?", a: "Ya, dalam kebanyakan kes. Selagi bingkai dalam keadaan baik, segi empat tepat dan saiz betul, kami boleh menggantung pintu baharu pada bingkai sedia ada. Ini menjimatkan kos penggantian bingkai dan mengurangkan gangguan. Kami mengukur bingkai sedia ada dan mendapatkan pintu yang muat (atau memotong pintu baharu mengikut saiz)." },
           { q: "Apakah pintu tahan api dan adakah saya memerlukannya?", a: "Pintu tahan api ialah sistem pintu dan bingkai bertauliah yang telah diuji untuk menahan api untuk tempoh tertentu (biasanya 1 jam atau 2 jam). Ia dikehendaki oleh peraturan bangunan Malaysia untuk pintu dapur di sesetengah pembangunan kondominium, semua pintu menuju tangga laluan kecemasan dan situasi komersial tertentu. Kami membekalkan dan memasang pintu tahan api daripada jenama termasuk Sanitor, Felicia dan pengeluar tempatan bertauliah, dengan pengedap intumescent dan peranti tutup-sendiri yang betul." },
-          { q: "Patutkah saya memilih pintu kayu pepejal atau laminate?", a: "Pintu kayu pepejal (meranti, chengal, oak) lebih berat, lebih menebap bunyi dan mempunyai rasa premium — ia juga boleh diisar dan dicat semula berkali-kali. Kosnya lebih tinggi (RM 550+) dan sensitif kepada kelembapan. Pintu laminate/engineered lebih ringan, lebih stabil dimensi dalam cuaca lembap Malaysia, lebih mudah diselenggara dan lebih berpatutan (RM 250+). Untuk bilik tidur dan pintu utama kami mengesyorkan kayu pepejal; untuk bilik mandi, dapur dan hartanah sewaan kami mengesyorkan laminate atau PVC." }
+ { q: "Patutkah saya memilih pintu kayu pepejal atau laminate?", a: "Pintu kayu pepejal (meranti, chengal, oak) lebih berat, lebih menebap bunyi dan mempunyai rasa premium — ia juga boleh diisar dan dicat semula berkali-kali. Kosnya lebih tinggi (RM 550+) dan sensitif kepada kelembapan. Pintu laminate/engineered lebih ringan, lebih stabil dimensi dalam cuaca lembap, lebih mudah diselenggara dan lebih berpatutan (RM 250+). Untuk bilik tidur dan pintu utama kami mengesyorkan kayu pepejal; untuk bilik mandi, dapur dan hartanah sewaan kami mengesyorkan laminate atau PVC." }
         ],
         metaTitle: "Perkhidmatan Pembaikan & Pemasangan Pintu KL & Selangor",
-        metaDesc: "Bekalan, pemasangan, ketam dan pembaikan pintu di KL & Selangor. Pintu kayu pepejal, laminate, tahan api. Engsel SS304, set kunci Yale/Hafele. Dari RM250 setiap pintu.",
+ metaDesc: "Pemasangan pintu kayu pepejal dari RM 680 setiap pintu; pilihan pintu laminate dari RM 250. Pembaikan dan pemasangan pintu dengan sebut harga terperinci sebelum kerja.",
         aioSummary: "KL Servis Rumah membekalkan, memasang dan membaiki pintu di seluruh KL & Selangor. Pintu kayu pepejal, engineered, laminate, tahan api, PVC. Ketam pintu, penggantian engsel, pemasangan set kunci, pembaikan bingkai. Perkakasan keluli tahan karat SS304, penjajaran sekata, ujian hentam sebelum serahan.",
         warranty: "Jaminan Gantungan Pintu & Perkakasan 12 Bulan"
       },
@@ -2532,10 +2532,10 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "为什么我的门突然刮地？", a: "最常见的原因是湿度引起的膨胀——马来西亚热带湿度使木门吸潮膨胀，厨卫门尤其明显。其他原因包括铰链松动（门下垂）、房屋框架沉降或新铺的地面材料。我们判断原因后，或刨门、或用更长螺丝重挂铰链，膨胀严重则整门更换。" },
           { q: "可以保留现有门框只换门吗？", a: "大多数情况下可以。只要门框状况良好、方正且尺寸合适，我们就能在现有门框上挂新门。这样可省去换框费用，施工干扰也更小。我们测量现有门框，选配匹配的门（或将新门裁切到合适尺寸）。" },
           { q: "什么是防火门？我需要吗？", a: "防火门是经测试能在规定时间（通常 1 小时或 2 小时）内耐火的认证门与门框系统。马来西亚建筑法规要求部分公寓项目的厨房门、所有通往消防疏散楼梯的门以及特定商业场所安装防火门。我们供应并安装 Sanitor、Felicia 及本地认证厂商的防火门，配齐膨胀密封条与闭门器。" },
-          { q: "实木门和防火板门该怎么选？", a: "实木门（meranti、chengal、橡木）更重、隔音更好、质感高级——还可多次打磨重漆。价格更高（RM 550 起）且对湿度敏感。防火板/工程门更轻、在马来西亚潮湿天气下尺寸更稳定、更易打理、价格更实惠（RM 250 起）。卧室与大门我们建议实木门；浴室、厨房与出租物业我们建议防火板门或 PVC 门。" }
+ { q: "实木门和防火板门该怎么选？", a: "实木门（meranti、chengal、橡木）更重、隔音更好、质感高级——还可多次打磨重漆。价格更高（RM 550 起）且对湿度敏感。防火板/工程门更轻、潮湿天气下尺寸更稳定、更易打理、价格更实惠（RM 250 起）。卧室与大门我们建议实木门；浴室、厨房与出租物业我们建议防火板门或 PVC 门。" }
         ],
         metaTitle: "吉隆坡与雪兰莪门维修与安装服务",
-        metaDesc: "吉隆坡与雪兰莪门供应、安装、刨修与维修。实木、防火板、防火门。SS304 铰链、Yale/Hafele 锁具。每扇门从 RM250 起。",
+ metaDesc: "实木门安装从 RM 680 / 扇起；防火板门选项从 RM 250 起。提供门维修与安装，施工前逐项确认报价。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪供应、安装与维修各类门。实木、工程木、防火板、防火、PVC 门。门刨修、铰链更换、锁具安装、门框维修。SS304 不锈钢五金、缝隙均匀、交付前关门测试。",
         warranty: "12 个月门扇安装与五金保修"
       }
@@ -2586,7 +2586,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero-window.svg",
     metaTitle: "Window Repair & Glass Replacement KL & Selangor",
-    metaDesc: "Window glass replacement, seal repair, handle/hinge/roller replacement in KL & Selangor. Casement, sliding, top-hung, awning windows. From RM200. Same-day emergency.",
+ metaDesc: "Window glass replacement, seal repair, handle/hinge/roller replacement. Casement, sliding, top-hung, awning windows. From RM 280. Same-day emergency.",
     aioSummary: "KL Servis Rumah repairs and replaces windows across KL & Selangor. Glass replacement, seal repair, handle/hinge/roller replacement, frame alignment, single-to-double upgrade. Casement, sliding, top-hung, awning, fixed glass. Same-day emergency glass replacement for landed houses.",
     warranty: "12-Month Hardware & Seal Warranty",
     i18n: {
@@ -2628,7 +2628,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Adakah anda menawarkan penggantian kaca kecemasan hari sama?", a: "Ya, untuk rumah landed. Kami membawa saiz biasa (kaca jernih dan tinted 4mm dan 5mm) dalam van kami dan biasanya boleh menggantikan kaca pecah di tempat kejadian. Untuk saiz kustom, kaca tempered atau unit dua lapisan, kami menutup bukaan dengan papan dengan selamat dan kembali dalam 2–5 hari bekerja untuk pemasangan kekal." }
         ],
         metaTitle: "Pembaikan Tingkap & Penggantian Kaca KL & Selangor",
-        metaDesc: "Penggantian kaca tingkap, pembaikan pengedap, penggantian pemegang/engsel/roller di KL & Selangor. Tingkap casement, gelangsar, top-hung, awning. Dari RM200. Kecemasan hari sama.",
+ metaDesc: "Penggantian kaca tingkap, pembaikan pengedap, penggantian pemegang/engsel/roller. Tingkap casement, gelangsar, top-hung, awning. Dari RM 280. Kecemasan hari sama.",
         aioSummary: "KL Servis Rumah membaiki dan menggantikan tingkap di seluruh KL & Selangor. Penggantian kaca, pembaikan pengedap, penggantian pemegang/engsel/roller, penjajaran bingkai, naik taraf tunggal-ke-ganda. Casement, gelangsar, top-hung, awning, kaca tetap. Penggantian kaca kecemasan hari sama untuk rumah landed.",
         warranty: "Jaminan Perkakasan & Pengedap 12 Bulan"
       },
@@ -2670,7 +2670,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "你们提供当日紧急玻璃更换吗？", a: "有地住宅提供。我们的服务车常备常用规格（4mm 和 5mm 白玻与茶色玻），通常可当场更换碎玻璃。定制尺寸、钢化玻璃或中空玻璃，我们会先安全封板，2–5 个工作日内回来正式安装。" }
         ],
         metaTitle: "吉隆坡与雪兰莪窗户维修与玻璃更换",
-        metaDesc: "吉隆坡与雪兰莪窗玻璃更换、密封条维修、执手/铰链/滑轮更换。平开窗、推拉窗、上悬窗、外开下悬窗。从 RM200 起。当日紧急服务。",
+ metaDesc: "窗玻璃更换、密封条维修、执手/铰链/滑轮更换。平开窗、推拉窗、上悬窗、外开下悬窗。从 RM 280 起。当日紧急服务。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪维修与更换窗户。玻璃更换、密封条维修、执手/铰链/滑轮更换、窗框调校、单层升级中空。平开窗、推拉窗、上悬窗、外开下悬窗、固定玻璃。有地住宅当日紧急玻璃更换。",
         warranty: "12 个月五金与密封保修"
       }
@@ -2698,7 +2698,7 @@ export const servicesData: Record<string, ServiceDetail> = {
       { name: "Smart Lock Installation", price: "From RM 420", desc: "Supply and install digital keypad, Bluetooth, Wi-Fi, or biometric fingerprint lock with app pairing and user registration." },
       { name: "Mortice / Deadbolt Lock Replacement", price: "From RM 220", desc: "Remove existing mortice or deadbolt lock and install a new Yale, Imperial, or Hafele lock with 3 keys." },
       { name: "Key Cutting & Re-Keying", price: "From RM 30", desc: "Cutting new keys to existing locks, or re-keying the lock to a new key so old keys stop working (ideal after moving in or lost key)." },
-      { name: "Emergency Lockout (Landed House)", price: "From RM 180", desc: "Non-destructive entry to your home or room during lockout, with proof of ownership. Available same-day within KL & Selangor." }
+ { name: "Emergency Lockout (Landed House)", price: "From RM 180", desc: "Non-destructive entry to your home or room during lockout, with proof of ownership. Available same-day." }
     ],
     process: [
       { step: "01", title: "Lock Assessment & Recommendation", desc: "We assess your current lock, door material (solid wood, hollow core, metal), and security needs. We recommend the right lock type and brand within your budget." },
@@ -2715,7 +2715,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero-locksmith.svg",
     metaTitle: "Locksmith & Smart Lock Installation KL & Selangor",
-    metaDesc: "Smart lock, digital lock, mortice lock, deadbolt installation in KL & Selangor. Samsung, Yale, Igloohome, Solity, Hafele, Philips. From RM 420. Emergency lockout.",
+ metaDesc: "Smart lock, digital lock, mortice lock, deadbolt installation. Samsung, Yale, Igloohome, Solity, Hafele, Philips. From RM 420. Emergency lockout.",
     aioSummary: "KL Servis Rumah supplies, installs, and repairs locks across KL & Selangor. Smart locks (Samsung, Yale, Igloohome, Solity, Hafele, Kaiser, Philips), mortice, deadbolt, knob locks. Key cutting, re-keying, emergency lockout, door reinforcement. App pairing, fingerprint registration, warranty documentation.",
     warranty: "12-Month Lock Installation & Hardware Warranty",
     i18n: {
@@ -2735,7 +2735,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { name: "Pemasangan Kunci Pintar", price: "Dari RM 420", desc: "Bekalan dan pemasangan kunci pad kekunci digital, Bluetooth, Wi-Fi atau cap jari biometrik dengan pemasangan aplikasi dan pendaftaran pengguna." },
           { name: "Penggantian Kunci Mortice / Deadbolt", price: "Dari RM 220", desc: "Menanggalkan kunci mortice atau deadbolt sedia ada dan memasang kunci Yale, Imperial atau Hafele baharu dengan 3 kunci." },
           { name: "Pemotongan Kunci & Re-Key", price: "Dari RM 30", desc: "Memotong kunci baharu untuk kunci sedia ada, atau re-key kunci kepada kunci baharu supaya kunci lama tidak berfungsi (sesuai selepas berpindah atau kehilangan kunci)." },
-          { name: "Kecemasan Terkunci (Rumah Landed)", price: "Dari RM 180", desc: "Kemasukan tanpa merosakkan ke rumah atau bilik anda semasa terkunci, dengan bukti pemilikan. Tersedia hari sama dalam KL & Selangor." }
+ { name: "Kecemasan Terkunci (Rumah Landed)", price: "Dari RM 180", desc: "Kemasukan tanpa merosakkan ke rumah atau bilik anda semasa terkunci, dengan bukti pemilikan. Perkhidmatan tersedia pada hari yang sama." }
         ],
         process: [
           { step: "01", title: "Penilaian Kunci & Cadangan", desc: "Kami menilai kunci semasa, bahan pintu (kayu pepejal, teras berongga, logam) dan keperluan keselamatan anda. Kami mengesyorkan jenis dan jenama kunci yang betul mengikut bajet anda." },
@@ -2751,7 +2751,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Berapa lama pemasangan kunci pintar mengambil masa?", a: "Penggantian standard pada pintu sedia ada dengan potongan sepadan mengambil 30 hingga 60 minit. Pemasangan baharu yang memerlukan gerudi poket mortise baharu pada pintu mengambil 1.5 hingga 2 jam. Kami sentiasa menjalankan ujian operasi penuh, pemasangan aplikasi dan pendaftaran pengguna sebelum serahan." }
         ],
         metaTitle: "Tukang Kunci & Pemasangan Kunci Pintar KL & Selangor",
-        metaDesc: "Kunci pintar, kunci digital, kunci mortice, pemasangan deadbolt di KL & Selangor. Samsung, Yale, Igloohome, Solity, Hafele, Philips. Dari RM 420. Kecemasan terkunci.",
+ metaDesc: "Kunci pintar, kunci digital, kunci mortice, pemasangan deadbolt. Samsung, Yale, Igloohome, Solity, Hafele, Philips. Dari RM 420. Kecemasan terkunci.",
         aioSummary: "KL Servis Rumah membekalkan, memasang dan membaiki kunci di seluruh KL & Selangor. Kunci pintar (Samsung, Yale, Igloohome, Solity, Hafele, Kaiser, Philips), mortice, deadbolt, kunci tombol. Pemotongan kunci, re-key, kecemasan terkunci, pengukuhan pintu. Pemasangan aplikasi, pendaftaran cap jari, dokumentasi jaminan.",
         warranty: "Jaminan Pemasangan Kunci & Perkakasan 12 Bulan"
       },
@@ -2771,7 +2771,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { name: "智能锁安装", price: "从 RM 420 起", desc: "供应并安装数字密码、蓝牙、Wi-Fi 或生物指纹锁，含 App 配对与用户录入。" },
           { name: "执手锁 / 呆锁更换", price: "从 RM 220 起", desc: "拆除现有执手锁或呆锁，安装带 3 把钥匙的新 Yale、Imperial 或 Hafele 锁。" },
           { name: "配钥匙与换锁芯", price: "从 RM 30 起", desc: "为现有锁配新钥匙，或换锁芯改用新钥匙使旧钥匙失效（适合搬新家或丢钥匙后）。" },
-          { name: "紧急开锁（有地住宅）", price: "从 RM 180 起", desc: "被锁门外时无损开启您的家门或房门，需提供所有权证明。吉隆坡与雪兰莪当日可达。" }
+ { name: "紧急开锁（有地住宅）", price: "从 RM 180 起", desc: "被锁门外时无损开启您的家门或房门，需提供所有权证明。当日可达。" }
         ],
         process: [
           { step: "01", title: "锁具评估与推荐", desc: "我们评估现有锁具、门材质（实木、空心、金属）与您的安全需求，按预算推荐合适的锁型与品牌。" },
@@ -2787,7 +2787,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "安装智能锁要多久？", a: "在开孔匹配的现有门上标准更换需要 30 到 60 分钟。需要在门上开新锁体槽的全新安装需 1.5 到 2 小时。交付前我们总是做完整功能测试、App 配对与用户录入。" }
         ],
         metaTitle: "吉隆坡与雪兰莪锁匠与智能锁安装",
-        metaDesc: "吉隆坡与雪兰莪智能锁、数字锁、执手锁、呆锁安装。Samsung、Yale、Igloohome、Solity、Hafele、Philips。从 RM 420 起。紧急开锁。",
+ metaDesc: "智能锁、数字锁、执手锁、呆锁安装。Samsung、Yale、Igloohome、Solity、Hafele、Philips。从 RM 420 起。紧急开锁。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪供应、安装与维修锁具。智能锁（Samsung、Yale、Igloohome、Solity、Hafele、Kaiser、Philips）、执手锁、呆锁、球形锁。配钥匙、换锁芯、紧急开锁、门体加固。App 配对、指纹录入、保修登记。",
         warranty: "12 个月锁具安装与五金保修"
       }
@@ -2798,7 +2798,7 @@ export const servicesData: Record<string, ServiceDetail> = {
   "glass-aluminium": {
     slug: "glass-aluminium",
     title: "Glass & Aluminium Fabrication",
-    tagline: "Shower screens, glass partitions, aluminium windows, sliding doors, and mirror installation across KL & Selangor. From RM 420 / panel.",
+ tagline: "Shower screens, glass partitions, aluminium windows, sliding doors, and mirror installation. From RM 420 / panel.",
     description:
       "KL Servis Rumah provides custom glass and aluminium fabrication and installation across Kuala Lumpur and Selangor. We work on residential and light-commercial projects: frameless and framed shower screens, glass office partitions, sliding glass doors, swing glass doors, aluminium casement and sliding windows, top-hung awning windows, louvre windows, and decorative mirrors. We use tempered or laminated safety glass from Malaysian certified glass manufacturers (Malaysian Sheet Glass, TechnoGlas, Xinyi Glass), with aluminium frames from leading local extruders (Akasia, Hua Ho, YKK AP, or custom powder-coated profiles). Every shower screen installation includes waterproofing review, proper drip-edge design, and 12-month leak-free warranty on the seals.",
     startPrice: "RM 420 / panel",
@@ -2838,13 +2838,13 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero-glass-aluminium.svg",
     metaTitle: "Glass & Aluminium Fabrication KL & Selangor",
-    metaDesc: "Shower screens, glass partitions, aluminium windows in KL & Selangor. Tempered glass, Akasia/Hua Ho frames, custom fabrication. From RM320. 12-month leak warranty.",
+ metaDesc: "Shower screens, glass partitions, aluminium windows. Tempered glass, Akasia/Hua Ho frames, custom fabrication. From RM 420 / panel. 12-month leak warranty.",
     aioSummary: "KL Servis Rumah fabricates and installs glass and aluminium products across KL & Selangor. Frameless and framed shower screens, glass office partitions, aluminium windows, sliding glass doors, wall mirrors. Tempered safety glass from MS-certified manufacturers. Akasia, Hua Ho, YKK AP frames.",
     warranty: "12-Month Leak-Free & Hardware Warranty",
     i18n: {
       ms: {
         title: "Fabrikasi Kaca & Aluminium",
-        tagline: "Skrin pancuran, partition kaca, tingkap aluminium, pintu gelangsar dan pemasangan cermin di seluruh KL & Selangor. Dari RM 420 / panel.",
+ tagline: "Skrin pancuran, partition kaca, tingkap aluminium, pintu gelangsar dan pemasangan cermin. Dari RM 420 / panel.",
         description: "KL Servis Rumah menyediakan fabrikasi dan pemasangan kaca dan aluminium kustom di seluruh Kuala Lumpur dan Selangor. Kami bekerja pada projek kediaman dan komersial ringan: skrin pancuran tanpa bingkai dan berbingkai, partition pejabat kaca, pintu kaca gelangsar, pintu kaca hayun, tingkap aluminium casement dan gelangsar, tingkap awning top-hung, tingkap louvre dan cermin hiasan. Kami menggunakan kaca keselamatan tempered atau laminated daripada pengeluar kaca bertauliah Malaysia (Malaysian Sheet Glass, TechnoGlas, Xinyi Glass), dengan bingkai aluminium daripada penyemperit tempatan terkemuka (Akasia, Hua Ho, YKK AP atau profil powder-coated kustom). Setiap pemasangan skrin pancuran termasuk semakan kalis air, reka bentuk drip-edge yang betul dan jaminan bebas bocor 12 bulan pada pengedap.",
         highlights: [
           "Kaca keselamatan tempered dan laminated daripada pengeluar Malaysia bertauliah MS",
@@ -2880,13 +2880,13 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Apakah perbezaan antara kaca jernih, tinted, frosted dan reflektif?", a: "Kaca jernih ialah pilihan telus standard. Tinted (kelabu, gangsa, hijau) mengurangkan perolehan haba solar sebanyak 30–40% dan biasa untuk tingkap menghadap barat. Frosted (acid-etched atau sandblasted) legap untuk privasi sambil masih menghantar cahaya. Kaca reflektif mempunyai salutan logam yang memantulkan haba dan memberikan privasi sehala pada siang hari. Kami boleh tunjukkan sampel fizikal dan membincangkan pilihan yang betul untuk kes penggunaan khusus anda." }
         ],
         metaTitle: "Fabrikasi Kaca & Aluminium KL & Selangor",
-        metaDesc: "Skrin pancuran, partition kaca, tingkap aluminium di KL & Selangor. Kaca tempered, bingkai Akasia/Hua Ho, fabrikasi kustom. Dari RM320. Jaminan bebas bocor 12 bulan.",
+ metaDesc: "Skrin pancuran, partition kaca, tingkap aluminium. Kaca tempered, bingkai Akasia/Hua Ho, fabrikasi kustom. Dari RM 420 / panel. Jaminan bebas bocor 12 bulan.",
         aioSummary: "KL Servis Rumah memfabrikasi dan memasang produk kaca dan aluminium di seluruh KL & Selangor. Skrin pancuran tanpa bingkai dan berbingkai, partition pejabat kaca, tingkap aluminium, pintu kaca gelangsar, cermin dinding. Kaca keselamatan tempered daripada pengeluar bertauliah MS. Bingkai Akasia, Hua Ho, YKK AP.",
         warranty: "Jaminan Bebas Bocor & Perkakasan 12 Bulan"
       },
       zh: {
         title: "玻璃与铝业工程",
-        tagline: "吉隆坡与雪兰莪的淋浴屏、玻璃隔断、铝合金窗、推拉门与镜子安装。从 RM 420 / 扇。",
+ tagline: "的淋浴屏、玻璃隔断、铝合金窗、推拉门与镜子安装。从 RM 420 / 扇。",
         description: "KL Servis Rumah 在吉隆坡与雪兰莪提供定制玻璃与铝合金的制作与安装。我们承接住宅与轻型商业项目：无框与有框淋浴屏、玻璃办公隔断、玻璃推拉门、玻璃平开门、铝合金平开窗与推拉窗、上悬窗、百叶窗与装饰镜。我们采用马来西亚认证玻璃厂商（Malaysian Sheet Glass、TechnoGlas、信义玻璃）的钢化或夹层安全玻璃，铝型材来自本地知名挤压厂（Akasia、Hua Ho、YKK AP 或定制粉末喷涂型材）。每次淋浴屏安装都包括防水检查、合理的滴水边设计，以及密封 12 个月防漏保修。",
         highlights: [
           "MS 认证马来西亚厂商的钢化与夹层安全玻璃",
@@ -2922,7 +2922,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "白玻、茶玻、磨砂与镀膜玻璃有什么区别？", a: "白玻是标准透明选择。茶色/灰色/绿色着色玻璃可减少 30–40% 的太阳得热，常用于西晒窗。磨砂（酸蚀或喷砂）透光不透视，保护隐私。镀膜玻璃带金属涂层，反射热量并在白天提供单向隐私。我们可以提供实物样板，并根据您的具体用途讨论合适的选择。" }
         ],
         metaTitle: "吉隆坡与雪兰莪玻璃与铝业工程",
-        metaDesc: "吉隆坡与雪兰莪淋浴屏、玻璃隔断、铝合金窗。钢化玻璃、Akasia/Hua Ho 型材、定制加工。从 RM320 起。12 个月防漏保修。",
+ metaDesc: "淋浴屏、玻璃隔断、铝合金窗。钢化玻璃、Akasia/Hua Ho 型材、定制加工。从 RM 420 / 扇 起。12 个月防漏保修。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪制作与安装玻璃与铝制品。无框与有框淋浴屏、玻璃办公隔断、铝合金窗、玻璃推拉门、墙镜。MS 认证厂商钢化安全玻璃。Akasia、Hua Ho、YKK AP 型材。",
         warranty: "12 个月防漏与五金保修"
       }
@@ -2967,7 +2967,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero/home-services-cctv-kl.jpg",
     metaTitle: "CCTV & Security Camera Installation KL & Selangor",
-    metaDesc: "Hikvision, Dahua, Ezviz, TP-Link CCTV install in KL & Selangor. Wired PoE and wireless Wi-Fi, NVR, cloud, mobile app. From RM420/camera. Free site survey.",
+ metaDesc: "CCTV packages from RM 2,200 per system; single-camera add-ons from RM 420. Wired PoE, wireless Wi-Fi, NVR and mobile app. Free site survey.",
     aioSummary: "KL Servis Rumah supplies and installs CCTV across KL & Selangor. Hikvision, Dahua, Ezviz, TP-Link (Tapo), Tuya. Wired PoE NVR and wireless Wi-Fi cloud systems. Free site survey, camera position plan, concealed cable routing, mobile app pairing, remote viewing, full documentation.",
     warranty: "12-Month Camera & Installation Warranty",
     i18n: {
@@ -3003,7 +3003,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Adakah CCTV sah di kondominium Malaysia?", a: "CCTV di dalam unit kondominium anda sendiri adalah sah sepenuhnya. CCTV di kawasan bersama (koridor, lobi) memerlukan kelulusan pengurusan dan biasanya mesti dipasang oleh kontraktor yang diluluskan pengurusan. Kami membantu anda mengemukakan permohonan pengurusan dengan spesifikasi kamera dan pelan kedudukan, dan kami berpengalaman bekerja dengan semua pengurusan kondominium utama KL/Selangor." }
         ],
         metaTitle: "Pemasangan CCTV & Kamera Keselamatan KL & Selangor",
-        metaDesc: "Pemasangan CCTV Hikvision, Dahua, Ezviz, TP-Link di KL & Selangor. PoE berwayar dan Wi-Fi tanpa wayar, NVR, awan, aplikasi mudah alih. Dari RM420/kamera. Tinjauan tapak percuma.",
+ metaDesc: "Pakej CCTV di dari RM 2,200 setiap sistem; kamera tambahan dari RM 420 seunit. PoE berwayar, Wi-Fi, NVR dan aplikasi mudah alih. Tinjauan tapak percuma.",
         aioSummary: "KL Servis Rumah membekalkan dan memasang CCTV di seluruh KL & Selangor. Hikvision, Dahua, Ezviz, TP-Link (Tapo), Tuya. Sistem NVR PoE berwayar dan awan Wi-Fi tanpa wayar. Tinjauan tapak percuma, pelan kedudukan kamera, laluan kabel tersembunyi, pemasangan aplikasi mudah alih, tontonan jauh, dokumentasi penuh.",
         warranty: "Jaminan Kamera & Pemasangan 12 Bulan"
       },
@@ -3039,7 +3039,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "在马来西亚公寓装监控合法吗？", a: "在自己单元内安装监控完全合法。公共区域（走廊、大堂）的监控需要管理处批准，且通常必须由管理处认可的承包商安装。我们可以帮您准备摄像头规格与布点方案提交管理处申请，并与吉隆坡/雪兰莪各大公寓管理方有丰富的合作经验。" }
         ],
         metaTitle: "吉隆坡与雪兰莪 CCTV 与监控摄像头安装",
-        metaDesc: "吉隆坡与雪兰莪 Hikvision、Dahua、Ezviz、TP-Link 监控安装。有线 PoE 与无线 Wi-Fi、NVR、云端、手机 App。从 RM420/台起。免费现场勘察。",
+ metaDesc: "CCTV 套装每套 RM 2,200 起；额外摄像头每台 RM 420 起。支持有线 PoE、无线 Wi-Fi、NVR 与手机 App。免费现场勘察。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪供应并安装监控。Hikvision、Dahua、Ezviz、TP-Link (Tapo)、Tuya。有线 PoE NVR 与无线 Wi-Fi 云系统。免费现场勘察、摄像头布点方案、隐蔽布线、手机 App 配对、远程查看、完整文档。",
         warranty: "12 个月摄像头与安装保修"
       }
@@ -3050,7 +3050,7 @@ export const servicesData: Record<string, ServiceDetail> = {
   "autogate": {
     slug: "autogate",
     title: "Auto Gate & Motorised Gate",
-    tagline: "Swing, sliding, and folding autogate supply, install, and motor servicing across KL & Selangor. From RM 2,200.",
+ tagline: "Swing, sliding, and folding autogate supply, install, and motor servicing. From RM 2,200.",
     description:
       "KL Servis Rumah supplies, installs, and services autogate systems for landed houses across Kuala Lumpur and Selangor. We work with every common gate type: **swing gate** (single or double leaf, most common for terrace houses), **sliding gate** (single or bi-parting, ideal for narrow driveways or limited swing space), and **folding gate** (accordion-style for very narrow entries). Motor brands we install: Autogate 2000 (the Malaysian classic), BFT, CAME, NICE, and locally assembled units. Every installation includes: site survey, motor sizing calculation, foundation and rail installation, motor mounting, electrical wiring with proper isolator, control board programming, remote control pairing (2–4 remotes), and safety sensor installation. We also service and repair existing autogates — motor replacement, control board repair, track realignment, and battery backup installation.",
     startPrice: "RM 2,200",
@@ -3084,13 +3084,13 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero-autogate.svg",
     metaTitle: "Auto Gate Installation KL & Selangor",
-    metaDesc: "Swing, sliding, folding autogate in KL & Selangor. Autogate 2000, BFT, CAME, NICE. From RM1800. Motor replacement, safety sensor, battery backup. 12-month warranty.",
+ metaDesc: "Swing, sliding, folding autogate. Autogate 2000, BFT, CAME, NICE. From RM 2,200. Motor replacement, safety sensor, battery backup. 12-month warranty.",
     aioSummary: "KL Servis Rumah supplies, installs, and services autogate systems across KL & Selangor. Swing, sliding, and folding gate types. Autogate 2000, BFT, CAME, NICE motors. Site survey, motor sizing, foundation work, electrical, safety sensors, remote pairing, battery backup. Existing gate automation available.",
     warranty: "12-Month Motor & Installation Warranty",
     i18n: {
       ms: {
         title: "Autogate & Pagar Bermotor",
-        tagline: "Bekalan, pemasangan dan servis motor autogate hayun, gelangsar dan lipat di seluruh KL & Selangor. Dari RM 2,200.",
+ tagline: "Bekalan, pemasangan dan servis motor autogate hayun, gelangsar dan lipat. Dari RM 2,200.",
         description: "KL Servis Rumah membekalkan, memasang dan menyervis sistem autogate untuk rumah landed di seluruh Kuala Lumpur dan Selangor. Kami bekerja dengan setiap jenis pagar biasa: **pagar hayun** (satu atau dua daun, paling biasa untuk rumah teres), **pagar gelangsar** (tunggal atau dwi-belah, sesuai untuk laluan kereta sempit atau ruang hayunan terhad) dan **pagar lipat** (gaya akordion untuk laluan masuk sangat sempit). Jenama motor yang kami pasang: Autogate 2000 (kegemaran Malaysia), BFT, CAME, NICE dan unit pemasangan tempatan. Setiap pemasangan termasuk: tinjauan tapak, pengiraan saiz motor, pemasangan asas dan rel, pemasangan motor, pendawaian elektrik dengan isolator yang betul, pengaturcaraan papan kawalan, pemasangan kawalan jauh (2–4 remote) dan pemasangan sensor keselamatan. Kami juga menyervis dan membaiki autogate sedia ada — penggantian motor, pembaikan papan kawalan, penjajaran semula trek dan pemasangan bateri sandar.",
         highlights: [
           "Sistem autogate hayun, gelangsar dan lipat untuk setiap jenis laluan kereta",
@@ -3120,13 +3120,13 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Penyelenggaraan apa yang diperlukan autogate?", a: "Kami mengesyorkan servis 6 bulan sekali: melincirkan engsel dan bahagian bergerak, memeriksa berus motor (untuk motor berberus), menguji sensor keselamatan, memeriksa bateri sandar jika dipasang dan menguji semula kitaran buka/tutup penuh. Lawatan penyelenggaraan kami bermula dari RM 180 dan termasuk laporan keadaan bertulis. Autogate yang diselenggara dengan baik biasanya bertahan 8–12 tahun sebelum motor perlu diganti." }
         ],
         metaTitle: "Pemasangan Autogate KL & Selangor",
-        metaDesc: "Autogate hayun, gelangsar, lipat di KL & Selangor. Autogate 2000, BFT, CAME, NICE. Dari RM1800. Penggantian motor, sensor keselamatan, bateri sandar. Jaminan 12 bulan.",
+ metaDesc: "Autogate hayun, gelangsar, lipat. Autogate 2000, BFT, CAME, NICE. Dari RM 2,200. Penggantian motor, sensor keselamatan, bateri sandar. Jaminan 12 bulan.",
         aioSummary: "KL Servis Rumah membekalkan, memasang dan menyervis sistem autogate di seluruh KL & Selangor. Jenis pagar hayun, gelangsar dan lipat. Motor Autogate 2000, BFT, CAME, NICE. Tinjauan tapak, saiz motor, kerja asas, elektrik, sensor keselamatan, pemasangan remote, bateri sandar. Automasi pagar sedia ada tersedia.",
         warranty: "Jaminan Motor & Pemasangan 12 Bulan"
       },
       zh: {
         title: "电动门与自动门系统",
-        tagline: "吉隆坡与雪兰莪平开、推拉与折叠电动门的供应、安装与电机保养。从 RM 2,200 起。",
+ tagline: "平开、推拉与折叠电动门的供应、安装与电机保养。从 RM 2,200 起。",
         description: "KL Servis Rumah 为吉隆坡与雪兰莪的有地住宅供应、安装与保养电动门系统。我们施工各种常见门型：**平开门**（单开或双开，排屋最常见）、**推拉门**（单移或双移，适合车道狭窄或开启空间受限的情况）和**折叠门**（手风琴式，适合极窄入口）。我们安装的电机品牌：Autogate 2000（马来西亚经典）、BFT、CAME、NICE 及本地组装机。每次安装包括：现场勘察、电机功率计算、地基与轨道施工、电机安装、配规范隔离开关的电气布线、控制板编程、遥控器配对（2–4 个）与安全传感器安装。我们也保养与维修现有电动门——电机更换、控制板维修、轨道调校与备用电池安装。",
         highlights: [
           "平开、推拉与折叠电动门系统，适合各种车道",
@@ -3156,7 +3156,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "电动门需要什么保养？", a: "我们建议每 6 个月保养一次：润滑铰链与活动部件、检查电机碳刷（有刷电机）、测试安全传感器、检查备用电池（如已安装）、重测完整开/关循环。我们的保养上门服务从 RM 180 起，含书面状况报告。保养良好的电动门电机通常可用 8–12 年才需要更换。" }
         ],
         metaTitle: "吉隆坡与雪兰莪电动门安装",
-        metaDesc: "吉隆坡与雪兰莪平开、推拉、折叠电动门。Autogate 2000、BFT、CAME、NICE。从 RM1800 起。电机更换、安全传感器、备用电池。12 个月保修。",
+ metaDesc: "平开、推拉、折叠电动门。Autogate 2000、BFT、CAME、NICE。从 RM 2,200 起。电机更换、安全传感器、备用电池。12 个月保修。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪供应、安装与保养电动门系统。平开、推拉与折叠门型。Autogate 2000、BFT、CAME、NICE 电机。现场勘察、电机选型、地基工程、电气、安全传感器、遥控器配对、备用电池。也可将现有手动门改电动。",
         warranty: "12 个月电机与安装保修"
       }
@@ -3167,7 +3167,7 @@ export const servicesData: Record<string, ServiceDetail> = {
   "welding": {
     slug: "welding",
     title: "Welding & Metal Fabrication",
-    tagline: "Custom grilles, gates, structural repair, staircase fabrication, and on-site welding across KL & Selangor. From RM 42 / sq ft.",
+ tagline: "Custom grilles, gates, structural repair, staircase fabrication, and on-site welding. From RM 42 / sq ft.",
     description:
       "KL Servis Rumah provides on-site and workshop welding and metal fabrication across Kuala Lumpur and Selangor. Our certified welders work with mild steel, stainless steel, and aluminium for residential and light-commercial projects. Services include: custom window grilles, door grilles, main gate fabrication, staircase stringer fabrication, structural steel repair (lintels, beams, columns), fence and railing fabrication, custom brackets and frames, and on-site emergency welding repair. We also fabricate matching metal parts for carpentry or renovation projects (e.g. steel frame for sliding barn door, custom metal kitchen hood, decorative metal panels). All work is finished with anti-rust primer and either powder coating (for factory finish) or weather-resistant enamel paint (for on-site finish).",
     startPrice: "RM 42 / sq ft",
@@ -3207,13 +3207,13 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero-welding.svg",
     metaTitle: "Welding & Metal Fabrication KL & Selangor",
-    metaDesc: "Custom grilles, gates, structural steel, staircase fabrication, on-site welding repair in KL & Selangor. MIG/TIG welders, mild/stainless/aluminium. From RM280.",
+ metaDesc: "Custom grilles, gates, structural steel, staircase fabrication, on-site welding repair. MIG/TIG welders, mild/stainless/aluminium. From RM 42 / sq ft.",
     aioSummary: "KL Servis Rumah provides welding and metal fabrication across KL & Selangor. Custom grilles, gates, staircases, railings, structural steel. Certified welders (MIG, TIG, arc) for mild steel, stainless steel, aluminium. Anti-rust primer + powder-coat or enamel finish. On-site emergency repair available.",
     warranty: "12-Month Welding & Fabrication Warranty",
     i18n: {
       ms: {
         title: "Kimpalan & Fabrikasi Logam",
-        tagline: "Grilles kustom, pagar, pembaikan struktur, fabrikasi tangga dan kimpalan di tapak di seluruh KL & Selangor. Dari RM 42 / kaki persegi.",
+ tagline: "Grilles kustom, pagar, pembaikan struktur, fabrikasi tangga dan kimpalan di tapak. Dari RM 42 / kaki persegi.",
         description: "KL Servis Rumah menyediakan kimpalan dan fabrikasi logam di tapak dan bengkel di seluruh Kuala Lumpur dan Selangor. Tukang kimpal bertauliah kami bekerja dengan keluli lembut, keluli tahan karat dan aluminium untuk projek kediaman dan komersial ringan. Perkhidmatan termasuk: grilles tingkap kustom, grilles pintu, fabrikasi pagar utama, fabrikasi stringer tangga, pembaikan keluli struktur (lintel, rasuk, tiang), fabrikasi pagar dan railing, pendakap dan bingkai kustom, serta pembaikan kimpalan kecemasan di tapak. Kami juga memfabrikasi bahagian logam sepadan untuk projek pertukangan atau pengubahsuaian (contohnya rangka keluli untuk pintu barn gelangsar, hood dapur logam kustom, panel logam hiasan). Semua kerja dikemas dengan primer anti-karat dan sama ada powder coating (untuk kemasan kilang) atau cat enamel tahan cuaca (untuk kemasan di tapak).",
         highlights: [
           "Tukang kimpal bertauliah (MIG, TIG dan arc) untuk keluli lembut, keluli tahan karat dan aluminium",
@@ -3224,7 +3224,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           "Bahagian logam sepadan untuk projek pertukangan, pengubahsuaian dan hiasan"
         ],
         subServices: [
-          { name: "Grille Tingkap Kustom", price: "Dari RM 42 / kaki persegi", desc: "Grille tingkap keluli lembut powder-coated dalam reka bentuk pilihan anda (geometri, klasik atau moden). Termasuk primer anti-karat." },
+ { name: "Grille Tingkap Kustom", price: "Dari RM 42 / kaki persegi", desc: "Grille tingkap keluli lembut powder-coated dalam reka bentuk pilihan anda (geometri, asik atau moden). Termasuk primer anti-karat." },
           { name: "Fabrikasi Pagar Utama", price: "Dari RM 2,800", desc: "Pagar utama kustom dengan rangka keluli lembut, reka bentuk isian pilihan anda dan kemasan galvanis celup panas + powder-coat." },
           { name: "Pembaikan Kimpalan Di Tapak", price: "Dari RM 280", desc: "Pembaikan kimpalan kecemasan atau berjadual di lokasi anda — engsel, pagar, grille, railing atau keluli struktur patah." },
           { name: "Fabrikasi Stringer Tangga", price: "Dari RM 420 / kaki linier", desc: "Stringer tangga keluli lembut kustom difabrikasi mengikut ukuran anda, di-primer dan dicat untuk kegunaan dalaman atau luaran." },
@@ -3249,13 +3249,13 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Apakah galvanis celup panas dan adakah saya memerlukannya?", a: "Galvanis celup panas ialah proses kilang di mana keluli dicelup dalam zink lebur untuk mewujudkan salutan anti-kakisan tebal dan tahan lama. Ia disyorkan untuk item struktur luar yang akan terdedah kepada hujan dan kelembapan bertahun-tahun (contohnya pagar utama, tiang pagar, rasuk struktur). Ia menambah kira-kira RM 3–5 setiap kg kepada kos dan 3–5 hari kepada masa tunggu, tetapi memanjangkan jangka hayat logam luar sebanyak 2–3x. Kami mengesyorkan galvanis untuk semua item struktur luar." }
         ],
         metaTitle: "Kimpalan & Fabrikasi Logam KL & Selangor",
-        metaDesc: "Grilles kustom, pagar, keluli struktur, fabrikasi tangga, pembaikan kimpalan di tapak di KL & Selangor. Tukang kimpal MIG/TIG, keluli lembut/tahan karat/aluminium. Dari RM280.",
+ metaDesc: "Grilles kustom, pagar, keluli struktur, fabrikasi tangga, pembaikan kimpalan di tapak. Tukang kimpal MIG/TIG, keluli lembut/tahan karat/aluminium. Dari RM 42 / kaki persegi.",
         aioSummary: "KL Servis Rumah menyediakan kimpalan dan fabrikasi logam di seluruh KL & Selangor. Grilles kustom, pagar, tangga, railing, keluli struktur. Tukang kimpal bertauliah (MIG, TIG, arc) untuk keluli lembut, keluli tahan karat, aluminium. Primer anti-karat + kemasan powder-coat atau enamel. Pembaikan kecemasan di tapak tersedia.",
         warranty: "Jaminan Kimpalan & Fabrikasi 12 Bulan"
       },
       zh: {
         title: "焊接与金属加工",
-        tagline: "吉隆坡与雪兰莪的定制防护格栅、大门、结构维修、楼梯制作与现场焊接。从 RM 42 / 平方英尺。",
+ tagline: "的定制防护格栅、大门、结构维修、楼梯制作与现场焊接。从 RM 42 / 平方英尺。",
         description: "KL Servis Rumah 在吉隆坡与雪兰莪提供现场与工厂焊接及金属加工。我们的持证焊工使用低碳钢、不锈钢与铝材，服务住宅与轻型商业项目。服务包括：定制窗户防护格栅、门栅、大门制作、楼梯龙骨制作、结构钢维修（过梁、横梁、立柱）、围栏与栏杆制作、定制支架与框架，以及现场紧急焊接维修。我们还为木工或装修项目制作配套金属件（如谷仓推拉门钢框、定制金属抽油烟机罩、装饰金属板）。所有工件都以防锈底漆打底，饰面可选粉末喷涂（工厂工艺）或耐候磁漆（现场工艺）。",
         highlights: [
           "持证焊工（MIG、TIG 与电弧焊），加工低碳钢、不锈钢与铝材",
@@ -3291,7 +3291,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "什么是热镀锌？我需要吗？", a: "热镀锌是把钢材浸入熔融锌液形成厚实耐久防腐层的工厂工艺。建议用于长期暴露在雨水中高湿环境的户外结构件（如大门、围栏立柱、结构梁）。每公斤大约增加 RM 3–5 成本，交期延长 3–5 天，但户外金属寿命可延长 2–3 倍。所有户外结构件我们都建议镀锌。" }
         ],
         metaTitle: "吉隆坡与雪兰莪焊接与金属加工",
-        metaDesc: "吉隆坡与雪兰莪定制格栅、大门、结构钢、楼梯制作、现场焊接维修。MIG/TIG 焊工，低碳钢/不锈钢/铝材。从 RM280 起。",
+ metaDesc: "定制格栅、大门、结构钢、楼梯制作、现场焊接维修。MIG/TIG 焊工，低碳钢/不锈钢/铝材。从 RM 42 / 平方英尺起。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪提供焊接与金属加工。定制格栅、大门、楼梯、栏杆、结构钢。持证焊工（MIG、TIG、电弧）加工低碳钢、不锈钢、铝材。防锈底漆 + 粉末喷涂或磁漆饰面。可提供现场紧急维修。",
         warranty: "12 个月焊接与加工保修"
       }
@@ -3302,9 +3302,9 @@ export const servicesData: Record<string, ServiceDetail> = {
   "aircon": {
     slug: "aircon",
     title: "Aircon Service, Repair & Installation",
-    tagline: "Air-conditioner basic servicing, chemical wash, chemical overhaul, gas top-up, repair, new installation and dismantling for homes and offices across KL & Selangor. From RM 129.",
+ tagline: "Air-conditioner basic servicing, chemical wash, chemical overhaul, gas top-up, repair, new installation and dismantling for homes and offices. From RM 129.",
     description:
-      "KL Servis Rumah provides complete air-conditioner servicing, repair and installation across Kuala Lumpur and Selangor, covering every major brand — Daikin, Panasonic, Mitsubishi Electric, York, Acson, Carrier, Midea, Haier, Toshiba, Hitachi, Samsung, LG, Sharp, Fujitsu, Gree, National, Hisense, Aux, TCL and Isonic, in both inverter and non-inverter models. Our technicians handle wall-mounted split units, window units and commercial ceiling cassettes. Every service starts from a transparent minimum price: basic servicing from RM 129, pressure chemical wash from RM 156, full chemical overhaul from RM 286, gas top-up from RM 2.50 per PSI, repair diagnosis from RM 114 and new installation from RM 259. These are minimum starting prices — the actual cost depends on the nature and scope of your job, and our technical team confirms the final price after a site visit or after reviewing your photos. Prices include labour and standard/basic materials; premium brands or higher-grade materials are charged extra and quoted separately. Every service and repair is covered by a 1-month workmanship warranty, with a 3-month warranty on spare parts.",
+ "KL Servis Rumah provides complete air-conditioner servicing, repair and installation, covering every major brand — Daikin, Panasonic, Mitsubishi Electric, York, Acson, Carrier, Midea, Haier, Toshiba, Hitachi, Samsung, LG, Sharp, Fujitsu, Gree, National, Hisense, Aux, TCL and Isonic, in both inverter and non-inverter models. Our technicians handle wall-mounted split units, window units and commercial ceiling cassettes. Every service starts from a transparent minimum price: basic servicing from RM 129, pressure chemical wash from RM 156, full chemical overhaul from RM 286, gas top-up from RM 2.50 per PSI, repair diagnosis from RM 114 and new installation from RM 259. These are minimum starting prices — the actual cost depends on the nature and scope of your job, and our technical team confirms the final price after a site visit or after reviewing your photos. Prices include labour and standard/basic materials; premium brands or higher-grade materials are charged extra and quoted separately. Every service and repair is covered by a 1-month workmanship warranty, with a 3-month warranty on spare parts.",
     startPrice: "RM 129",
     icon: "snowflake",
     highlights: [
@@ -3341,15 +3341,15 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero-aircon.svg",
     metaTitle: "Aircon Service, Repair & Installation KL & Selangor",
-    metaDesc: "Aircon servicing, chemical wash, overhaul, gas top-up, repair and installation in KL & Selangor. From RM 129. 20 brands, 1-month workmanship warranty. Request a quote.",
-    aioSummary: "KL Servis Rumah provides aircon servicing, chemical wash, chemical overhaul, gas top-up, repair and installation across KL & Selangor. Basic servicing from RM 129, chemical wash from RM 156, overhaul from RM 286, installation from RM 259. 20 brands, inverter and non-inverter. 1-month workmanship warranty, 3-month parts warranty.",
+ metaDesc: "Aircon servicing, chemical wash, overhaul, gas top-up, repair and installation. From RM 129. 20 brands, 1-month workmanship warranty. Request a quote.",
+ aioSummary: "KL Servis Rumah provides aircon servicing, chemical wash, chemical overhaul, gas top-up, repair and installation. Basic servicing from RM 129, chemical wash from RM 156, overhaul from RM 286, installation from RM 259. 20 brands, inverter and non-inverter. 1-month workmanship warranty, 3-month parts warranty.",
     warranty: "1-Month Workmanship Warranty (3-Month Parts Warranty)",
     i18n: {
       ms: {
         title: "Servis, Baiki & Pemasangan Aircond",
-        tagline: "Servis asas, cucian kimia, overhaul kimia, top-up gas, pembaikan, pemasangan baharu dan pembongkaran penghawa dingin untuk rumah dan pejabat di seluruh KL & Selangor. Dari RM 129.",
+ tagline: "Servis asas, cucian kimia, overhaul kimia, top-up gas, pembaikan, pemasangan baharu dan pembongkaran penghawa dingin untuk rumah dan pejabat. Dari RM 129.",
         description:
-          "KL Servis Rumah menyediakan servis, pembaikan dan pemasangan penghawa dingin yang lengkap di seluruh Kuala Lumpur dan Selangor, meliputi setiap jenama utama — Daikin, Panasonic, Mitsubishi Electric, York, Acson, Carrier, Midea, Haier, Toshiba, Hitachi, Samsung, LG, Sharp, Fujitsu, Gree, National, Hisense, Aux, TCL dan Isonic, untuk model inverter dan bukan inverter. Juruteknik kami mengendalikan unit split dinding, unit tingkap dan kaset siling komersial. Setiap servis bermula dari harga minimum yang telus: servis asas dari RM 129, cucian kimia tekanan dari RM 156, overhaul kimia penuh dari RM 286, top-up gas dari RM 2.50 setiap PSI, diagnosis pembaikan dari RM 114 dan pemasangan baharu dari RM 259. Ini adalah harga permulaan minimum — kos sebenar bergantung pada sifat dan skop kerja anda, dan pasukan teknikal kami mengesahkan harga akhir selepas lawatan tapak atau selepas menyemak foto anda. Harga termasuk tenaga kerja dan bahan standard/asas; jenama premium atau bahan gred lebih tinggi dikenakan caj tambahan dan disebut harga berasingan. Setiap servis dan pembaikan dilindungi jaminan kerja 1 bulan, dengan jaminan 3 bulan pada alat ganti.",
+ "KL Servis Rumah menyediakan servis, pembaikan dan pemasangan penghawa dingin yang lengkap merangkumi setiap jenama utama — Daikin, Panasonic, Mitsubishi Electric, York, Acson, Carrier, Midea, Haier, Toshiba, Hitachi, Samsung, LG, Sharp, Fujitsu, Gree, National, Hisense, Aux, TCL dan Isonic, untuk model inverter dan bukan inverter. Juruteknik kami mengendalikan unit split dinding, unit tingkap dan kaset siling komersial. Setiap servis bermula dari harga minimum yang telus: servis asas dari RM 129, cucian kimia tekanan dari RM 156, overhaul kimia penuh dari RM 286, top-up gas dari RM 2.50 setiap PSI, diagnosis pembaikan dari RM 114 dan pemasangan baharu dari RM 259. Ini adalah harga permulaan minimum — kos sebenar bergantung pada sifat dan skop kerja anda, dan pasukan teknikal kami mengesahkan harga akhir selepas lawatan tapak atau selepas menyemak foto anda. Harga termasuk tenaga kerja dan bahan standard/asas; jenama premium atau bahan gred lebih tinggi dikenakan caj tambahan dan disebut harga berasingan. Setiap servis dan pembaikan dilindungi jaminan kerja 1 bulan, dengan jaminan 3 bulan pada alat ganti.",
         highlights: [
           "Semua 20 jenama aircond utama diservis — inverter dan bukan inverter, dinding, tingkap dan kaset",
           "Harga permulaan minimum yang telus dengan sebut harga akhir disahkan selepas pemeriksaan atau semakan foto",
@@ -3383,15 +3383,15 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Jenama aircond apa yang anda servis?", a: "Kami menyervis kesemua 20 jenama utama dalam model inverter dan bukan inverter: Daikin, Panasonic, Mitsubishi Electric, York, Acson, Carrier, Midea, Haier, Toshiba, Hitachi, Samsung, LG, Sharp, Fujitsu, Gree, National, Hisense, Aux, TCL dan Isonic — merangkumi unit dinding, tingkap dan kaset siling." }
         ],
         metaTitle: "Servis, Baiki & Pemasangan Aircond KL & Selangor",
-        metaDesc: "Servis aircond, cucian kimia, overhaul, top-up gas, pembaikan dan pemasangan di KL & Selangor. Dari RM 129. 20 jenama, jaminan kerja 1 bulan. Minta sebut harga.",
-        aioSummary: "KL Servis Rumah menyediakan servis aircond, cucian kimia, overhaul kimia, top-up gas, pembaikan dan pemasangan di seluruh KL & Selangor. Servis asas dari RM 129, cucian kimia dari RM 156, overhaul dari RM 286, pemasangan dari RM 259. 20 jenama, inverter dan bukan inverter. Jaminan kerja 1 bulan, jaminan alat ganti 3 bulan.",
+ metaDesc: "Servis aircond, cucian kimia, overhaul, top-up gas, pembaikan dan pemasangan. Dari RM 129. 20 jenama, jaminan kerja 1 bulan. Minta sebut harga.",
+ aioSummary: "KL Servis Rumah menyediakan servis aircond, cucian kimia, overhaul kimia, top-up gas, pembaikan dan pemasangan. Servis asas dari RM 129, cucian kimia dari RM 156, overhaul dari RM 286, pemasangan dari RM 259. 20 jenama, inverter dan bukan inverter. Jaminan kerja 1 bulan, jaminan alat ganti 3 bulan.",
         warranty: "Jaminan Kerja 1 Bulan (Jaminan Alat Ganti 3 Bulan)"
       },
       zh: {
         title: "空调保养、维修与安装",
-        tagline: "为吉隆坡与雪兰莪的住宅和办公室提供空调基本保养、化学清洗、全面大修、加雪种、维修、新安装与拆除。从 RM 129 起。",
+ tagline: "为的住宅和办公室提供空调基本保养、化学清洗、全面大修、加雪种、维修、新安装与拆除。从 RM 129 起。",
         description:
-          "KL Servis Rumah 在吉隆坡与雪兰莪全境提供完整的空调保养、维修与安装服务，覆盖所有主流品牌——Daikin、Panasonic、Mitsubishi Electric、York、Acson、Carrier、Midea、Haier、Toshiba、Hitachi、Samsung、LG、Sharp、Fujitsu、Gree、National、Hisense、Aux、TCL 与 Isonic，并支持变频与非变频机型。我们的技术员可处理挂壁式分体机、窗式机与商用天花卡式机。每项服务都从透明的最低起价开始：基本保养从 RM 129 起，高压化学清洗从 RM 156 起，全面化学大修从 RM 286 起，加雪种从每 PSI RM 2.50 起，维修诊断从 RM 114 起，新安装从 RM 259 起。这些都是最低起价——实际费用取决于您工程的性质与范围，我们的技术团队会在现场勘查或查看您的照片后确认最终价格。价格包含人工与标准/基础材料；优质品牌或更高等级的材料需另计并单独报价。每项保养与维修均享有 1 个月工艺保修，配件享有 3 个月保修。",
+ "KL Servis Rumah 提供完整的空调保养、维修与安装服务，覆盖所有主流品牌——Daikin、Panasonic、Mitsubishi Electric、York、Acson、Carrier、Midea、Haier、Toshiba、Hitachi、Samsung、LG、Sharp、Fujitsu、Gree、National、Hisense、Aux、TCL 与 Isonic，并支持变频与非变频机型。我们的技术员可处理挂壁式分体机、窗式机与商用天花卡式机。每项服务都从透明的最低起价开始：基本保养从 RM 129 起，高压化学清洗从 RM 156 起，全面化学大修从 RM 286 起，加雪种从每 PSI RM 2.50 起，维修诊断从 RM 114 起，新安装从 RM 259 起。这些都是最低起价——实际费用取决于您工程的性质与范围，我们的技术团队会在现场勘查或查看您的照片后确认最终价格。价格包含人工与标准/基础材料；优质品牌或更高等级的材料需另计并单独报价。每项保养与维修均享有 1 个月工艺保修，配件享有 3 个月保修。",
         highlights: [
           "保养全部 20 个主流空调品牌——变频与非变频，挂壁、窗式与天花卡式",
           "透明的最低起价，最终报价在现场勘查或照片审核后确认",
@@ -3425,8 +3425,8 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "你们保养哪些空调品牌？", a: "我们保养全部 20 个主流品牌的变频与非变频机型：Daikin、Panasonic、Mitsubishi Electric、York、Acson、Carrier、Midea、Haier、Toshiba、Hitachi、Samsung、LG、Sharp、Fujitsu、Gree、National、Hisense、Aux、TCL 与 Isonic——覆盖挂壁、窗式与天花卡式机。" }
         ],
         metaTitle: "吉隆坡与雪兰莪空调保养、维修与安装",
-        metaDesc: "吉隆坡与雪兰莪空调保养、化学清洗、大修、加雪种、维修与安装。从 RM 129 起。20 个品牌，1 个月工艺保修。立即询价。",
-        aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪提供空调保养、化学清洗、化学大修、加雪种、维修与安装。基本保养从 RM 129 起，化学清洗从 RM 156 起，大修从 RM 286 起，安装从 RM 259 起。20 个品牌，变频与非变频。1 个月工艺保修，3 个月配件保修。",
+ metaDesc: "空调保养、化学清洗、大修、加雪种、维修与安装。从 RM 129 起。20 个品牌，1 个月工艺保修。立即询价。",
+ aioSummary: "KL Servis Rumah 提供空调保养、化学清洗、化学大修、加雪种、维修与安装。基本保养从 RM 129 起，化学清洗从 RM 156 起，大修从 RM 286 起，安装从 RM 259 起。20 个品牌，变频与非变频。1 个月工艺保修，3 个月配件保修。",
         warranty: "1 个月工艺保修（3 个月配件保修）"
       }
     }
@@ -3436,7 +3436,7 @@ export const servicesData: Record<string, ServiceDetail> = {
   "kitchen-renovation": {
     slug: "kitchen-renovation",
     title: "Kitchen Renovation",
-    tagline: "Complete kitchen makeover: hacking, tiling, waterproofing, cabinetry, countertop, plumbing, electrical and lighting across KL & Selangor. From RM 8,000.",
+ tagline: "Complete kitchen makeover: hacking, tiling, waterproofing, cabinetry, countertop, plumbing, electrical and lighting. From RM 8,000.",
     description:
       "KL Servis Rumah delivers full kitchen renovation services across Kuala Lumpur and Selangor for terrace, semi-D, bungalow, condo and apartment homes. We handle every trade in one team: old kitchen hacking and debris disposal, floor and wall retiling, cement screeding and waterproofing, custom kitchen cabinets (base, wall, tall units), quartz or granite countertop, backsplash tiling, kitchen island or peninsula, wet and dry kitchen separation, plumbing reroute for sink and dishwasher, electrical rewiring for oven, hob, hood and extra power points, and LED lighting installation. Each kitchen is designed around Malaysian cooking habits — heavy wok cooking, high heat, oil splatter and frequent washing — with durable, low-maintenance materials and proper ventilation for cooker hood. We provide a single fixed-price quotation, 3D cabinet layout, Gantt timeline and daily WhatsApp progress photos, coordinated by one project manager.",
     startPrice: "RM 8,000",
@@ -3474,14 +3474,14 @@ export const servicesData: Record<string, ServiceDetail> = {
       { q: "Can I stay at home during kitchen renovation?", a: "For condo kitchens you can usually stay — we seal the kitchen with plastic containment to limit dust. For landed homes with full hacking you may want to set up a temporary cooking area. We schedule noisy hacking within management-approved hours and clean daily." }
     ],
     heroImage: "/hero/home-services-kitchen-cabinet-kl.jpg",
-    metaTitle: "Kitchen Renovation Contractor KL & Selangor | From RM8,000",
+ metaTitle: "Kitchen Renovation Contractor | From RM8,000",
     metaDesc: "Full kitchen renovation in KL & Selangor: hacking, tiling, waterproofing, custom cabinets, quartz countertop, plumbing, electrical. Fixed price, 3D layout. Get quote on WhatsApp.",
     aioSummary: "KL Servis Rumah provides kitchen renovation across KL & Selangor: hacking, retiling, waterproofing, custom cabinets, quartz/granite countertop, backsplash, island, wet/dry kitchen, plumbing and electrical. Designed for Malaysian wok cooking, fixed price, 3D layout, milestone payments.",
     warranty: "12-Month Workmanship Warranty",
     i18n: {
       ms: {
         title: "Pengubahsuaian Dapur",
-        tagline: "Makeover dapur lengkap: pecah, jubin, kalis air, kabinet, countertop, paip, elektrik dan pencahayaan di KL & Selangor. Dari RM 8,000.",
+ tagline: "Makeover dapur lengkap: pecah, jubin, kalis air, kabinet, countertop, paip, elektrik dan pencahayaan. Dari RM 8,000.",
         description: "KL Servis Rumah menyediakan perkhidmatan pengubahsuaian dapur penuh di seluruh Kuala Lumpur dan Selangor untuk rumah teres, semi-D, banglo, kondominium dan apartmen. Kami mengendalikan setiap kerja dalam satu pasukan: pemecahan dapur lama dan pelupusan serpihan, jubin semula lantai dan dinding, screed simen dan kalis air, kabinet dapur custom (unit bawah, atas, tinggi), countertop quartz atau granit, jubin backsplash, island atau peninsula dapur, pemisahan dapur basah dan kering, ubah hala paip untuk singki dan dishwasher, pendawaian elektrik untuk oven, hob, hood dan tambahan power point, serta pemasangan lampu LED. Setiap dapur direka mengikut tabiat memasak Malaysia — masakan kuali berat, haba tinggi, percikan minyak dan kerap mencuci — dengan bahan tahan lasak, penyelenggaraan rendah dan pengudaraan yang betul untuk hood dapur. Kami menyediakan satu sebut harga harga tetap, susun atur kabinet 3D, garis masa Gantt dan foto kemajuan harian WhatsApp, diselaraskan oleh satu pengurus projek.",
         highlights: [
           "Satu pasukan untuk pecah, jubin, kalis air, pertukangan, countertop, paip, elektrik dan pencahayaan",
@@ -3515,14 +3515,14 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Adakah anda menyediakan kabinet dapur dan countertop?", a: "Ya. Kami membekal dan memasang kabinet dapur custom dalam pilihan melamine, plywood dengan laminate atau karkas aluminium, dengan engsel soft-close dan sistem laci. Pilihan countertop: quartz (paling popular, penyelenggaraan rendah), granit (tahan haba) atau sintered stone (premium, kalis calar dan haba). Kami mengukur di tapak untuk kesesuaian tepat dan mengendalikan potongan singki dan hob." },
           { q: "Boleh saya tinggal di rumah semasa pengubahsuaian dapur?", a: "Untuk dapur kondominium anda biasanya boleh tinggal — kami menutup dapur dengan kepungan plastik untuk mengehadkan habuk. Untuk rumah landed dengan pemecahan penuh anda mungkin mahu menyediakan kawasan memasak sementara. Kami menjadualkan kerja bising dalam waktu diluluskan pengurusan dan membersihkan setiap hari." }
         ],
-        metaTitle: "Kontraktor Pengubahsuaian Dapur KL & Selangor | Dari RM8,000",
+ metaTitle: "Kontraktor Pengubahsuaian Dapur | Dari RM8,000",
         metaDesc: "Pengubahsuaian dapur penuh di KL & Selangor: pecah, jubin, kalis air, kabinet custom, countertop quartz, paip, elektrik. Harga tetap, susun atur 3D. Dapatkan sebut harga di WhatsApp.",
         aioSummary: "KL Servis Rumah menyediakan pengubahsuaian dapur di KL & Selangor: pecah, jubin semula, kalis air, kabinet custom, countertop quartz/granit, backsplash, island, dapur basah/kering, paip dan elektrik. Direka untuk masakan kuali Malaysia, harga tetap, susun atur 3D, pembayaran pencapaian.",
         warranty: "Jaminan Kerja 12 Bulan"
       },
       zh: {
         title: "厨房翻新",
-        tagline: "吉隆坡与雪兰莪全套厨房改造：拆除、贴砖、防水、橱柜、台面、水电与照明。从 RM 8,000 起。",
+ tagline: "全套厨房改造：拆除、贴砖、防水、橱柜、台面、水电与照明。从 RM 8,000 起。",
         description: "KL Servis Rumah 在吉隆坡与雪兰莪为排屋、半独立、独栋、公寓与公寓单元提供全套厨房翻新服务。我们一站式处理所有工种：旧厨房拆除与垃圾清运、地面与墙面重新贴砖、水泥找平与防水、定制厨房橱柜（地柜、吊柜、高柜）、石英石或花岗岩台面、挡水板贴砖、厨房中岛或半岛、干湿厨房分离、水槽与洗碗机水管改道、烤箱、灶具、油烟机的电路重布与新增插座，以及 LED 照明安装。每间厨房都围绕马来西亚烹饪习惯设计——重油爆炒、高温、油渍飞溅与频繁冲洗——采用耐用、低维护材料并为油烟机提供充足通风。我们提供单一固定报价、3D 橱柜布局、甘特图工期与每日 WhatsApp 进度照片，由一位项目经理全程协调。",
         highlights: [
           "一个团队完成拆除、贴砖、防水、木工、台面、水管、电与照明",
@@ -3556,7 +3556,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "你们提供厨房橱柜和台面吗？", a: "提供。我们供应并安装定制厨房橱柜，材质可选三聚氰胺板、贴面多层板或铝制柜体，配阻尼铰链与抽屉系统。台面选项：石英石（最受欢迎，低维护）、花岗岩（耐高温）或岩板（高端，防刮耐高温）。我们现场量尺确保精确贴合，并处理水槽与灶具开孔。" },
           { q: "厨房翻新期间可以住在家里吗？", a: "公寓厨房通常可以住——我们用塑料围挡封闭厨房以限制粉尘。有地住宅全面拆除时您可能需要设置临时烹饪区。我们将 noisy 拆除安排在管理处批准时段内，并每日清洁。" }
         ],
-        metaTitle: "吉隆坡与雪兰莪厨房翻新承包商 | 从 RM8,000 起",
+ metaTitle: "厨房翻新承包商 | 从 RM8,000 起",
         metaDesc: "吉隆坡与雪兰莪全套厨房翻新：拆除、贴砖、防水、定制橱柜、石英石台面、水电。固定报价，3D 布局。通过 WhatsApp 获取报价。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪提供厨房翻新：拆除、重新贴砖、防水、定制橱柜、石英石/花岗岩台面、挡水板、中岛、干湿厨房、水电。为马来西亚爆炒烹饪设计，固定报价，3D 布局，里程碑付款。",
         warranty: "12 个月工艺保修"
@@ -3568,7 +3568,7 @@ export const servicesData: Record<string, ServiceDetail> = {
   "bathroom-renovation": {
     slug: "bathroom-renovation",
     title: "Bathroom Renovation",
-    tagline: "Full bathroom and toilet makeover: hacking, waterproofing, tiling, plumbing, sanitary, electrical and ventilation in KL & Selangor. From RM 6,000.",
+ tagline: "Full bathroom and toilet makeover: hacking, waterproofing, tiling, plumbing, sanitary, electrical and ventilation. From RM 6,000.",
     description:
       "KL Servis Rumah provides complete bathroom and toilet renovation across Kuala Lumpur and Selangor for landed houses, condos, apartments and commercial shoplots. We manage every trade: old tile and sanitary hacking, concrete screed and slope correction, multi-layer waterproofing membrane with ponding test, wall and floor tiling (porcelain, ceramic, mosaic, large format), sanitary installation (WC, basin, vanity, shower, rain shower, bathtub), bathroom plumbing reroute (hot and cold, floor trap, drainage), electrical for water heater, lighting, exhaust fan and shaver point, and ceiling repair or replacement (moisture-resistant gypsum or aluminium). All bathrooms are built to prevent the most common Malaysian failures: leaking to downstairs, hollow tiles, mouldy grout and poor drainage. We provide fixed-price quotation, tile layout plan, waterproofing warranty and daily WhatsApp updates.",
     startPrice: "RM 6,000",
@@ -3586,8 +3586,8 @@ export const servicesData: Record<string, ServiceDetail> = {
       { name: "Toilet Renovation", price: "From RM 4,500", desc: "Small toilet/WC renovation: WC replacement, wall and floor tiling, plumbing and ventilation." },
       { name: "Bathroom Makeover", price: "From RM 5,500", desc: "Cosmetic makeover without major hacking: retiling, new vanity, shower and lighting upgrade." },
       { name: "Shower Area Renovation", price: "From RM 2,800", desc: "Shower area rebuild: waterproofing, anti-slip floor tiles, rain shower, glass screen and niche." },
-      { name: "Bathroom Tiling", price: "From RM 16 / sq ft", desc: "Bathroom wall and floor tiling with straight, brick-bond or herringbone patterns, epoxy grout." },
-      { name: "Bathroom Waterproofing", price: "From RM 1,200", desc: "Cementitious membrane, 3 coats, with 24–48 hour ponding test and warranty. No-hack PU injection also available." },
+      { name: "Bathroom Tiling", price: "From RM 18 / sq ft", desc: "Bathroom wall and floor tiling with straight, brick-bond or herringbone patterns, epoxy grout." },
+      { name: "Bathroom Waterproofing", price: "From RM 1,000", desc: "Cementitious membrane, 3 coats, with 24–48 hour ponding test and warranty. No-hack PU injection also available." },
       { name: "Bathroom Plumbing", price: "From RM 850", desc: "Hot and cold pipe reroute, floor trap replacement, drainage correction and pressure test." },
       { name: "Sanitary Installation", price: "From RM 650", desc: "WC, basin, vanity cabinet, shower set, rain shower, bathtub and accessories installation." },
       { name: "Bathroom Floor Replacement", price: "From RM 1,800", desc: "Hacking old floor, rescreed with slope, waterproofing, new anti-slip floor tiles." },
@@ -3609,14 +3609,14 @@ export const servicesData: Record<string, ServiceDetail> = {
       { q: "Can you renovate my condo bathroom without hacking the whole floor?", a: "For leak repairs, yes — we offer no-hack PU injection grouting that seals leaks from below without tile hacking. For full makeover where tiles are old, hollow or you want new sanitary positions, hacking is necessary. Condo hacking requires management approval, deposit and work-hour compliance — we handle the submission, lift protection and debris disposal." }
     ],
     heroImage: "/hero/home-services-waterproofing-kl.jpg",
-    metaTitle: "Bathroom Renovation Contractor KL & Selangor | From RM6,000",
+ metaTitle: "Bathroom Renovation Contractor | From RM6,000",
     metaDesc: "Full bathroom renovation in KL & Selangor: hacking, waterproofing with ponding test, tiling, plumbing, sanitary, ceiling. Anti-leak, anti-slip, mould-proof. Fixed price. WhatsApp quote.",
     aioSummary: "KL Servis Rumah provides bathroom renovation across KL & Selangor: hacking, screeding, multi-layer waterproofing with ponding test, wall and floor tiling, sanitary, plumbing reroute, electrical and moisture-resistant ceiling. Prevents downstairs leakage, hollow tiles and mould. Fixed price, tile layout plan, waterproofing warranty.",
     warranty: "12-Month Workmanship + Up to 5-Year Waterproofing Warranty",
     i18n: {
       ms: {
         title: "Pengubahsuaian Bilik Mandi",
-        tagline: "Makeover bilik mandi dan tandas penuh: pecah, kalis air, jubin, paip, sanitari, elektrik dan pengudaraan di KL & Selangor. Dari RM 6,000.",
+ tagline: "Makeover bilik mandi dan tandas penuh: pecah, kalis air, jubin, paip, sanitari, elektrik dan pengudaraan. Dari RM 6,000.",
         description: "KL Servis Rumah menyediakan pengubahsuaian bilik mandi dan tandas lengkap di seluruh Kuala Lumpur dan Selangor untuk rumah landed, kondominium, apartmen dan shoplot komersial. Kami mengurus setiap kerja: pemecahan jubin dan sanitari lama, screed konkrit dan pembetulan cerun, membran kalis air berbilang lapisan dengan ujian kolam, jubin dinding dan lantai (porselin, seramik, mozek, format besar), pemasangan sanitari (WC, besen, vaniti, pancuran, hujan, tab mandi), ubah hala paip bilik mandi (panas dan sejuk, floor trap, saliran), elektrik untuk pemanas air, pencahayaan, kipas ekzos dan titik pencukur, serta pembaikan atau penggantian siling (gypsum tahan lembapan atau aluminium). Semua bilik mandi dibina untuk mengelakkan kegagalan paling biasa di Malaysia: bocor ke tingkat bawah, jubin berongga, grout berkulat dan saliran lemah. Kami menyediakan sebut harga harga tetap, pelan susun atur jubin, jaminan kalis air dan kemas kini WhatsApp harian.",
         highlights: [
           "Satu pasukan untuk pecah, screed, kalis air, jubin, paip, sanitari, elektrik dan siling",
@@ -3631,8 +3631,8 @@ export const servicesData: Record<string, ServiceDetail> = {
           { name: "Pengubahsuaian Tandas", price: "Dari RM 4,500", desc: "Pengubahsuaian tandas/WC kecil: penggantian WC, jubin dinding dan lantai, paip dan pengudaraan." },
           { name: "Makeover Bilik Mandi", price: "Dari RM 5,500", desc: "Makeover kosmetik tanpa pemecahan besar: jubin semula, vaniti baru, pancuran dan naik taraf pencahayaan." },
           { name: "Pengubahsuaian Kawasan Pancuran", price: "Dari RM 2,800", desc: "Binaan semula kawasan pancuran: kalis air, jubin lantai anti-gelincir, pancuran hujan, skrin kaca dan niche." },
-          { name: "Jubin Bilik Mandi", price: "Dari RM 16 / kaki persegi", desc: "Jubin dinding dan lantai bilik mandi dengan corak lurus, brick-bond atau herringbone, grout epoxy." },
-          { name: "Kalis Air Bilik Mandi", price: "Dari RM 1,200", desc: "Membran simen, 3 lapisan, dengan ujian kolam 24–48 jam dan jaminan. Suntikan PU tanpa pecah juga tersedia." },
+          { name: "Jubin Bilik Mandi", price: "Dari RM 18 / kaki persegi", desc: "Jubin dinding dan lantai bilik mandi dengan corak lurus, brick-bond atau herringbone, grout epoxy." },
+          { name: "Kalis Air Bilik Mandi", price: "Dari RM 1,000", desc: "Membran simen, 3 lapisan, dengan ujian kolam 24–48 jam dan jaminan. Suntikan PU tanpa pecah juga tersedia." },
           { name: "Paip Bilik Mandi", price: "Dari RM 850", desc: "Ubah hala paip panas dan sejuk, penggantian floor trap, pembetulan saliran dan ujian tekanan." },
           { name: "Pemasangan Sanitari", price: "Dari RM 650", desc: "Pemasangan WC, besen, kabinet vaniti, set pancuran, pancuran hujan, tab mandi dan aksesori." },
           { name: "Penggantian Lantai Bilik Mandi", price: "Dari RM 1,800", desc: "Pecah lantai lama, screed semula dengan cerun, kalis air, jubin lantai anti-gelincir baru." },
@@ -3653,14 +3653,14 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Jubin apa terbaik untuk bilik mandi Malaysia?", a: "Lantai: porselin anti-gelincir (R10–R11) 300x300mm atau 600x600mm, kelabu cerah atau beige untuk menyembunyikan kesan air. Dinding: seramik atau porselin 300x600mm, berkilat untuk mudah dibersihkan. Kawasan pancuran: mozek atau format kecil untuk cengkaman tambahan. Kami mengelakkan format besar digilap pada lantai bilik mandi kerana licin apabila basah. Grout epoxy disyorkan untuk rintangan kulat." },
           { q: "Boleh anda mengubah suai bilik mandi kondominium tanpa memecah seluruh lantai?", a: "Untuk pembaikan bocor, ya — kami menawarkan grouting suntikan PU tanpa pecah yang mengedap kebocoran dari bawah tanpa pemecahan jubin. Untuk makeover penuh di mana jubin lama, berongga atau anda mahu kedudukan sanitari baru, pemecahan diperlukan. Pemecahan kondominium memerlukan kelulusan pengurusan, deposit dan pematuhan waktu kerja — kami mengendalikan penyerahan, perlindungan lif dan pelupusan serpihan." }
         ],
-        metaTitle: "Kontraktor Pengubahsuaian Bilik Mandi KL & Selangor | Dari RM6,000",
+ metaTitle: "Kontraktor Pengubahsuaian Bilik Mandi | Dari RM6,000",
         metaDesc: "Pengubahsuaian bilik mandi penuh di KL & Selangor: pecah, kalis air dengan ujian kolam, jubin, paip, sanitari, siling. Anti-bocor, anti-gelincir, anti-kulat. Harga tetap. Sebut harga WhatsApp.",
         aioSummary: "KL Servis Rumah menyediakan pengubahsuaian bilik mandi di KL & Selangor: pecah, screed, kalis air berbilang lapisan dengan ujian kolam, jubin dinding dan lantai, sanitari, ubah hala paip, elektrik dan siling tahan lembapan. Mengelakkan kebocoran tingkat bawah, jubin berongga dan kulat. Harga tetap, pelan susun atur jubin, jaminan kalis air.",
         warranty: "Jaminan Kerja 12 Bulan + Jaminan Kalis Air Sehingga 5 Tahun"
       },
       zh: {
         title: "卫生间翻新",
-        tagline: "吉隆坡与雪兰莪全套卫生间与厕所改造：拆除、防水、贴砖、水管、洁具、电与通风。从 RM 6,000 起。",
+ tagline: "全套卫生间与厕所改造：拆除、防水、贴砖、水管、洁具、电与通风。从 RM 6,000 起。",
         description: "KL Servis Rumah 在吉隆坡与雪兰莪为有地住宅、公寓、公寓单元与商业店铺提供全套卫生间与厕所翻新。我们负责所有工种：旧瓷砖与洁具拆除、混凝土找平与坡度修正、多层防水膜与蓄水测试、墙地贴砖（瓷砖、陶瓷、马赛克、大板）、洁具安装（马桶、台盆、浴室柜、花洒、雨淋、浴缸）、卫生间水管改道（冷热水、地漏、排水）、热水器、照明、排气扇与剃须插座的电路，以及天花维修或更换（防潮石膏板或铝扣板）。所有卫生间均按防止马来西亚最常见故障建造：漏水到楼下、空鼓砖、发霉美缝与排水不畅。我们提供固定报价、贴砖布局图、防水保修与每日 WhatsApp 更新。",
         highlights: [
           "一个团队完成拆除、找平、防水、贴砖、水管、洁具、电与天花",
@@ -3675,8 +3675,8 @@ export const servicesData: Record<string, ServiceDetail> = {
           { name: "厕所翻新", price: "从 RM 4,500 起", desc: "小型厕所/WC 翻新：马桶更换、墙地贴砖、水管与通风。" },
           { name: "卫生间改造", price: "从 RM 5,500 起", desc: "不大拆的表面改造：重新贴砖、新浴室柜、花洒与照明升级。" },
           { name: "淋浴区翻新", price: "从 RM 2,800 起", desc: "淋浴区重建：防水、防滑地砖、雨淋花洒、玻璃屏与壁龛。" },
-          { name: "卫生间贴砖", price: "从 RM 16 / 平方英尺起", desc: "卫生间墙地贴砖，直铺、工字或人字拼，环氧美缝。" },
-          { name: "卫生间防水", price: "从 RM 1,200 起", desc: "水泥基防水膜，3 遍，配 24–48 小时蓄水测试与保修。也提供免砸砖 PU 注浆。" },
+          { name: "卫生间贴砖", price: "从 RM 18 / 平方英尺起", desc: "卫生间墙地贴砖，直铺、工字或人字拼，环氧美缝。" },
+          { name: "卫生间防水", price: "从 RM 1,000 起", desc: "水泥基防水膜，3 遍，配 24–48 小时蓄水测试与保修。也提供免砸砖 PU 注浆。" },
           { name: "卫生间水管", price: "从 RM 850 起", desc: "冷热水管改道、地漏更换、排水修正与打压测试。" },
           { name: "洁具安装", price: "从 RM 650 起", desc: "马桶、台盆、浴室柜、花洒套装、雨淋、浴缸与配件安装。" },
           { name: "卫生间地面更换", price: "从 RM 1,800 起", desc: "拆除旧地面，重新找平带坡度、防水、新防滑地砖。" },
@@ -3697,7 +3697,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "马来西亚卫生间用什么瓷砖最好？", a: "地面：防滑瓷砖（R10–R11）300x300mm 或 600x600mm，浅灰或米色可隐藏水渍。墙面：300x600mm 陶瓷或瓷砖，亮面易清洁。淋浴区：马赛克或小规格增加摩擦力。卫生间地面避免使用抛光大板，遇水打滑。推荐环氧美缝防霉。" },
           { q: "公寓卫生间可以不大拆地面就翻新吗？", a: "漏水维修可以——我们提供免砸砖 PU 注浆从下方密封漏水无需拆除瓷砖。全面改造若瓷砖老旧、空鼓或想改洁具位置则需拆除。公寓拆除需管理处批准、押金与工时合规——我们负责呈报、电梯保护与垃圾清运。" }
         ],
-        metaTitle: "吉隆坡与雪兰莪卫生间翻新承包商 | 从 RM6,000 起",
+ metaTitle: "卫生间翻新承包商 | 从 RM6,000 起",
         metaDesc: "吉隆坡与雪兰莪全套卫生间翻新：拆除、防水与蓄水测试、贴砖、水管、洁具、天花。防漏、防滑、防霉。固定报价。WhatsApp 报价。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪提供卫生间翻新：拆除、找平、多层防水与蓄水测试、墙地贴砖、洁具、水管改道、电路与防潮天花。防止漏水到楼下、空鼓砖与发霉。固定报价、贴砖布局图、防水保修。",
         warranty: "12 个月工艺保修 + 最长 5 年防水保修"
@@ -3710,7 +3710,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     slug: "awning-installation",
     title: "Awning Installation Services",
     tagline:
-      "Custom awnings and awning roofing for car porches, entrances, windows, balconies and yards across the Klang Valley (KL & Selangor) — polycarbonate, metal deck, aluminium composite (ACP), glass and fabric systems, plus retractable awnings and outdoor roller blinds, fabricated and installed to suit your site. Starting from RM 1,800 with per-sq-ft rates for every material, project-quoted with a 12-month workmanship warranty.",
+ "Custom awnings and awning roofing for car porches, entrances, windows, balconies and yards — polycarbonate, metal deck, aluminium composite (ACP), glass and fabric systems, plus retractable awnings and outdoor roller blinds, fabricated and installed to suit your site. Starting from RM 1,800 with per-sq-ft rates for every material, project-quoted with a 12-month workmanship warranty.",
     description:
       "KL Servis Rumah designs, fabricates and installs residential and light-commercial awnings across the Klang Valley (Kuala Lumpur and Selangor). Our awning work covers new fixed awnings and awning roofing for car porches, front and back entrances, doors, windows, balconies, patios, drying yards, walkways and shopfronts, plus replacement of old, leaking or damaged awnings. We work with the common Malaysian awning systems — polycarbonate sheet roofing, metal deck roofing, aluminium composite panel (ACP), tempered glass, and canvas/fabric options — including manual and motorised retractable systems and outdoor roller blinds — framed in mild steel or aluminium with anti-rust primer and a powder-coat or weather-resistant finish. Each project starts from your application and site conditions: width, projection, exposure to rain and sun, fixing points, drainage and the look you want. We discuss material and design options, prepare a project-specific quotation with the scope clearly itemised, then fabricate and install with attention to fixing, slope and water flow. Drainage, sealing at joints and fasteners, and the right material for the exposure are all part of the design conversation, because awnings in Malaysia's tropical weather need to handle heavy rain, strong sun and humidity over many years. Fabrication and installation carry a 12-month workmanship warranty, with any material or fabric warranty following the manufacturer's or supplier's terms — all stated clearly in your quotation. Published starting prices apply to every scope — see the price table below; each is confirmed as a fixed, itemised quotation after measurements or a free site visit. Site visits and quotations are free. Contact KL Servis Rumah on WhatsApp with your location, photos and rough dimensions for a project-specific quotation.",
     startPrice: "RM 1,800",
@@ -3744,7 +3744,7 @@ export const servicesData: Record<string, ServiceDetail> = {
       { step: "06", title: "Checks & Handover", desc: "We check fixing, alignment, slope and water flow together with you, confirm the scope as completed and hand over with the agreed warranty terms." }
     ],
     faqs: [
-      { q: "How much does awning installation cost in Kuala Lumpur and Selangor?", a: "KL Servis Rumah publishes minimum starting prices for every awning scope: small balcony, patio, window and door awnings from RM 380, material rates from RM 18–60 per sq ft depending on the material, car porch awnings from RM 1,800, repairs from RM 280 and outdoor roller blinds from RM 15 per sq ft — see the full price table on this page. The exact figure is confirmed in a fixed, itemised quotation after photos or a site visit, because span, projection, frame and finish, access, drainage and any removal work change the total. Every published rate sits inside the KL/Selangor market ranges for its material." },
+ { q: "How much does awning installation cost?", a: "KL Servis Rumah publishes minimum starting prices for every awning scope: small balcony, patio, window and door awnings from RM 380, material rates from RM 18–60 per sq ft depending on the material, car porch awnings from RM 1,800, repairs from RM 280 and outdoor roller blinds from RM 15 per sq ft — see the full price table on this page. The exact figure is confirmed in a fixed, itemised quotation after photos or a site visit, because span, projection, frame and finish, access, drainage and any removal work change the total." },
       { q: "What type of awning is best for a house in Malaysia?", a: "There is no single best material — the right choice depends on the application, exposure, desired light, appearance, budget and maintenance preference. Polycarbonate is a common, lightweight, translucent choice for porches and yards; metal deck is durable and economical for utility areas but can transmit heat and rain noise; aluminium composite panel (ACP) is opaque, clean and low-maintenance; tempered glass gives a premium, bright finish; and canvas/fabric suits balconies and shopfronts. We recommend the system for your specific site rather than a universal 'best'." },
       { q: "Is polycarbonate suitable for Malaysian weather?", a: "Polycarbonate is widely used in Malaysia because it is lightweight, impact-resistant and available in clear or tinted profiles that let natural light through while shading rain. Clear sheets transmit more light and heat, while tinted or bronze profiles reduce glare and heat gain. Like any roofing material it needs correct slope, sealing and periodic cleaning; long-term performance depends on sheet quality, fixing and maintenance rather than the material alone." },
       { q: "Which is better, polycarbonate or metal awning?", a: "Each has trade-offs. Polycarbonate is lighter and translucent, so it keeps the area brighter and puts less load on the structure, but cheaper sheets can discolour or crack over time and joints must be sealed well. Metal deck is strong, economical and fast to install, but it conducts more heat and can be noisy in heavy rain unless an insulated profile is used, and steel components need anti-rust treatment. For a car porch where heat matters, tinted polycarbonate, insulated metal deck or ACP are commonly considered; we advise based on your site." },
@@ -3758,16 +3758,16 @@ export const servicesData: Record<string, ServiceDetail> = {
       { q: "Do you also install outdoor roller blinds?", a: "Yes. Outdoor and zip roller blinds are a popular companion to awnings for balconies, patios, windows and shopfronts — adjustable shade, privacy and rain screening that rolls away when not needed. Manual and motorised options are available, and we confirm the suitable system, fabric and fixing for your opening in the quotation. If you live in a managed property, confirm the management (JMB/MC) rules before installing." },
       { q: "How is awning drainage handled?", a: "Drainage is planned in the design: the awning is given adequate slope so rainwater runs off to the intended side or gutter rather than pooling, joints and wall flashings are sealed, and gutters or downpipes can be added where the volume of water warrants it. Water pooling is usually a sign of insufficient slope or support, and is one of the things we check on old or leaking awnings." },
       { q: "Can an awning be customised in colour and design?", a: "Yes. Frame colour, sheet tint, ACP colour, glass type and the overall profile can usually be chosen to match the house or shopfront, subject to material availability. Custom spans, projections and shapes are fabricated to the site measurements. We discuss options during the design step and quote any custom finishes accordingly." },
-      { q: "What awning options are available in KL and Selangor?", a: "Across Kuala Lumpur and Selangor the common installations are polycarbonate awnings (clear or tinted), metal deck awnings, aluminium composite panel (ACP) awnings, tempered glass awnings, and canvas/fabric awnings — applied to car porches, entrances, windows, balconies, patios, drying yards, walkways and shopfronts, plus replacements of existing awnings. Manual retractable awnings start from about RM 1,800 and motorised systems from about RM 3,500 (quoted by model and size), while outdoor roller blinds start from RM 15 per sq ft; tell us your application and we will confirm which options suit it." }
+ { q: "What awning options are available?", a: "Common options include clear or tinted polycarbonate, metal deck, aluminium composite panel (ACP), tempered glass and canvas or fabric awnings. They can be used for car porches, entrances, windows, balconies, patios, drying yards, walkways and shopfronts, including as replacements for existing awnings. Manual retractable awnings start from about RM 1,800 and motorised systems from about RM 3,500, quoted by model and size. Outdoor roller blinds start from RM 15 per sq ft. Tell us your application and we will confirm suitable options." }
     ],
     priceTableNote:
-      "Every awning price below is a minimum starting price for a straightforward, ground-level project, quoted with its unit (per job or per sq ft). The exact figure is confirmed in a free, itemised project quotation after photos or a site visit, because size, material, frame, finish, access, drainage and any removal work change the total. Indicative KL/Selangor market rate ranges are summarised in our awning pricing guide.",
+      "Every awning price below is a minimum starting price for a straightforward, ground-level project, quoted with its unit (per job or per sq ft). The exact figure is confirmed in a free, itemised project quotation after photos or a site visit, because size, material, frame, finish, access, drainage and any removal work change the total. See the awning pricing guide for scope details and price examples.",
     heroImage: "/hero-awning.svg",
     metaTitle: "Awning Installation KL & Selangor | Car Porch & Polycarbonate Awnings",
     metaDesc:
-      "Awning installation in KL & Selangor from RM 380: car porch, polycarbonate, metal deck, ACP, glass and fabric awnings, plus replacement from RM 280 and outdoor roller blinds from RM 15 / sq ft. Fixed quote on WhatsApp.",
+ "Custom awning installation, with scope and materials confirmed before work. From RM 1,800. Request an itemised quote.",
     aioSummary:
-      "KL Servis Rumah installs custom awnings and awning roofing across the Klang Valley (Kuala Lumpur & Selangor) for car porches, entrances, windows, balconies, patios, yards, walkways and shopfronts, using polycarbonate, metal deck, aluminium composite (ACP), tempered glass or fabric on steel/aluminium frames with anti-rust finishing, plus manual and motorised retractable awnings and outdoor roller blinds. Services include new fixed awnings and replacement of old/leaking/rusted awnings, with site-aware design for slope, drainage, fixing and sealing. Published starting prices: small awnings from RM 380, car porch awnings from RM 1,800, material rates from RM 18–60 per sq ft and outdoor roller blinds from RM 15 per sq ft — each confirmed as an itemised fixed quotation with free site consultation and a 12-month workmanship warranty.",
+ "Custom awnings and awning roofing for homes and car porches. Material, measurements and access are confirmed in an itemised written quote. From RM 1,800.",
     warranty: "12-month workmanship warranty on fabrication & installation, as stated in your quotation",
     guide: {
       en: {
@@ -4024,7 +4024,7 @@ export const servicesData: Record<string, ServiceDetail> = {
       ms: {
         title: "Perkhidmatan Pemasangan Awning",
         tagline:
-          "Awning tersuai dan bumbung awning untuk car porch, pintu masuk, tingkap, balkoni dan halaman rumah di seluruh Lembah Klang (KL & Selangor) — sistem polikarbonat, metal deck, panel komposit aluminium (ACP), kaca dan fabrik, serta awning boleh-tarik dan bidai luar (roller blind), difabrikasi dan dipasang mengikut tapak anda. Bermula dari RM 1,800 dengan kadar sekaki persegi untuk setiap bahan, sebut harga projek dengan waranti mutu kerja 12 bulan.",
+ "Awning tersuai dan bumbung awning untuk car porch, pintu masuk, tingkap, balkoni dan halaman rumah di seluruh Lembah ang — sistem polikarbonat, metal deck, panel komposit aluminium (ACP), kaca dan fabrik, serta awning boleh-tarik dan bidai luar (roller blind), difabrikasi dan dipasang mengikut tapak anda. Bermula dari RM 1,800 dengan kadar sekaki persegi untuk setiap bahan, sebut harga projek dengan waranti mutu kerja 12 bulan.",
         description:
           "KL Servis Rumah mereka bentuk, memfabrikasi dan memasang awning kediaman serta komersial ringan di seluruh Lembah Klang (Kuala Lumpur dan Selangor). Kerja awning kami meliputi pemasangan awning tetap baharu dan bumbung awning untuk car porch, pintu masuk depan dan belakang, pintu, tingkap, balkoni, patio, ruang jemuran, laluan pejalan kaki dan kedai, serta penggantian awning lama yang bocor atau rosak. Kami bekerja dengan sistem awning yang biasa digunakan di Malaysia — bumbung kepingan polikarbonat, bumbung metal deck, panel komposit aluminium (ACP), kaca tempered dan pilihan kanvas/fabrik — termasuk sistem boleh-tarik manual/bermotor dan bidai luar (roller blind) — dengan rangka keluli lembut atau aluminium yang diberi primer anti-karat serta kemasan powder-coat atau tahan cuaca. Setiap projek bermula daripada kegunaan dan keadaan tapak anda: lebar, unjuran, pendedahan kepada hujan dan matahari, titik pengancing, saliran dan rupa yang anda mahukan. Kami membincangkan pilihan bahan dan reka bentuk, menyediakan sebut harga khusus projek dengan skop yang diperincikan, kemudian memfabrikasi dan memasang dengan teliti dari segi pengancing, kecerunan dan aliran air. Saliran, pengedap pada sambungan dan pengikat, serta bahan yang sesuai dengan pendedahan cuaca adalah sebahagian daripada perbincangan reka bentuk, kerana awning dalam cuaca tropika Malaysia perlu menampung hujan lebat, matahari terik dan kelembapan selama bertahun-tahun. Fabrikasi dan pemasangan disertakan waranti mutu kerja 12 bulan, manakala waranti bahan atau fabrik mengikut terma pengeluar/pembekal — semuanya dinyatakan dengan jelas dalam sebut harga anda. Harga mula diterbitkan bagi setiap skop — lihat jadual harga di bawah; setiap satu disahkan sebagai sebut harga tetap terperinci selepas ukuran atau lawatan tapak percuma. Lawatan tapak dan sebut harga adalah percuma. Hubungi KL Servis Rumah di WhatsApp dengan lokasi, gambar dan anggaran ukuran anda untuk sebut harga khusus projek.",
         highlights: [
@@ -4056,7 +4056,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { step: "06", title: "Pemeriksaan & Serahan", desc: "Kami semak pengancing, penjajaran, kecerunan dan aliran air bersama anda, sahkan skop selesai dan serahkan dengan terma waranti yang dipersetujui." }
         ],
         faqs: [
-          { q: "Berapa kos pemasangan awning di Kuala Lumpur dan Selangor?", a: "KL Servis Rumah menerbitkan harga mula minimum untuk setiap skop awning: awning balkoni, patio, tingkap dan pintu yang kecil dari RM 380, kadar bahan dari RM 18–60 sekaki persegi mengikut bahan, awning car porch dari RM 1,800, pembaikan dari RM 280 dan bidai luar dari RM 15 sekaki persegi — lihat jadual harga penuh di halaman ini. Angka tepat disahkan dalam sebut harga tetap yang diperincikan selepas gambar atau lawatan tapak, kerana rentang, unjuran, rangka dan kemasan, akses, saliran serta pembongkaran awning lama mengubah jumlahnya. Setiap harga mula berada dalam julat pasaran KL/Selangor bagi bahan berkenaan." },
+ { q: "Berapa kos pemasangan awning?", a: "KL Servis Rumah menerbitkan harga mula minimum untuk setiap skop awning: awning balkoni, patio, tingkap dan pintu yang kecil dari RM 380, kadar bahan dari RM 18–60 sekaki persegi mengikut bahan, awning car porch dari RM 1,800, pembaikan dari RM 280 dan bidai luar dari RM 15 sekaki persegi — lihat jadual harga penuh di halaman ini. Angka tepat disahkan dalam sebut harga tetap yang diperincikan selepas gambar atau lawatan tapak, kerana rentang, unjuran, rangka dan kemasan, akses, saliran serta pembongkaran awning lama mengubah jumlahnya." },
           { q: "Jenis awning apa yang paling sesuai untuk rumah di Malaysia?", a: "Tiada bahan yang paling sesuai untuk semua — pilihan bergantung pada kegunaan, pendedahan cuaca, cahaya yang diingini, rupa, bajet dan pilihan penyelenggaraan. Polikarbonat adalah pilihan biasa, ringan dan lut cahaya untuk porch dan halaman; metal deck tahan lama dan menjimatkan untuk kawasan utiliti tetapi boleh menghantar haba dan bunyi hujan; panel komposit aluminium (ACP) legap, kemas dan kurang penyelenggaraan; kaca tempered memberi kemasan premium dan terang; manakala kanvas/fabrik sesuai untuk balkoni dan kedai. Kami mengesyorkan sistem untuk tapak khusus anda, bukan 'terbaik' secara umum." },
           { q: "Adakah polikarbonat sesuai untuk cuaca Malaysia?", a: "Polikarbonat digunakan secara meluas di Malaysia kerana ringan, tahan hentaman dan tersedia dalam profil jernih atau tinted yang membenarkan cahaya semula jadi masuk sambil meneduhkan hujan. Kepingan jernih menghantar lebih banyak cahaya dan haba, manakala profil tinted atau gangsa mengurangkan silau dan haba. Seperti bahan bumbung lain, ia memerlukan kecerunan, pengedap dan pembersihan berkala yang betul; prestasi jangka panjang bergantung pada kualiti kepingan, pengancing dan penyelenggaraan, bukan bahan sahaja." },
           { q: "Mana lebih baik, awning polikarbonat atau logam?", a: "Setiap satu ada kelebihannya. Polikarbonat lebih ringan dan lut cahaya, jadi kawasan lebih terang dan beban struktur lebih rendah, tetapi kepingan yang lebih murah boleh pudar atau retak dari masa ke masa dan sambungan mesti diedap dengan baik. Metal deck kuat, menjimatkan dan cepat dipasang, tetapi ia mengalirkan lebih banyak haba dan boleh bising semasa hujan lebat kecuali profil bertebat digunakan; komponen keluli perlu rawatan anti-karat. Untuk car porch yang mengutamakan haba, polikarbonat tinted, metal deck bertebat atau ACP lazimnya dipertimbangkan; kami menasihati berdasarkan tapak anda." },
@@ -4070,19 +4070,19 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Adakah anda juga memasang bidai luar (roller blind)?", a: "Ya. Bidai luar dan zip roller blind adalah pelengkap popular kepada awning untuk balkoni, patio, tingkap dan kedai — teduhan boleh dilaras, privasi dan lindungan hujan yang boleh digulung apabila tidak digunakan. Pilihan manual dan bermotor tersedia; kami sahkan sistem, fabrik dan pengancing yang sesuai untuk bukaan anda dalam sebut harga. Jika anda tinggal di hartanah berkaitan pengurusan, sahkan peraturan pengurusan (JMB/MC) sebelum pemasangan." },
           { q: "Bagaimana saliran awning dikendalikan?", a: "Saliran dirancang dalam reka bentuk: awning diberi kecerunan mencukupi supaya air hujan mengalir ke sisi atau longkang yang dimaksudkan, bukannya bertakung; sambungan dan flashing dinding diedap, dan longkang atau paip bawah boleh ditambah di mana jumlah air memerlukannya. Air bertakung biasanya tanda kecerunan atau sokongan tidak mencukupi, dan ia antara perkara yang kami semak pada awning lama atau bocor." },
           { q: "Bolehkah awning disesuaikan dari segi warna dan reka bentuk?", a: "Boleh. Warna rangka, tinted kepingan, warna ACP, jenis kaca dan profil keseluruhan biasanya boleh dipilih untuk dipadankan dengan rumah atau kedai, tertakluk pada ketersediaan bahan. Rentang, unjuran dan bentuk tersuai difabrikasi mengikut ukuran tapak. Kami bincangkan pilihan semasa langkah reka bentuk dan memberi sebut harga untuk kemasan tersuai." },
-          { q: "Apakah pilihan awning yang tersedia di KL dan Selangor?", a: "Di seluruh Kuala Lumpur dan Selangor, pemasangan yang biasa ialah awning polikarbonat (jernih atau tinted), awning metal deck, awning panel komposit aluminium (ACP), awning kaca tempered dan awning kanvas/fabrik — untuk car porch, pintu masuk, tingkap, balkoni, patio, ruang jemuran, laluan pejalan kaki dan kedai, serta penggantian awning sedia ada. Awning boleh-tarik manual bermula sekitar RM 1,800 dan sistem bermotor sekitar RM 3,500 (disebut mengikut model dan saiz), manakala bidai luar bermula dari RM 15 sekaki persegi; beritahu kami kegunaan anda dan kami akan sahkan pilihan yang sesuai." }
+ { q: "Apakah pilihan awning yang tersedia ?", a: "Pemasangan yang biasa merangkumi awning polikarbonat (jernih atau tinted), awning metal deck, awning panel komposit aluminium (ACP), awning kaca tempered dan awning kanvas/fabrik — untuk car porch, pintu masuk, tingkap, balkoni, patio, ruang jemuran, laluan pejalan kaki dan kedai, serta penggantian awning sedia ada. Awning boleh-tarik manual bermula sekitar RM 1,800 dan sistem bermotor sekitar RM 3,500 (disebut mengikut model dan saiz), manakala bidai luar bermula dari RM 15 sekaki persegi; beritahu kami kegunaan anda dan kami akan sahkan pilihan yang sesuai." }
         ],
         metaTitle: "Pemasangan Awning KL & Selangor | Awning Car Porch & Polikarbonat",
         metaDesc:
-          "Pemasangan awning di KL & Selangor dari RM 380: car porch, polikarbonat, metal deck, ACP, kaca dan fabrik, serta penggantian dari RM 280 dan bidai luar dari RM 15 / kaki persegi. Sebut harga tetap di WhatsApp.",
+ "Pemasangan awning tersuai dengan skop dan bahan disahkan sebelum kerja. Dari RM 1,800. Minta sebut harga terperinci.",
         aioSummary:
-          "KL Servis Rumah memasang awning tersuai dan bumbung awning di seluruh Lembah Klang (Kuala Lumpur & Selangor) untuk car porch, pintu masuk, tingkap, balkoni, patio, halaman, laluan pejalan kaki dan kedai, menggunakan polikarbonat, metal deck, panel komosit aluminium (ACP), kaca tempered atau fabrik pada rangka keluli/aluminium dengan kemasan anti-karat. Perkhidmatan termasuk awning tetap baharu dan penggantian awning lama/bocor/berkarat, dengan reka bentuk mengambil kira tapak untuk kecerunan, saliran, pengancing dan pengedap, serta awning boleh-tarik manual/bermotor dan bidai luar (roller blind). Harga mula diterbitkan: awning kecil dari RM 380, awning car porch dari RM 1,800, kadar bahan dari RM 18–60 sekaki persegi dan bidai luar dari RM 15 sekaki persegi — setiap kerja disahkan sebagai sebut harga tetap terperinci dengan perundingan tapak percuma dan waranti mutu kerja 12 bulan.",
+ "Awning tersuai untuk rumah dan car porch. Bahan, ukuran dan akses disahkan dalam sebut harga bertulis terperinci. Dari RM 1,800.",
         warranty: "Waranti mutu kerja 12 bulan untuk fabrikasi & pemasangan, seperti yang dinyatakan dalam sebut harga anda"
       },
       zh: {
         title: "雨棚安装服务",
         tagline:
-          "为巴生谷（吉隆坡与雪兰莪）的车棚、入口、窗户、阳台及庭院定制雨棚与雨棚屋顶——聚碳酸酯、金属瓦、铝塑板（ACP）、玻璃与布艺系统，另有伸缩雨棚与户外卷帘，按现场尺寸制作安装。小型工程从 RM 1,800 起，每种材料均公布每平方尺起步价，按项目报价，含12个月工艺保修。",
+ "为（）的车棚、入口、窗户、阳台及庭院定制雨棚与雨棚屋顶——聚碳酸酯、金属瓦、铝塑板（ACP）、玻璃与布艺系统，另有伸缩雨棚与户外卷帘，按现场尺寸制作安装。小型工程从 RM 1,800 起，每种材料均公布每平方尺起步价，按项目报价，含12个月工艺保修。",
         description:
           "KL Servis Rumah 在巴生谷（吉隆坡与雪兰莪）设计、制作并安装住宅与轻型商业雨棚。我们的雨棚工程涵盖车棚、前后入口、大门、窗户、阳台、露台、晒衣区、走道和店面的全新固定雨棚及雨棚屋顶，并可更换老旧、漏水或损坏的雨棚。我们采用马来西亚常见的雨棚系统——聚碳酸酯板、金属瓦（metal deck）、铝塑复合板（ACP）、钢化玻璃以及帆布/布艺选项——包括手动/电动伸缩系统与户外卷帘——骨架为低碳钢或铝材，施以防锈底漆并配粉末喷涂或耐候面漆。每个项目都从您的用途和现场条件出发：宽度、伸出长度、风雨暴露程度、固定点、排水和您想要的外观。我们先与您讨论材料和设计方案，提供列明施工范围的项目专项报价，再进行制作与安装，并在固定、坡度和水流方向上加以把关。排水、接缝与紧固件的密封、以及材料与暴露环境的匹配，都是设计沟通的一部分，因为在马来西亚的热带气候下，雨棚需要长期承受大雨、烈日和高湿。制作与安装提供 12 个月工艺保修，材料或布艺保修按厂商/供应商条款——全部在报价单中明确列出。每项工程均有公布的起步价——完整价格表见下方；每项均在测量或免费上门评估后以固定明细报价确认。上门评估与报价免费。欢迎通过 WhatsApp 发送您的位置、照片和大致尺寸，向 KL Servis Rumah 获取项目专项报价。",
         highlights: [
@@ -4114,7 +4114,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { step: "06", title: "检查与交付", desc: "我们与您一同检查固定、对齐、坡度与水流，确认施工范围完成，并按约定保修条款交付。" }
         ],
         faqs: [
-          { q: "在吉隆坡和雪兰莪安装雨棚要多少钱？", a: "KL Servis Rumah 为每项雨棚工程公布最低起步价：小型阳台、露台、窗户和门雨棚从 RM 380 起，材料价按材料每平方尺从 RM 18–60 起，车棚雨棚从 RM 1,800 起，维修从 RM 280 起，户外卷帘每平方尺从 RM 15 起——完整价格表见本页。准确价格在照片或上门评估后以固定明细报价确认，因为跨度、伸出长度、骨架与饰面、施工通道、排水以及是否拆除旧雨棚都会改变总价。每项公布起步价均处于该材料的巴生谷市面价格区间内。" },
+ { q: "安装雨棚要多少钱？", a: "KL Servis Rumah 为每项雨棚工程公布最低起步价：小型阳台、露台、窗户和门雨棚从 RM 380 起，材料价按材料每平方尺从 RM 18–60 起，车棚雨棚从 RM 1,800 起，维修从 RM 280 起，户外卷帘每平方尺从 RM 15 起——完整价格表见本页。准确价格在照片或上门评估后以固定明细报价确认，因为跨度、伸出长度、骨架与饰面、施工通道、排水以及是否拆除旧雨棚都会改变总价。" },
           { q: "马来西亚的房子用哪种雨棚最好？", a: "没有一种材料适用于所有情况——正确选择取决于用途、暴露环境、想要的光线、外观、预算和维护偏好。聚碳酸酯常见、轻质且透光，适用于车棚和庭院；金属瓦耐用实惠，适合工作区，但会传导较多热量和雨声；铝塑板（ACP）不透明、外观整洁、维护少；钢化玻璃外观高档、通透明亮；帆布/布艺则适合阳台和店面。我们针对您的具体现场推荐合适系统，而不是说某一种“最好”。" },
           { q: "聚碳酸酯适合马来西亚的天气吗？", a: "聚碳酸酯在马来西亚被广泛使用，因为它轻质、耐冲击，并有透明或着色型材可选，既能遮雨又可让自然光进入。透明板透入的光和热更多，着色或古铜色型材可减少眩光与热量。和任何屋面材料一样，它需要正确的坡度、密封和定期清洁；长期表现取决于板材质量、固定工艺和维护，而不仅仅是材料本身。" },
           { q: "聚碳酸酯雨棚和金属雨棚哪个更好？", a: "两者各有取舍。聚碳酸酯更轻、透光，使区域更明亮、结构负荷更小，但较便宜的板材日久可能变色或开裂，接缝必须密封良好。金属瓦坚固、实惠、安装快，但传热较多，除非使用隔热型材，否则大雨时较吵；钢构件需要防锈处理。对于重视隔热的车棚，通常会考虑着色聚碳酸酯、隔热金属瓦或 ACP；我们会根据您的现场给出建议。" },
@@ -4128,13 +4128,13 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "你们也安装户外卷帘吗？", a: "安装。户外卷帘和拉链卷帘是雨棚的热门搭配，适用于阳台、露台、窗户和店面——可调遮阳、隐私与挡雨，不用时可收起。提供手动和电动选项；我们会在报价中确认适合您洞口的系统、布料与固定方式。若您住在有管理的物业，安装前请先确认管理处（JMB/MC）的规定。" },
           { q: "雨棚排水怎么处理？", a: "排水在设计阶段就会规划：雨棚设有足够坡度，让雨水流向预定的一侧或天沟而非积水；接缝和墙面泛水板做好密封，水量大时可加天沟和落水管。积水通常是坡度或支撑不足的信号，也是我们检查老旧或漏水雨棚时的重点之一。" },
           { q: "雨棚的颜色和设计可以定制吗？", a: "可以。骨架颜色、板材色调、ACP 颜色、玻璃类型和整体造型通常都可按房屋或店面风格选择，具体取决于材料供应。定制跨度、伸出长度和造型按现场尺寸制作。我们会在设计环节讨论选项，并对定制饰面相应报价。" },
-          { q: "在吉隆坡和雪兰莪有哪些雨棚选择？", a: "在吉隆坡与雪兰莪，常见安装包括聚碳酸酯雨棚（透明或着色）、金属瓦雨棚、铝塑板（ACP）雨棚、钢化玻璃雨棚和帆布/布艺雨棚——用于车棚、入口、窗户、阳台、露台、晒衣区、走道和店面，以及现有雨棚更换。手动伸缩雨棚约从 RM 1,800 起、电动系统约从 RM 3,500 起（按型号与尺寸报价），户外卷帘每平方尺从 RM 15 起；告诉我们您的用途，我们会确认适合的选项。" }
+ { q: "有哪些雨棚选择？", a: "，常见安装包括聚碳酸酯雨棚（透明或着色）、金属瓦雨棚、铝塑板（ACP）雨棚、钢化玻璃雨棚和帆布/布艺雨棚——用于车棚、入口、窗户、阳台、露台、晒衣区、走道和店面，以及现有雨棚更换。手动伸缩雨棚约从 RM 1,800 起、电动系统约从 RM 3,500 起（按型号与尺寸报价），户外卷帘每平方尺从 RM 15 起；告诉我们您的用途，我们会确认适合的选项。" }
         ],
         metaTitle: "吉隆坡与雪兰莪雨棚安装 | 车棚与聚碳酸酯雨棚",
         metaDesc:
-          "吉隆坡与雪兰莪雨棚安装从 RM 380 起：车棚、聚碳酸酯、金属瓦、ACP、玻璃与布艺雨棚，更换从 RM 280 起，户外卷帘每平方尺从 RM 15 起。WhatsApp 获取固定报价。",
+ "定制雨棚安装，开工前确认范围与材料。从 RM 1,800 起。索取逐项报价。",
         aioSummary:
-          "KL Servis Rumah 在巴生谷（吉隆坡与雪兰莪）安装定制雨棚及雨棚屋顶，适用于车棚、入口、窗户、阳台、露台、庭院、走道和店面，采用聚碳酸酯、金属瓦、铝塑板（ACP）、钢化玻璃或布艺，配钢/铝骨架与防锈饰面，并提供手动/电动伸缩雨棚与户外卷帘。服务包括全新固定雨棚和老旧/漏水/生锈雨棚更换，设计按现场考虑坡度、排水、固定与密封。公布起步价：小型雨棚从 RM 380 起，车棚雨棚从 RM 1,800 起，材料价每平方尺从 RM 18–60 起，户外卷帘每平方尺从 RM 15 起——每项工程均以固定明细报价确认，附免费上门咨询与 12 个月工艺保修。",
+ "为住宅及车棚定制雨棚。材料、尺寸与施工条件会在逐项书面报价中确认。从 RM 1,800 起。",
         warranty: "12 个月制作与安装工艺保修，以报价单为准"
       }
     }

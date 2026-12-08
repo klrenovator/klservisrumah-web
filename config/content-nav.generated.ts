@@ -121,28 +121,28 @@ export const contentNavList: ContentNavItem[] = [
   },
   {
     "slug": "1hp-aircon-installation-kl",
-    "title": "1 HP Aircon Installation in KL",
+    "title": "1 HP Aircon Installation",
     "category": "Service Cluster",
-    "intro": "A focused hub for installing a 1 HP wall-mounted aircon across KL & Selangor, with pricing, what's included and what the",
+    "intro": "A focused hub for installing a 1 HP wall-mounted aircon, with pricing, what's included and what the customer supplies.",
     "relatedServiceSlug": "aircon"
   },
   {
     "slug": "1-5hp-aircon-installation-kl",
-    "title": "1.5 HP Aircon Installation in KL",
+    "title": "1.5 HP Aircon Installation",
     "category": "Service Cluster",
     "intro": "A practical guide to installing a 1.5 HP wall-mounted aircon — the most common size for Malaysian bedrooms and small liv",
     "relatedServiceSlug": "aircon"
   },
   {
     "slug": "2hp-aircon-installation-kl",
-    "title": "2 HP Aircon Installation in KL",
+    "title": "2 HP Aircon Installation",
     "category": "Service Cluster",
     "intro": "Guidance for installing a 2 HP wall-mounted aircon for larger rooms, including pricing and copper pipe allowances.",
     "relatedServiceSlug": "aircon"
   },
   {
     "slug": "ceiling-cassette-installation-kl",
-    "title": "Ceiling Cassette Installation in KL",
+    "title": "Ceiling Cassette Installation",
     "category": "Service Cluster",
     "intro": "A hub for commercial and high-ceiling ceiling cassette installation, covering 1.0–1.5 HP and larger cassette pricing.",
     "relatedServiceSlug": "aircon"
@@ -1539,7 +1539,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "painting": {
     "slug": "painting",
     "title": "House Painting Services",
-    "tagline": "Interior, exterior and wall repainting for homes, offices and shops across KL & Selangor, with surface preparation, floor and furniture protection, and clean handover. From RM 650 / room.",
+    "tagline": "Interior, exterior and wall repainting for homes, offices and shops, with surface preparation, floor and furniture protection, and clean handover. From RM 650 / room.",
     "subServices": [
       {
         "name": "Interior House Painting",
@@ -1554,7 +1554,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "plumbing": {
     "slug": "plumbing",
     "title": "Plumbing & Leak Repair Services",
-    "tagline": "Plumbing and leak repair for pipes, taps, toilets, drains, water heaters and pumps across KL & Selangor, with the scope confirmed before work. From RM 380.",
+    "tagline": "Plumbing and leak repair for pipes, taps, toilets, drains, water heaters and pumps, with the scope confirmed before work. From RM 380.",
     "subServices": [
       {
         "name": "Water Leakage Diagnosis & Repair",
@@ -1569,7 +1569,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "ceiling": {
     "slug": "ceiling",
     "title": "Ceiling & Partition Services",
-    "tagline": "Plaster ceiling installation and repair, gypsum partitions, cornices, L-box features and skim finishing for homes and commercial spaces across KL & Selangor. From RM 450.",
+    "tagline": "Plaster ceiling installation and repair, gypsum partitions, cornices, L-box features and skim finishing for homes and commercial spaces. From RM 450.",
     "subServices": [
       {
         "name": "Water-Damaged Ceiling Repair",
@@ -1584,7 +1584,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "waterproofing": {
     "slug": "waterproofing",
     "title": "Waterproofing & Leak Repair Services",
-    "tagline": "Bathroom, roof, balcony and concrete waterproofing plus PU injection grouting for leaks across KL & Selangor, selected after assessing the cause. From RM 380 / point.",
+    "tagline": "Bathroom, roof, balcony and concrete waterproofing plus PU injection grouting for leaks, selected after assessing the cause. From RM 380 / point.",
     "subServices": [
       {
         "name": "PU High-Pressure Injection Grouting",
@@ -1599,7 +1599,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "handyman": {
     "slug": "handyman",
     "title": "Handyman Services",
-    "tagline": "TV mounting, door and lock repair, furniture assembly, curtain and shelf installation, cabinet adjustments and general maintenance across KL & Selangor. From RM 280.",
+    "tagline": "TV mounting, door and lock repair, furniture assembly, curtain and shelf installation, cabinet adjustments and general maintenance. From RM 280.",
     "subServices": [
       {
         "name": "Heavy TV Wall Mounting",
@@ -1854,7 +1854,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "glass-aluminium": {
     "slug": "glass-aluminium",
     "title": "Glass & Aluminium Fabrication",
-    "tagline": "Shower screens, glass partitions, aluminium windows, sliding doors, and mirror installation across KL & Selangor. From RM 420 / panel.",
+    "tagline": "Shower screens, glass partitions, aluminium windows, sliding doors, and mirror installation. From RM 420 / panel.",
     "subServices": [
       {
         "name": "Frameless Shower Screen",
@@ -1884,7 +1884,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "autogate": {
     "slug": "autogate",
     "title": "Auto Gate & Motorised Gate",
-    "tagline": "Swing, sliding, and folding autogate supply, install, and motor servicing across KL & Selangor. From RM 2,200.",
+    "tagline": "Swing, sliding, and folding autogate supply, install, and motor servicing. From RM 2,200.",
     "subServices": [
       {
         "name": "Single Swing Autogate",
@@ -1899,7 +1899,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "welding": {
     "slug": "welding",
     "title": "Welding & Metal Fabrication",
-    "tagline": "Custom grilles, gates, structural repair, staircase fabrication, and on-site welding across KL & Selangor. From RM 42 / sq ft.",
+    "tagline": "Custom grilles, gates, structural repair, staircase fabrication, and on-site welding. From RM 42 / sq ft.",
     "subServices": [
       {
         "name": "Custom Window Grille",
@@ -1914,7 +1914,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "aircon": {
     "slug": "aircon",
     "title": "Aircon Service, Repair & Installation",
-    "tagline": "Air-conditioner basic servicing, chemical wash, chemical overhaul, gas top-up, repair, new installation and dismantling for homes and offices across KL & Selangor. From RM 129.",
+    "tagline": "Air-conditioner basic servicing, chemical wash, chemical overhaul, gas top-up, repair, new installation and dismantling for homes and offices. From RM 129.",
     "subServices": [
       {
         "name": "Basic Servicing",
@@ -1929,7 +1929,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "kitchen-renovation": {
     "slug": "kitchen-renovation",
     "title": "Kitchen Renovation",
-    "tagline": "Complete kitchen makeover: hacking, tiling, waterproofing, cabinetry, countertop, plumbing, electrical and lighting across KL & Selangor. From RM 8,000.",
+    "tagline": "Complete kitchen makeover: hacking, tiling, waterproofing, cabinetry, countertop, plumbing, electrical and lighting. From RM 8,000.",
     "subServices": [
       {
         "name": "Full Kitchen Renovation",
@@ -1944,7 +1944,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "bathroom-renovation": {
     "slug": "bathroom-renovation",
     "title": "Bathroom Renovation",
-    "tagline": "Full bathroom and toilet makeover: hacking, waterproofing, tiling, plumbing, sanitary, electrical and ventilation in KL & Selangor. From RM 6,000.",
+    "tagline": "Full bathroom and toilet makeover: hacking, waterproofing, tiling, plumbing, sanitary, electrical and ventilation. From RM 6,000.",
     "subServices": [
       {
         "name": "Full Bathroom Renovation",
@@ -1959,7 +1959,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "awning-installation": {
     "slug": "awning-installation",
     "title": "Awning Installation Services",
-    "tagline": "Custom awnings and awning roofing for car porches, entrances, windows, balconies and yards across the Klang Valley (KL & Selangor) — polycarbonate, metal deck, aluminium composite (ACP), glass and fabric systems, plus retractable awnings and outdoor roller blinds, fabricated and installed to suit your site. Starting from RM 1,800 with per-sq-ft rates for every material, project-quoted with a 12-month workmanship warranty.",
+    "tagline": "Custom awnings and awning roofing for car porches, entrances, windows, balconies and yards — polycarbonate, metal deck, aluminium composite (ACP), glass and fabric systems, plus retractable awnings and outdoor roller blinds, fabricated and installed to suit your site. Starting from RM 1,800 with per-sq-ft rates for every material, project-quoted with a 12-month workmanship warranty.",
     "subServices": [
       {
         "name": "Car Porch Awning Installation",

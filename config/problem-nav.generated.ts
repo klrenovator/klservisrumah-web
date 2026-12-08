@@ -134,17 +134,17 @@ export const problemNavList: ProblemNavItem[] = [
     "serviceSlug": "plumbing",
     "title": "Blocked Drain or Toilet Choke",
     "symptom": "Water drains slowly, backs up, smells bad, or toilet water rises after flushing.",
-    "costRange": "RM150–RM500+ depending on blockage severity",
+    "costRange": "RM380–RM700+ depending on blockage severity and clearing method",
     "i18n": {
       "ms": {
         "title": "Saliran atau Tandas Tersumbat",
         "symptom": "Air mengalir perlahan, mengundur, berbau busuk, atau air tandas naik selepas disiram.",
-        "costRange": "RM150–RM500+ bergantung kepada keterukan sumbatan"
+        "costRange": "RM380–RM700+ bergantung kepada keterukan sumbatan dan kaedah pembersihan"
       },
       "zh": {
         "title": "排水管或马桶堵塞",
         "symptom": "排水缓慢、倒流、发出臭味，或冲厕后马桶水位升高。",
-        "costRange": "RM150–RM500+，视堵塞严重程度而定"
+        "costRange": "RM380–RM700+，视堵塞严重程度和疏通方式而定"
       }
     }
   },
@@ -343,17 +343,17 @@ export const problemNavList: ProblemNavItem[] = [
     "serviceSlug": "handyman",
     "title": "Unsafe TV Wall Mount or Failed Anchors",
     "symptom": "TV bracket is loose, wall plugs are pulling out, or TV was mounted on the wrong wall anchor type.",
-    "costRange": "RM120–RM450+ depending on TV size, bracket, and wall type",
+    "costRange": "RM280–RM450+ depending on TV size, bracket, and wall type",
     "i18n": {
       "ms": {
         "title": "Pemasangan Dinding TV Tidak Selamat atau Sauh Gagal",
         "symptom": "Braket TV longgar, plag dinding tertanggal, atau TV dipasang pada jenis sauh dinding yang salah.",
-        "costRange": "RM120–RM450+ bergantung kepada saiz TV, braket, dan jenis dinding"
+        "costRange": "RM280–RM450+ bergantung kepada saiz TV, braket, dan jenis dinding"
       },
       "zh": {
         "title": "电视挂墙不安全或锚固件失效",
         "symptom": "电视支架松动，墙塞脱落，或电视安装在错误类型的墙壁锚固件上。",
-        "costRange": "RM120–RM450+，视电视尺寸、支架和墙壁类型而定"
+        "costRange": "RM280–RM450+，视电视尺寸、支架和墙壁类型而定"
       }
     }
   },
@@ -780,7 +780,7 @@ export const problemNavList: ProblemNavItem[] = [
     "serviceSlug": "painting",
     "title": "White Walls Turning Yellow / Cream",
     "symptom": "Once-white walls start looking cream, yellow, or dirty after 12–36 months even without touching them.",
-    "costRange": "RM 400–RM 3,500+ depending on room count and cause",
+    "costRange": "RM 650–RM 3,500+ depending on room count and cause",
     "i18n": {
       "ms": {
         "title": "Dinding Putih Bertukar Kuning / Krim",
@@ -790,7 +790,7 @@ export const problemNavList: ProblemNavItem[] = [
       "zh": {
         "title": "白墙发黄 / 变黄",
         "symptom": "Once-white walls start looking cream, yellow, or dirty after 12–36 months even without touching them.",
-        "costRange": "RM 400–RM 3,500+，视房间数量和原因而定"
+        "costRange": "RM 650–RM 3,500+，视房间数量和原因而定"
       }
     }
   },
@@ -818,17 +818,17 @@ export const problemNavList: ProblemNavItem[] = [
     "serviceSlug": "plumbing",
     "title": "Leaking Bathroom (Wet Floor Below, Damp Walls)",
     "symptom": "The floor below your upstairs bathroom is wet or damp, or the wall next to the bathroom shows brown stains and paint bubbling.",
-    "costRange": "RM 350–RM 4,500+ depending on leak source",
+    "costRange": "RM 350–RM 9,000+ depending on leak source and repair scope",
     "i18n": {
       "ms": {
         "title": "Bilik Air Bocor (Lantai Basah, Dinding Lembap)",
         "symptom": "The floor below your upstairs bathroom is wet or damp, or the wall next to the bathroom shows brown stains and paint bubbling.",
-        "costRange": "RM 350–RM 4,500+ bergantung kepada punca kebocoran"
+        "costRange": "RM 350–RM 9,000+ bergantung kepada punca dan skop pembaikan"
       },
       "zh": {
         "title": "浴室漏水（楼下地面潮湿、墙壁渗水）",
         "symptom": "The floor below your upstairs bathroom is wet or damp, or the wall next to the bathroom shows brown stains and paint bubbling.",
-        "costRange": "RM 350–RM 4,500+，视漏水原因而定"
+        "costRange": "RM 350–RM 9,000+，视漏水原因与维修范围而定"
       }
     }
   },
@@ -856,17 +856,17 @@ export const problemNavList: ProblemNavItem[] = [
     "serviceSlug": "plumbing",
     "title": "Clogged Kitchen or Bathroom Drain",
     "symptom": "Water drains slowly, sits in the sink or shower tray, or backs up when you run multiple taps.",
-    "costRange": "RM 150–RM 700+ depending on clog severity",
+    "costRange": "RM 380–RM 700+ depending on clog severity and clearing method",
     "i18n": {
       "ms": {
         "title": "Saluran Dapur atau Bilik Air Tersumbat",
         "symptom": "Water drains slowly, sits in the sink or shower tray, or backs up when you run multiple taps.",
-        "costRange": "RM 150–RM 700+ bergantung kepada tahap penyumbatan"
+        "costRange": "RM 380–RM 700+ bergantung kepada tahap penyumbatan dan kaedah pembersihan"
       },
       "zh": {
         "title": "厨房或浴室下水道堵塞",
         "symptom": "Water drains slowly, sits in the sink or shower tray, or backs up when you run multiple taps.",
-        "costRange": "RM 150–RM 700+，视堵塞程度而定"
+        "costRange": "RM 380–RM 700+，视堵塞程度和疏通方式而定"
       }
     }
   },
@@ -951,17 +951,17 @@ export const problemNavList: ProblemNavItem[] = [
     "serviceSlug": "waterproofing",
     "title": "Concrete Slab Cracks Leaking During Heavy Rain",
     "symptom": "Water appears on the ceiling only during heavy monsoon rains, tracing a specific crack line in the slab above.",
-    "costRange": "RM 650–RM 3,800+ depending on crack length",
+    "costRange": "PU injection RM 380 per point; total depends on point count and access",
     "i18n": {
       "ms": {
         "title": "Retak Papak Konkrit Bocor Semasa Hujan Lebat",
         "symptom": "Water appears on the ceiling only during heavy monsoon rains, tracing a specific crack line in the slab above.",
-        "costRange": "RM 650–RM 3,800+ bergantung kepada panjang retakan"
+        "costRange": "Suntikan PU RM 380 setiap titik; jumlah bergantung pada bilangan titik dan akses"
       },
       "zh": {
         "title": "混凝土楼板裂缝在暴雨时渗水",
         "symptom": "Water appears on the ceiling only during heavy monsoon rains, tracing a specific crack line in the slab above.",
-        "costRange": "RM 650–RM 3,800+，视裂缝长度而定"
+        "costRange": "PU 注浆每点 RM 380；总价视点数量与施工通道而定"
       }
     }
   },
@@ -1578,12 +1578,12 @@ export const problemNavList: ProblemNavItem[] = [
     "serviceSlug": "bathroom-renovation",
     "title": "Aging Bathroom with Deteriorated Pipes & Tiles",
     "symptom": "Outdated 15–25 year old bathroom suffers from rusty water, concealed pipe drips, porous worn tiles, stubborn lime stains, foul drain odors, and failing waterproofing.",
-    "costRange": "RM 800–RM 8,500+ depending on minor overhaul vs complete hacking and waterproofing re-build",
+    "costRange": "RM 800–RM 20,000+ depending on minor repairs vs a full rebuild; premium finishes or layout changes may exceed RM 50,000",
     "i18n": {
       "ms": {
         "title": "Masalah Bilik Mandi Usang, Paip Berkarat & Jubin Lusuh",
         "symptom": "Outdated 15–25 year old bathroom suffers from rusty water, concealed pipe drips, porous worn tiles, stubborn lime stains, foul drain odors, and failing waterproofing.",
-        "costRange": "RM 800–RM 8,500+ bergantung kepada pembaikan paip vs ubah suai penuh"
+        "costRange": "RM 800–RM 20,000+ bergantung pada skop; kemasan premium atau perubahan susun atur boleh melebihi RM 50,000"
       },
       "zh": {
         "title": "老旧浴室暗管老化、水压偏小与瓷砖渗水",

@@ -7,9 +7,9 @@ import { PricingHeroHeading } from "@/components/sections/pricing-hero-heading";
 import { LocalePricingContent } from "@/components/sections/locale-pricing-content";
 
 export const metadata = buildMetadata({
-  title: "Senarai Harga Servis Rumah KL & Selangor 2026 — Panduan Kos",
+  title: "Senarai Harga Servis Rumah 2026 — Panduan Kos",
   description:
-    "Harga telus 2026 untuk perkhidmatan mengecat, paip, siling plaster, kalis air, aircond dan handyman di Kuala Lumpur & Selangor. Tiada caj tersembunyi.",
+    "Harga telus 2026 untuk perkhidmatan mengecat, paip, siling plaster, kalis air, aircond dan handyman. Tiada caj tersembunyi.",
   path: "/ms/harga",
   languageUrls: {
     en: "/pricing",
@@ -30,7 +30,7 @@ export const metadata = buildMetadata({
 const pricingFaqsMs = [
   {
     q: "Bagaimanakah anda menetapkan harga perkhidmatan?",
-    a: "Kami mematuhi kadar berpatutan di Lembah Klang. Harga tidak dinaikkan secara tidak munasabah. Sebutharga muktamad disahkan selepas pemeriksaan skop, akses, bahan dan tahap ketersediaan."
+    a: "Kami menerbitkan harga perkhidmatan dan menerangkan skop, akses, bahan serta keterdesakan yang boleh mempengaruhi sebut harga akhir."
   },
   {
     q: "Adakah terdapat caj tersembunyi kemudian?",

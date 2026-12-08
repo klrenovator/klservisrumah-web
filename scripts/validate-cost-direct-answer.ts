@@ -2,9 +2,8 @@
  * P3-04 gate — cost-page DirectAnswer validator (runs in `prebuild`).
  *
  * Part 3 of the deep audit found the 29 `/services/<slug>/cost` money pages
- * never literally answered *"how much does {service} cost in KL & Selangor?"*
- * — the single highest-intent query for this business and the exact query AI
- * Overviews answer — in the extractable question-heading + self-contained
+ * never literally answered *"how much does {service} cost?"* — the direct
+ * high-intent query in an extractable question-heading + self-contained
  * answer format. `pctQuickAnswer` for the pattern was 0% while the service hubs
  * were at 100%, and the pages carried no unit-bearing price sentence at all.
  *
@@ -60,11 +59,11 @@ const dictionaries: Record<Locale, MessageDictionary> = {
 
 const LOCALES: Locale[] = ["en", "ms", "zh"];
 
-/** The literal "how much does … cost" phrasing each locale must keep. */
+/** Locality-neutral "how much … cost" phrasing for each locale. */
 const QUESTION_LITERAL: Record<Locale, RegExp> = {
-  en: /how much does .+ cost in kl & selangor\?/i,
-  ms: /berapakah kos .+ di kl & selangor\?/i,
-  zh: /.+在kl与雪兰莪需要多少钱？/i
+  en: /how much does .+ cost\?/i,
+  ms: /berapakah kos .+\?/i,
+  zh: /.+需要多少钱？/i
 };
 
 /** The localized area-unit term that must survive in a per-sq-ft answer. */
@@ -125,7 +124,7 @@ for (const [slug, service] of Object.entries(servicesData)) {
       fail("question ends in ?", `"${card.question}" — a question heading that does not end in "?" is not counted as a question H2 by the Part 3 AEO corpus audit`);
     }
     if (!QUESTION_LITERAL[locale].test(card.question.trim())) {
-      fail("question literal", `"${card.question}" does not carry the locale's "how much … cost in KL & Selangor" phrasing (P3-04)`);
+      fail("question literal", `"${card.question}" does not carry the locale's locality-neutral "how much … cost" phrasing (P3-04)`);
     }
 
     // ── 5. discipline (part 1) ──────────────────────────────────────────

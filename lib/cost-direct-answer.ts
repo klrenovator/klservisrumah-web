@@ -7,8 +7,8 @@ import { localizeUnits } from "@/lib/direct-answer-trilingual";
  * that opens every `/services/<slug>/cost` page (Part 3 finding **P3-04**).
  *
  * The Part 3 AEO audit found that the 29 money pages never literally answered
- * the highest-intent query for this business — *"how much does {service} cost
- * in KL & Selangor?"* — in the extractable question-heading + self-contained
+ * the high-intent query *"how much does {service} cost?"* in an extractable
+ * question-heading + self-contained
  * answer format that Google AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini
  * and Bing Copilot quote. The pages carried a FAQ entry *"What affects {svc}
  * cost?"* instead, and `pctQuickAnswer` for the `/services/<svc>/cost` pattern

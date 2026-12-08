@@ -59,10 +59,10 @@ export const toolsContent: Record<string, ToolContent> = {
   "painting-calculator": {
     slug: "painting-calculator",
     name: "Painting Cost Calculator",
-    heading: "Painting Cost Calculator for KL & Selangor",
-    metaTitle: "Painting Cost Calculator KL — Instant Price Estimate",
+    heading: "Painting Cost Calculator",
+    metaTitle: "Painting Cost Calculator — Instant Price Estimate",
     metaDesc:
-      `Free painting cost calculator for KL & Selangor. Pick your surface, size, condition and paint grade to get an instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+      `Free painting cost calculator. Pick your surface, size, condition and paint grade to get an instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
     keywords: [
       "painting cost calculator Malaysia",
       "house painting price KL",
@@ -72,9 +72,9 @@ export const toolsContent: Record<string, ToolContent> = {
     ],
     eyebrow: "Free instant estimator",
     intro:
-      "One page, no next buttons. Pick what you are painting and the size — the price appears instantly from our published KL & Selangor rates.",
-    directQuestion: "How much does house painting cost in KL and Selangor?",
-    directAnswer: `Interior painting in Kuala Lumpur and Selangor runs ${band(RATES.painting.interiorSqft.low, RATES.painting.interiorSqft.high)} per square foot, with a minimum of ${money(RATES.painting.roomMinimum)} per room. Exterior painting runs ${band(RATES.painting.exteriorSqft.low, RATES.painting.exteriorSqft.high)} per square foot and starts from ${money(RATES.painting.exteriorMinimum)}. The final figure depends on surface condition, paint grade, colour change, access height and how quickly you need it. This calculator applies those same published rates to your answers in about 90 seconds.`,
+      "One page, no next buttons. Pick what you are painting and the size — the price appears instantly from our published rates.",
+    directQuestion: "How much does house painting cost?",
+    directAnswer: `Interior painting runs ${band(RATES.painting.interiorSqft.low, RATES.painting.interiorSqft.high)} per square foot, with a minimum of ${money(RATES.painting.roomMinimum)} per room. Exterior painting runs ${band(RATES.painting.exteriorSqft.low, RATES.painting.exteriorSqft.high)} per square foot and starts from ${money(RATES.painting.exteriorMinimum)}. The final figure depends on surface condition, paint grade, colour change, access height and how quickly you need it. This calculator applies those same published rates to your answers in about 90 seconds.`,
     trilingualMs:
       "Kalkulator kos mengecat percuma untuk KL & Selangor — pilih permukaan, saiz dan gred cat untuk anggaran segera.",
     trilingualZh: "免费油漆费用计算器，适用于吉隆坡与雪兰莪——选择表面、尺寸与涂料等级即可获得即时估价。",
@@ -102,10 +102,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { scope: "Wall dampness treatment", rate: `From ${money(RATES.painting.dampRemedial)}`, note: "Efflorescence and moisture barrier" }
     ],
     priceTableNote:
-      `These are the same published rates the calculator uses. They reflect standard Klang Valley market pricing for ${RATE_YEAR_LABEL} — not inflated, not underpriced.`,
+      `These are the same published rates the calculator uses.`,
     faqs: [
-      { q: "How much does it cost to paint a room in KL?", a: `A standard 10 × 12 ft bedroom with walls in good condition typically lands near our published minimum of ${money(RATES.painting.roomMinimum)} per room. Larger rooms, high ceilings, dark colour changes or heavy crack repair push the figure up, which is exactly what the calculator models.` },
-      { q: "How much does exterior house painting cost in Selangor?", a: `Exterior painting is priced at ${band(RATES.painting.exteriorSqft.low, RATES.painting.exteriorSqft.high)} per square foot depending on access and paint system, starting from ${money(RATES.painting.exteriorMinimum)} for a small facade. Scaffold or rope access adds cost, and the calculator includes both options.` },
+      { q: "How much does it cost to paint a room?", a: `A standard 10 × 12 ft bedroom with walls in good condition typically lands near our published minimum of ${money(RATES.painting.roomMinimum)} per room. Larger rooms, high ceilings, dark colour changes or heavy crack repair push the figure up, which is exactly what the calculator models.` },
+      { q: "How much does exterior house painting cost?", a: `Exterior painting is priced at ${band(RATES.painting.exteriorSqft.low, RATES.painting.exteriorSqft.high)} per square foot depending on access and paint system, starting from ${money(RATES.painting.exteriorMinimum)} for a small facade. Scaffold or rope access adds cost, and the calculator includes both options.` },
       { q: "Is the calculator's estimate a final quotation?", a: "No. It is an estimated quotation based on the information you provide. Final pricing may change after an on-site inspection depending on actual site conditions such as hidden damage, substrate quality or access restrictions." },
       { q: "Does the estimate include paint and materials?", a: "Yes, unless you select \"I will supply the paint\". The result screen splits the figure into estimated labour and estimated materials so you can see both." },
       { q: "Do you use Nippon Paint or Dulux?", a: "Yes. We use genuine Nippon Paint, Dulux and Jotun products across all four grades. The economy tier uses their budget emulsions; premium and luxury tiers use washable, low-VOC and weatherproof ranges." },
@@ -136,7 +136,7 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "leak-triage",
     name: "Water Leak Triage",
     heading: "Water Leak Triage & Repair Cost Estimator",
-    metaTitle: "Water Leak Triage KL — Find the Cause & Cost",
+    metaTitle: "Water Leak Triage — Find the Cause & Cost",
     metaDesc:
       "Free guided leak diagnosis for KL & Selangor homes. Identify likely causes, urgency level and estimated repair cost for ceiling, bathroom, roof, wall and pipe leaks.",
     keywords: [
@@ -150,7 +150,7 @@ export const toolsContent: Record<string, ToolContent> = {
     intro:
       "One page, no next buttons. Tell us where the leak is and what you see — the likely cause, urgency and repair cost appear instantly.",
     directQuestion: "How do I tell how serious a water leak is, and what will it cost to repair?",
-    directAnswer: `Leak severity is judged on three things: whether water is actively moving, how fast the affected area is spreading, and how long it has been running. In Kuala Lumpur and Selangor, PU injection grouting for slab leaks costs ${band(RATES.waterproofing.puBand.low, RATES.waterproofing.puPoint)} per point, bathroom waterproofing without hacking runs ${band(RATES.waterproofing.bathroomBand.low, RATES.waterproofing.bathroomBand.high)}, roof leak diagnosis and repair starts from ${money(RATES.waterproofing.roofDiagnosis)}, and water-damaged ceiling reinstatement starts from ${money(RATES.waterproofing.ceilingRepair)}. This triage tool matches your symptoms to the likely cause, assigns an urgency level and estimates the repair using those published rates.`,
+    directAnswer: `Leak severity is judged on three things: whether water is actively moving, how fast the affected area is spreading, and how long it has been running. PU injection grouting for slab leaks costs ${band(RATES.waterproofing.puBand.low, RATES.waterproofing.puPoint)} per point, bathroom waterproofing without hacking runs ${band(RATES.waterproofing.bathroomBand.low, RATES.waterproofing.bathroomBand.high)}, roof leak diagnosis and repair starts from ${money(RATES.waterproofing.roofDiagnosis)}, and water-damaged ceiling reinstatement starts from ${money(RATES.waterproofing.ceilingRepair)}. This triage tool matches your symptoms to the likely cause, assigns an urgency level and estimates the repair using those published rates.`,
     trilingualMs:
       "Alat triaj kebocoran air percuma — kenal pasti punca, tahap kecemasan dan anggaran kos pembaikan dalam masa 2 minit.",
     trilingualZh: "免费漏水分诊工具——2 分钟内识别原因、紧急程度与预估维修费用。",
@@ -182,7 +182,7 @@ export const toolsContent: Record<string, ToolContent> = {
       "Repair figures always cover the leak source first. Finishing works such as tiles, paint and ceiling boards are itemised separately so you can see exactly what you are paying for.",
     faqs: [
       { q: "How urgent is a ceiling leak?", a: "A ceiling that is bubbling or sagging is urgent — water is pooling above the board and it can come down without warning. Turn off any lighting circuit in that ceiling and book within 24 to 48 hours. A dry brown stain that has not changed in months is far less urgent." },
-      { q: "How much does it cost to fix a leaking ceiling in KL?", a: `Sealing the source with PU injection runs ${band(RATES.waterproofing.puBand.low, RATES.waterproofing.puPoint)} per point, and reinstating the damaged ceiling starts from ${money(RATES.waterproofing.ceilingRepair)}. The triage tool combines both because reinstating a ceiling without fixing the source simply repeats the damage.` },
+      { q: "How much does it cost to fix a leaking ceiling?", a: `Sealing the source with PU injection runs ${band(RATES.waterproofing.puBand.low, RATES.waterproofing.puPoint)} per point, and reinstating the damaged ceiling starts from ${money(RATES.waterproofing.ceilingRepair)}. The triage tool combines both because reinstating a ceiling without fixing the source simply repeats the damage.` },
       { q: "Can you find a hidden leak without hacking my bathroom?", a: "Yes. We use acoustic leak detectors and thermal imaging to trace the escape point, then open only the minimum tile area needed. Full hacking is a last resort, not a starting point." },
       { q: "My water meter moves when all taps are closed. What does that mean?", a: "That is a confirmed hidden leak on the supply side. It is one of the highest-weighted symptoms in this tool because the water is escaping continuously, usually under a slab or inside a wall." },
       { q: "Is the leak estimate a final quotation?", a: "No. This is an estimated price only. Final quotation will be provided after inspection or after confirming project details." },
@@ -211,9 +211,9 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "ceiling-calculator",
     name: "Ceiling Repair Estimator",
     heading: "Ceiling Repair & Installation Cost Estimator",
-    metaTitle: "Ceiling Repair Cost Estimator KL & Selangor",
+    metaTitle: "Ceiling Repair Cost Estimator",
     metaDesc:
-      "Estimate plaster ceiling repair, board replacement, L-box design and gypsum partition cost in KL & Selangor from published per-square-foot rates.",
+      "Estimate plaster ceiling repair, board replacement, L-box design and gypsum partition cost from published per-square-foot rates.",
     keywords: [
       "plaster ceiling price Malaysia",
       "ceiling repair cost KL",
@@ -224,7 +224,7 @@ export const toolsContent: Record<string, ToolContent> = {
     eyebrow: "Free instant estimator",
     intro:
       "One page, no next buttons. Pick the ceiling type, work needed and area — the estimate appears instantly from our published sq ft rates.",
-    directQuestion: "How much does plaster ceiling work cost in KL and Selangor?",
+    directQuestion: "How much does plaster ceiling work cost?",
     directAnswer: `Flat plaster ceiling installation is published from ${money(RATES.ceiling.flatSqft)} per square foot, tiered and L-box designs from ${money(RATES.ceiling.tieredSqft)}, cove and curved ceilings from ${money(RATES.ceiling.coveSqft)}, and repair or re-skim of an existing ceiling from ${money(RATES.ceiling.reskimSqft)} per square foot. Gypsum partition walls are from ${money(RATES.ceiling.partitionSqft)} per square foot and water-damaged ceiling repair starts from ${money(RATES.ceiling.repairMinimum)}. This estimator applies those rates to your ceiling type, area, damage level, height and extras.`,
     trilingualMs:
       "Anggaran kos siling plaster percuma — pilih jenis siling, keluasan dan tahap kerosakan untuk harga segera.",
@@ -256,7 +256,7 @@ export const toolsContent: Record<string, ToolContent> = {
     priceTableNote:
       "Installation rates include rust-proof GI framing, board, jointing and skim finish. Painting is priced separately and can be added inside the estimator.",
     faqs: [
-      { q: "How much does a plaster ceiling cost per square foot in Malaysia?", a: `Flat plaster ceiling is published from ${money(RATES.ceiling.flatSqft)} per square foot. Tiered and L-box designs are from ${money(RATES.ceiling.tieredSqft)} and cove or curved work from ${money(RATES.ceiling.coveSqft)}, because they need more framing time and detailing.` },
+      { q: "How much does a plaster ceiling cost per square foot?", a: `Flat plaster ceiling is published from ${money(RATES.ceiling.flatSqft)} per square foot. Tiered and L-box designs are from ${money(RATES.ceiling.tieredSqft)} and cove or curved work from ${money(RATES.ceiling.coveSqft)}, because they need more framing time and detailing.` },
       { q: "Should I repair or replace a water-damaged ceiling?", a: "If the board is stained but firm, a cut-out patch and re-skim is usually enough. If it is sagging, soft or has mould through the thickness, replacing the section is cheaper long term. Either way the leak source must be sealed first, otherwise the new board fails too." },
       { q: "Can you install a ceiling without removing my lights?", a: "For a re-skim, yes — we mask around the fittings. For board replacement the fittings must come down and go back up, which the estimator prices per light point." },
       { q: "How long does a plaster ceiling take to install?", a: "A standard bedroom is typically one day for framing and boarding plus a second day for jointing and skim. Larger halls and tiered designs take three to four days. The estimator calculates this from your area and damage answers." },
@@ -286,7 +286,7 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "plumbing-diagnostic",
     name: "Plumbing Diagnostic",
     heading: "Plumbing Diagnostic & Repair Cost Estimator",
-    metaTitle: "Plumbing Diagnostic Tool KL — Cause & Cost",
+    metaTitle: "Plumbing Diagnostic Tool — Cause & Cost",
     metaDesc:
       "Diagnose blocked drains, leaks, low water pressure and fixture faults in KL & Selangor homes. Get likely causes, urgency and estimated repair cost instantly.",
     keywords: [
@@ -299,8 +299,8 @@ export const toolsContent: Record<string, ToolContent> = {
     eyebrow: "Free guided diagnosis",
     intro:
       "One page, no next buttons. Pick your problem and the price, likely cause and urgency appear instantly from our published plumbing rates.",
-    directQuestion: "How much does a plumber charge in KL and Selangor?",
-    directAnswer: `Minor plumbing repairs in the Klang Valley are published from ${money(RATES.plumbing.minorRepair)}, with a validated market band of ${band(RATES.plumbing.minorBand.low, RATES.plumbing.minorBand.high)} depending on complexity. Drain and toilet unclogging starts from ${money(RATES.plumbing.drain)}, water leakage diagnosis and repair from ${money(RATES.plumbing.leakDiagnosis)}, fixture installation from ${money(RATES.plumbing.fixtureInstall)}, and water heater work from ${money(RATES.plumbing.heaterRepair)}. This diagnostic tool matches your symptom to the likely cause and prices it from those published rates.`,
+    directQuestion: "How much does a plumber charge?",
+    directAnswer: `Minor plumbing repairs are published from ${money(RATES.plumbing.minorRepair)} depending on complexity. Drain and toilet unclogging starts from ${money(RATES.plumbing.drain)}, water leakage diagnosis and repair from ${money(RATES.plumbing.leakDiagnosis)}, fixture installation from ${money(RATES.plumbing.fixtureInstall)}, and water heater work from ${money(RATES.plumbing.heaterRepair)}. This diagnostic tool matches your symptom to the likely cause and prices it from those published rates.`,
     trilingualMs:
       "Alat diagnostik paip percuma — kenal pasti masalah, tahap kecemasan dan anggaran kos pembaikan dengan cepat.",
     trilingualZh: "免费水管诊断工具——快速识别问题、紧急程度与预估维修费用。",
@@ -331,8 +331,8 @@ export const toolsContent: Record<string, ToolContent> = {
     priceTableNote:
       "Every visit includes pressure testing after the repair. Emergency and after-hours dispatch carries an uplift that is always shown in your estimate before you book.",
     faqs: [
-      { q: "What is the call-out charge for a plumber in KL?", a: `Our published plumbing starting price is ${money(RATES.plumbing.minorRepair)}, and that is the minimum applied to any visit. Small tasks completed within that time are not charged extra.` },
-      { q: "How much does it cost to unclog a toilet or drain?", a: `Drain and toilet unclogging starts from ${money(RATES.plumbing.drain)}, within a validated market band of ${band(RATES.plumbing.drainBand.low, RATES.plumbing.drainBand.high)}. Deeper blockages in the soil stack or external manhole sit at the upper end.` },
+      { q: "What is the call-out charge for a plumber?", a: `Our published plumbing starting price is ${money(RATES.plumbing.minorRepair)}, and that is the minimum applied to any visit. Small tasks completed within that time are not charged extra.` },
+      { q: "How much does it cost to unclog a toilet or drain?", a: `Drain and toilet unclogging starts from ${money(RATES.plumbing.drain)}, within a common estimate range of ${band(RATES.plumbing.drainBand.low, RATES.plumbing.drainBand.high)}. Deeper blockages in the soil stack or external manhole sit at the upper end.` },
       { q: "Why is my water pressure suddenly low?", a: "The four common causes are a partially closed or seized stopcock, scale build-up inside old galvanised pipe, a failed pressure pump or tank float, and a hidden leak bleeding line pressure. The diagnostic tool lists these against your specific answers." },
       { q: "Can I supply my own taps and fixtures?", a: "Yes. Select \"I already bought the parts\" and the estimate drops the material portion. We warrant our workmanship; the fixture itself carries its own manufacturer warranty." },
       { q: "Is the plumbing estimate a final quotation?", a: "No. This is an estimated price only. Final quotation will be provided after inspection or after confirming project details." },
@@ -361,7 +361,7 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "tv-mount-advisor",
     name: "TV Mount Advisor",
     heading: "TV Wall Mount Advisor & Installation Cost",
-    metaTitle: "TV Mount Advisor KL — Bracket, Wall & Price",
+    metaTitle: "TV Mount Advisor — Bracket, Wall & Price",
     metaDesc:
       "Find the right TV bracket and wall anchor for concrete, brick, plasterboard or timber walls in KL & Selangor, with an instant installation cost estimate.",
     keywords: [
@@ -374,8 +374,8 @@ export const toolsContent: Record<string, ToolContent> = {
     eyebrow: "Free instant advisor",
     intro:
       "One page, no next buttons. Pick your TV size and wall type — the right bracket, anchors and price appear instantly.",
-    directQuestion: "How much does TV wall mounting cost in KL and Selangor?",
-    directAnswer: `TV wall mounting is published from ${money(RATES.handyman.tvMount)}, within a validated market band of ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)} depending on screen size, wall type and bracket. Concrete and solid brick walls are straightforward; plasterboard partitions need a backing plate fixed across the studs, which costs more. Adding in-wall cable concealment or a new power point behind the TV — published from ${money(RATES.handyman.powerPoint)} per point — is best done during the same visit. This advisor recommends the fixing method and prices the job instantly.`,
+    directQuestion: "How much does TV wall mounting cost?",
+    directAnswer: `TV wall mounting is published from ${money(RATES.handyman.tvMount)}, within a common estimate range of ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)} depending on screen size, wall type and bracket. Concrete and solid brick walls are straightforward; plasterboard partitions need a backing plate fixed across the studs, which costs more. Adding in-wall cable concealment or a new power point behind the TV — published from ${money(RATES.handyman.powerPoint)} per point — is best done during the same visit. This advisor recommends the fixing method and prices the job instantly.`,
     trilingualMs:
       "Penasihat pemasangan TV percuma — dapatkan cadangan braket, kaedah pengikat dan anggaran kos serta-merta.",
     trilingualZh: "免费电视挂墙顾问——即时获得支架建议、固定方式与费用估算。",
@@ -404,7 +404,7 @@ export const toolsContent: Record<string, ToolContent> = {
       "Every mount is levelled, torque-checked and load tested before we leave. Wall type is verified with a knock test and pilot drill before final fixing.",
     faqs: [
       { q: "Can I mount a 65-inch TV on a plasterboard wall?", a: "Not on board anchors alone. A gypsum partition needs a timber or steel backing plate fixed across the metal studs to spread the load. We include that in the estimate whenever you select a plasterboard wall." },
-      { q: "How much does TV mounting cost in Malaysia?", a: `Published from ${money(RATES.handyman.tvMount)}, within a validated band of ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)}. Larger screens, full-motion arms, tiled walls and hollow partitions sit at the upper end.` },
+      { q: "How much does TV mounting cost?", a: `Published from ${money(RATES.handyman.tvMount)}, within a typical estimate range of ${band(RATES.handyman.tvBand.low, RATES.handyman.tvBand.high)}. Larger screens, full-motion arms, tiled walls and hollow partitions sit at the upper end.` },
       { q: "Can you hide the cables inside the wall?", a: "Yes. In-wall concealment means chasing a channel, running conduit and making good ready for paint. On a hollow partition we can often drop the cables inside the void with no chasing at all." },
       { q: "Do I need a power point behind the TV?", a: `It is the cleanest result — otherwise the power cable stays visible. A new socket is published from ${money(RATES.handyman.powerPoint)} per point and is best added during the same visit.` },
       { q: "What bracket should I choose?", a: "Fixed brackets are slimmest and cheapest, tilting brackets suit high mounting above a console, and full-motion arms let you pull the TV out and turn it — but they place far more leverage load on the wall. Select \"recommend one for me\" and the tool advises." },
@@ -433,20 +433,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "paint-quantity-estimator",
     name: "Paint Quantity Estimator",
     heading: "Paint Quantity Estimator for KL & Selangor",
-    metaTitle: "Paint Quantity Estimator KL — Litres & Cost",
-    metaDesc: "Free paint quantity estimator for KL & Selangor. Enter room size, coats and get litres, coverage and cost instantly.",
+    metaTitle: "Paint Quantity Estimator — Litres & Cost",
+    metaDesc: "Free paint quantity estimator. Enter room size, coats and get litres, coverage and cost instantly.",
     keywords: ["paint quantity calculator Malaysia","how much paint per sq ft","paint coverage calculator KL"],
     eyebrow: "Free paint quantity tool",
-    intro: `Estimate litres of paint needed for any room size, coats and wastage. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does paint quantity estimator cost in KL and Selangor?",
-    directAnswer: `Estimate litres of paint needed for any room size, coats and wastage. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate litres of paint needed for any room size, coats and wastage. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does paint quantity estimator cost?",
+    directAnswer: `Estimate litres of paint needed for any room size, coats and wastage. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Paint Quantity Estimator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Paint Quantity Estimator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/tools/painting-cost-calculator-kl.webp",
     heroAlt: "Paint cans and roller with room measurements for paint quantity calculation",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -456,10 +456,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Paint Quantity Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Paint Quantity Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Paint Quantity Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Paint Quantity Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Paint Quantity Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Paint Quantity Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Paint Quantity Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Paint Quantity Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -492,16 +492,16 @@ export const toolsContent: Record<string, ToolContent> = {
     metaDesc: "Free wall area calculator. Enter length, width, height to get total wall area in sq ft.",
     keywords: ["wall area calculator","how to calculate wall area","wall sq ft Malaysia"],
     eyebrow: "Free area tool",
-    intro: `Calculate wall paintable area using 2×(L+W)×H formula instantly. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does wall area calculator cost in KL and Selangor?",
-    directAnswer: `Calculate wall paintable area using 2×(L+W)×H formula instantly. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Calculate wall paintable area using 2×(L+W)×H formula instantly. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does wall area calculator cost?",
+    directAnswer: `Calculate wall paintable area using 2×(L+W)×H formula instantly. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Wall Area Calculator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Wall Area Calculator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/tools/painting-cost-calculator-kl.webp",
     heroAlt: "Measuring tape on wall for area calculation",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -511,10 +511,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Wall Area Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Wall Area Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Wall Area Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Wall Area Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Wall Area Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Wall Area Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Wall Area Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Wall Area Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -547,16 +547,16 @@ export const toolsContent: Record<string, ToolContent> = {
     metaDesc: "Free ceiling area calculator for any room size.",
     keywords: ["ceiling area calculator","sq ft ceiling"],
     eyebrow: "Free area tool",
-    intro: `Calculate ceiling area L×W instantly. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does ceiling area calculator cost in KL and Selangor?",
-    directAnswer: `Calculate ceiling area L×W instantly. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Calculate ceiling area L×W instantly. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does ceiling area calculator cost?",
+    directAnswer: `Calculate ceiling area L×W instantly. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Ceiling Area Calculator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Ceiling Area Calculator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/tools/ceiling-repair-estimator-kl.webp",
     heroAlt: "Ceiling measurement",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -566,10 +566,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Ceiling Area Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Ceiling Area Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Ceiling Area Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Ceiling Area Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Ceiling Area Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Ceiling Area Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Ceiling Area Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Ceiling Area Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -598,20 +598,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "ceiling-replacement-cost",
     name: "Ceiling Replacement Cost Calculator",
     heading: "Ceiling Replacement Cost Calculator",
-    metaTitle: "Ceiling Replacement Cost Calculator KL",
-    metaDesc: "Estimate plaster ceiling replacement cost in KL & Selangor from published sq ft rates.",
+    metaTitle: "Ceiling Replacement Cost Calculator",
+    metaDesc: "Estimate plaster ceiling replacement cost from published sq ft rates.",
     keywords: ["ceiling replacement cost Malaysia","plaster ceiling price"],
     eyebrow: "Free cost estimator",
-    intro: `Estimate ceiling replacement cost from sq ft rates. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does ceiling replacement cost calculator cost in KL and Selangor?",
-    directAnswer: `Estimate ceiling replacement cost from sq ft rates. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
-    trilingualMs: "Ceiling Replacement Cost Calculator — anggaran segera untuk KL & Selangor.",
-    trilingualZh: "Ceiling Replacement Cost Calculator——吉隆坡与雪兰莪即时估价工具。",
+    intro: `Estimate ceiling replacement cost from sq ft rates. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does ceiling replacement cost calculator cost?",
+    directAnswer: `Estimate ceiling replacement cost from sq ft rates. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    trilingualMs: "Ceiling Replacement Cost Calculator — anggaran segera untuk.",
+    trilingualZh: "Ceiling Replacement Cost Calculator — 即时估价工具。",
     heroImage: "/tools/ceiling-repair-estimator-kl.webp",
     heroAlt: "Ceiling replacement",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -621,10 +621,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Ceiling Replacement Cost Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Ceiling Replacement Cost Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Ceiling Replacement Cost Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Ceiling Replacement Cost Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Ceiling Replacement Cost Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Ceiling Replacement Cost Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Ceiling Replacement Cost Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Ceiling Replacement Cost Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -654,19 +654,19 @@ export const toolsContent: Record<string, ToolContent> = {
     name: "Pipe Leak Repair Estimator",
     heading: "Pipe Leak Repair Estimator",
     metaTitle: "Pipe Leak Repair Estimator KL",
-    metaDesc: "Free pipe leak estimator for KL & Selangor homes. Get cause, urgency and cost.",
+    metaDesc: "Free pipe leak estimator for homes. Get cause, urgency and cost.",
     keywords: ["pipe leak repair cost Malaysia","water pipe leak KL"],
     eyebrow: "Free diagnostic",
-    intro: `Diagnose pipe leak cause and cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does pipe leak repair estimator cost in KL and Selangor?",
-    directAnswer: `Diagnose pipe leak cause and cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Diagnose pipe leak cause and cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does pipe leak repair estimator cost?",
+    directAnswer: `Diagnose pipe leak cause and cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Pipe Leak Repair Estimator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Pipe Leak Repair Estimator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/tools/plumbing-diagnostic-kl.webp",
     heroAlt: "Pipe leak",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -676,10 +676,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Pipe Leak Repair Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Pipe Leak Repair Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Pipe Leak Repair Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Pipe Leak Repair Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Pipe Leak Repair Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Pipe Leak Repair Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Pipe Leak Repair Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Pipe Leak Repair Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -712,16 +712,16 @@ export const toolsContent: Record<string, ToolContent> = {
     metaDesc: "Diagnose low water pressure causes and get fix cost estimate.",
     keywords: ["low water pressure fix Malaysia","water pressure low KL"],
     eyebrow: "Free troubleshooter",
-    intro: `Troubleshoot low water pressure causes and fixes. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does water pressure troubleshooter cost in KL and Selangor?",
-    directAnswer: `Troubleshoot low water pressure causes and fixes. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Troubleshoot low water pressure causes and fixes. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does water pressure troubleshooter cost?",
+    directAnswer: `Troubleshoot low water pressure causes and fixes. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Water Pressure Troubleshooter — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Water Pressure Troubleshooter——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/tools/plumbing-diagnostic-kl.webp",
     heroAlt: "Low water pressure",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -731,10 +731,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Water Pressure Troubleshooter — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Water Pressure Troubleshooter — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Water Pressure Troubleshooter — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Water Pressure Troubleshooter — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Water Pressure Troubleshooter — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Water Pressure Troubleshooter — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Water Pressure Troubleshooter — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Water Pressure Troubleshooter — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -763,20 +763,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "pipe-replacement-cost",
     name: "Pipe Replacement Cost Calculator",
     heading: "Pipe Replacement Cost Calculator",
-    metaTitle: "Pipe Replacement Cost Calculator KL",
-    metaDesc: "Free pipe replacement cost calculator for KL & Selangor.",
+    metaTitle: "Pipe Replacement Cost Calculator",
+    metaDesc: "Free pipe replacement cost calculator.",
     keywords: ["pipe replacement cost Malaysia","repipe house price KL"],
     eyebrow: "Free cost estimator",
-    intro: `Estimate pipe replacement cost per linear foot. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does pipe replacement cost calculator cost in KL and Selangor?",
-    directAnswer: `Estimate pipe replacement cost per linear foot. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
-    trilingualMs: "Pipe Replacement Cost Calculator — anggaran segera untuk KL & Selangor.",
-    trilingualZh: "Pipe Replacement Cost Calculator——吉隆坡与雪兰莪即时估价工具。",
+    intro: `Estimate pipe replacement cost per linear foot. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does pipe replacement cost calculator cost?",
+    directAnswer: `Estimate pipe replacement cost per linear foot. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    trilingualMs: "Pipe Replacement Cost Calculator — anggaran segera untuk.",
+    trilingualZh: "Pipe Replacement Cost Calculator — 即时估价工具。",
     heroImage: "/tools/plumbing-diagnostic-kl.webp",
     heroAlt: "Pipe replacement",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -786,10 +786,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Pipe Replacement Cost Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Pipe Replacement Cost Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Pipe Replacement Cost Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Pipe Replacement Cost Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Pipe Replacement Cost Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Pipe Replacement Cost Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Pipe Replacement Cost Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Pipe Replacement Cost Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -818,20 +818,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "waterproofing-cost-calculator",
     name: "Waterproofing Cost Calculator",
     heading: "Waterproofing Cost Calculator",
-    metaTitle: "Waterproofing Cost Calculator KL — Instant",
+    metaTitle: "Waterproofing Cost Calculator — Instant",
     metaDesc: "Free waterproofing cost calculator for bathrooms, roof, balcony.",
     keywords: ["waterproofing cost Malaysia","bathroom waterproofing price KL"],
     eyebrow: "Free cost estimator",
-    intro: `Estimate waterproofing cost from sq ft and type. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does waterproofing cost calculator cost in KL and Selangor?",
-    directAnswer: `Estimate waterproofing cost from sq ft and type. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
-    trilingualMs: "Waterproofing Cost Calculator — anggaran segera untuk KL & Selangor.",
-    trilingualZh: "Waterproofing Cost Calculator——吉隆坡与雪兰莪即时估价工具。",
+    intro: `Estimate waterproofing cost from sq ft and type. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does waterproofing cost calculator cost?",
+    directAnswer: `Estimate waterproofing cost from sq ft and type. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    trilingualMs: "Waterproofing Cost Calculator — anggaran segera untuk.",
+    trilingualZh: "Waterproofing Cost Calculator — 即时估价工具。",
     heroImage: "/tools/water-leak-triage-kl.webp",
     heroAlt: "Waterproofing membrane",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -841,10 +841,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Waterproofing Cost Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Waterproofing Cost Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Waterproofing Cost Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Waterproofing Cost Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Waterproofing Cost Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Waterproofing Cost Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Waterproofing Cost Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Waterproofing Cost Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -877,16 +877,16 @@ export const toolsContent: Record<string, ToolContent> = {
     metaDesc: "Free roof area calculator with slope factor.",
     keywords: ["roof area calculator","roof sq ft Malaysia"],
     eyebrow: "Free area tool",
-    intro: `Calculate roof area from length, width and slope. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does roof area calculator cost in KL and Selangor?",
-    directAnswer: `Calculate roof area from length, width and slope. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Calculate roof area from length, width and slope. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does roof area calculator cost?",
+    directAnswer: `Calculate roof area from length, width and slope. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Roof Area Calculator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Roof Area Calculator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/tools/water-leak-triage-kl.webp",
     heroAlt: "Roof area measurement",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -896,10 +896,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Roof Area Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Roof Area Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Roof Area Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Roof Area Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Roof Area Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Roof Area Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Roof Area Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Roof Area Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -928,20 +928,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "bathroom-waterproofing-estimator",
     name: "Bathroom Waterproofing Estimator",
     heading: "Bathroom Waterproofing Estimator",
-    metaTitle: "Bathroom Waterproofing Cost Estimator KL",
-    metaDesc: "Free bathroom waterproofing cost estimator for KL & Selangor.",
+    metaTitle: "Bathroom Waterproofing Cost Estimator",
+    metaDesc: "Free bathroom waterproofing cost estimator.",
     keywords: ["bathroom waterproofing cost Malaysia","toilet waterproofing KL"],
     eyebrow: "Free estimator",
-    intro: `Estimate bathroom waterproofing cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does bathroom waterproofing estimator cost in KL and Selangor?",
-    directAnswer: `Estimate bathroom waterproofing cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate bathroom waterproofing cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does bathroom waterproofing estimator cost?",
+    directAnswer: `Estimate bathroom waterproofing cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Bathroom Waterproofing Estimator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Bathroom Waterproofing Estimator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/tools/water-leak-triage-kl.webp",
     heroAlt: "Bathroom waterproofing",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 1,000" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -951,10 +951,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Bathroom Waterproofing Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Bathroom Waterproofing Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Bathroom Waterproofing Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Bathroom Waterproofing Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Bathroom Waterproofing Estimator — Standard", rate: "From RM 280", note: "No-hack bathroom waterproofing" },
+      { scope: "Bathroom Waterproofing Estimator — Premium", rate: "From RM 280", note: "Full hacking and reinstatement" },
+      { scope: "Bathroom Waterproofing Estimator — Materials", rate: "Included in estimate", note: "Based on the selected membrane system" },
+      { scope: "Bathroom Waterproofing Estimator — Labour", rate: "Included in estimate", note: "Varies with preparation and access" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -987,16 +987,16 @@ export const toolsContent: Record<string, ToolContent> = {
     metaDesc: "Free balcony waterproofing cost estimator.",
     keywords: ["balcony waterproofing cost Malaysia"],
     eyebrow: "Free estimator",
-    intro: `Estimate balcony waterproofing cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does balcony waterproofing estimator cost in KL and Selangor?",
-    directAnswer: `Estimate balcony waterproofing cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate balcony waterproofing cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does balcony waterproofing estimator cost?",
+    directAnswer: `Estimate balcony waterproofing cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Balcony Waterproofing Estimator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Balcony Waterproofing Estimator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/tools/water-leak-triage-kl.webp",
     heroAlt: "Balcony waterproofing",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1006,10 +1006,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Balcony Waterproofing Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Balcony Waterproofing Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Balcony Waterproofing Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Balcony Waterproofing Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Balcony Waterproofing Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Balcony Waterproofing Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Balcony Waterproofing Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Balcony Waterproofing Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1038,20 +1038,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "electrical-installation-cost",
     name: "Electrical Installation Cost Estimator",
     heading: "Electrical Installation Cost Estimator",
-    metaTitle: "Electrical Installation Cost Estimator KL",
-    metaDesc: "Free electrical installation cost estimator for KL & Selangor.",
+    metaTitle: "Electrical Installation Cost Estimator",
+    metaDesc: "Free electrical installation cost estimator.",
     keywords: ["electrical installation cost Malaysia","power point price KL"],
     eyebrow: "Free cost estimator",
-    intro: `Estimate electrical point installation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does electrical installation cost estimator cost in KL and Selangor?",
-    directAnswer: `Estimate electrical point installation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
-    trilingualMs: "Electrical Installation Cost Estimator — anggaran segera untuk KL & Selangor.",
-    trilingualZh: "Electrical Installation Cost Estimator——吉隆坡与雪兰莪即时估价工具。",
+    intro: `Estimate electrical point installation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does electrical installation cost estimator cost?",
+    directAnswer: `Estimate electrical point installation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    trilingualMs: "Electrical Installation Cost Estimator — anggaran segera untuk.",
+    trilingualZh: "Electrical Installation Cost Estimator — 即时估价工具。",
     heroImage: "/hero/home-services-electrical-kl.jpg",
     heroAlt: "Electrical installation",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1061,10 +1061,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Electrical Installation Cost Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Electrical Installation Cost Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Electrical Installation Cost Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Electrical Installation Cost Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Electrical Installation Cost Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Electrical Installation Cost Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Electrical Installation Cost Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Electrical Installation Cost Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1097,16 +1097,16 @@ export const toolsContent: Record<string, ToolContent> = {
     metaDesc: "Free tool to calculate ideal socket quantity for any room.",
     keywords: ["how many sockets per room","socket quantity calculator"],
     eyebrow: "Free quantity tool",
-    intro: `Calculate recommended socket quantity per room. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does socket quantity calculator cost in KL and Selangor?",
-    directAnswer: `Calculate recommended socket quantity per room. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Calculate recommended socket quantity per room. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does socket quantity calculator cost?",
+    directAnswer: `Calculate recommended socket quantity per room. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Socket Quantity Calculator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Socket Quantity Calculator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/hero/home-services-electrical-kl.jpg",
     heroAlt: "Electrical sockets",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1116,10 +1116,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Socket Quantity Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Socket Quantity Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Socket Quantity Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Socket Quantity Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Socket Quantity Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Socket Quantity Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Socket Quantity Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Socket Quantity Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1148,20 +1148,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "lighting-installation-calculator",
     name: "Lighting Installation Calculator",
     heading: "Lighting Installation Calculator",
-    metaTitle: "Lighting Installation Cost Calculator KL",
+    metaTitle: "Lighting Installation Cost Calculator",
     metaDesc: "Free lighting installation cost calculator.",
     keywords: ["downlight installation cost Malaysia","lighting point price KL"],
     eyebrow: "Free cost tool",
-    intro: `Estimate lighting point and downlight cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does lighting installation calculator cost in KL and Selangor?",
-    directAnswer: `Estimate lighting point and downlight cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate lighting point and downlight cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does lighting installation calculator cost?",
+    directAnswer: `Estimate lighting point and downlight cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Lighting Installation Calculator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Lighting Installation Calculator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/hero/home-services-electrical-kl.jpg",
     heroAlt: "Downlight installation",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1171,10 +1171,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Lighting Installation Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Lighting Installation Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Lighting Installation Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Lighting Installation Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Lighting Installation Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Lighting Installation Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Lighting Installation Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Lighting Installation Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1203,20 +1203,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "ceiling-fan-installation-estimator",
     name: "Ceiling Fan Installation Estimator",
     heading: "Ceiling Fan Installation Estimator",
-    metaTitle: "Ceiling Fan Installation Cost Estimator KL",
+    metaTitle: "Ceiling Fan Installation Cost Estimator",
     metaDesc: "Free ceiling fan installation cost estimator.",
     keywords: ["ceiling fan installation cost Malaysia"],
     eyebrow: "Free estimator",
-    intro: `Estimate ceiling fan installation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does ceiling fan installation estimator cost in KL and Selangor?",
-    directAnswer: `Estimate ceiling fan installation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate ceiling fan installation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does ceiling fan installation estimator cost?",
+    directAnswer: `Estimate ceiling fan installation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Ceiling Fan Installation Estimator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Ceiling Fan Installation Estimator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/hero/home-services-electrical-kl.jpg",
     heroAlt: "Ceiling fan",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1226,10 +1226,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Ceiling Fan Installation Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Ceiling Fan Installation Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Ceiling Fan Installation Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Ceiling Fan Installation Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Ceiling Fan Installation Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Ceiling Fan Installation Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Ceiling Fan Installation Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Ceiling Fan Installation Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1258,20 +1258,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "handyman-cost-estimator",
     name: "Handyman Cost Estimator",
     heading: "Handyman Cost Estimator",
-    metaTitle: "Handyman Cost Estimator KL",
+    metaTitle: "Handyman Cost Estimator",
     metaDesc: "Free handyman cost estimator for any odd job.",
     keywords: ["handyman cost Malaysia","odd job price KL"],
     eyebrow: "Free estimator",
-    intro: `Estimate handyman job cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does handyman cost estimator cost in KL and Selangor?",
-    directAnswer: `Estimate handyman job cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
-    trilingualMs: "Handyman Cost Estimator — anggaran segera untuk KL & Selangor.",
-    trilingualZh: "Handyman Cost Estimator——吉隆坡与雪兰莪即时估价工具。",
+    intro: `Estimate handyman job cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does handyman cost estimator cost?",
+    directAnswer: `Estimate handyman job cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    trilingualMs: "Handyman Cost Estimator — anggaran segera untuk.",
+    trilingualZh: "Handyman Cost Estimator — 即时估价工具。",
     heroImage: "/tools/tv-mount-advisor-kl.webp",
     heroAlt: "Handyman",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1281,10 +1281,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Handyman Cost Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Handyman Cost Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Handyman Cost Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Handyman Cost Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Handyman Cost Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Handyman Cost Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Handyman Cost Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Handyman Cost Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1313,20 +1313,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "furniture-assembly-estimator",
     name: "Furniture Assembly Estimator",
     heading: "Furniture Assembly Estimator",
-    metaTitle: "Furniture Assembly Cost Estimator KL",
+    metaTitle: "Furniture Assembly Cost Estimator",
     metaDesc: "Free furniture assembly cost estimator.",
     keywords: ["furniture assembly cost Malaysia","IKEA assembly price KL"],
     eyebrow: "Free estimator",
-    intro: `Estimate furniture assembly cost for IKEA etc. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does furniture assembly estimator cost in KL and Selangor?",
-    directAnswer: `Estimate furniture assembly cost for IKEA etc. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate furniture assembly cost for IKEA etc. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does furniture assembly estimator cost?",
+    directAnswer: `Estimate furniture assembly cost for IKEA etc. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Furniture Assembly Estimator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Furniture Assembly Estimator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/tools/tv-mount-advisor-kl.webp",
     heroAlt: "Furniture assembly",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1336,10 +1336,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Furniture Assembly Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Furniture Assembly Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Furniture Assembly Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Furniture Assembly Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Furniture Assembly Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Furniture Assembly Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Furniture Assembly Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Furniture Assembly Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1368,20 +1368,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "curtain-installation-calculator",
     name: "Curtain Installation Calculator",
     heading: "Curtain Installation Calculator",
-    metaTitle: "Curtain Installation Cost Calculator KL",
+    metaTitle: "Curtain Installation Cost Calculator",
     metaDesc: "Free curtain installation cost calculator.",
     keywords: ["curtain installation cost Malaysia"],
     eyebrow: "Free cost tool",
-    intro: `Estimate curtain track and installation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does curtain installation calculator cost in KL and Selangor?",
-    directAnswer: `Estimate curtain track and installation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate curtain track and installation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does curtain installation calculator cost?",
+    directAnswer: `Estimate curtain track and installation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Curtain Installation Calculator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Curtain Installation Calculator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/tools/tv-mount-advisor-kl.webp",
     heroAlt: "Curtain installation",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1391,10 +1391,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Curtain Installation Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Curtain Installation Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Curtain Installation Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Curtain Installation Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Curtain Installation Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Curtain Installation Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Curtain Installation Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Curtain Installation Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1423,20 +1423,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "door-installation-cost",
     name: "Door Installation Cost Calculator",
     heading: "Door Installation Cost Calculator",
-    metaTitle: "Door Installation Cost Calculator KL",
-    metaDesc: "Free door installation cost calculator for KL & Selangor.",
+    metaTitle: "Door Installation Cost Calculator",
+    metaDesc: "Free door installation cost calculator.",
     keywords: ["door installation cost Malaysia"],
     eyebrow: "Free estimator",
-    intro: `Estimate door installation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does door installation cost calculator cost in KL and Selangor?",
-    directAnswer: `Estimate door installation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
-    trilingualMs: "Door Installation Cost Calculator — anggaran segera untuk KL & Selangor.",
-    trilingualZh: "Door Installation Cost Calculator——吉隆坡与雪兰莪即时估价工具。",
+    intro: `Estimate door installation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does door installation cost calculator cost?",
+    directAnswer: `Estimate door installation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    trilingualMs: "Door Installation Cost Calculator — anggaran segera untuk.",
+    trilingualZh: "Door Installation Cost Calculator — 即时估价工具。",
     heroImage: "/hero/home-services-handyman-kl.jpg",
     heroAlt: "Door installation",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1446,10 +1446,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Door Installation Cost Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Door Installation Cost Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Door Installation Cost Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Door Installation Cost Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Door Installation Cost Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Door Installation Cost Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Door Installation Cost Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Door Installation Cost Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1478,20 +1478,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "window-replacement-estimator",
     name: "Window Replacement Estimator",
     heading: "Window Replacement Estimator",
-    metaTitle: "Window Replacement Cost Estimator KL",
+    metaTitle: "Window Replacement Cost Estimator",
     metaDesc: "Free window replacement cost estimator.",
     keywords: ["window replacement cost Malaysia"],
     eyebrow: "Free estimator",
-    intro: `Estimate window replacement cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does window replacement estimator cost in KL and Selangor?",
-    directAnswer: `Estimate window replacement cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate window replacement cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does window replacement estimator cost?",
+    directAnswer: `Estimate window replacement cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Window Replacement Estimator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Window Replacement Estimator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/hero/home-services-handyman-kl.jpg",
     heroAlt: "Window replacement",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1501,10 +1501,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Window Replacement Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Window Replacement Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Window Replacement Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Window Replacement Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Window Replacement Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Window Replacement Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Window Replacement Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Window Replacement Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1533,20 +1533,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "glass-replacement-calculator",
     name: "Glass Replacement Calculator",
     heading: "Glass Replacement Calculator",
-    metaTitle: "Glass Replacement Cost Calculator KL",
+    metaTitle: "Glass Replacement Cost Calculator",
     metaDesc: "Free glass replacement cost calculator.",
     keywords: ["glass replacement cost Malaysia"],
     eyebrow: "Free cost tool",
-    intro: `Estimate glass replacement cost per sq ft. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does glass replacement calculator cost in KL and Selangor?",
-    directAnswer: `Estimate glass replacement cost per sq ft. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate glass replacement cost per sq ft. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does glass replacement calculator cost?",
+    directAnswer: `Estimate glass replacement cost per sq ft. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Glass Replacement Calculator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Glass Replacement Calculator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/hero-glass-aluminium.svg",
     heroAlt: "Glass replacement",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1556,10 +1556,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Glass Replacement Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Glass Replacement Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Glass Replacement Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Glass Replacement Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Glass Replacement Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Glass Replacement Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Glass Replacement Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Glass Replacement Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1592,16 +1592,16 @@ export const toolsContent: Record<string, ToolContent> = {
     metaDesc: "Free flooring area calculator with 10% waste.",
     keywords: ["flooring area calculator","how much flooring"],
     eyebrow: "Free area tool",
-    intro: `Calculate flooring area and waste. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does flooring area calculator cost in KL and Selangor?",
-    directAnswer: `Calculate flooring area and waste. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Calculate flooring area and waste. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does flooring area calculator cost?",
+    directAnswer: `Calculate flooring area and waste. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Flooring Area Calculator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Flooring Area Calculator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/hero/home-services-plumbing-kl.jpg",
     heroAlt: "Flooring area",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1611,10 +1611,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Flooring Area Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Flooring Area Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Flooring Area Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Flooring Area Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Flooring Area Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Flooring Area Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Flooring Area Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Flooring Area Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1647,16 +1647,16 @@ export const toolsContent: Record<string, ToolContent> = {
     metaDesc: "Free tile quantity calculator for floor and wall.",
     keywords: ["tile calculator","how many tiles needed"],
     eyebrow: "Free quantity tool",
-    intro: `Calculate tile quantity needed with waste. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does tile quantity calculator cost in KL and Selangor?",
-    directAnswer: `Calculate tile quantity needed with waste. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Calculate tile quantity needed with waste. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does tile quantity calculator cost?",
+    directAnswer: `Calculate tile quantity needed with waste. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Tile Quantity Calculator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Tile Quantity Calculator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/hero/home-services-plumbing-kl.jpg",
     heroAlt: "Tiles",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1666,10 +1666,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Tile Quantity Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Tile Quantity Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Tile Quantity Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Tile Quantity Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Tile Quantity Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Tile Quantity Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Tile Quantity Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Tile Quantity Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1698,20 +1698,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "vinyl-flooring-cost-estimator",
     name: "Vinyl Flooring Cost Estimator",
     heading: "Vinyl Flooring Cost Estimator",
-    metaTitle: "Vinyl Flooring Cost Estimator KL",
-    metaDesc: "Free vinyl flooring cost estimator for KL & Selangor.",
+    metaTitle: "Vinyl Flooring Cost Estimator",
+    metaDesc: "Free vinyl flooring cost estimator.",
     keywords: ["vinyl flooring cost Malaysia","SPC flooring price KL"],
     eyebrow: "Free estimator",
-    intro: `Estimate vinyl flooring cost per sq ft. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does vinyl flooring cost estimator cost in KL and Selangor?",
-    directAnswer: `Estimate vinyl flooring cost per sq ft. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
-    trilingualMs: "Vinyl Flooring Cost Estimator — anggaran segera untuk KL & Selangor.",
-    trilingualZh: "Vinyl Flooring Cost Estimator——吉隆坡与雪兰莪即时估价工具。",
+    intro: `Estimate vinyl flooring cost per sq ft. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does vinyl flooring cost estimator cost?",
+    directAnswer: `Estimate vinyl flooring cost per sq ft. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    trilingualMs: "Vinyl Flooring Cost Estimator — anggaran segera untuk.",
+    trilingualZh: "Vinyl Flooring Cost Estimator — 即时估价工具。",
     heroImage: "/hero/home-services-plumbing-kl.jpg",
     heroAlt: "Vinyl flooring",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1721,10 +1721,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Vinyl Flooring Cost Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Vinyl Flooring Cost Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Vinyl Flooring Cost Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Vinyl Flooring Cost Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Vinyl Flooring Cost Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Vinyl Flooring Cost Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Vinyl Flooring Cost Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Vinyl Flooring Cost Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1753,20 +1753,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "roof-repair-estimator",
     name: "Roof Repair Estimator",
     heading: "Roof Repair Estimator",
-    metaTitle: "Roof Repair Cost Estimator KL",
+    metaTitle: "Roof Repair Cost Estimator",
     metaDesc: "Free roof repair cost estimator.",
     keywords: ["roof repair cost Malaysia","bumbung bocor price KL"],
     eyebrow: "Free estimator",
-    intro: `Estimate roof leak repair cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does roof repair estimator cost in KL and Selangor?",
-    directAnswer: `Estimate roof leak repair cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate roof leak repair cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does roof repair estimator cost?",
+    directAnswer: `Estimate roof leak repair cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Roof Repair Estimator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Roof Repair Estimator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/hero/home-services-waterproofing-kl.jpg",
     heroAlt: "Roof repair",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1776,10 +1776,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Roof Repair Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Roof Repair Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Roof Repair Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Roof Repair Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Roof Repair Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Roof Repair Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Roof Repair Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Roof Repair Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1808,20 +1808,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "roof-replacement-cost",
     name: "Roof Replacement Cost Calculator",
     heading: "Roof Replacement Cost Calculator",
-    metaTitle: "Roof Replacement Cost Calculator KL",
+    metaTitle: "Roof Replacement Cost Calculator",
     metaDesc: "Free roof replacement cost calculator.",
     keywords: ["roof replacement cost Malaysia"],
     eyebrow: "Free estimator",
-    intro: `Estimate roof replacement cost per sq ft. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does roof replacement cost calculator cost in KL and Selangor?",
-    directAnswer: `Estimate roof replacement cost per sq ft. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
-    trilingualMs: "Roof Replacement Cost Calculator — anggaran segera untuk KL & Selangor.",
-    trilingualZh: "Roof Replacement Cost Calculator——吉隆坡与雪兰莪即时估价工具。",
+    intro: `Estimate roof replacement cost per sq ft. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does roof replacement cost calculator cost?",
+    directAnswer: `Estimate roof replacement cost per sq ft. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    trilingualMs: "Roof Replacement Cost Calculator — anggaran segera untuk.",
+    trilingualZh: "Roof Replacement Cost Calculator — 即时估价工具。",
     heroImage: "/hero/home-services-waterproofing-kl.jpg",
     heroAlt: "Roof replacement",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1831,10 +1831,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Roof Replacement Cost Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Roof Replacement Cost Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Roof Replacement Cost Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Roof Replacement Cost Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Roof Replacement Cost Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Roof Replacement Cost Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Roof Replacement Cost Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Roof Replacement Cost Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1867,16 +1867,16 @@ export const toolsContent: Record<string, ToolContent> = {
     metaDesc: "Free renovation budget calculator for Malaysia.",
     keywords: ["renovation budget calculator Malaysia","house renovation cost per sq ft KL"],
     eyebrow: "Free budget tool",
-    intro: `Estimate full renovation budget per sq ft. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does renovation budget calculator cost in KL and Selangor?",
-    directAnswer: `Estimate full renovation budget per sq ft. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate full renovation budget per sq ft. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does renovation budget calculator cost?",
+    directAnswer: `Estimate full renovation budget per sq ft. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Renovation Budget Calculator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Renovation Budget Calculator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/hero-renovation.svg",
     heroAlt: "Renovation budget",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1886,10 +1886,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Renovation Budget Calculator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Renovation Budget Calculator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Renovation Budget Calculator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Renovation Budget Calculator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Renovation Budget Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Renovation Budget Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Renovation Budget Calculator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Renovation Budget Calculator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1918,20 +1918,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "room-renovation-estimator",
     name: "Room Renovation Estimator",
     heading: "Room Renovation Estimator",
-    metaTitle: "Room Renovation Cost Estimator KL",
+    metaTitle: "Room Renovation Cost Estimator",
     metaDesc: "Free room renovation cost estimator.",
     keywords: ["room renovation cost Malaysia"],
     eyebrow: "Free estimator",
-    intro: `Estimate per-room renovation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does room renovation estimator cost in KL and Selangor?",
-    directAnswer: `Estimate per-room renovation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate per-room renovation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does room renovation estimator cost?",
+    directAnswer: `Estimate per-room renovation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Room Renovation Estimator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Room Renovation Estimator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/hero-renovation.svg",
     heroAlt: "Room renovation",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1941,10 +1941,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Room Renovation Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Room Renovation Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Room Renovation Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Room Renovation Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Room Renovation Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Room Renovation Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Room Renovation Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Room Renovation Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -1973,20 +1973,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "kitchen-renovation-estimator",
     name: "Kitchen Renovation Estimator",
     heading: "Kitchen Renovation Estimator",
-    metaTitle: "Kitchen Renovation Cost Estimator KL",
+    metaTitle: "Kitchen Renovation Cost Estimator",
     metaDesc: "Free kitchen renovation cost estimator.",
     keywords: ["kitchen renovation cost Malaysia","kitchen cabinet price KL"],
     eyebrow: "Free estimator",
-    intro: `Estimate kitchen renovation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does kitchen renovation estimator cost in KL and Selangor?",
-    directAnswer: `Estimate kitchen renovation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate kitchen renovation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does kitchen renovation estimator cost?",
+    directAnswer: `Estimate kitchen renovation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Kitchen Renovation Estimator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Kitchen Renovation Estimator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/hero-renovation.svg",
     heroAlt: "Kitchen renovation",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -1996,10 +1996,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Kitchen Renovation Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Kitchen Renovation Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Kitchen Renovation Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Kitchen Renovation Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Kitchen Renovation Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Kitchen Renovation Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Kitchen Renovation Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Kitchen Renovation Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -2028,20 +2028,20 @@ export const toolsContent: Record<string, ToolContent> = {
     slug: "bathroom-renovation-estimator",
     name: "Bathroom Renovation Estimator",
     heading: "Bathroom Renovation Estimator",
-    metaTitle: "Bathroom Renovation Cost Estimator KL",
+    metaTitle: "Bathroom Renovation Cost Estimator",
     metaDesc: "Free bathroom renovation cost estimator.",
     keywords: ["bathroom renovation cost Malaysia"],
     eyebrow: "Free estimator",
-    intro: `Estimate bathroom renovation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} KL & Selangor rates.`,
-    directQuestion: "How much does bathroom renovation estimator cost in KL and Selangor?",
-    directAnswer: `Estimate bathroom renovation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates for KL & Selangor. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
+    intro: `Estimate bathroom renovation cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
+    directQuestion: "How much does bathroom renovation estimator cost?",
+    directAnswer: `Estimate bathroom renovation cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
     trilingualMs: "Bathroom Renovation Estimator — anggaran segera untuk KL & Selangor.",
     trilingualZh: "Bathroom Renovation Estimator——吉隆坡与雪兰莪即时估价工具。",
     heroImage: "/hero-renovation.svg",
     heroAlt: "Bathroom renovation",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 150" },
+      { label: "From", value: "RM 280" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
@@ -2051,10 +2051,10 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
     ],
     priceTable: [
-      { scope: "Bathroom Renovation Estimator — Standard", rate: "From RM 150", note: "Standard scope" },
-      { scope: "Bathroom Renovation Estimator — Premium", rate: "From RM 350", note: "Premium scope with extras" },
-      { scope: "Bathroom Renovation Estimator — Materials", rate: "From RM 80 / unit", note: "Material cost" },
-      { scope: "Bathroom Renovation Estimator — Labour", rate: "From RM 120", note: "Labour only" }
+      { scope: "Bathroom Renovation Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
+      { scope: "Bathroom Renovation Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
+      { scope: "Bathroom Renovation Estimator — Materials", rate: "From RM 280", note: "Material cost" },
+      { scope: "Bathroom Renovation Estimator — Labour", rate: "From RM 280", note: "Labour only" }
     ],
     priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
     faqs: [
@@ -2084,14 +2084,14 @@ export const toolsContent: Record<string, ToolContent> = {
   "aircon-installation-cost": {
     slug: "aircon-installation-cost",
     name: "Aircon Installation Cost Calculator",
-    heading: "Aircon Installation Cost Calculator for KL & Selangor",
-    metaTitle: "Aircon Installation Cost Calculator KL",
-    metaDesc: "Free aircon installation cost calculator for KL & Selangor. Wall-mounted from RM 259, cassette from RM 377. Installation only — unit not included.",
+    heading: "Aircon Installation Cost Calculator for",
+    metaTitle: "Aircon Installation Cost Calculator",
+    metaDesc: "Free aircon installation cost calculator. Wall-mounted from RM 259, cassette from RM 377. Installation only — unit not included.",
     keywords: ["aircon installation cost Malaysia", "aircond installation price KL", "aircon install Selangor"],
     eyebrow: "Free instant estimator",
-    intro: "One page, no next buttons. Pick the unit type and horsepower, add extra copper if needed — the installation price appears instantly from our published KL & Selangor rates.",
-    directQuestion: "How much does aircon installation cost in KL and Selangor?",
-    directAnswer: "Aircon installation in KL & Selangor starts from RM 259 for a 1.0–1.5 HP wall-mounted unit, up to RM 584 for a 5.0 HP unit. Ceiling cassette installation starts from RM 377 and window units from RM 259. The price is installation only — the aircon unit is not included. Every installation includes 7 ft of copper pipe, insulation, electrical wiring, drain pipe, bracket, vacuum pump commissioning and a run/cooling test.",
+    intro: "One page, no next buttons. Pick the unit type and horsepower, add extra copper if needed — the installation price appears instantly from our published rates.",
+    directQuestion: "How much does aircon installation cost?",
+    directAnswer: "Aircon installation starts from RM 259 for a 1.0–1.5 HP wall-mounted unit, up to RM 584 for a 5.0 HP unit. Ceiling cassette installation starts from RM 377 and window units from RM 259. The price is installation only — the aircon unit is not included. Every installation includes 7 ft of copper pipe, insulation, electrical wiring, drain pipe, bracket, vacuum pump commissioning and a run/cooling test.",
     trilingualMs: "Kalkulator kos pemasangan aircond untuk KL & Selangor — pilih jenis unit dan HP untuk anggaran segera.",
     trilingualZh: "空调安装费用计算器，适用于吉隆坡与雪兰莪——选择机型与匹数即可获得即时估价。",
     heroImage: "/hero-aircon.svg",
@@ -2132,13 +2132,13 @@ export const toolsContent: Record<string, ToolContent> = {
   "aircon-gas-topup-cost": {
     slug: "aircon-gas-topup-cost",
     name: "Aircon Gas Top-Up Cost Calculator",
-    heading: "Aircon Gas Top-Up Cost Calculator for KL & Selangor",
-    metaTitle: "Aircon Gas Top-Up Cost Calculator KL",
+    heading: "Aircon Gas Top-Up Cost Calculator for",
+    metaTitle: "Aircon Gas Top-Up Cost Calculator",
     metaDesc: "Free aircon gas top-up calculator. R22 RM 2.50/PSI, R410A and R32 RM 3.00/PSI. Leak check included. Charged on actual PSI required.",
     keywords: ["aircon gas top up price Malaysia", "aircond gas refill KL", "R32 gas price Selangor"],
     eyebrow: "Free instant estimator",
     intro: "Pick your refrigerant, enter the PSI required and include the leak check — the gas top-up cost appears instantly.",
-    directQuestion: "How much does aircon gas top-up cost in Malaysia?",
+    directQuestion: "How much does aircon gas top-up cost?",
     directAnswer: "Aircon gas top-up is charged per PSI: R22 is RM 2.50/PSI, while R410A and R32 are RM 3.00/PSI. A structural leak check starts from RM 114 and is included. Gas top-up is charged on the actual PSI required after the technician inspects on site.",
     trilingualMs: "Kalkulator kos top-up gas aircond — R22 RM 2.50/PSI, R410A dan R32 RM 3.00/PSI.",
     trilingualZh: "空调加雪种费用计算器——R22 每 PSI RM 2.50，R410A 与 R32 每 PSI RM 3.00。",
@@ -2273,13 +2273,13 @@ export const toolsContent: Record<string, ToolContent> = {
   "aircon-electricity-cost": {
     slug: "aircon-electricity-cost",
     name: "Aircon Electricity Cost Calculator",
-    heading: "Aircon Electricity Cost Calculator for Malaysia",
-    metaTitle: "Aircon Electricity Cost Calculator Malaysia",
+    heading: "Aircon Electricity Cost Calculator for",
+    metaTitle: "Aircon Electricity Cost Calculator",
     metaDesc: "Free aircon electricity cost calculator. Enter horsepower and daily hours to estimate your monthly aircon running cost at RM 0.50/kWh.",
     keywords: ["aircon electricity cost Malaysia", "aircond running cost KL", "aircon monthly bill"],
     eyebrow: "Free instant estimator",
     intro: "Enter your aircon horsepower and daily hours — see the estimated monthly electricity cost instantly.",
-    directQuestion: "How much does it cost to run an aircon in Malaysia?",
+    directQuestion: "How much does it cost to run an aircon?",
     directAnswer: "A 1.5 HP aircon draws about 1.1 kW. Running it 8 hours a day at RM 0.50/kWh costs roughly RM 132 per month. Larger units and longer run times scale the figure up.",
     trilingualMs: "Kalkulator kos elektrik aircond — anggaran bil bulanan berdasarkan HP dan jam penggunaan.",
     trilingualZh: "空调电费计算器——按匹数与每日小时数估算每月电费。",
@@ -2422,22 +2422,22 @@ const TOOL_META_DESCRIPTION_OVERRIDES: Record<string, string> = {
   "paint-quantity-estimator": "Calculate paint litres for Malaysian rooms from wall dimensions, openings, number of coats and coverage. Includes a practical allowance before you buy.",
   "wall-area-calculator": "Calculate wall area in square feet from room length, width and height, with doors and windows deducted. Useful for paint, skim coat and wallpaper planning.",
   "ceiling-area-calculator": "Calculate ceiling area in square feet from room dimensions, then use the result to plan plaster ceiling, skim coat, painting or replacement quantities.",
-  "ceiling-replacement-cost": "Estimate ceiling replacement cost in KL & Selangor by area, board type, damage and access. Compare labour, materials and likely project range instantly.",
-  "pipe-leak-estimator": "Estimate pipe-leak repair cost from the leak location, severity, pipe access and affected fixtures. See likely urgency and a KL & Selangor price range.",
+  "ceiling-replacement-cost": "Estimate ceiling replacement cost by area, board type, damage and access. Compare labour, materials and likely project range instantly.",
+  "pipe-leak-estimator": "Estimate pipe-leak repair cost from the leak location, severity, pipe access and affected fixtures. See likely urgency and a price range.",
   "water-pressure-troubleshooter": "Troubleshoot low or unstable water pressure by symptom, affected outlets, property type and water source. Get likely causes and the next practical check.",
-  "pipe-replacement-cost": "Estimate water-pipe replacement cost from pipe length, material, route and access. Review labour, materials and a practical KL & Selangor budget range.",
+  "pipe-replacement-cost": "Estimate water-pipe replacement cost from pipe length, material, route and access. Review labour, materials and a practical budget range.",
   "waterproofing-cost-calculator": "Estimate waterproofing cost for a roof, bathroom, balcony or wall from area, system and condition. Compare scope and price range before requesting a quote.",
   "roof-area-calculator": "Calculate approximate roof surface area from building length, width, roof type and slope factor. Use the result for coating, tile and repair planning.",
   "bathroom-waterproofing-estimator": "Estimate bathroom waterproofing cost from floor area, leak symptoms and repair method. Compare no-hack treatment with full removal and reinstatement.",
   "balcony-waterproofing-estimator": "Estimate balcony waterproofing cost from deck area, existing finish, leak signs and selected system. Includes likely preparation and reinstatement range.",
-  "electrical-installation-cost": "Estimate electrical installation cost by socket, lighting, appliance point and wiring quantity. Review point counts and a KL & Selangor budget range.",
+  "electrical-installation-cost": "Estimate electrical installation cost by socket, lighting, appliance point and wiring quantity. Review point counts and a budget range.",
   "socket-quantity-calculator": "Plan how many power sockets a room may need from its use, size and appliance load. Organise general and dedicated points before discussing wiring work.",
   "lighting-installation-calculator": "Estimate lighting installation quantity and cost from room size, fitting type and number of points. Compare downlights and other common lighting layouts.",
   "ceiling-fan-installation-estimator": "Estimate ceiling-fan installation cost from fan quantity, ceiling type, point readiness and access. Identify when a new point or support may be needed.",
   "handyman-cost-estimator": "Estimate handyman labour for mounting, repairs and odd jobs from task type, quantity, complexity and access. Build a clearer multi-task request before booking.",
-  "furniture-assembly-estimator": "Estimate furniture assembly cost by item type, size and quantity, including common flat-pack wardrobes, beds, desks and cabinets in KL & Selangor.",
+  "furniture-assembly-estimator": "Estimate furniture assembly cost by item type, size and quantity, including common flat-pack wardrobes, beds, desks and cabinets.",
   "curtain-installation-calculator": "Estimate curtain track or rod installation from opening width, track type, quantity and wall or ceiling fixing. Plan fittings and labour before installation.",
-  "door-installation-cost": "Estimate door installation cost from door type, frame condition, hardware and quantity. Compare labour and material allowances for KL & Selangor homes.",
+  "door-installation-cost": "Estimate door installation cost from door type, frame condition, hardware and quantity. Compare labour and material allowances.",
   "window-replacement-estimator": "Estimate window replacement cost by opening size, frame system, glass choice and panel quantity. Review a practical supply-and-install budget range.",
   "glass-replacement-calculator": "Estimate replacement glass area and cost from pane dimensions, glass type, thickness and quantity. Useful for windows, doors and fixed panels.",
   "flooring-area-calculator": "Calculate floor area and material quantity from room dimensions, with an adjustable waste allowance for vinyl, SPC, laminate, tile or other flooring.",

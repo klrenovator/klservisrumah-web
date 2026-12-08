@@ -40,7 +40,7 @@
     "contact": "Hubungi Kami",
     "areas": "Kawasan Servis",
     "problems": "Masalah",
-    "topbar": "Perkhidmatan Rumah Hari Sama di KL & Selangor — Dari RM 5",
+    "topbar": "Perkhidmatan Rumah Hari Sama di KL & Selangor",
     "renovation": "Pengubahsuaian"
   },
   "footer": {
@@ -346,8 +346,8 @@
     "detailsPlaceholder": "Contoh: siling bilik air menitis selepas mandi, kesan kira-kira 1 meter lebar…"
   },
   "pricing": {
-    "pageTitle": "Harga Perkhidmatan Rumah di KL & Selangor",
-    "pageSubtitle": "Harga tetap yang telus untuk semua perkhidmatan rumah di KL & Selangor. Tiada caj tersembunyi, tiada yuran mengejut.",
+    "pageTitle": "Harga Perkhidmatan Rumah",
+    "pageSubtitle": "Harga jelas dan telus untuk perkhidmatan rumah. Tiada caj tersembunyi atau yuran mengejut.",
     "compareHeading": "Bandingkan harga perkhidmatan",
     "compareSubheading": "Harga sebelah-menyebelah untuk perkhidmatan kami yang paling diminta supaya anda boleh bajet sebelum membuat tempahan."
   },
@@ -513,7 +513,7 @@
     "principles": {
       "marketRate": {
         "title": "Harga adil & jujur",
-        "body": "Anda nampak harga sebenar sebelum menelefon. Tidak dinaikkan, bukan juga jalan pintas murah — hanya kadar Lembah Klang yang adil untuk kerja yang betul."
+        "body": "Lihat harga perkhidmatan sebelum menghubungi kami. Kadar dan skop dipaparkan dengan jelas tanpa caj tersembunyi."
       },
       "itemized": {
         "title": "Diperincikan sebelum kerja",
@@ -558,7 +558,7 @@
     "faqs": {
       "0": {
         "q": "Bagaimana anda menetapkan harga?",
-        "a": "Kami mengikut kadar Lembah Klang yang adil. Harga tidak dinaikkan dan tidak dikurangkan. Sebut harga akhir disahkan hanya selepas skop, akses, bahan dan keterdesakan disemak."
+        "a": "Kami menerbitkan harga perkhidmatan dan menerangkan skop, akses, bahan serta keterdesakan yang boleh mempengaruhi sebut harga akhir."
       },
       "1": {
         "q": "Adakah anda mengenakan caj tersembunyi kemudian?",
@@ -675,7 +675,7 @@
     "insuredOps": "Operasi Diinsuranskan",
     "sameDayAvail": "Hari Sama Tersedia",
     "ssmRegistered": "Berdaftar SSM",
-    "pricingHeading": "Senarai harga {name} di KL & Selangor",
+    "pricingHeading": "Senarai harga {name}",
     "pricingSub": "Setiap kadar di bawah diperincikan dan disiarkan di depan. Tiada caj tersembunyi, tiada caj hujung minggu, tiada bayaran pengangkutan.",
     "pricingNote": "Kadar berubah sedikit mengikut ukuran sebenar di tapak, akses yang sukar, atau naik taraf bahan premium. Harga akhir anda disahkan dan diluluskan oleh anda sebelum sebarang kerja bermula.",
     "processHeading": "Bagaimana kami menyiapkan {name} — langkah demi langkah",
@@ -740,7 +740,7 @@
     "pricing": "Harga",
     "warranty": "Jaminan",
     "faqs": "Soalan Lazim",
-    "howMuchCost": "Berapa kos {name} di KL & Selangor?",
+    "howMuchCost": "Berapakah kos {name}?",
     "includedItems": {
       "1": "Pemeriksaan tapak awal dan pengesahan skop",
       "2": "Kerja penyediaan permukaan atau lekapan",
@@ -1319,24 +1319,24 @@
     "servicesCrumb": "Perkhidmatan",
     "costCrumb": "Kos",
     "badge": "Panduan harga 2026",
-    "h1": "Berapakah kos {name} di KL & Selangor?",
-    "metaTitle": "{name} — Harga di KL & Selangor (2026)",
-    "metaDesc": "Berapakah kos {name} di KL & Selangor? Lihat julat harga tersiar, faktor kos, contoh kerja dan pilihan sebut harga WhatsApp.",
+    "h1": "Berapakah kos {name}?",
+    "metaTitle": "{name} — Harga (2026)",
+    "metaDesc": "Berapakah kos {name}? Lihat harga, faktor kos, contoh kerja dan pilihan sebut harga WhatsApp.",
     "directAnswer": {
-      "question": "Berapakah kos {name} di KL & Selangor?",
-      "answer": "{name} di KL & Selangor bermula dari {startPrice}; {scopeCount} kadar tersiar di bawah dikira mengikut {unitBasis}. Setiap angka disahkan secara bertulis sebelum kerja bermula, manakala akses, bahan serta keadaan tapak menentukan jumlah akhir — buka penganggar {name} untuk anggaran segera, kemudian hantar gambar dan ukuran untuk sebut harga tetap bertulis.",
-      "answerQuoteOnly": "{name} di KL & Selangor diberi harga mengikut projek: tiada harga mula umum diterbitkan kerana setiap kerja direka dan difabrikasi mengikut tapak. {quoteOnlyCount} skop di bawah dinilai selepas ukuran serta gambar tapak diambil. Hantar lokasi, lukisan atau gambar anda dan kami akan sahkan skop, bahan serta harga secara bertulis sebelum fabrikasi bermula.",
+      "question": "Berapakah kos {name}?",
+      "answer": "{name} bermula dari {startPrice}; {scopeCount} kadar di bawah dikira mengikut {unitBasis}. Akses, bahan serta keadaan tapak boleh mempengaruhi jumlah akhir — gunakan penganggar {name} untuk anggaran segera, kemudian hantar gambar dan ukuran untuk sebut harga tetap bertulis.",
+      "answerQuoteOnly": "{name} diberi harga mengikut projek: tiada harga mula umum diterbitkan kerana setiap kerja direka mengikut tapak. {quoteOnlyCount} skop di bawah dinilai selepas ukuran serta gambar tapak diambil. Hantar lukisan atau gambar anda dan kami akan sahkan skop, bahan serta harga secara bertulis sebelum kerja bermula.",
       "perUnit": "{unit}",
       "unitSeparator": ", ",
       "pill1": "Senarai kadar tersiar",
       "pill2": "Sebut harga tetap bertulis",
       "pill3": "Tiada caj tersembunyi"
     },
-    "intro": "Gunakan panduan ini untuk memahami harga adil Lembah Klang sebelum meminta sebut harga tetap. Kos akhir bergantung pada ukuran, akses, bahan dan keadaan sebenar di tapak.",
+    "intro": "Gunakan panduan ini untuk melihat harga {name} dan memahami faktor yang mempengaruhi sebut harga akhir.",
     "tableCaption": "Julat harga {name}",
     "scope": "Skop",
-    "publishedRate": "Kadar tersiar kami",
-    "typicalRange": "Julat tempatan biasa",
+    "publishedRate": "Kadar",
+    "typicalRange": "Julat biasa",
     "notes": "Nota",
     "confirmedAfterScope": "Disahkan selepas skop",
     "factorsEyebrow": "Faktor kos",
@@ -1355,10 +1355,10 @@
       "painting": {
         "0": {
           "label": "Mengecat bilik dalaman",
-          "publishedRate": "Dari RM 450 / bilik",
+          "publishedRate": "Dari RM 650 / bilik",
           "unit": "bilik / kaki persegi",
           "range": "RM 300–RM 900 / bilik atau RM 1.50–RM 6.80 / kaki persegi",
-          "note": "Julat biasa Lembah Klang 2026 untuk mengecat bilik; sebut harga akhir bergantung pada pembaikan dinding, ketinggian siling, gred cat dan skop perlindungan."
+          "note": "Sebut harga akhir bergantung pada pembaikan dinding, ketinggian siling, gred cat dan skop perlindungan."
         },
         "1": {
           "label": "Mengecat luar rumah",
@@ -1371,7 +1371,7 @@
       "plumbing": {
         "0": {
           "label": "Pembaikan paip kecil",
-          "publishedRate": "Dari RM 280",
+          "publishedRate": "Dari RM 380",
           "unit": "tugas",
           "range": "RM 80–RM 500 bergantung pada kerumitan pembaikan",
           "note": "Sesuai untuk kerja paip air, injap, singki, paip kecil dan pemeriksaan masalah biasa."
@@ -1381,29 +1381,29 @@
           "publishedRate": "Dari RM 180",
           "unit": "tugas",
           "range": "RM 150–RM 500 bergantung pada kedalaman sumbatan",
-          "note": "Selaras dengan kadar tempatan untuk saliran dan tandas tersumbat; kes saliran utama yang berat disebut harga berasingan."
+          "note": "Kes saliran utama yang berat disebut harga berasingan."
         }
       },
       "ceiling": {
         "0": {
           "label": "Pembaikan siling plaster",
-          "publishedRate": "Dari RM 220",
+          "publishedRate": "Dari RM 450",
           "unit": "tugas / kawasan",
           "range": "RM 180–RM 1,500+ bergantung pada kerosakan papan dan rangka",
           "note": "Pembaikan tampalan kecil bermula pada skop lawatan standard; penggantian lebih besar dikira mengikut kawasan yang diukur."
         },
         "1": {
           "label": "Pemasangan siling plaster",
-          "publishedRate": "Dari RM 10 / kaki persegi",
+          "publishedRate": "Dari RM 14 / kaki persegi",
           "unit": "kaki persegi",
           "range": "RM 6–RM 15 / kaki persegi bergantung pada reka bentuk",
-          "note": "Dalam julat biasa Lembah Klang untuk siling gypsum rata; reka bentuk L-box dan bertingkat kos lebih tinggi."
+          "note": "Reka bentuk L-box dan bertingkat berbeza daripada siling gypsum rata."
         }
       },
       "waterproofing": {
         "0": {
           "label": "Suntikan PU grouting",
-          "publishedRate": "Dari RM 300 / titik",
+          "publishedRate": "Dari RM 380 / titik",
           "unit": "titik suntikan",
           "range": "RM 80–RM 350 / titik bergantung pada tahap kebocoran",
           "note": "Julat biasa untuk kebocoran papak konkrit aktif apabila bilangan titik dan akses berbeza."
@@ -1426,7 +1426,7 @@
         },
         "1": {
           "label": "Pemasangan TV di dinding",
-          "publishedRate": "Dari RM 150",
+          "publishedRate": "Dari RM 280",
           "unit": "tugas",
           "range": "RM 80–RM 300+ bergantung pada saiz TV dan jenis dinding",
           "note": "Sebut harga berubah mengikut saiz TV, jenis bracket, bahan dinding, trunking kabel dan keperluan anchor."
@@ -1493,15 +1493,15 @@
     "rateBookEyebrow": "Kadar tersiar",
     "rateBookHeading": "Senarai harga {name}",
     "rateBookSub": "Setiap angka dalam jadual ini ialah kadar tersiar yang sama digunakan oleh kalkulator dan sebut harga bertulis kami — satu buku kadar, tiga permukaan, tiada percanggahan.",
-    "marketEyebrow": "Kontekst pasaran",
-    "marketHeading": "Harga biasa {name} di KL & Selangor",
-    "marketSub": "Julat asas yang disahkan, dikemas kini terakhir {reviewed}. Sebut harga akhir anda disahkan selepas skop dan lawatan tapak.",
-    "noMarketRange": "Kami tidak menerbitkan purata pasaran pihak ketiga untuk {name}. Setiap angka di atas ialah kadar sebenar yang kami kenakan dan sahkan secara bertulis sebelum kerja bermula.",
+    "marketEyebrow": "Butiran harga",
+    "marketHeading": "Butiran harga {name}",
+    "marketSub": "Kadar di bawah untuk rujukan; skop dan jumlah akhir bergantung pada kerja.",
+    "noMarketRange": "Kadar dipaparkan di atas. Kos akhir bergantung pada skop, akses, bahan dan keadaan tapak.",
     "methodEyebrow": "Cara kami menetapkan harga",
     "methodHeading": "Dari mana harga {name} ini datang",
     "method1": "Satu buku kadar. Jadual di atas, kalkulator segera dan sebut harga bertulis semuanya membaca kadar tersiar yang sama, jadi harga yang anda lihat di sini ialah harga yang anda akan ditanya.",
     "method2": "Tersiar, bukan iklan. Kami menerbitkan harga sebenar paling rendah yang kami kenakan bagi setiap skop. Jika kerja memerlukan ukuran di tapak, kami nyatakan begitu daripada mencipta angka.",
-    "method3": "Piawaian adil Lembah Klang. Julat di sebelah kadar kami menunjukkan kos biasa kerja yang sama di kawasan ini, supaya anda boleh menilai sebut harga berbanding harga pasaran sebenar.",
+    "method3": "Kadar dipaparkan bersama skop dan unit berkaitan. Sahkan butiran kerja akhir sebelum membuat tempahan.",
     "method4": "Tiada yuran tersembunyi. Jika keadaan tapak menambah kerja, kami terangkan dan dapatkan persetujuan anda dahulu — sebut harga bertulis tidak pernah berubah di belakang anda.",
     "measureEyebrow": "Dapatkan sebut harga yang tepat",
     "measureHeading": "Apa yang perlu diukur sebelum anda menghubungi",
@@ -1523,8 +1523,8 @@
         "a": "{name} bermula dari {startPrice}. Kos akhir bergantung pada ukuran, akses, bahan dan keadaan sebenar di tapak."
       },
       "1": {
-        "q": "Adakah harga anda adil untuk KL & Selangor?",
-        "a": "Ya. Harga KL Servis Rumah adalah piawaian adil Lembah Klang: tidak melambung, tidak terlalu murah, dan disahkan sebelum kerja bermula."
+        "q": "Bagaimanakah harga akhir ditentukan?",
+        "a": "Sebut harga akhir bergantung pada skop, akses, bahan dan keadaan tapak yang disahkan."
       },
       "2": {
         "q": "Boleh saya minta sebut harga dari foto?",

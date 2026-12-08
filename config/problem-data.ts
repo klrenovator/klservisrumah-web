@@ -44,7 +44,7 @@ export const problemPages: ProblemDetail[] = [
       { q: "Can I paint directly over peeling paint?", a: "No. Loose paint must be scraped and sanded first, otherwise the new coat will peel with the old layer." },
       { q: "Does peeling paint mean there is a leak?", a: "Sometimes. Peeling near bathrooms, ceilings, or exterior walls often points to moisture intrusion that should be checked before repainting." },
       { q: "What paint should I use after repairs?", a: "Use a proper sealer first, then a quality washable or exterior weatherproof topcoat that suits the wall location." },
-      { q: "How much does peeling paint repair cost in KL?", a: "Small patching starts from around RM150, while full room repainting with preparation is usually quoted from RM400 per room." }
+ { q: "How much does peeling paint repair cost ?", a: "Small patching starts from around RM150, while full room repainting with preparation is usually quoted from RM650 per room." }
     ],
     overview: "Peeling paint in a Malaysian home is the wall telling you the bond has failed — and in a hot, humid climate the failure has a short list of causes. Moisture trapped behind the wall pushes the paint off from the back; a weak or missing sealer means the topcoat never properly bonded to the plaster in the first place; chalky old paint that was not sanded down gives the new coat nothing to grip; and hairline cracks let monsoon rain work its way behind the film. The pattern tells you which one: peeling near a bathroom or the ceiling points at moisture, uniform flaking points at the paint system, and patchy peeling after a DIY repaint points at preparation. The fix is always the same sequence — scrape to a firm edge, treat the moisture, seal, and repaint — and skipping the scrape is why the problem comes back on schedule.",
     diyChecks: [
@@ -59,7 +59,7 @@ export const problemPages: ProblemDetail[] = [
       "Use a washable, moisture-tolerant emulsion in humid rooms and a weatherproof system outside",
       "Fix the moisture source — leak, condensation, or seepage — in the same job as the repaint, not after",
     ],
-    costDetail: "Patching a localised peel — scrape, sealer, and two coats — starts around RM150. A full room with proper preparation (scrape, sand, sealer, primer, and two topcoats) is typically quoted from RM400 per room, and the price moves with wall condition, ceiling height, and whether a moisture repair is included. We check the wall for moisture before quoting, because repainting over an active leak just moves the problem to next season. The work carries the standard warranty."
+    costDetail: "Patching a localised peel — scrape, sealer, and two coats — starts around RM150. A full room with proper preparation (scrape, sand, sealer, primer, and two topcoats) is typically quoted from RM650 per room, and the price moves with wall condition, ceiling height, and whether a moisture repair is included. We check the wall for moisture before quoting, because repainting over an active leak just moves the problem to next season. The work carries the standard warranty."
   },
   {
     slug: "faded-exterior-paint-malaysia",
@@ -90,7 +90,7 @@ export const problemPages: ProblemDetail[] = [
       "Trim trees and vines that hold moisture against west-facing walls",
       "Fix any exterior crack or leaking point within the year — water and UV working together age the wall twice as fast",
     ],
-    costDetail: "A full-house exterior repaint in the Klang Valley runs RM1,800–RM8,000+ depending on house size, storeys, and whether scaffolding or a boom lift is needed; the work includes pressure washing, crack treatment, an alkali-resistant sealer, and two weatherproof topcoats. West-facing or heavily chalked elevations may need extra preparation, which we quote on inspection. We use reputable weatherproof systems and the paint is applied under the correct humidity and drying windows; workmanship and the paint film are covered under the standard warranty."
+ costDetail: "A full-house exterior repaint runs RM1,800–RM8,000+ depending on house size, storeys, and whether scaffolding or a boom lift is needed; the work includes pressure washing, crack treatment, an alkali-resistant sealer, and two weatherproof topcoats. West-facing or heavily chalked elevations may need extra preparation, which we quote on inspection. We use reputable weatherproof systems and the paint is applied under the correct humidity and drying windows; workmanship and the paint film are covered under the standard warranty."
   },
   {
     slug: "damp-walls-paint-bubbling",
@@ -121,7 +121,7 @@ export const problemPages: ProblemDetail[] = [
       "Use a breathable, moisture-tolerant primer on walls with a history of damp",
       "Check the wall with a moisture meter before any repaint if the same area has bubbled twice",
     ],
-    costDetail: "Diagnosis with moisture readings starts around RM150–RM300. Sealing a single source (grout, crack, or silicone line) plus plaster repair and repainting of the affected wall runs RM600–RM1,500, while a full leak-source repair involving a bathroom or balcony membrane sits at RM1,500–RM2,500+. We always confirm the source with readings before quoting, because painting over an active leak just moves the problem to next season. Workmanship is covered by the standard warranty."
+    costDetail: "A professional leak-detection visit with moisture mapping starts at RM300 and can reach RM800 for complex hidden or multi-source cases using acoustic or thermal checks. Sealing a single source (grout, crack, or silicone line) plus plaster repair and repainting of the affected wall runs RM600–RM1,500, while a full leak-source repair involving a bathroom or balcony membrane sits at RM1,500–RM2,500+. We confirm the source before quoting, because painting over an active leak only moves the problem to next season. Workmanship is covered by the standard warranty."
   },
   {
     slug: "ceiling-mold-stains",
@@ -139,7 +139,7 @@ export const problemPages: ProblemDetail[] = [
       { q: "Do I need a plumber or ceiling contractor?", a: "If the source is plumbing, fix the leak first; then repair or replace the affected plaster ceiling." },
       { q: "How fast can ceiling repairs be done?", a: "Small board replacements can often be completed in one visit after the leak source is controlled." }
     ],
-    overview: "Mold on a ceiling is the visible end of a moisture story that started somewhere above. The brown rings and black spotting form when warm, humid Malaysian air meets a wet plasterboard surface — after a bathroom leak on the floor above, an aircon drain that has been quietly weeping into the ceiling for months, or a roof or balcony seepage that only shows up in the monsoon. The stain itself is cosmetic; the real risk is the board going soft. Once a plasterboard has soaked long enough to sag or feel mushy under a fingernail, no amount of anti-mould paint saves it — that board has to come out.",
+ overview: "Mold on a ceiling is the visible end of a moisture story that started somewhere above. The brown rings and black spotting form when warm, humid air meets a wet plasterboard surface — after a bathroom leak on the floor above, an aircon drain that has been quietly weeping into the ceiling for months, or a roof or balcony seepage that only shows up in the monsoon. The stain itself is cosmetic; the real risk is the board going soft. Once a plasterboard has soaked long enough to sag or feel mushy under a fingernail, no amount of anti-mould paint saves it — that board has to come out.",
     diyChecks: [
       "Press the stained area gently with a pencil tip or fingernail — firm and dry means repaint-able, soft means replace",
       "Trace the likely source: is there a bathroom, aircon unit, or external wall directly above the stain?",
@@ -170,7 +170,7 @@ export const problemPages: ProblemDetail[] = [
       { q: "Is burst pipe service available same day?", a: "Yes, emergency plumbing requests are prioritized based on technician availability and location." },
       { q: "Will the quote be confirmed first?", a: "Yes. After inspection, the technician explains the scope and confirms pricing before permanent repair starts where possible." }
     ],
-    overview: "A burst pipe is the plumbing equivalent of a house fire: the damage multiplies every minute the water runs, and the second biggest cost after the pipe itself is usually the water damage it causes to the floor, the ceiling below, and the neighbour. In older KL and Selangor homes the usual culprits are corroded galvanized joints that finally give under pressure, fittings that were glued rather than threaded, a pressure surge from the mains, or — in renovation season — a drill that finds a concealed pipe. The response order is fixed: stop the water first, protect the electrics second, and only then start on the pipe. Doing it in that order is what keeps a RM200 pipe repair from becoming a RM2,000 water-damage claim.",
+ overview: "A burst pipe is the plumbing equivalent of a house fire: the damage multiplies every minute the water runs, and the second biggest cost after the pipe itself is usually the water damage it causes to the floor, the ceiling below, and the neighbour. In older the usual culprits are corroded galvanized joints that finally give under pressure, fittings that were glued rather than threaded, a pressure surge from the mains, or — in renovation season — a drill that finds a concealed pipe. The response order is fixed: stop the water first, protect the electrics second, and only then start on the pipe. Doing it in that order is what keeps a RM200 pipe repair from becoming a RM2,000 water-damage claim.",
     diyChecks: [
       "Find and turn off the main water valve (usually at the meter) before anything else — even if you cannot see the burst",
       "Switch off power to any socket or appliance standing in water at the main DB, not at the socket",
@@ -207,7 +207,7 @@ export const problemPages: ProblemDetail[] = [
     serviceSlug: "plumbing",
     title: "Blocked Drain or Toilet Choke",
     symptom: "Water drains slowly, backs up, smells bad, or toilet water rises after flushing.",
-    costRange: "RM150–RM500+ depending on blockage severity",
+    costRange: "RM380–RM700+ depending on blockage severity and clearing method",
     urgency: "High",
     causes: ["Hair, grease, or soap buildup", "Foreign objects flushed into toilet", "Floor trap sludge", "Main drain obstruction"],
     solutions: ["Stop using affected fixture", "Use proper drain clearing tools", "Remove trap or toilet if required", "Flush and test drainage after clearing"],
@@ -231,7 +231,7 @@ export const problemPages: ProblemDetail[] = [
       "Flush only toilet paper; wet wipes and sanitary items are the most common toilet choke causes",
       "Pour hot water down drains weekly to keep soap film from building up"
     ],
-    costDetail: "Simple fixture clearing with a manual or spring tool starts around RM150. Toilet removal, floor-trap cleaning, or a main-drain obstruction can reach RM500 and above. We confirm the blockage depth and method before starting, and workmanship is covered by the standard warranty."
+    costDetail: "Drain unclogging starts from RM380 for a single fixture. Deeper blockages, toilet removal, or main-drain work can reach RM700 and above. We confirm the blockage depth and method before starting, and workmanship is covered by the standard warranty."
   },
   {
     slug: "water-heater-not-working",
@@ -390,7 +390,7 @@ export const problemPages: ProblemDetail[] = [
       { q: "Is PU injection priced per point?", a: "PU injection is commonly priced per point, with final count based on crack line and leak severity." },
       { q: "Will you repair the damaged ceiling too?", a: "Yes, ceiling board replacement and repainting can be quoted after the leak is stopped." }
     ],
-    overview: "A ceiling that drips under an upstairs bathroom is one of the most stressful — and most expensive-to-misjudge — leaks in a Malaysian home, because the fix ranges from a RM250 trap gasket to a full re-waterproofing that costs five figures. The pattern tells you where on that scale you sit: dripping only after showering points at the floor surface (grout, membrane, or slab); a constant slow drip points at a pipe or trap; and a stain that darkens with the monsoon points at the slab itself. The wrong guess is expensive in both directions — hacking tiles for a pipe leak destroys a good floor, and PU-grouting a failed membrane gives up after the first heavy rain.",
+ overview: "A ceiling that drips under an upstairs bathroom is one of the most stressful — and most expensive-to-misjudge — leaks in a home, because the fix ranges from a RM250 trap gasket to a full re-waterproofing that costs five figures. The pattern tells you where on that scale you sit: dripping only after showering points at the floor surface (grout, membrane, or slab); a constant slow drip points at a pipe or trap; and a stain that darkens with the monsoon points at the slab itself. The wrong guess is expensive in both directions — hacking tiles for a pipe leak destroys a good floor, and PU-grouting a failed membrane gives up after the first heavy rain.",
     diyChecks: [
       "Time the leak: run the upstairs shower for 5 minutes, then watch the lower ceiling for 30 — a direct darkening is a surface/slab leak",
       "Turn off the upstairs water supply and watch: if the drip continues with no water running, the source is likely a pipe or trap, not the floor",
@@ -403,7 +403,7 @@ export const problemPages: ProblemDetail[] = [
       "Service the floor trap and check for weeping joints every 12 months",
       "In condos, report slow-ceiling stains to the JMB early so the leak is diagnosed before it becomes a claim",
     ],
-    costDetail: "Trap or pipe gasket replacements start around RM250–RM500. PU injection into slab cracks is priced per point and typically lands at RM1,500–RM3,500 for a standard bathroom leak, while a no-hack surface coating system suits grout-line seepage in the RM800–RM2,000 band. Full hacking and membrane replacement — the last resort for a completely failed membrane — runs RM4,500–RM9,000 depending on bathroom size and tiling. We diagnose the leak source first and quote the method that actually matches it; the leak-seal work carries the standard warranty, and ceiling repair is quoted separately if needed."
+    costDetail: "Trap or pipe gasket replacements start around RM250–RM500. PU injection into slab cracks is published at RM380 per injection point; the total depends on how many points diagnosis identifies. A localized no-hack surface treatment for grout-line seepage is estimated at RM800–RM2,000; a full-bathroom no-hack waterproofing scope starts at RM1,000. Full hacking and membrane replacement — the last resort for a completely failed membrane — runs RM4,500–RM9,000 depending on bathroom size and tiling. We diagnose the leak source first and quote the method that actually matches it; leak-seal work carries the standard warranty, and ceiling repair is quoted separately if needed."
   },
   {
     slug: "roof-leak-rainy-season",
@@ -534,7 +534,7 @@ export const problemPages: ProblemDetail[] = [
     serviceSlug: "handyman",
     title: "Unsafe TV Wall Mount or Failed Anchors",
     symptom: "TV bracket is loose, wall plugs are pulling out, or TV was mounted on the wrong wall anchor type.",
-    costRange: "RM120–RM450+ depending on TV size, bracket, and wall type",
+    costRange: "RM280–RM450+ depending on TV size, bracket, and wall type",
     urgency: "High",
     causes: ["Wrong anchor for hollow wall", "No stud detection", "Overloaded low-grade bracket", "Poor drilling depth or wall material"],
     solutions: ["Remove unsafe bracket", "Identify wall type and studs", "Use suitable anchors or mount points", "Weight-test and level the installation"],
@@ -558,7 +558,7 @@ export const problemPages: ProblemDetail[] = [
       "Route cables with trunking or concealed channels so they cannot pull on the mount",
       "Re-check the mount yearly — especially after house settling in the first 2–5 years",
     ],
-    costDetail: "A standard wall re-mount with correct anchors for concrete, brick, or reinforced gypsum starts around RM120–RM250; a full-motion or heavy bracket with stud reinforcement on a partition wall runs RM300–RM450+. We identify the wall type, select the correct fixings, weight-test the installation, and level it before handover. Cable concealment is quoted separately where the wall type allows. Typical job time is 45–90 minutes."
+    costDetail: "A standard wall re-mount with correct anchors for concrete, brick, or reinforced gypsum starts around RM280; a full-motion or heavy bracket with stud reinforcement on a partition wall runs RM300–RM450+. We identify the wall type, select the correct fixings, weight-test the installation, and level it before handover. Cable concealment is quoted separately where the wall type allows. Typical job time is 45–90 minutes."
   },
   {
     slug: "stuck-window-lock",
@@ -1422,7 +1422,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "Bolehkah saya mengecat terus di atas cat yang mengelupas?", a: "Tidak. Cat longgar mesti dikikis dan diamplas dahulu, jika tidak lapisan baru akan mengelupas bersama lapisan lama." },
         { q: "Adakah cat terkopek bermakna ada kebocoran?", a: "Kadangkala. Pengelupasan berhampiran bilik air, siling, atau dinding luar sering menunjukkan kemasukan lembapan yang perlu diperiksa sebelum mengecat semula." },
         { q: "Cat apa yang perlu saya gunakan selepas pembaikan?", a: "Gunakan penyekat yang betul dahulu, kemudian topcoat boleh dicuci berkualiti atau tahan cuaca eksterior yang sesuai dengan lokasi dinding." },
-        { q: "Berapa kos pembaikan cat terkopek di KL?", a: "Penampalan kecil bermula dari kira-kira RM150, manakala pengecatan semula bilik penuh dengan persediaan biasanya disebut harga dari RM450 setiap bilik." }
+ { q: "Berapa kos pembaikan cat terkopek di ?", a: "Penampalan kecil bermula dari kira-kira RM150, manakala pengecatan semula bilik penuh dengan persediaan biasanya disebut harga dari RM650 setiap bilik." }
       ]
     },
     zh: {
@@ -1436,7 +1436,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "可以直接在剥落的油漆上重新上漆吗？", a: "不可以。必须先刮除并打磨松脱油漆，否则新涂层会随旧层一起剥落。" },
         { q: "油漆剥落是否意味着有漏水？", a: "有时是。浴室、天花板或外墙附近的剥落通常表明有渗水问题，应在重新粉刷前检查。" },
         { q: "修复后应使用什么油漆？", a: "先使用正确的密封底漆，再根据墙面位置使用优质可水洗漆或防风雨室外面漆。" },
-        { q: "在吉隆坡修复剥落油漆需要多少钱？", a: "小面积修补费用约从 RM150 起，包含预备工作的整间房重新粉刷通常从每间房 RM450 起报价。" }
+ { q: "修复剥落油漆需要多少钱？", a: "小面积修补费用约从 RM150 起，包含预备工作的整间房重新粉刷通常从每间房 RM650 起报价。" }
       ]
     }
   },
@@ -1594,7 +1594,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
     ms: {
       title: "Saliran atau Tandas Tersumbat",
       symptom: "Air mengalir perlahan, mengundur, berbau busuk, atau air tandas naik selepas disiram.",
-      costRange: "RM150–RM500+ bergantung kepada keterukan sumbatan",
+      costRange: "RM380–RM700+ bergantung kepada keterukan sumbatan dan kaedah pembersihan",
       causes: ["Pengumpulan rambut, minyak, atau sabun", "Objek asing dimasukkan ke dalam tandas", "Lumpur perangkap lantai", "Halangan saliran utama"],
       solutions: ["Berhenti menggunakan lekapan terjejas", "Gunakan alat pembersihan saliran yang betul", "Tanggalkan perangkap atau tandas jika perlu", "Siram dan uji saliran selepas pembersihan"],
       whenToCall: ["Air mengundur berulang kali", "Beberapa saliran terjejas", "Bau busuk atau kumbahan muncul"],
@@ -1608,7 +1608,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
     zh: {
       title: "排水管或马桶堵塞",
       symptom: "排水缓慢、倒流、发出臭味，或冲厕后马桶水位升高。",
-      costRange: "RM150–RM500+，视堵塞严重程度而定",
+      costRange: "RM380–RM700+，视堵塞严重程度和疏通方式而定",
       causes: ["毛发、油脂或肥皂堆积", "异物冲入马桶", "地漏内污泥堆积", "主排水管堵塞"],
       solutions: ["停止使用受影响的洁具", "使用适当的排水疏通工具", "必要时拆除存水弯或马桶", "疏通后冲水测试排水"],
       whenToCall: ["水反复倒流", "多个排水管受影响", "出现异味或污水"],
@@ -1924,7 +1924,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
     ms: {
       title: "Pemasangan Dinding TV Tidak Selamat atau Sauh Gagal",
       symptom: "Braket TV longgar, plag dinding tertanggal, atau TV dipasang pada jenis sauh dinding yang salah.",
-      costRange: "RM120–RM450+ bergantung kepada saiz TV, braket, dan jenis dinding",
+      costRange: "RM280–RM450+ bergantung kepada saiz TV, braket, dan jenis dinding",
       causes: ["Sauh salah untuk dinding berongga", "Tiada pengesanan stud", "Braket gred rendah beban berlebihan", "Kedalaman gerudi atau bahan dinding lemah"],
       solutions: ["Tanggalkan braket tidak selamat", "Kenal pasti jenis dinding dan stud", "Gunakan sauh atau titik pemasangan yang sesuai", "Uji berat dan ratakan pemasangan"],
       whenToCall: ["Braket bergerak apabila disentuh", "TV berada pada partition gypsum", "TV berada di atas kanak-kanak atau perabot"],
@@ -1938,7 +1938,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
     zh: {
       title: "电视挂墙不安全或锚固件失效",
       symptom: "电视支架松动，墙塞脱落，或电视安装在错误类型的墙壁锚固件上。",
-      costRange: "RM120–RM450+，视电视尺寸、支架和墙壁类型而定",
+      costRange: "RM280–RM450+，视电视尺寸、支架和墙壁类型而定",
       causes: ["空心墙使用了错误的锚固件", "未进行龙骨探测", "劣质支架超负荷", "钻孔深度或墙体材质不当"],
       solutions: ["拆除不安全的支架", "确定墙壁类型和龙骨位置", "使用合适的锚固件或安装点", "承重测试并调平安装"],
       whenToCall: ["支架一碰就晃动", "电视安装在石膏隔墙上", "电视位于儿童或家具上方"],
@@ -2386,7 +2386,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
     },
     zh: {
       title: "白墙发黄 / 变黄",
-      costRange: "RM 400–RM 3,500+，视房间数量和原因而定",
+      costRange: "RM 650–RM 3,500+，视房间数量和原因而定",
       faqs: [
         { q: "我的白墙为什么会这么快变黄？", a: "通常是廉价油漆（抗紫外线性能差）、厨房油烟、香烟烟雾和日晒共同作用的结果。优质丙烯酸漆能保持白色更久。" },
         { q: "可以直接在发黄的斑块上重新刷漆吗？", a: "必须先涂防污底漆——否则污渍会在几周内渗透到新面漆上。" },
@@ -2417,19 +2417,19 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
   "leaking-bathroom": {
     ms: {
       title: "Bilik Air Bocor (Lantai Basah, Dinding Lembap)",
-      costRange: "RM 350–RM 4,500+ bergantung kepada punca kebocoran",
+      costRange: "RM 350–RM 9,000+ bergantung kepada punca dan skop pembaikan",
       faqs: [
         { q: "Perlukah jubin dipecahkan untuk membaiki kebocoran bilik air?", a: "Biasanya tidak. Dalam kebanyakan kes kami boleh menutup kebocoran dari bawah menggunakan grouting PU tekanan tinggi — tanpa merosakkan jubin. Pengecuhan penuh hanya diperlukan apabila membran telah gagal sepenuhnya." },
-        { q: "Berapa kos pembaikan kebocoran bilik air di KL?", a: "Grouting PU dari bawah: RM 350 hingga RM 1,500. Semula silikon: RM 180 hingga RM 350. Ganti membran penuh: RM 3,500 hingga RM 8,500 untuk bilik air standard." },
+ { q: "Berapa kos pembaikan kebocoran bilik air di ?", a: "Grouting PU dari bawah: RM 380 hingga RM 1,500. Semula silikon: RM 180 hingga RM 350. Hacking penuh dan penggantian membran: RM 4,500 hingga RM 9,000 untuk bilik air standard." },
         { q: "Berapa cepat anda boleh hadir untuk kebocoran bilik air yang aktif?", a: "Untuk kebocoran aktif di Lembah Klang kami hantar pada hari yang sama, biasanya tiba dalam 45 hingga 90 minit." }
       ]
     },
     zh: {
       title: "浴室漏水（楼下地面潮湿、墙壁渗水）",
-      costRange: "RM 350–RM 4,500+，视漏水原因而定",
+      costRange: "RM 350–RM 9,000+，视漏水原因与维修范围而定",
       faqs: [
         { q: "修复浴室漏水一定要砸掉瓷砖吗？", a: "通常不需要。大多数情况下我们可以通过高压 PU 注浆从楼下封堵漏水——不损坏瓷砖。只有防水膜完全失效时才需要全面砸砖。" },
-        { q: "在吉隆坡修复浴室漏水要多少钱？", a: "从楼下 PU 注浆：RM 350 至 RM 1,500。重新打硅胶：RM 180 至 RM 350。标准浴室防水膜重做：RM 3,500 至 RM 8,500。" },
+ { q: "修复浴室漏水要多少钱？", a: "从楼下 PU 注浆：RM 380 至 RM 1,500。重新打硅胶：RM 180 至 RM 350。标准浴室全面砸砖并更换防水膜：RM 4,500 至 RM 9,000。" },
         { q: "活跃的浴室漏水多久能上门处理？", a: "巴生谷地区的活跃漏水我们当天派遣，通常在 45 至 90 分钟内到达。" }
       ]
     }
@@ -2457,19 +2457,19 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
   "clogged-drain": {
     ms: {
       title: "Saluran Dapur atau Bilik Air Tersumbat",
-      costRange: "RM 150–RM 700+ bergantung kepada tahap penyumbatan",
+      costRange: "RM 380–RM 700+ bergantung kepada tahap penyumbatan dan kaedah pembersihan",
       faqs: [
         { q: "Adakah cecair kimia pembuka longkang selamat untuk paip?", a: "Bahan kimia kaustik kuat boleh merosakkan sambungan PVC lama dan tidak selamat untuk ruang tertutup. Kami cadangkan pembersihan mekanikal serta rawatan enzim — lebih selamat dan tahan lebih lama." },
-        { q: "Berapa kos untuk membuka longkang dapur?", a: "Ular paip manual: RM 150 hingga RM 250. Jetting tekanan tinggi: RM 350 hingga RM 700 untuk saluran dapur penuh." },
+        { q: "Berapa kos untuk membuka longkang dapur?", a: "Ular paip manual: RM 380 hingga RM 500. Jetting tekanan tinggi: RM 380 hingga RM 700 untuk saluran dapur penuh." },
         { q: "Bagaimana saya boleh mengelakkan penyumbatan dapur pada masa hadapan?", a: "Jangan buang gris masakan ke dalam sinki; gunakan penapis mesh; dan jalankan air panas + rawatan enzim bulanan untuk memastikan saluran bersih." }
       ]
     },
     zh: {
       title: "厨房或浴室下水道堵塞",
-      costRange: "RM 150–RM 700+，视堵塞程度而定",
+      costRange: "RM 380–RM 700+，视堵塞程度和疏通方式而定",
       faqs: [
         { q: "化学管道疏通剂对管道安全吗？", a: "强腐蚀性化学品会损坏老旧的 PVC 接头，在封闭空间也不安全。我们建议机械疏通加酶处理——更安全、效果更持久。" },
-        { q: "疏通厨房下水道要多少钱？", a: "手动管道疏通：RM 150 至 RM 250。高压水射流：整条厨房管道 RM 350 至 RM 700。" },
+        { q: "疏通厨房下水道要多少钱？", a: "手动管道疏通：RM 380 至 RM 500。高压水射流：整条厨房管道 RM 380 至 RM 700。" },
         { q: "如何预防日后厨房堵塞？", a: "切勿将厨房油脂倒入水槽；使用滤网；并每月用热水加酶处理保持管道清洁。" }
       ]
     }
@@ -2480,8 +2480,8 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
       costRange: "RM 150–RM 850+ bergantung kepada penggantian bahagian",
       faqs: [
         { q: "Patutkah saya membaiki atau mengganti tandas lama?", a: "Jika seramik retak, atau anda telah mengganti bahagian berkali-kali dalam 2 tahun terakhir, mengganti keseluruhan set (RM 550 hingga RM 1,800 termasuk pemasangan) biasanya lebih menjimatkan." },
-        { q: "Mengapa tandas saya sentiasa mengalir?", a: "Hampir selalu injap flapper haus atau pengedap injap pengisian. Kedua-duanya pembaikan cepat — RM 150 hingga RM 250 termasuk bahagian." },
-        { q: "Berapa kos pemasangan tandas baru di KL?", a: "Bekalan + pemasangan set flush dwi standard biasanya RM 850 hingga RM 1,800 termasuk menanggalkan unit lama dan pelupusannya." }
+        { q: "Mengapa tandas saya sentiasa mengalir?", a: "Hampir selalu injap flapper haus atau pengedap injap pengisian. Kedua-duanya pembaikan cepat — RM 150 hingga RM 350 termasuk bahagian." },
+ { q: "Berapa kos pemasangan tandas baru di ?", a: "Bekalan + pemasangan set flush dwi standard biasanya RM 850 hingga RM 1,800 termasuk menanggalkan unit lama dan pelupusannya." }
       ]
     },
     zh: {
@@ -2489,8 +2489,8 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
       costRange: "RM 150–RM 850+，视更换部件而定",
       faqs: [
         { q: "老马桶应该维修还是更换？", a: "如果陶瓷开裂，或过去 2 年内多次更换零件，更换整套马桶（含安装 RM 550 至 RM 1,800）通常更划算。" },
-        { q: "为什么马桶一直流水？", a: "几乎都是排水阀垫片或进水阀密封圈磨损。两者都是快速修复——含零件 RM 150 至 RM 250。" },
-        { q: "在吉隆坡安装新马桶要多少钱？", a: "优质双冲水马桶的供应+安装通常在 RM 850 至 RM 1,800，包括拆除旧马桶并处理。" }
+        { q: "为什么马桶一直流水？", a: "几乎都是排水阀垫片或进水阀密封圈磨损。两者都是快速修复——含零件 RM 150 至 RM 350。" },
+ { q: "安装新马桶要多少钱？", a: "优质双冲水马桶的供应+安装通常在 RM 850 至 RM 1,800，包括拆除旧马桶并处理。" }
       ]
     }
   },
@@ -2557,7 +2557,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
   "concrete-slab-crack-leak": {
     ms: {
       title: "Retak Papak Konkrit Bocor Semasa Hujan Lebat",
-      costRange: "RM 650–RM 3,800+ bergantung kepada panjang retakan",
+      costRange: "Suntikan PU RM 380 setiap titik; jumlah bergantung pada bilangan titik dan akses",
       faqs: [
         { q: "Adakah grouting PU pembaikan kekal untuk retak papak?", a: "Busa PU fleksibel dan biasanya bertahan 8 hingga 15 tahun — ia lentur bersama papak supaya tidak retak semula. Kami berikan waranti bertulis sehingga 5 tahun." },
         { q: "Bolehkah anda grouting tanpa akses ke bahagian atas papak?", a: "Ya. Suntikan dilakukan dari bawah, sebab itu grouting PU popular untuk kebocoran antara lantai unit kondominium." },
@@ -2566,7 +2566,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
     },
     zh: {
       title: "混凝土楼板裂缝在暴雨时渗水",
-      costRange: "RM 650–RM 3,800+，视裂缝长度而定",
+      costRange: "PU 注浆每点 RM 380；总价视点数量与施工通道而定",
       faqs: [
         { q: "PU 注浆是楼板裂缝的永久修复吗？", a: "PU 泡沫具有柔性，通常可使用 8 至 15 年——它随楼板伸缩，因此不会再次开裂。我们提供长达 5 年的书面保修。" },
         { q: "不接触楼板顶部也能注浆吗？", a: "可以。注浆从下方进行，因此 PU 注浆非常适合公寓楼层间的渗漏。" },
@@ -2641,7 +2641,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
       faqs: [
         { q: "Adakah RCD yang kerap trip berbahaya?", a: "RCD melindungi anda — jangan sekali-kali pintas. Ia trip kerana kebocoran bumi atau litar pintas sebenar. Dapatkan diagnosis dalam 24 jam." },
         { q: "Bolehkah saya naik taraf kotak DB tanpa pendawaian semula seluruh rumah?", a: "Ya. Kami boleh naik taraf kotak DB, pemutus dan RCD dalam satu hari tanpa pendawaian semula, memberikan perlindungan moden." },
-        { q: "Berapa kos naik taraf kotak DB penuh di KL?", a: "Naik taraf kotak DB biasa dengan pemutus 6 hingga 12 hala, RCD dan pelabelan kemas: RM 850 hingga RM 1,800 dipasang oleh juruelektrik berlesen ST." }
+ { q: "Berapa kos naik taraf kotak DB penuh di ?", a: "Naik taraf kotak DB biasa dengan pemutus 6 hingga 12 hala, RCD dan pelabelan kemas: RM 850 hingga RM 1,800 dipasang oleh juruelektrik berlesen ST." }
       ]
     },
     zh: {
@@ -2650,7 +2650,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
       faqs: [
         { q: "频繁跳闸的 RCD 危险吗？", a: "RCD 是在保护您——切勿绕过它。跳闸是因为存在真实的漏电或短路。请在 24 小时内安排检测。" },
         { q: "不重新布线全屋能升级 DB 电箱吗？", a: "可以。我们能在一天内升级电箱、断路器和 RCD 而无需重新布线，提供现代化保护。" },
-        { q: "在吉隆坡全面升级电箱要多少钱？", a: "典型电箱升级（6 至 12 路断路器、RCD、整齐标识）：由 ST 持牌电工安装 RM 850 至 RM 1,800。" }
+ { q: "全面升级电箱要多少钱？", a: "典型电箱升级（6 至 12 路断路器、RCD、整齐标识）：由 ST 持牌电工安装 RM 850 至 RM 1,800。" }
       ]
     }
   },
@@ -3200,7 +3200,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "Mengapakah jubin lantai tiba-tiba meletup atau meleding di Malaysia?", a: "Cuaca panas dan lembap di Malaysia menyebabkan jubin mengembang. Tanpa jurang pengembangan yang cukup di tepi dinding, tekanan haba menolak jubin ke atas menjauhi lepaan simen yang longgar." },
         { q: "Bolehkah jubin yang meletup digam semula tanpa memecahkan simen lama?", a: "Tidak. Lapisan simen di bawah biasanya sudah lekang atau hancur. Menampal semula tanpa memecahkan lepaan rosak akan menyebabkan jubin meletup kembali." },
         { q: "Bagaimanakah cara mengelakkan jubin meletup semasa kerja ubah suai?", a: "Pastikan ada jurang pengembangan (5–8mm) di sepanjang dinding bawah skirting, gunakan simen pelekat polimer fleksibel, dan sapu simen pelekat 100% penuh di belakang setiap jubin." },
-        { q: "Berapakah kos membaiki jubin meletup di KL dan Selangor?", a: "Pembaikan tompokan kecil bermula dari RM 350 hingga RM 600, manakala kerja memecahkan semula dan memasang jubin baharu untuk ruang tamu luas berkisar antara RM 1,200 hingga RM 2,800+." }
+ { q: "Berapakah kos membaiki jubin meletup?", a: "Pembaikan tompokan kecil bermula dari RM 350 hingga RM 600, manakala kerja memecahkan semula dan memasang jubin baharu untuk ruang tamu luas berkisar antara RM 1,200 hingga RM 2,800+." }
       ]
     },
     zh: {
@@ -3210,7 +3210,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "为什么马来西亚的房屋地砖会突然起拱爆裂？", a: "马来西亚气候炎热潮湿，地砖热胀冷缩。如果铺贴时四周未留足伸缩缝，膨胀应力无处释放就会将脱离基层的地砖向上顶起爆开。" },
         { q: "起拱的地砖可以直接用胶水粘回去而不敲掉旧水泥吗？", a: "不能。地砖下方的原有水泥砂浆通常已粉化空鼓，直接贴胶无法承重，短时间内会再次脱落起拱。" },
         { q: "在装修铺砖时如何防止地砖日后起拱？", a: "在墙边踢脚线下方预留 5–8mm 伸缩缝，使用高弹性聚合物瓷砖胶，并在每块砖背面满刮胶浆以保证 100% 满粘接触。" },
-        { q: "在吉隆坡和雪兰莪修补起拱爆裂地砖要多少钱？", a: "局部小范围修补从 RM 350 至 RM 600 起，若是大面积客厅凿除旧水泥重贴地砖则在 RM 1,200 至 RM 2,800+ 之间。" }
+ { q: "修补起拱爆裂地砖要多少钱？", a: "局部小范围修补从 RM 350 至 RM 600 起，若是大面积客厅凿除旧水泥重贴地砖则在 RM 1,200 至 RM 2,800+ 之间。" }
       ]
     }
   },
@@ -3222,7 +3222,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "Bolehkah lubang pada dinding pemisah gipsum dibaiki tanpa kesan tampalan?", a: "Boleh. Pembaikan profesional menggunakan sokongan kayu di belakang, tampalan gipsum berpemotong kemas, pita jaring gentian, dan skim coat bertingkat yang digosok rata sebelum mengecat semula." },
         { q: "Apakah punca bahagian bawah dinding pemisah gipsum menjadi lembut atau reput?", a: "Mengecop lantai basah secara kerap tanpa skirting kalis air atau resapan air dari bilik mandi menyebabkan air meresap ke dalam teras gipsum dan melembutkannya." },
         { q: "Bolehkah saya menggantung TV atau rak berat pada dinding pemisah gipsum?", a: "Barangan berat mesti diskru terus ke rangka stud besi C atau dipasang dengan papan lapis sokongan di belakang dinding gipsum, bukan diskru pada papan gipsum kosong." },
-        { q: "Berapakah kos membaiki dinding pemisah gipsum di KL & Selangor?", a: "Tampalan lubang kecil bermula dari RM 180–RM 300, manakala penggantian kepingan gipsum besar bersama pengukuhan rangka stud dan cat adalah sekitar RM 450 hingga RM 1,200." }
+ { q: "Berapakah kos membaiki dinding pemisah gipsum di ?", a: "Tampalan lubang kecil bermula dari RM 180–RM 300, manakala penggantian kepingan gipsum besar bersama pengukuhan rangka stud dan cat adalah sekitar RM 450 hingga RM 1,200." }
       ]
     },
     zh: {
@@ -3232,19 +3232,19 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "石膏板隔墙上的破洞修补后能做到完全看不出痕迹吗？", a: "可以。专业补洞会在内部加装木垫板支撑，嵌入匹配石膏板并贴抗裂网带，经过多道羽化批灰打磨和重新刷漆后完全与原墙融合无痕。" },
         { q: "石膏隔断墙底部为什么会受潮发胀或软化？", a: "拖地积水从底部渗入或靠近卫生间受潮，由于石膏芯材吸水，水分会导致石膏板软化粉化发霉。" },
         { q: "修复后的石膏隔墙上可以悬挂电视机或重型挂架吗？", a: "重型物品必须直接固定在金属竖向 C 型龙骨上，或在修补时于石膏板背后预埋多层夹板加固，不能直接挂在单层空心石膏板上。" },
-        { q: "在吉隆坡和雪兰莪修补石膏隔断墙需要多少钱？", a: "门把手撞击的小洞修补从 RM 180–RM 300 起，若涉及大面积换板、龙骨加固及整面墙重新批灰刷漆则在 RM 450 至 RM 1,200 之间。" }
+ { q: "修补石膏隔断墙需要多少钱？", a: "门把手撞击的小洞修补从 RM 180–RM 300 起，若涉及大面积换板、龙骨加固及整面墙重新批灰刷漆则在 RM 450 至 RM 1,200 之间。" }
       ]
     }
   },
   "old-bathroom-plumbing-tiles": {
     ms: {
       title: "Masalah Bilik Mandi Usang, Paip Berkarat & Jubin Lusuh",
-      costRange: "RM 800–RM 8,500+ bergantung kepada pembaikan paip vs ubah suai penuh",
+      costRange: "RM 800–RM 20,000+ bergantung pada skop; kemasan premium atau perubahan susun atur boleh melebihi RM 50,000",
       faqs: [
         { q: "Adakah lebih baik membaiki secara bertampal atau membuat ubah suai penuh bilik mandi lama?", a: "Bagi bilik mandi melebihi 15–20 tahun dengan paip besi lama dan kalis air usang, pembaikan setempat sering menyebabkan kebocoran baru. Ubah suai penuh menyelesaikan isu paip, kalis air, dan kebersihan secara tuntas." },
         { q: "Berapa lamakah tempoh kerja ubah suai penuh bilik mandi di KL?", a: "Ubah suai bilik mandi standard biasanya mengambil masa 7 hingga 12 hari bekerja, merangkumi kerja memecah jubin, pendawaian semula paip, ujian banjir kalis air 3 hari, pemasangan jubin dan mangkuk tandas." },
         { q: "Bolehkah ubah suai bilik mandi dibuat tanpa memecahkan jubin?", a: "Pemasangan jubin lapisan atas boleh dilakukan untuk naik taraf rupa, tetapi jika ada kebocoran paip tersembunyi atau membran kalis air bocor, jubin lama wajib dipecahkan hingga ke papak asal." },
-        { q: "Berapakah anggaran kos ubah suai bilik mandi lama di KL & Selangor?", a: "Penggantian paip dan peralatan sanitari terpilih bermula dari RM 800–RM 2,000, manakala ubah suai penuh dengan kalis air baru, jubin porselin, dan kelengkapan moden berkisar antara RM 4,500 hingga RM 8,500+." }
+ { q: "Berapakah anggaran kos ubah suai bilik mandi lama di ?", a: "Penggantian paip dan peralatan sanitari terpilih bermula dari RM 800–RM 2,000, manakala ubah suai penuh kelas pertengahan dengan hacking, paip baharu, kalis air, jubin dan kelengkapan biasanya RM 12,000 hingga RM 20,000. Kemasan premium atau perubahan susun atur boleh menaikkan jumlah kepada RM 25,000–RM 50,000+." }
       ]
     },
     zh: {
@@ -3254,7 +3254,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "老旧卫生间是局部补漏划算还是全拆整体翻新更彻底？", a: "房龄超过 15–20 年且使用镀锌铁管的老浴室，局部补漏往往治标不治本。全拆重做水管回路与三道防水，能彻底解决隐蔽漏水与卫生异味问题。" },
         { q: "在吉隆坡进行全套卫生间翻新通常需要多长时间？", a: "一套标准的公寓或排屋卫生间翻新一般需要 7 至 12 个工作日，包括打拆旧砖、重排 PPR 水管、72小时闭水试验、重铺防滑地砖及安装洁具。" },
         { q: "老浴室翻新可以不敲旧瓷砖直接覆盖铺贴吗？", a: "如果仅是表面美化且无任何漏水，可以采用微水泥或砖上贴砖；但若存在暗管漏水或防水层失效渗漏楼下，必须彻底敲除至水泥楼板基层重做。" },
-        { q: "吉隆坡与雪兰莪老旧卫生间翻新大概需要多少费用？", a: "局部更换暗管与洁具从 RM 800–RM 2,000 起，若包含全拆敲砖、全套重做防水、全铺地砖墙砖及换新卫浴洁具，整体在 RM 4,500 至 RM 8,500+ 之间。" }
+ { q: "老旧卫生间翻新大概需要多少费用？", a: "局部更换暗管与洁具从 RM 800–RM 2,000 起，中档全套翻新（砸砖、重排水管、重做防水、铺砖及更换洁具）通常 RM 12,000 至 RM 20,000；高档材料或改动布局可升至 RM 25,000–RM 50,000+。" }
       ]
     }
   },
@@ -3266,7 +3266,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "Apakah bahan kabinet bawah sinki terbaik untuk mengelakkan kerosakan air?", a: "Bangkai kabinet aluminium sepenuhnya atau papan lapis gred marin dengan lapisan pelindung kerajang aluminium memberikan ketahanan terbaik terhadap titisan paip pada masa hadapan." },
         { q: "Bolehkah saya menukar bahagian bawah kabinet sinki yang rosak tanpa merombak seluruh dapur?", a: "Boleh. KL Servis Rumah boleh menggantikan kabinet asas sinki secara modular menggunakan aluminium kalis air sambil mengekalkan permukaan table top dan kabinet lain sedia ada." },
         { q: "Adakah kerja ubah suai dapur memerlukan penambahan punca elektrik dan litar pendawaian?", a: "Ya. Dapur lama sering kekurangan punca soket kuasa 15A/20A untuk ketuhar elektrik, periuk induksi, dan mesin basuh pinggan. Penambahan litar mengelakkan DB elektrik daripada kerap trip." },
-        { q: "Berapakah kos membaiki kabinet sinki rosak dan paip bocor di KL?", a: "Pembaikan kebocoran paip sinki dan pengukuhan dasar bermula dari RM 450–RM 900, manakala penggantian kabinet sinki aluminium kalis air berkisar antara RM 1,200 hingga RM 2,800." }
+ { q: "Berapakah kos membaiki kabinet sinki rosak dan paip bocor di ?", a: "Pembaikan kebocoran paip sinki dan pengukuhan dasar bermula dari RM 450–RM 900, manakala penggantian kabinet sinki aluminium kalis air berkisar antara RM 1,200 hingga RM 2,800." }
       ]
     },
     zh: {
@@ -3276,7 +3276,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "厨房水槽下方地柜选用什么材质最防潮防水？", a: "全铝合金柜体或加贴防水铝箔的高密度海洋板是最佳选择，即使下水管产生冷凝水或轻微渗漏也不会吸水发胀腐烂发霉。" },
         { q: "可以只单独更换水槽下方受潮发胀的底柜而不拆除整套橱柜吗？", a: "可以。KL Servis Rumah 支持局部模块化更换，在完整保留现有石英石台面和其余吊柜地柜的前提下，单独拆除换装全铝防水水槽地柜。" },
         { q: "老旧厨房翻新是否需要重新布设大功率电器回路？", a: "是的。老旧厨房插座较少，现代嵌入式烤箱、电磁炉和洗碗机需要独立的 15A/20A 电气回路，重新布线能有效避免使用时频繁跳闸。" },
-        { q: "在吉隆坡修复水槽漏水及更换水槽底柜需要多少钱？", a: "单纯水槽下水管检修与底板加固从 RM 450–RM 900 起，定制安装全新全铝合金防水水槽底柜费用在 RM 1,200 至 RM 2,800 左右。" }
+ { q: "修复水槽漏水及更换水槽底柜需要多少钱？", a: "单纯水槽下水管检修与底板加固从 RM 450–RM 900 起，定制安装全新全铝合金防水水槽底柜费用在 RM 1,200 至 RM 2,800 左右。" }
       ]
     }
   },
@@ -3288,7 +3288,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "Mengapakah lantai konkrit mesti diratakan sebelum memasang lantai SPC atau vinil?", a: "Lantai SPC dan vinil dipasang secara terapung. Jika lantai asal bergelombang atau berbonggol, sambungan klik akan menanggung beban lenturan berterusan lalu patah dan renggang." },
         { q: "Apakah itu simen perata sendiri (self-leveling compound) dan bagaimana ia berfungsi?", a: "Simen self-leveling ialah bancuhan simen polimer cecair yang mengalir mengikut graviti ke kawasan rendah, menghasilkan permukaan kaca yang sangat rata dan sedia untuk pemasangan lantai dalam tempoh 24 jam." },
         { q: "Bolehkah simen self-leveling disapu di atas jubin lama?", a: "Boleh, dengan syarat jubin sedia ada masih kukuh, tidak berongga, dibersihkan daripada gris, dan disapu dengan primer pelekat polimer khas terlebih dahulu." },
-        { q: "Berapakah kos kerja meratakan lantai konkrit di KL & Selangor?", a: "Kerja meratakan simen tampalan biasa bermula dari RM 3.50–RM 5.50 setiap kaki persegi, manakala lepaan self-leveling polimer premium adalah sekitar RM 6.50 hingga RM 12.00 setiap kaki persegi." }
+ { q: "Berapakah kos kerja meratakan lantai konkrit di ?", a: "Kerja meratakan simen tampalan biasa bermula dari RM 3.50–RM 5.50 setiap kaki persegi, manakala lepaan self-leveling polimer premium adalah sekitar RM 6.50 hingga RM 12.00 setiap kaki persegi." }
       ]
     },
     zh: {
@@ -3298,7 +3298,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "为什么在安装 SPC 锁扣地板前必须先做地面自流平找平？", a: "SPC 锁扣地板属于半刚性悬浮铺装。如果基层地面存在凹坑或凸点，踩踏时锁扣接缝会反复承受拉折应力，导致锁扣崩裂开缝甚至地板翘边。" },
         { q: "什么是自流平水泥？它是如何找平地面的？", a: "自流平水泥是一种高流动性聚合物特种砂浆，倒在地面上会借助重力自然流淌填平低洼处，24小时即可固化形成像镜面一样平整高强度的找平基层。" },
         { q: "自流平水泥可以直接倒在旧瓷砖上面找平吗？", a: "可以，前提是原有瓷砖牢固不空鼓、彻底除油除尘，并提前滚涂一层专用环氧或聚合物界面剂以增强粘结附着力。" },
-        { q: "在吉隆坡和雪兰莪做地面找平与自流平施工大概多少钱？", a: "局部水泥薄层找平从每平方英尺 RM 3.50–RM 5.50 起，高品质工业级聚合物自流平施工通常在每平方英尺 RM 6.50 至 RM 12.00 之间。" }
+ { q: "做地面找平与自流平施工大概多少钱？", a: "局部水泥薄层找平从每平方英尺 RM 3.50–RM 5.50 起，高品质工业级聚合物自流平施工通常在每平方英尺 RM 6.50 至 RM 12.00 之间。" }
       ]
     }
   },
@@ -3310,7 +3310,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "Bagaimanakah cara mengenal pasti sama ada retak dinding itu retak biasa atau retak struktur?", a: "Retak kosmetik biasanya halus (<1mm) pada permukaan cat. Retak struktur pula lebih lebar (>3mm), membentuk corak tangga di sepanjang garisan bata, tembus ke belakang, atau menyebabkan pintu sukar dibuka." },
         { q: "Mengapakah sambungan bahagian tambahan dapur sering retak dan berpisah daripada rumah asal?", a: "Bahagian tambahan mempunyai asas konkrit baru yang mengalami kadar enapan tanah berbeza daripada rumah asal. Tanpa besi dowel pengikat yang betul, pergerakan haba dan tanah akan membuka celah pemisah." },
         { q: "Bolehkah dinding bata yang retak dibaiki secara kekal tanpa merobohkan semula?", a: "Boleh. Setelah mendapan tanah stabil, pemasangan bar jahitan keluli tahan karat bersama grouting simen tanpa kecut dapat mengunci struktur bata dengan kukuh sebelum kerja skim coat semula." },
-        { q: "Berapakah kos membaiki retak dinding bata di KL & Selangor?", a: "Kerja menjahit retakan setempat dan lepaan semula bermula dari RM 600–RM 1,200 setiap garisan retak, manakala pengukuhan struktur sambungan besar adalah sekitar RM 2,200 hingga RM 4,500+." }
+ { q: "Berapakah kos membaiki retak dinding bata di ?", a: "Kerja menjahit retakan setempat dan lepaan semula bermula dari RM 600–RM 1,200 setiap garisan retak, manakala pengukuhan struktur sambungan besar adalah sekitar RM 2,200 hingga RM 4,500+." }
       ]
     },
     zh: {
@@ -3320,7 +3320,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "如何准确判断墙面裂缝是表面油漆开裂还是砖墙结构沉降裂缝？", a: "表面油漆裂缝细小（<1mm）且仅在批灰层；结构沉降裂缝通常较宽（>3mm）、沿砖缝呈阶梯状开裂、贯穿墙体甚至导致门窗框受挤压变形卡死。" },
         { q: "为什么厨房或车库扩建部分与主屋接缝处极易出现开裂缝隙？", a: "扩建基础与原主屋地基存在沉降速率差异。若当初扩建施工时未在主楼混凝土柱中植入拉结钢筋，温度胀缩与土壤沉降就会在接缝处拉开贯穿缝隙。" },
         { q: "砖墙开裂后可以彻底加固修复而不必拆墙重建吗？", a: "可以。在沉降稳定后，采用开槽植入不锈钢螺旋加固筋结合高压无收缩结构灌浆，能有效锁紧砖体结构并恢复墙体抗剪强度。" },
-        { q: "在吉隆坡和雪兰莪修复砖墙结构沉降裂缝大概要多少费用？", a: "局部单道裂缝不锈钢缝合与批灰刷漆从 RM 600–RM 1,200 起，若是大面积扩建接缝贯通开裂与结构加固则在 RM 2,200 至 RM 4,500+ 之间。" }
+ { q: "修复砖墙结构沉降裂缝大概要多少费用？", a: "局部单道裂缝不锈钢缝合与批灰刷漆从 RM 600–RM 1,200 起，若是大面积扩建接缝贯通开裂与结构加固则在 RM 2,200 至 RM 4,500+ 之间。" }
       ]
     }
   }

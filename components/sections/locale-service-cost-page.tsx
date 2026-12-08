@@ -1,6 +1,5 @@
 import React from "react";
 import { servicesData } from "@/config/services-data";
-import { getMarketRatesForService, type MarketRateItem } from "@/config/market-rates";
 import { SERVICE_SCOPES, type ServiceScopeBook } from "@/lib/estimator/rate-book.generated";
 import { buildEstimateLinks } from "@/config/estimate-links";
 import {
@@ -62,7 +61,6 @@ export type ServiceCostPageData = {
   bundle: LocaleMap<ServiceBundleEntry>;
   detail: LocaleMap<ServiceCostDetail>;
   scopeBook: ServiceScopeBook;
-  rates: MarketRateItem[];
   startPrice: string;
   estimatorHref: string;
   related: RelatedCostGuideEntry[];
@@ -80,7 +78,6 @@ export function buildServiceCostPageData(slug: string): ServiceCostPageData {
     bundle: buildServiceBundle(service),
     detail: buildServiceCostDetail(service),
     scopeBook: SERVICE_SCOPES[slug] ?? { startPrice: 0, scopes: [], quoteOnly: [] },
-    rates: getMarketRatesForService(slug as MarketRateItem["serviceSlug"]),
     startPrice: service.startPrice,
     estimatorHref:
       buildEstimateLinks().find((link) => link.slug === slug)?.resolvedPath ?? `/estimate/${slug}`,
@@ -96,7 +93,7 @@ export function LocaleServiceCostPage({ locale, slug }: { locale: "ms" | "zh"; s
   const path = SERVICE_COST_LOCALE_PATHS[locale](slug);
   const data = buildServiceCostPageData(slug);
 
-  // P3-04 — the literal "how much does {service} cost in KL & Selangor?" card.
+  // P3-04 — the literal "how much does {service} cost?" card.
   // Same pure builder the body renders with (above), so the marked-up
   // Question/Answer is byte-identical to the in-language H2 + paragraph.
   const directAnswer = buildCostDirectAnswer(
@@ -153,7 +150,6 @@ export function LocaleServiceCostPage({ locale, slug }: { locale: "ms" | "zh"; s
         bundle={data.bundle}
         detail={data.detail}
         scopeBook={data.scopeBook}
-        rates={data.rates}
         startPrice={data.startPrice}
         estimatorHref={data.estimatorHref}
         related={data.related}

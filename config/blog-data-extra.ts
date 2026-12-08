@@ -21,7 +21,7 @@ function post(entry: Omit<BlogPost, "author" | "readTime">): BlogPost {
   return {
     author: "KL Servis Rumah Editorial Team",
     readTime: "6 min read",
-    ...entry
+   ...entry
   };
 }
 
@@ -63,7 +63,7 @@ Here's how our painting specialists at **KL Servis Rumah** decide with customers
 
 ### Realistic 2026 repaint budget in KL & Selangor
 
-- Single room interior (2 coats + minor prep): from **RM 450**.
+- Single room interior (2 coats + minor prep): from **RM 650**.
 - 3-bed condo full interior repaint: **RM 3,500–RM 6,500**.
 - Single-storey terrace exterior: **RM 5,000–RM 9,000**.
 - Double-storey terrace exterior (with scaffolding): **RM 8,500–RM 15,500**.
@@ -145,8 +145,8 @@ We only open the wall or slab at the exact marked spot — usually a **10 × 10 
 ### What it costs
 
 - Leak-detection service call: from **RM 250** (credited toward the repair if you book the fix).
-- Concealed pipe repair (single joint): **RM 350–RM 850** depending on wall type and access.
-- Full section re-pipe (10–20 ft): **RM 900–RM 2,400**.
+- Concealed wall leak (detection + one targeted opening and repair): **RM 600–RM 2,000**, excluding re-tiling and re-waterproofing.
+- Partial re-pipe (about 10–20 ft): **RM 800–RM 3,000+**, depending on route, access and boxing finish.
 
 ---
 
@@ -184,7 +184,7 @@ Here's how our ceiling specialists at **KL Servis Rumah** explain it to clients.
 
 ---
 
-### Cost comparison (2026 Klang Valley averages)
+### Cost comparison (2026 averages)
 
 | Item                                | Gypsum ceiling      | Plaster ceiling      |
 |-------------------------------------|---------------------|----------------------|
@@ -260,7 +260,7 @@ Choose PU grouting when:
 - You want a **fast, non-destructive** solution (2–4 hours, no tile damage).
 - Budget is tight — PU is typically **60% cheaper** than a full re-membrane.
 
-Typical cost in KL: **RM 650 to RM 2,500** for most bathroom slab leaks.
+PU grouting: **RM 380 per injection point**. The total depends on the number and location of points confirmed during diagnosis; it is not a per-bathroom flat price.
 
 ---
 
@@ -273,13 +273,13 @@ Choose full membrane replacement when:
 - The bathroom is **20+ years old** and you're planning a refresh regardless.
 - PU grouting has already been done **more than once** and keeps failing.
 
-Typical cost in KL: **RM 4,500 to RM 12,000** for a standard bathroom depending on tile grade and membrane spec.
+Typical cost: **RM 4,500 to RM 9,000** for a standard bathroom. Larger bathrooms or premium tile and membrane specifications can reach **RM 12,000**.
 
 ---
 
 ### The hybrid approach (our favourite)
 
-For many mid-condition bathrooms, the smartest fix is a **PU grout first + fresh grout re-seal + silicone touch-up** — around **RM 850 to RM 1,800** total.
+For a mid-condition bathroom, a hybrid can combine **PU injection at RM 380 per point** with a separate localized grout-line re-seal (RM 800–RM 2,000 estimate) and silicone touch-up quoted by the failed joint. This is a targeted combination, not a full-bathroom no-hack package (from RM 1,000).
 
 If the leak returns in 12 months, you graduate to a full membrane at the next refresh — but often it doesn't.
 
@@ -314,7 +314,7 @@ WhatsApp us the leak photo and the room layout — we'll advise which method fit
     category: "Handyman",
     coverImage: "/hero-handyman.svg",
     metaTitle: "TV Wall Mounting in Malaysia — Anchor Guide, Cost, Safety",
-    metaDesc: "Which wall anchor for TV mounting in Malaysia? Brick, concrete or plasterboard? Get the safe method, real cost from RM 150 and 30-day warranty from KL Servis Rumah.",
+ metaDesc: "Which wall anchor for TV mounting ? Brick, concrete or plasterboard? Get the safe method, real cost from RM 280 and 30-day warranty KL Servis Rumah.",
     content: `
 Mounting a modern OLED or QLED TV — especially anything 55" and above — is not the DIY job it used to be. Screens are lighter but more fragile, and Malaysian walls come in five very different constructions that each need a different anchor system.
 
@@ -355,7 +355,7 @@ For anything **55" or above** use a bracket rated at **2× the actual TV weight*
 ### Step 4 — Cable management
 
 - Discreet cable trunking (paintable to match the wall) beats loose HDMI/power cables draped down.
-- For cleaner installs, we can chase the cable inside the wall (concrete slab drilling required — extra RM 80–RM 150).
+- In-wall cable routing may require concrete drilling and patching; confirm the route and making-good scope in the written quote before work starts.
 
 ---
 
@@ -369,8 +369,8 @@ Once mounted, we apply gentle downward pressure equal to about 1.5× TV weight a
 
 | Service                                            | Price               |
 |----------------------------------------------------|---------------------|
-| Basic fixed mount, TV up to 55"                    | From **RM 150**     |
-| Tilt / full-motion mount, TV 55–75"                | From **RM 220**     |
+| Basic fixed mount, TV up to 55"                    | From **RM 280**     |
+| Tilt / full-motion mount, TV 55–75"                | From **RM 280**     |
 | TV wall mount + concealed cable in trunking        | From **RM 280**     |
 | TV wall mount + concealed cable inside the wall    | From **RM 380**     |
 | Soundbar + shelf install combo                     | From **RM 450**     |
@@ -393,7 +393,7 @@ WhatsApp us your TV model + a photo of the wall you want to mount it on for an e
     content: `
 "How much for a full house renovation?" is the number one question we get on WhatsApp — and the honest answer is *it depends entirely on scope*.
 
-Here's how our project managers at **KL Servis Rumah** actually price a renovation, based on 2026 Klang Valley rates.
+Here's how our project managers at **KL Servis Rumah** actually price a renovation, based on the 2026 rates shown in the guide.
 
 ---
 
@@ -439,7 +439,7 @@ Best for **long-term family homes and premium condos**.
 
 ---
 
-### Cost per sq ft by tier (Klang Valley 2026 average)
+### Cost per sq ft by tier (2026 average)
 
 | Tier                | Per sq ft         |
 |---------------------|-------------------|
@@ -588,7 +588,7 @@ Here's the honest comparison our flooring specialists at **KL Servis Rumah** giv
 
 ---
 
-### Cost per sq ft (installed, Klang Valley 2026)
+### Cost per sq ft (installed, 2026)
 
 | Material   | Supply + install (per sq ft) | Warranty (typical) |
 |------------|------------------------------|--------------------|
@@ -716,7 +716,7 @@ Untrained "cheap" roofers cause more damage than they fix — a cracked tile fro
 | Localised tile / flashing repair                   | RM 380 – RM 1,200    |
 | Full ridge re-bed (30–50 ft)                       | RM 850 – RM 2,400    |
 | Metal deck reseal + membrane top-coat (per sq ft)  | RM 6 – RM 12         |
-| Concrete flat roof full membrane (per sq ft)       | RM 12 – RM 22        |
+| Concrete flat roof full membrane system (per sq ft) | RM 8 – RM 20 |
 
 ---
 
@@ -786,7 +786,7 @@ Here's how our kitchen specialists at **KL Servis Rumah** guide clients through 
 
 ---
 
-### 2026 cost per foot run (installed, Klang Valley)
+### 2026 cost per foot run (installed)
 
 | Material                             | Bottom cabinet per ft | Top cabinet per ft |
 |--------------------------------------|-----------------------|--------------------|
@@ -1243,7 +1243,7 @@ The word "repaint" covers a very different job depending on whether you live in 
 
 ---
 
-### Cost comparison (2026 Klang Valley)
+### Cost comparison (2026)
 
 | Job                                      | Cost                |
 |------------------------------------------|---------------------|
@@ -1388,12 +1388,12 @@ Ready to hire someone who ticks all these boxes? WhatsApp us and we'll respond w
   post({
     slug: "aircon-service-price-malaysia-2026",
     date: "July 21, 2026",
-    title: "Aircon Service Price Malaysia 2026: Full Price Guide",
-    excerpt: "Basic servicing from RM 129, chemical wash from RM 156, overhaul from RM 286 and installation from RM 259 — the complete KL & Selangor aircon price list, with what each service includes.",
+    title: "Aircon Service Price 2026: Full Price Guide",
+    excerpt: "Basic servicing from RM 129, chemical wash from RM 156, overhaul from RM 286 and installation from RM 259 — the complete aircon price list, with what each service includes.",
     category: "Aircon",
     coverImage: "/hero-aircon.svg",
-    metaTitle: "Aircon Service Price Malaysia 2026 — Full Price Guide",
-    metaDesc: "Complete 2026 aircon service price list for KL & Selangor. Basic servicing from RM 129, chemical wash from RM 156, overhaul from RM 286, installation from RM 259.",
+    metaTitle: "Aircon Service Price 2026 — Full Price Guide",
+    metaDesc: "Complete 2026 aircon service price list. Basic servicing from RM 129, chemical wash from RM 156, overhaul from RM 286, installation from RM 259.",
     content: `
 Every aircon price below is a minimum starting price, not a fixed figure. The actual cost depends on the nature and scope of your job, and our technical team confirms the final price after a site visit or after reviewing your photos.
 
@@ -1434,7 +1434,7 @@ See our [aircon service page](/services/aircon) for the full breakdown and book 
     category: "Aircon",
     coverImage: "/hero-aircon.svg",
     metaTitle: "Chemical Wash vs Chemical Overhaul — Which Aircon Service?",
-    metaDesc: "Chemical wash vs chemical overhaul for your aircon in KL & Selangor. Compare cost, process and when each is the right fix. Chemical wash from RM 156, overhaul from RM 286.",
+ metaDesc: "Chemical wash vs chemical overhaul for your aircon. Compare cost, process and when each is the right fix. Chemical wash from RM 156, overhaul from RM 286.",
     content: `
 Choosing between a chemical wash and a chemical overhaul comes down to how deep the problem goes.
 
@@ -1466,7 +1466,7 @@ Both are covered by our 1-month workmanship warranty. Compare the full prices on
     category: "Aircon",
     coverImage: "/hero-aircon.svg",
     metaTitle: "Aircon Gas Top-Up Guide — R22, R410A & R32 Prices",
-    metaDesc: "Aircon gas top-up prices in Malaysia: R22 RM 2.50/PSI, R410A RM 3.00/PSI, R32 RM 3.00/PSI. How charging works and why a leak check is always included.",
+ metaDesc: "Aircon gas top-up prices: R22 RM 2.50/PSI, R410A RM 3.00/PSI, R32 RM 3.00/PSI. How charging works and why a leak check is always included.",
     content: `
 Gas top-up is one of the most misunderstood aircon services, so here is exactly how it works.
 
@@ -1497,7 +1497,7 @@ Book a gas top-up or diagnosis on our [aircon service page](/services/aircon).
     category: "Aircon",
     coverImage: "/hero-aircon.svg",
     metaTitle: "Aircon Installation Cost Malaysia 2026 — What's Included",
-    metaDesc: "Aircon installation cost in KL & Selangor: wall-mounted from RM 259, ceiling cassette from RM 377. Installation only — unit not included. 7 ft copper pipe included.",
+ metaDesc: "Aircon installation cost: wall-mounted from RM 259, ceiling cassette from RM 377. Installation only — unit not included. 7 ft copper pipe included.",
     content: `
 The installation price you see is for installation only — the aircon unit is not included, and you supply your own unit.
 
