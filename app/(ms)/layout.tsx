@@ -6,6 +6,7 @@ import { siteConfig } from "@/config/site";
 import { optimizeTitle, optimizeDescription, buildAlternates } from "@/lib/seo-meta";
 import msMessages from "@/messages/ms.json";
 import type { MessageDictionary } from "@/lib/i18n";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 /**
  * The tree's dictionary is serialized across the RSC boundary into
@@ -121,6 +122,7 @@ export default function MalayRootLayout({
       </head>
       <body className="font-sans text-[#475569] bg-white min-h-screen flex flex-col justify-between antialiased">
         <SiteChrome initialLang="ms" initialMessages={initialMessages}>{children}</SiteChrome>
+        <SpeedInsights />
       </body>
     </html>
   );
