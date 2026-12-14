@@ -3,10 +3,10 @@ export type SiteConfig = typeof siteConfig;
 export const siteConfig = {
   name: "KL Servis Rumah",
   shortName: "KLSR",
-  parentCompany: "Multicore Dynamics Resources",
-  legalName: "Multicore Dynamics Resources",
-  ssm: "003765188-T",
-  ssmFull: "202503227236 (003765188-T)",
+  parentCompany: "KL Renovator & Home Services",
+  legalName: "KL Renovator & Home Services",
+  ssm: "CA0428344-H",
+  ssmFull: "202603257989 (CA0428344-H)",
   tagline: "Home Repairs, Renovation & Maintenance in KL, Selangor & Putrajaya",
   description:
     "KL Servis Rumah provides home renovation, repairs, maintenance and installation services across Kuala Lumpur, Selangor and Putrajaya, including painting, plumbing, ceiling and partition work, waterproofing, electrical, flooring, carpentry and handyman services. Quotes are confirmed before work begins.",

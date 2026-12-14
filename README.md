@@ -1,6 +1,6 @@
 # KL Servis Rumah — klservisrumah.my
 
-Professional, modern, and SEO-focused Home Services website for **KL Servis Rumah** (parent company: **Multicore Dynamics Resources**), serving Kuala Lumpur and Selangor, Malaysia.
+Professional, modern, and SEO-focused Home Services website for **KL Servis Rumah** (parent company: **KL Renovator & Home Services** (SSM 202603257989; registration CA0428344-H)), serving Kuala Lumpur and Selangor, Malaysia.
 
 This project uses an enterprise-level Next.js 15 + React 19 + Tailwind CSS v4 architecture with reusable SEO, AEO, GEO and local-service components. Heavy UI/animation runtimes were removed in favour of native CSS and lightweight React components.
 
@@ -70,7 +70,7 @@ The website incorporates a structured folder architecture to make expanding page
 
 ### Core Pages
 - `/` — Premium high-converting homepage (Hero, Trust Badges, Services, Testimonials, FAQS, local service areas)
-- `/about` — Detailed portfolio showcasing legal parent company **Multicore Dynamics Resources**, service standards, and mission
+- `/about` — Detailed portfolio showcasing legal parent company **KL Renovator & Home Services**, service standards, and mission
 - `/services` — General services directory with 28 professional home services
 - `/pricing` — Transparent market-rate pricing guide with detailed breakdowns
 - `/faq` — Expandable, searchable local FAQs matching Google featured snippets
@@ -182,7 +182,7 @@ The project is pre-optimized for continuous zero-downtime integration on Vercel:
 
 ## 📝 Legal Info
 
-- **Parent Entity**: Multicore Dynamics Resources
+- **Parent Entity**: KL Renovator & Home Services (SSM 202603257989; registration CA0428344-H)
 - **Email Contact**: info@klservisrumah.my
 - **Direct Dispatch Helpline**: +60 11-1662 7349
 - **WhatsApp**: +60 11-1662 7349
