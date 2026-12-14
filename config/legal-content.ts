@@ -12,12 +12,12 @@ export const privacyContent: Record<LegalLocale, LegalDocument> = {
   en: {
     eyebrow: "Legal & privacy",
     title: "Privacy Notice",
-    summary: "This notice explains how Multicore Dynamics Resources, trading as KL Servis Rumah, handles personal data when you browse this website, request a quote or arrange a home service.",
+    summary: "This notice explains how KL Renovator & Home Services, trading as KL Servis Rumah, handles personal data when you browse this website, request a quote or arrange a home service.",
     updated: "Last updated: 16 August 2026",
     sections: [
       {
         heading: "1. Who is responsible for your data",
-        paragraphs: ["The data user is Multicore Dynamics Resources (202503227236 / 003765188-T), trading as KL Servis Rumah. You can contact us at info@klservisrumah.my, +60 11-1662 7349, or Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur, Malaysia."]
+        paragraphs: ["The data user is KL Renovator & Home Services (SSM No. 202603257989; Business Registration No. CA0428344-H), trading as KL Servis Rumah. You can contact us at info@klservisrumah.my, +60 11-1662 7349, or Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur, Malaysia."]
       },
       {
         heading: "2. Data we may collect",
@@ -68,10 +68,10 @@ export const privacyContent: Record<LegalLocale, LegalDocument> = {
   ms: {
     eyebrow: "Undang-undang & privasi",
     title: "Notis Privasi",
-    summary: "Notis ini menerangkan cara Multicore Dynamics Resources, yang beroperasi sebagai KL Servis Rumah, mengendalikan data peribadi apabila anda melayari laman ini, meminta sebut harga atau mengatur perkhidmatan rumah.",
+    summary: "Notis ini menerangkan cara KL Renovator & Home Services, yang beroperasi sebagai KL Servis Rumah, mengendalikan data peribadi apabila anda melayari laman ini, meminta sebut harga atau mengatur perkhidmatan rumah.",
     updated: "Dikemas kini: 16 Ogos 2026",
     sections: [
-      { heading: "1. Pihak yang bertanggungjawab", paragraphs: ["Pengguna data ialah Multicore Dynamics Resources (202503227236 / 003765188-T), yang beroperasi sebagai KL Servis Rumah. Hubungi kami melalui info@klservisrumah.my, +60 11-1662 7349 atau Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur, Malaysia."] },
+      { heading: "1. Pihak yang bertanggungjawab", paragraphs: ["Pengguna data ialah KL Renovator & Home Services (No. SSM 202603257989; No. pendaftaran perniagaan CA0428344-H), yang beroperasi sebagai KL Servis Rumah. Hubungi kami melalui info@klservisrumah.my, +60 11-1662 7349 atau Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur, Malaysia."] },
       { heading: "2. Data yang mungkin kami kumpulkan", items: [
         "Maklumat hubungan dan mesej yang anda beri melalui WhatsApp, telefon, e-mel atau permintaan sebut harga.",
         "Butiran kerja seperti kawasan hartanah, alamat atau pin lokasi, masa pilihan, penerangan masalah, ukuran, foto dan video yang anda pilih untuk dikongsi.",
@@ -99,10 +99,10 @@ export const privacyContent: Record<LegalLocale, LegalDocument> = {
   zh: {
     eyebrow: "法律与隐私",
     title: "隐私声明",
-    summary: "本声明说明 Multicore Dynamics Resources（以 KL Servis Rumah 名义运营）在您浏览网站、询价或安排家居服务时如何处理个人资料。",
+    summary: "本声明说明 KL Renovator & Home Services（以 KL Servis Rumah 名义运营）在您浏览网站、询价或安排家居服务时如何处理个人资料。",
     updated: "最后更新：2026 年 8 月 16 日",
     sections: [
-      { heading: "1. 资料使用者", paragraphs: ["资料使用者为 Multicore Dynamics Resources（202503227236 / 003765188-T），以 KL Servis Rumah 名义运营。您可通过 info@klservisrumah.my、+60 11-1662 7349，或 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur, Malaysia 联系我们。"] },
+      { heading: "1. 资料使用者", paragraphs: ["资料使用者为 KL Renovator & Home Services（SSM 注册编号：202603257989；商业注册号：CA0428344-H），以 KL Servis Rumah 名义运营。您可通过 info@klservisrumah.my、+60 11-1662 7349，或 Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur, Malaysia 联系我们。"] },
       { heading: "2. 我们可能收集的资料", items: [
         "您通过 WhatsApp、电话、电邮或询价申请提供的联系资料及信息。",
         "服务资料，例如房产所在区域、地址或定位、期望时间、问题说明，以及您选择提供的尺寸、照片和视频。",
@@ -136,7 +136,7 @@ export const termsContent: Record<LegalLocale, LegalDocument> = {
     summary: "These terms govern use of this website and enquiries made to KL Servis Rumah. A specific service is governed by the written quotation or other scope you accept.",
     updated: "Last updated: 16 August 2026",
     sections: [
-      { heading: "1. Operator and acceptance", paragraphs: ["This website is operated by Multicore Dynamics Resources (202503227236 / 003765188-T), trading as KL Servis Rumah. By using the website, you agree to these website terms. If you do not agree, please do not use it."] },
+      { heading: "1. Operator and acceptance", paragraphs: ["This website is operated by KL Renovator & Home Services (SSM No. 202603257989; Business Registration No. CA0428344-H), trading as KL Servis Rumah. By using the website, you agree to these website terms. If you do not agree, please do not use it."] },
       { heading: "2. Website information and estimates", paragraphs: ["Guides, published rates, calculators and automated estimates are general planning information, not a final quotation, diagnosis or promise that a particular method suits your property. Actual price, duration and method can change after the details, access, measurements, materials and site condition are checked. Safety-critical electrical, structural, gas or other regulated work may require an appropriately qualified person or further assessment."] },
       { heading: "3. Enquiries, bookings and contract formation", paragraphs: ["Sending a form, WhatsApp message, photo or calculator result is an enquiry; it does not by itself create a confirmed booking or contract. A booking is confirmed only when we accept the request and the parties agree the scope, price or pricing basis, timing and any relevant conditions in writing. If a written quotation conflicts with these general terms, the quotation governs that service to the extent of the conflict."] },
       { heading: "4. Scope, price and changes", items: [
@@ -163,7 +163,7 @@ export const termsContent: Record<LegalLocale, LegalDocument> = {
     summary: "Terma ini mengawal penggunaan laman dan pertanyaan kepada KL Servis Rumah. Setiap kerja khusus tertakluk pada sebut harga bertulis atau skop lain yang anda terima.",
     updated: "Dikemas kini: 16 Ogos 2026",
     sections: [
-      { heading: "1. Pengendali dan penerimaan", paragraphs: ["Laman ini dikendalikan oleh Multicore Dynamics Resources (202503227236 / 003765188-T), yang beroperasi sebagai KL Servis Rumah. Dengan menggunakan laman ini, anda bersetuju dengan terma laman ini."] },
+      { heading: "1. Pengendali dan penerimaan", paragraphs: ["Laman ini dikendalikan oleh KL Renovator & Home Services (No. SSM 202603257989; No. pendaftaran perniagaan CA0428344-H), yang beroperasi sebagai KL Servis Rumah. Dengan menggunakan laman ini, anda bersetuju dengan terma laman ini."] },
       { heading: "2. Maklumat dan anggaran", paragraphs: ["Panduan, kadar diterbitkan, kalkulator dan anggaran automatik ialah maklumat perancangan umum—bukan sebut harga akhir, diagnosis atau janji bahawa sesuatu kaedah sesuai untuk hartanah anda. Harga, tempoh dan kaedah sebenar boleh berubah selepas butiran, akses, ukuran, bahan dan keadaan tapak diperiksa. Kerja elektrik, struktur atau kerja terkawal yang kritikal mungkin memerlukan orang berkelayakan atau penilaian lanjut."] },
       { heading: "3. Pertanyaan, tempahan dan kontrak", paragraphs: ["Menghantar borang, mesej WhatsApp, foto atau keputusan kalkulator hanyalah pertanyaan; ia tidak dengan sendirinya mengesahkan tempahan atau kontrak. Tempahan disahkan apabila kami menerima permintaan dan kedua-dua pihak bersetuju secara bertulis tentang skop, harga atau asas harga, masa dan syarat berkaitan. Jika sebut harga bertulis bercanggah dengan terma umum ini, sebut harga mengawal kerja tersebut setakat percanggahan."] },
       { heading: "4. Skop, harga dan perubahan", items: ["Sebut harga diterima hendaklah mengenal pasti kerja termasuk serta andaian atau pengecualian. Harga ‘dari’ hanya terpakai pada skop minimum atau standard yang dinyatakan.", "Kerosakan tersembunyi, maklumat tidak tepat, akses terhad, syarat pengurusan bangunan atau kerja tambahan mungkin memerlukan sebut harga pindaan. Kelulusan akan diminta sebelum variasi berbayar dibuat.", "Amaun, peringkat, kaedah dan tarikh pembayaran mengikut sebut harga atau invois bertulis yang diterima."] },
@@ -181,7 +181,7 @@ export const termsContent: Record<LegalLocale, LegalDocument> = {
     summary: "本条款适用于 KL Servis Rumah 网站及咨询。具体服务以您接受的书面报价或其他约定工程范围为准。",
     updated: "最后更新：2026 年 8 月 16 日",
     sections: [
-      { heading: "1. 运营方与接受条款", paragraphs: ["本网站由 Multicore Dynamics Resources（202503227236 / 003765188-T）以 KL Servis Rumah 名义运营。使用网站即表示您同意本网站条款；如不同意，请停止使用。"] },
+      { heading: "1. 运营方与接受条款", paragraphs: ["本网站由 KL Renovator & Home Services（SSM 注册编号：202603257989；商业注册号：CA0428344-H）以 KL Servis Rumah 名义运营。使用网站即表示您同意本网站条款；如不同意，请停止使用。"] },
       { heading: "2. 网站资料与估价", paragraphs: ["指南、公开费率、计算器和自动估价仅供一般规划，并非最终报价、诊断或某种方法一定适合您房产的承诺。核实详情、出入条件、尺寸、材料和现场状况后，实际价格、工期和方法可能改变。涉及安全的重要电气、结构或其他受监管工程，可能需要合资格人员或进一步评估。"] },
       { heading: "3. 咨询、预约与合同成立", paragraphs: ["提交表单、WhatsApp 信息、照片或计算结果仅构成咨询，不会自动形成已确认预约或合同。只有我们接受请求，且双方以书面方式同意工程范围、价格或计价基础、时间及相关条件后，预约才获确认。书面报价与本一般条款冲突时，该项服务以报价为准。"] },
       { heading: "4. 范围、价格与变更", items: ["获接受的报价应列明包括的工作、假设和排除项目；“起”价只适用于所述最低或标准范围。", "隐藏损坏、客户资料不准确、区域无法进入、物业管理要求或新增工程，可能需要修改报价。收费变更会在施工前征求同意。", "付款金额、阶段、方式和到期日以获接受的书面报价或账单为准。"] },

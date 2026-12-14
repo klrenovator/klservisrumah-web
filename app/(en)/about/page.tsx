@@ -103,6 +103,20 @@ export default function AboutPage() {
 
       <section className="bg-gradient-to-b from-slate-50 to-white py-16 sm:py-20">
         <AboutContent />
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+          <h2 className="text-xl font-bold text-slate-900">Business registration</h2>
+          <p className="mt-2 text-slate-600">KL Servis Rumah is operated by {siteConfig.legalName}.</p>
+          <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
+            <div>
+              <dt className="font-semibold text-slate-500">SSM Registration No.</dt>
+              <dd className="mt-1 font-medium text-slate-900">{siteConfig.ssmFull}</dd>
+            </div>
+            <div>
+              <dt className="font-semibold text-slate-500">Registered business name</dt>
+              <dd className="mt-1 font-medium text-slate-900">{siteConfig.legalName}</dd>
+            </div>
+          </dl>
+        </div>
       </section>
     </>
   );

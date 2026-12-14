@@ -1545,12 +1545,20 @@ console.log("\n• AI-context files (llms.txt, llms-full.txt, aeo-faq.txt, site-
   const llmsFull = readPublic("llms-full.txt");
   const aeoFaq = readPublic("aeo-faq.txt");
   const summary = JSON.parse(readPublic("site-summary.json")) as {
+    legalName: string;
+    ssm: string;
+    ssmFull: string;
     profiles: Record<string, string>;
     services: { slug: string; startPrice: string; warranty: string }[];
     counts: Record<string, number>;
   };
 
   const corpus = `${llms}\n${llmsFull}\n${aeoFaq}`;
+  assert(summary.legalName === siteConfig.legalName, "site-summary.json legal name must match config/site.ts");
+  assert(summary.ssm === siteConfig.ssm, "site-summary.json SSM number must match config/site.ts");
+  assert(summary.ssmFull === siteConfig.ssmFull, "site-summary.json full SSM registration must match config/site.ts");
+  assert(corpus.includes(siteConfig.legalName), "AI context must include the current registered business name");
+  assert(corpus.includes(siteConfig.ssmFull), "AI context must include the current SSM registration");
 
   // 1. Every public profile link must be the current one from config/site.ts.
   for (const key of ["facebook", "instagram", "googleBusiness"] as const) {

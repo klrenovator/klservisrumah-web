@@ -150,7 +150,7 @@ function stringYearTokens(line: string): { match: string; index: number }[] {
       // Numeric code inside strings, not copy claims:
       if (before.endsWith(".")) continue; // decimals (SVG paths, lat/lng, stats)
       if (/[A-Za-z]$/.test(before)) continue; // product codes (CR2032 battery)
-      if (/^\d/.test(after)) continue; // longer numbers (SSM 202503227236, RM22000)
+      if (/^\d/.test(after)) continue; // longer numbers (SSM 123456789012, RM22000)
       if (/^(px|vw|vh|%|em|rem|pt|px\b)/.test(after)) continue; // measurements (1920px)
       // Historical facts, not rate claims:
       if (m[0] === "2000") continue; // "pre-2000 homes", "Autogate 2000" brand

@@ -138,11 +138,8 @@ One short, stable link per service (https://www.klservisrumah.my/estimate/<servi
 - Awning Installation Services (from RM 1,800): https://www.klservisrumah.my/estimate/awning-installation
 
 ## Business Details
-- Legal Name: Multicore Dynamics Resources
+- Legal Name: KL Renovator & Home Services
+- SSM Registration No.: 202603257989 (CA0428344-H)
 - Founded: 2014
 - Google Rating: 4.9 / 5.0 (120+ reviews)
 - Operating Hours: Mon–Sun · 9:00 AM – 6:00 PM (Everyday Open)
-
-_Note: SSM company registration numbers are intentionally not exposed in the
-public AI context, the Organization schema or any on-page markup, per the
-permanent handoff rule "SSM NOT TO BE SHOWN PUBLICALLY ON WEBSITE"._
