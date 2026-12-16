@@ -173,7 +173,7 @@ export function CostPageBody({
             {t("costPage.h1", { name: service.title })}
           </h1>
           <p className="mt-4 text-base font-semibold leading-relaxed text-[#475569]">
-            {t("costPage.intro")}
+            {t("costPage.intro", { name: service.title })}
           </p>
 
           {/* ── DirectAnswer — literal "how much" card (P3-04) ──────── */}
