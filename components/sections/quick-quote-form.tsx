@@ -12,8 +12,8 @@ import { ArrowRight, MessageCircle, ShieldCheck } from "lucide-react";
  *
  * A deliberately JS-free native form: it ships in the static HTML with all
  * options (a non-JS crawler sees a real, indexable lead-capture form) and its
- * submission works without JavaScript — the browser GETs `/api/inquiry` with
- * the field values, which 302-redirects to WhatsApp with a pre-filled,
+ * submission works without JavaScript — the browser POSTs the field values
+ * to `/api/inquiry`, which 302-redirects to WhatsApp with a pre-filled,
  * locale-aware message (the site's conversion path).
  *
  * No state, no handlers: labels/options are rendered server-side via the same
@@ -33,7 +33,7 @@ export function QuickQuoteForm({
   return (
     <form
       action="/api/inquiry"
-      method="get"
+      method="post"
       data-lead-form="quick-quote"
       className={className}
     >

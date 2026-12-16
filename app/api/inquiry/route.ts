@@ -7,7 +7,7 @@ import type { Locale } from "@/lib/i18n";
  *
  * The site's only lead-capture form was JS-gated (`MultiStepBookingForm`
  * renders no server-side `<input>` and submits via `window.open`). This route
- * turns a plain, JS-free HTML `<form method="get" action="/api/inquiry">`
+ * turns a plain, JS-free HTML `<form method="post" action="/api/inquiry">`
  * into the same conversion path: it composes the locale-aware WhatsApp
  * message from the submitted fields and 302-redirects to `wa.me`.
  *
@@ -26,6 +26,40 @@ const MAX_NAME = 120;
 const MAX_MESSAGE = 1200;
 const MAX_SERVICE = 200;
 const MAX_AREA = 200;
+const MAX_BODY_BYTES = 32 * 1024;
+
+/**
+ * Reject oversized submissions before `formData()` parses/allocates the fields.
+ * Check Content-Length when present, then count the cloned stream as a guard
+ * against missing or misleading length headers. The existing Request body is
+ * left unread until the bounded check passes so the existing parser/validation
+ * path is retained.
+ */
+async function exceedsBodyLimit(request: Request): Promise<boolean> {
+  const contentLength = request.headers.get("content-length");
+  if (contentLength && /^\d+$/.test(contentLength) && Number(contentLength) > MAX_BODY_BYTES) {
+    return true;
+  }
+
+  const body = request.clone().body;
+  if (!body) return false;
+
+  const reader = body.getReader();
+  let total = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) return false;
+      total += value.byteLength;
+      if (total > MAX_BODY_BYTES) {
+        void reader.cancel().catch(() => undefined);
+        return true;
+      }
+    }
+  } finally {
+    reader.releaseLock();
+  }
+}
 
 function clean(value: FormDataEntryValue | string | null, max: number): string {
   if (typeof value !== "string") return "";
@@ -52,21 +86,23 @@ function buildRedirect(params: {
   });
   // 302 so the browser leaves the API URL and lands on WhatsApp; the form
   // action never becomes a bookmarkable destination.
-  return NextResponse.redirect(wa, 302);
+  const response = NextResponse.redirect(wa, 302);
+  response.headers.set("Cache-Control", "private, no-store");
+  return response;
 }
 
-export async function GET(request: Request) {
-  const searchParams = new URL(request.url).searchParams;
-  return buildRedirect({
-    lang: searchParams.get("lang"),
-    service: searchParams.get("service"),
-    area: searchParams.get("area"),
-    name: searchParams.get("name"),
-    message: searchParams.get("message")
-  });
+export async function GET() {
+  return NextResponse.json(
+    { error: "Method not allowed" },
+    { status: 405, headers: { Allow: "POST" } }
+  );
 }
 
 export async function POST(request: Request) {
+  if (await exceedsBodyLimit(request)) {
+    return NextResponse.json({ error: "Request body too large" }, { status: 413 });
+  }
+
   const form = await request.formData();
   return buildRedirect({
     lang: form.get("lang")?.toString() ?? null,
