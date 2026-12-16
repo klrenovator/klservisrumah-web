@@ -85,7 +85,7 @@ export default function ContactPage() {
             <div className="lg:col-span-7 flex flex-col gap-8">
               {/* Audit P4-07 — static SSR inquiry form. Renders a real
                   `<form>` in the static HTML (indexable, JS-independent) and
-                  submits via a plain GET to /api/inquiry, which redirects to
+                  submits via a plain POST to /api/inquiry, which redirects to
                   WhatsApp with the request pre-filled. */}
               <section
                 aria-labelledby="quick-quote-heading"

@@ -82,9 +82,11 @@ export async function GET(req: Request) {
     );
   }
 
+  // Prefer the header for all supported callers. Keep the query fallback only
+  // until configured legacy callers have been verified and migrated.
   const provided =
-    new URL(req.url).searchParams.get("secret") ??
     req.headers.get("authorization")?.replace(/^Bearer\s+/i, "") ??
+    new URL(req.url).searchParams.get("secret") ??
     "";
 
   if (!safeEqual(provided, secret)) {
