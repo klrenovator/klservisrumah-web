@@ -1,6 +1,11 @@
 "use client";
 
 import { useEffect } from "react";
+import {
+  safeErrorDigest,
+  safeErrorName,
+  safeRouteCategory
+} from "@/components/error-reporter";
 
 /**
  * Last-resort error boundary — rendered when the root layout itself fails
@@ -12,14 +17,13 @@ import { useEffect } from "react";
  */
 export default function GlobalError({ error, reset }: { error: Error & { digest?: string }; reset: () => void }) {
   useEffect(() => {
-    // Production observability — same sanitized beacon as app/error.tsx.
+    // Send only allowlisted diagnostics; never transmit raw message or stack.
     try {
       const payload = JSON.stringify({
         source: "global-error-boundary",
-        message: error.message,
-        stack: error.stack,
-        digest: error.digest,
-        pathname: window.location.pathname
+        errorName: safeErrorName(error),
+        digest: safeErrorDigest(error.digest),
+        route: safeRouteCategory(window.location.pathname)
       });
       const blob = new Blob([payload], { type: "application/json" });
       navigator.sendBeacon("/api/error-log", blob);
