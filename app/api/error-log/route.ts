@@ -3,27 +3,62 @@ import { NextResponse } from "next/server";
 /**
  * Client error beacon.
  *
- * The site previously had no production error observability: a client-side
- * failure only surfaced if someone happened to check a console (audit Part
- * 2, B4). This endpoint receives sanitized client-error reports (sent via
- * `navigator.sendBeacon` from `components/error-reporter.tsx`, `app/error.tsx`
- * and `app/global-error.tsx`) and re-emits them as structured JSON on
- * `console.error`, which persists in Vercel function logs — zero external
- * dependencies, zero new accounts, zero PII.
- *
- * Defences:
- *  - hard body-size cap (2 KB) before parsing;
- *  - strict key whitelist + per-field truncation, so nothing client-supplied
- *    (cookies, storage contents, long stacks) can smuggle bulk data through;
- *  - best-effort per-IP throttling so a broken loop cannot spam the logs.
+ * Only a small, validated diagnostic record is written to function logs. The
+ * browser may continue sending legacy `message`, `stack`, and `pathname`
+ * properties during rollout, but those properties are deliberately ignored.
  */
 export const dynamic = "force-dynamic";
 
-const MAX_BODY_BYTES = 2048;
-const MAX_FIELD_CHARS = 400;
+const MAX_BODY_BYTES = 2 * 1024;
 const MAX_EVENTS_PER_WINDOW = 20;
 const WINDOW_MS = 60_000;
 
+const ALLOWED_SOURCES = new Set([
+  "window.onerror",
+  "unhandledrejection",
+  "global-error-boundary",
+  "error-boundary"
+]);
+
+const ALLOWED_ERROR_NAMES = new Set([
+  "Error",
+  "TypeError",
+  "RangeError",
+  "ReferenceError",
+  "SyntaxError",
+  "URIError",
+  "EvalError",
+  "AggregateError",
+  "OtherError",
+  "NonErrorRejection"
+]);
+
+const ALLOWED_ROUTES = new Set([
+  "home",
+  "services",
+  "blog",
+  "pricing",
+  "areas",
+  "tools",
+  "localized",
+  "other"
+]);
+
+// Kept as a compatibility shim while older cached pages still send these
+// properties. Their values are never read, validated, reflected, or logged.
+const LEGACY_IGNORED_FIELDS = new Set(["message", "stack", "pathname"]);
+const ACCEPTED_FIELDS = new Set([
+  "source",
+  "errorName",
+  "digest",
+  "route",
+  ...LEGACY_IGNORED_FIELDS
+]);
+
+// Best-effort, process-local throttling only. Vercel may run multiple function
+// instances/regions, so this Map is neither shared nor a reliable global rate
+// limiter. It is intentionally retained until separately approved edge/shared
+// rate limiting is configured; do not treat it as the sole abuse control.
 const hitsByIp = new Map<string, { count: number; windowStart: number }>();
 
 function clientIp(req: Request): string {
@@ -43,15 +78,112 @@ function throttled(ip: string): boolean {
   return record.count > MAX_EVENTS_PER_WINDOW;
 }
 
-function clip(value: unknown): string | undefined {
-  if (typeof value !== "string" || value.length === 0) return undefined;
-  return value.slice(0, MAX_FIELD_CHARS);
+type BoundedBodyResult =
+  | { ok: true; bytes: Uint8Array }
+  | { ok: false; status: 400 | 413 };
+
+/**
+ * Read at most MAX_BODY_BYTES into application memory. Content-Length is used
+ * only as an optional early rejection; the streamed Uint8Array byte count is
+ * authoritative when the header is absent, understated, or malformed.
+ */
+async function readBoundedBody(request: Request): Promise<BoundedBodyResult> {
+  const contentLength = request.headers.get("content-length");
+  if (contentLength && /^\d+$/.test(contentLength) && Number(contentLength) > MAX_BODY_BYTES) {
+    try {
+      await request.body?.cancel();
+    } catch {
+      // Cancellation is best effort; the response remains a controlled 413.
+    }
+    return { ok: false, status: 413 };
+  }
+
+  const body = request.body;
+  if (!body) return { ok: true, bytes: new Uint8Array(0) };
+
+  let reader: ReadableStreamDefaultReader<Uint8Array>;
+  try {
+    reader = body.getReader();
+  } catch {
+    return { ok: false, status: 400 };
+  }
+
+  const bounded = new Uint8Array(MAX_BODY_BYTES);
+  let totalBytes = 0;
+  try {
+    while (true) {
+      let result: ReadableStreamReadResult<Uint8Array>;
+      try {
+        result = await reader.read();
+      } catch {
+        try {
+          await reader.cancel();
+        } catch {
+          // Ignore cancellation errors after a stream read failure.
+        }
+        return { ok: false, status: 400 };
+      }
+
+      if (result.done) break;
+      const chunk = result.value;
+      if (!(chunk instanceof Uint8Array)) {
+        try {
+          await reader.cancel();
+        } catch {
+          // Ignore cancellation errors for malformed stream chunks.
+        }
+        return { ok: false, status: 400 };
+      }
+
+      if (totalBytes + chunk.byteLength > MAX_BODY_BYTES) {
+        try {
+          await reader.cancel();
+        } catch {
+          // Cancellation is best effort; never retain the oversized chunk.
+        }
+        return { ok: false, status: 413 };
+      }
+
+      bounded.set(chunk, totalBytes);
+      totalBytes += chunk.byteLength;
+    }
+
+    return { ok: true, bytes: bounded.slice(0, totalBytes) };
+  } finally {
+    try {
+      reader.releaseLock();
+    } catch {
+      // Do not replace the intended 400/413 result with a lock cleanup error.
+    }
+  }
+}
+
+function isPlainObject(value: unknown): value is Record<string, unknown> {
+  if (typeof value !== "object" || value === null || Array.isArray(value)) return false;
+  return Object.getPrototypeOf(value) === Object.prototype;
+}
+
+function isAllowedString(value: unknown, allowed: Set<string>): value is string {
+  return typeof value === "string" && allowed.has(value);
+}
+
+function isSafeDigest(value: string): boolean {
+  // Digests are opaque identifiers, not arbitrary text. Hex only prevents a
+  // caller from using this field as a covert free-form logging channel.
+  return /^[a-f\d]{1,64}$/i.test(value);
+}
+
+function badRequest() {
+  return NextResponse.json({ ok: false }, { status: 400 });
 }
 
 export async function POST(req: Request) {
-  const contentLength = Number(req.headers.get("content-length") ?? 0);
-  if (contentLength > MAX_BODY_BYTES) {
-    return NextResponse.json({ ok: false }, { status: 413 });
+  const bodyResult = await readBoundedBody(req);
+  if (!bodyResult.ok) {
+    return NextResponse.json(
+      { ok: false },
+      { status: bodyResult.status }
+    );
   }
 
   const ip = clientIp(req);
@@ -61,30 +193,51 @@ export async function POST(req: Request) {
 
   let raw: string;
   try {
-    raw = await req.text();
+    raw = new TextDecoder("utf-8", { fatal: true }).decode(bodyResult.bytes);
   } catch {
-    return NextResponse.json({ ok: false }, { status: 400 });
-  }
-  if (raw.length > MAX_BODY_BYTES) {
-    return NextResponse.json({ ok: false }, { status: 413 });
+    return badRequest();
   }
 
-  let body: Record<string, unknown>;
+  let parsed: unknown;
   try {
-    body = JSON.parse(raw) as Record<string, unknown>;
+    parsed = JSON.parse(raw) as unknown;
   } catch {
-    return NextResponse.json({ ok: false }, { status: 400 });
+    return badRequest();
   }
+
+  if (!isPlainObject(parsed)) return badRequest();
+
+  const keys = Object.keys(parsed);
+  if (keys.some((key) => !ACCEPTED_FIELDS.has(key))) return badRequest();
+
+  if (!isAllowedString(parsed.source, ALLOWED_SOURCES)) return badRequest();
+  if (parsed.errorName !== undefined && !isAllowedString(parsed.errorName, ALLOWED_ERROR_NAMES)) {
+    return badRequest();
+  }
+  if (parsed.route !== undefined && !isAllowedString(parsed.route, ALLOWED_ROUTES)) {
+    return badRequest();
+  }
+  if (parsed.digest !== undefined && typeof parsed.digest !== "string") {
+    return badRequest();
+  }
+  if (parsed.pathname !== undefined && typeof parsed.pathname !== "string") {
+    return badRequest();
+  }
+
+  // Only include the digest if it has the expected opaque hexadecimal form.
+  // Legacy message/stack values are deliberately never accessed; pathname is
+  // type-checked for compatibility, but its contents are never used or logged.
+  const digest = typeof parsed.digest === "string" && isSafeDigest(parsed.digest)
+    ? parsed.digest
+    : undefined;
 
   const event = {
     type: "client-error",
-    source: clip(body.source) ?? "unknown",
-    message: clip(body.message),
-    stack: clip(body.stack),
-    digest: clip(body.digest),
-    pathname: clip(body.pathname),
-    userAgent: clip(req.headers.get("user-agent") ?? undefined),
-    // Server-side timestamp — clients must never be trusted for event time.
+    source: parsed.source,
+    errorName: typeof parsed.errorName === "string" ? parsed.errorName : null,
+    digest: digest ?? null,
+    route: typeof parsed.route === "string" ? parsed.route : "other",
+    // Server-side timestamp — client time is never accepted.
     at: new Date().toISOString()
   };
 
