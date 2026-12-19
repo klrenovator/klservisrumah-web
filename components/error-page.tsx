@@ -5,6 +5,11 @@ import { useEffect } from "react";
 import { getWhatsAppLink } from "@/lib/whatsapp";
 import { useTranslations } from "@/hooks/use-translations";
 import type { Locale } from "@/lib/i18n";
+import {
+  safeErrorDigest,
+  safeErrorName,
+  safeRouteCategory
+} from "@/lib/error-diagnostics";
 
 /**
  * ErrorPage — shared client error boundary UI for all three language trees.
@@ -28,17 +33,15 @@ export function ErrorPage({
   const t = useTranslations();
 
   useEffect(() => {
-    console.error(error);
-    // Production observability: persist a sanitized copy to the server-side
-    // error log (see /api/error-log). Previously the console was the ONLY
-    // place a client error ever surfaced.
+    // Report only the same bounded diagnostic categories as the global
+    // reporter. Keep customer text, raw stack traces, and full paths out of
+    // both network beacons and the browser console.
     try {
       const payload = JSON.stringify({
         source: "error-boundary",
-        message: error.message,
-        stack: error.stack,
-        digest: error.digest,
-        pathname: window.location.pathname
+        errorName: safeErrorName(error),
+        digest: safeErrorDigest(error.digest),
+        route: safeRouteCategory(window.location.pathname)
       });
       const blob = new Blob([payload], { type: "application/json" });
       navigator.sendBeacon("/api/error-log", blob);

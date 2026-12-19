@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { toolsList } from "@/config/tools-data";
 import { TOOLS_INDEX_PATH, toolLocaleUrls } from "@/config/tools-i18n";
+import { hasValidBearerToken } from "@/lib/server-auth";
 
 /**
  * IndexNow ping endpoint (Bing / Yandex / Seznam).
@@ -56,18 +57,14 @@ const URL_LIST = [...CORE_PATHS, ...TOOL_PATHS].map(
   (path) => `https://${HOST}${path}`
 );
 
-/**
- * Constant-time-ish comparison so the shared secret can't be recovered by
- * timing the response. Node's `crypto.timingSafeEqual` needs equal lengths,
- * so length is compared first and short-circuits on mismatch.
- */
-function safeEqual(a: string, b: string): boolean {
-  if (a.length !== b.length) return false;
-  let mismatch = 0;
-  for (let i = 0; i < a.length; i += 1) {
-    mismatch |= a.charCodeAt(i) ^ b.charCodeAt(i);
-  }
-  return mismatch === 0;
+function privateJson(body: unknown, status = 200) {
+  return NextResponse.json(body, {
+    status,
+    headers: {
+      "Cache-Control": "private, no-store",
+      "Referrer-Policy": "no-referrer"
+    }
+  });
 }
 
 export async function GET(req: Request) {
@@ -76,21 +73,16 @@ export async function GET(req: Request) {
   // Fail closed. Without a configured secret this endpoint would let anyone
   // trigger outbound submissions on the brand's behalf.
   if (!secret) {
-    return NextResponse.json(
+    return privateJson(
       { error: "IndexNow is not configured. Set INDEXNOW_SECRET." },
-      { status: 503 }
+      503
     );
   }
 
-  // Prefer the header for all supported callers. Keep the query fallback only
-  // until configured legacy callers have been verified and migrated.
-  const provided =
-    req.headers.get("authorization")?.replace(/^Bearer\s+/i, "") ??
-    new URL(req.url).searchParams.get("secret") ??
-    "";
-
-  if (!safeEqual(provided, secret)) {
-    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  // Bearer-only authentication keeps credentials out of URLs, request logs,
+  // browser history, and referrer headers.
+  if (!hasValidBearerToken(req, secret)) {
+    return privateJson({ error: "Unauthorized" }, 401);
   }
 
   try {
@@ -103,28 +95,21 @@ export async function GET(req: Request) {
         // Required by the IndexNow spec so Bing/Yandex can verify key ownership.
         keyLocation: `https://${HOST}/${INDEXNOW_KEY}.txt`,
         urlList: URL_LIST
-      })
+      }),
+      signal: AbortSignal.timeout(8_000)
     });
 
     if (!response.ok) {
-      return NextResponse.json(
-        { success: false, status: response.status, error: await response.text() },
-        { status: 502 }
-      );
+      // Do not echo arbitrary upstream response text into the API response.
+      return privateJson({ success: false, status: response.status, error: "IndexNow submission failed." }, 502);
     }
 
-    return NextResponse.json({
+    return privateJson({
       success: true,
       submitted: URL_LIST.length,
       message: "IndexNow ping accepted."
     });
-  } catch (error) {
-    return NextResponse.json(
-      {
-        error: "Failed to send IndexNow ping",
-        details: error instanceof Error ? error.message : String(error)
-      },
-      { status: 500 }
-    );
+  } catch {
+    return privateJson({ error: "Failed to send IndexNow ping." }, 502);
   }
 }

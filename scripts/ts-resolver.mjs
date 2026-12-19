@@ -20,6 +20,14 @@ const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "
 export async function resolve(specifier, context, nextResolve) {
   let target = specifier;
 
+  // Node ESM does not resolve Next's extensionless subpath when TS app routes
+  // are imported directly by local security smoke tests; Next's own bundler
+  // continues to resolve the canonical `next/server` import normally.
+  if (target === "next/server") {
+    const nextServerEntry = path.join(projectRoot, "node_modules/next/server.js");
+    if (existsSync(nextServerEntry)) target = pathToFileURL(nextServerEntry).href;
+  }
+
   // `@/lib/foo` → `<root>/lib/foo`
   if (target.startsWith("@/")) {
     target = pathToFileURL(path.join(projectRoot, target.slice(2))).href;
