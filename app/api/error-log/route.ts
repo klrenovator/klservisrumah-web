@@ -11,6 +11,7 @@ export const dynamic = "force-dynamic";
 
 const MAX_BODY_BYTES = 2 * 1024;
 const MAX_EVENTS_PER_WINDOW = 20;
+const MAX_TRACKED_IPS = 5_000;
 const WINDOW_MS = 60_000;
 
 const ALLOWED_SOURCES = new Set([
@@ -57,20 +58,33 @@ const ACCEPTED_FIELDS = new Set([
 
 // Best-effort, process-local throttling only. Vercel may run multiple function
 // instances/regions, so this Map is neither shared nor a reliable global rate
-// limiter. It is intentionally retained until separately approved edge/shared
-// rate limiting is configured; do not treat it as the sole abuse control.
+// limiter. Its size is capped to prevent memory growth from spoofed/high-cardinality
+// traffic; at capacity, new-IP diagnostics are dropped rather than growing it.
 const hitsByIp = new Map<string, { count: number; windowStart: number }>();
+let nextIpCleanupAt = 0;
 
 function clientIp(req: Request): string {
   const forwarded = req.headers.get("x-forwarded-for");
-  if (forwarded) return forwarded.split(",")[0].trim();
-  return req.headers.get("x-real-ip") ?? "unknown";
+  const candidate = forwarded
+    ? forwarded.split(",", 1)[0].trim()
+    : (req.headers.get("x-real-ip") ?? "unknown").trim();
+  // Bound key length as well as entry count; forwarded headers are input, not
+  // a trusted server-side identity primitive.
+  return candidate.slice(0, 64) || "unknown";
 }
 
 function throttled(ip: string): boolean {
   const now = Date.now();
+  if (now >= nextIpCleanupAt) {
+    for (const [trackedIp, record] of hitsByIp) {
+      if (now - record.windowStart > WINDOW_MS) hitsByIp.delete(trackedIp);
+    }
+    nextIpCleanupAt = now + WINDOW_MS;
+  }
+
   const record = hitsByIp.get(ip);
   if (!record || now - record.windowStart > WINDOW_MS) {
+    if (!record && hitsByIp.size >= MAX_TRACKED_IPS) return true;
     hitsByIp.set(ip, { count: 1, windowStart: now });
     return false;
   }

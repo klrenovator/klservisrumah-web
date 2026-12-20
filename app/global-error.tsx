@@ -5,7 +5,7 @@ import {
   safeErrorDigest,
   safeErrorName,
   safeRouteCategory
-} from "@/components/error-reporter";
+} from "@/lib/error-diagnostics";
 
 /**
  * Last-resort error boundary — rendered when the root layout itself fails

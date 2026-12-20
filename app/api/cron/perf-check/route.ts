@@ -1,33 +1,24 @@
 import { NextResponse } from "next/server";
 import { servicesData } from "@/config/services-data";
 import { areaPages } from "@/config/area-data";
+import { hasValidBearerToken } from "@/lib/server-auth";
 
 export const dynamic = "force-dynamic";
 
-/**
- * Guard the endpoint. It was previously open to the public while spending a
- * billable Google PageSpeed API quota — anyone could drain the key by looping
- * requests. Vercel Cron sends `Authorization: Bearer $CRON_SECRET`, so accept
- * that and fall back to a `?secret=` param for manual runs.
- */
-function isAuthorized(req: Request): boolean {
-  const secret = process.env.CRON_SECRET;
-  if (!secret) return false;
-  const provided =
-    req.headers.get("authorization")?.replace(/^Bearer\s+/i, "") ??
-    new URL(req.url).searchParams.get("secret") ??
-    "";
-  if (provided.length !== secret.length) return false;
-  let mismatch = 0;
-  for (let i = 0; i < provided.length; i += 1) {
-    mismatch |= provided.charCodeAt(i) ^ secret.charCodeAt(i);
-  }
-  return mismatch === 0;
+/** Keep API diagnostics private and prevent credential-bearing referrers. */
+function privateJson(body: unknown, status = 200) {
+  return NextResponse.json(body, {
+    status,
+    headers: {
+      "Cache-Control": "private, no-store",
+      "Referrer-Policy": "no-referrer"
+    }
+  });
 }
 
 export async function GET(req: Request) {
-  if (!isAuthorized(req)) {
-    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  if (!hasValidBearerToken(req, process.env.CRON_SECRET)) {
+    return privateJson({ error: "Unauthorized" }, 401);
   }
 
   const apiKey = process.env.PAGESPEED_API_KEY;
@@ -41,7 +32,7 @@ export async function GET(req: Request) {
   ];
 
   if (!apiKey) {
-    return NextResponse.json({
+    return privateJson({
       ok: true,
       mode: "dry-run",
       message: "Set PAGESPEED_API_KEY to run live PageSpeed checks.",
@@ -53,16 +44,26 @@ export async function GET(req: Request) {
     paths.slice(0, 10).map(async (path) => {
       const url = `${baseUrl}${path}`;
       const endpoint = `https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=${encodeURIComponent(url)}&strategy=mobile&key=${apiKey}`;
-      const response = await fetch(endpoint, { next: { revalidate: 0 } });
-      if (!response.ok) return { url, ok: false, status: response.status };
-      const json = await response.json();
-      return {
-        url,
-        ok: true,
-        performanceScore: Math.round((json.lighthouseResult?.categories?.performance?.score ?? 0) * 100)
-      };
+      try {
+        const response = await fetch(endpoint, {
+          cache: "no-store",
+          signal: AbortSignal.timeout(8_000)
+        });
+        if (!response.ok) return { url, ok: false, status: response.status };
+
+        const json = await response.json();
+        const score = json.lighthouseResult?.categories?.performance?.score;
+        if (typeof score !== "number" || !Number.isFinite(score)) {
+          return { url, ok: false, error: "Invalid PageSpeed response" };
+        }
+        return { url, ok: true, performanceScore: Math.round(score * 100) };
+      } catch {
+        // Keep one transient upstream failure from failing the entire run, and
+        // never echo upstream exception text or request details to callers.
+        return { url, ok: false, error: "PageSpeed request failed" };
+      }
     })
   );
 
-  return NextResponse.json({ ok: true, checkedAt: new Date().toISOString(), results });
+  return privateJson({ ok: true, checkedAt: new Date().toISOString(), results });
 }
