@@ -28,7 +28,6 @@ const defaultResponseTimes: Record<string, string> = {
   carpentry: "Scheduled / same-week",
   door: "Scheduled / same-week",
   "window-repair": "Scheduled / same-week",
-  locksmith: "Same-day for lockouts",
   "glass-aluminium": "Measure + scheduled",
   cctv: "Site survey + scheduled",
   autogate: "Site survey + scheduled",

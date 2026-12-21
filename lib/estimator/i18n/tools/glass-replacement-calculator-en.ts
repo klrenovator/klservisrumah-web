@@ -1,9 +1,9 @@
 import type { MessageDictionary } from "../../../i18n";
 export const glassReplacementCalculatorEnDict: MessageDictionary = {
   "meta": {
-    "name": "Glass Replacement Calculator",
-    "resultLabel": "Estimated cost",
-    "service": "Glass Replacement Calculator"
+    "name": "Glass Replacement Quote Request",
+    "resultLabel": "Quote required",
+    "service": "Glass Replacement"
   },
   "steps": {
     "dimensions": {
@@ -270,5 +270,17 @@ export const glassReplacementCalculatorEnDict: MessageDictionary = {
     "generic": "Possible related issue",
     "inspectionTitle": "Inspection recommended",
     "inspectionDetail": "We recommend on-site inspection."
-  }
+  },
+  "quoteOnly": {
+    "fields": { "thickness": "Thickness", "glassType": "Glass type" },
+    "reason": "Send pane measurements and photos to our team via WhatsApp. We will confirm the quote after reviewing glass type, thickness, frame condition and access.",
+    "pending": "Quote details pending review"
+  },
+  "glassTypes": {
+    "clear": { "label": "Clear" },
+    "tinted": { "label": "Tinted" },
+    "frosted": { "label": "Frosted" },
+    "tempered": { "label": "Tempered" },
+    "unknown": { "label": "Not sure" }
+  },
 };

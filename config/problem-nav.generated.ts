@@ -681,25 +681,6 @@ export const problemNavList: ProblemNavItem[] = [
     }
   },
   {
-    "slug": "smart-lock-not-working",
-    "serviceSlug": "locksmith",
-    "title": "Smart Lock Not Responding or Battery Draining Fast",
-    "symptom": "Digital/smart lock is unresponsive, app not connecting, or battery drains quickly.",
-    "costRange": "RM150–RM680+ depending on model and issue",
-    "i18n": {
-      "ms": {
-        "title": "Kunci Pintar Tidak Bertindak Balas atau Bateri Cepat Habis",
-        "symptom": "Kunci digital/pintar tidak bertindak balas, apl tidak menyambung, atau bateri cepat habis.",
-        "costRange": "RM150–RM680+ bergantung kepada model dan isu"
-      },
-      "zh": {
-        "title": "智能锁无响应或耗电过快",
-        "symptom": "数字/智能锁无响应、应用无法连接，或电池耗电过快。",
-        "costRange": "RM150–RM680+，视型号和问题而定"
-      }
-    }
-  },
-  {
     "slug": "shower-screen-leaking",
     "serviceSlug": "glass-aluminium",
     "title": "Frameless Shower Screen Leaking at Bottom",
@@ -1209,44 +1190,6 @@ export const problemNavList: ProblemNavItem[] = [
         "title": "衣柜门卡住或关不上",
         "symptom": "Sliding wardrobe doors stick on the track, or hinged doors won't shut without pushing hard.",
         "costRange": "RM 180–RM 650+，视门型而定"
-      }
-    }
-  },
-  {
-    "slug": "digital-smart-lock-installation",
-    "serviceSlug": "door",
-    "title": "Digital / Smart Lock Installation on Existing Door",
-    "symptom": "You bought a Samsung, Yale, Kaadas or similar smart lock and need it installed on your current door properly.",
-    "costRange": "RM 250–RM 550+ per door",
-    "i18n": {
-      "ms": {
-        "title": "Pemasangan Kunci Digital / Pintar pada Pintu Sedia Ada",
-        "symptom": "You bought a Samsung, Yale, Kaadas or similar smart lock and need it installed on your current door properly.",
-        "costRange": "RM 250–RM 550+ setiap pintu"
-      },
-      "zh": {
-        "title": "在现有门上安装电子 / 智能门锁",
-        "symptom": "You bought a Samsung, Yale, Kaadas or similar smart lock and need it installed on your current door properly.",
-        "costRange": "每扇门 RM 250–RM 550+"
-      }
-    }
-  },
-  {
-    "slug": "locked-out-of-house",
-    "serviceSlug": "locksmith",
-    "title": "Locked Out of Your House",
-    "symptom": "You've locked your keys inside or lost them, and you can't get into your house.",
-    "costRange": "RM 180–RM 550+ depending on lock type and time",
-    "i18n": {
-      "ms": {
-        "title": "Terkunci di Luar Rumah",
-        "symptom": "You've locked your keys inside or lost them, and you can't get into your house.",
-        "costRange": "RM 180–RM 550+ bergantung kepada jenis kunci dan masa"
-      },
-      "zh": {
-        "title": "被反锁在家门外",
-        "symptom": "You've locked your keys inside or lost them, and you can't get into your house.",
-        "costRange": "RM 180–RM 550+，视锁型和时段而定"
       }
     }
   },

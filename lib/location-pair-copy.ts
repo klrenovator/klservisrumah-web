@@ -58,7 +58,6 @@ const SERVICE_FAMILY: Record<string, ServiceFamily> = {
   aircon: "systems",
   cctv: "systems",
   autogate: "systems",
-  locksmith: "systems",
   handyman: "light"
 };
 

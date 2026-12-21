@@ -142,7 +142,6 @@ export const SERVICE_SLUGS: readonly string[] = [
   "carpentry",
   "door",
   "window-repair",
-  "locksmith",
   "glass-aluminium",
   "cctv",
   "autogate",

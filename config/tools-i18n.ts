@@ -1534,101 +1534,161 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
     },
     "window-replacement-estimator": {
       name: "Kalkulator Ganti Tingkap",
-      heading: "Kalkulator Ganti Tingkap",
-      metaTitle: "Kalkulator Kos Ganti Tingkap KL",
-      metaDesc: "Anggarkan kos gantian tingkap mengikut saiz bukaan, sistem bingkai, pilihan kaca dan bilangan panel. Semak julat bajet bekalan-dan-pasang untuk KL & Selangor.",
+      heading: "Anggaran Penggantian Tingkap",
+      metaTitle: "Anggaran Penggantian Tingkap | RM 320/kaki persegi",
+      metaDesc: "Anggarkan penggantian tingkap pada kadar RM 320 sekaki persegi, dengan minimum RM 450. Ukuran dan sebut harga akhir disahkan di tapak.",
       keywords: ["kos ganti tingkap Malaysia"],
-      eyebrow: "Kalkulator percuma",
-      intro: "Anggarkan kos gantian tingkap. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
-      directQuestion: "Berapa kos ganti tingkap di KL dan Selangor?",
-      directAnswer: "Anggarkan kos gantian tingkap. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      eyebrow: "Anggaran kos",
+      intro: "Kadar penggantian tingkap yang disahkan ialah RM 320 sekaki persegi. Anggaran standard bermula pada RM 450; ukuran, bahan, keadaan dan akses mempengaruhi jumlah akhir.",
+      directQuestion: "Berapakah kadar penggantian tingkap?",
+      directAnswer: "Penggantian tingkap menggunakan kadar RM 320 sekaki persegi yang disahkan, dengan anggaran minimum RM 450. Skop dan sebut harga akhir disahkan selepas ukuran dan pemeriksaan.",
       heroAlt: "Gantian tingkap",
       stats: [
-        { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 280" },
-        { label: "Liputan", value: "KL & Selangor" }
-      ],
+  {
+    "label": "Anggaran minimum",
+    "value": "RM 450"
+  },
+  {
+    "label": "Kadar",
+    "value": "RM 320/kaki persegi"
+  },
+  {
+    "label": "Liputan",
+    "value": "KL & Selangor"
+  }
+],
       howTo: [
-        { title: "Masukkan saiz bilik dan keperluan anda", desc: "Semuanya dalam satu halaman. Masukkan panjang, lebar dan tinggi atau pilih pratetap. Harga dikemas kini secara langsung." },
-        { title: "Pilih bahan dan keadaan", desc: "Pilih gred ekonomi, standard atau premium serta keadaan permukaan semasa." },
-        { title: "Pilihan: akses dan kecemasan", desc: "Buka bahagian pilihan untuk ketinggian, akses dan masa. Langkau untuk harga standard." },
-        { title: "Lihat anggaran dan tempah melalui WhatsApp", desc: "Jumlah keluasan, upah, bahan, jumlah, julat dan tempoh muncul serta-merta. Tempah melalui WhatsApp." },
-      ],
+  {
+    "title": "Masukkan ukuran tingkap",
+    "desc": "Masukkan panjang dan lebar yang diukur. Anggaran menggunakan keluasan dalam kaki persegi."
+  },
+  {
+    "title": "Pilih bahan dan keadaan",
+    "desc": "Pilih gred bahan dan keadaan semasa; pilihan ini boleh meningkatkan anggaran."
+  },
+  {
+    "title": "Semak akses dan masa",
+    "desc": "Maklumat pilihan tentang akses dan masa boleh mempengaruhi anggaran."
+  },
+  {
+    "title": "Semak anggaran",
+    "desc": "Kadar RM 320 sekaki persegi dan minimum RM 450 digunakan. Sebut harga akhir disahkan selepas ukuran di tapak."
+  }
+],
       priceTable: [
-        { scope: "Kalkulator Ganti Tingkap — Standard", note: "Skop standard" },
-        { scope: "Kalkulator Ganti Tingkap — Premium", note: "Skop premium dengan tambahan" },
-        { scope: "Kalkulator Ganti Tingkap — Bahan", note: "Kos bahan" },
-        { scope: "Kalkulator Ganti Tingkap — Upah", note: "Upah sahaja" },
-      ],
-      priceTableNote: "Kadar adalah daripada senarai harga 2026 kami yang diterbitkan dan digunakan terus oleh kalkulator ini.",
+  {
+    "scope": "Penggantian Tingkap",
+    "note": "Kadar RM 320/kaki persegi; minimum anggaran RM 450"
+  }
+],
+      priceTableNote: "Anggaran menggunakan kadar yang disahkan dan minimum RM 450; harga akhir disahkan selepas ukuran dan pemeriksaan.",
       faqs: [
-        { q: "Bagaimana anggaran dikira?", a: "Kami menggunakan kadar diterbitkan: keluasan dinding = 2×(Panjang+Lebar)×Tinggi untuk dinding, keluasan siling = Panjang×Lebar, dan jumlah gabungan untuk dinding+siling. Upah dan bahan diasingkan daripada julat yang diterbitkan. Lihat pecahan untuk butiran." },
-        { q: "Adakah ini sebut harga muktamad?", a: "Tidak. Ini hanya harga anggaran. Sebut harga muktamad akan diberikan selepas pemeriksaan atau selepas butiran projek disahkan." },
-        { q: "Adakah anggaran termasuk upah dan bahan?", a: "Ya, anggaran termasuk upah dan bahan melainkan anda memilih bekalan sendiri. Pecahan menunjukkan kedua-duanya." },
-        { q: "Berapa lama masa kerja dijalankan?", a: "Tempoh dianggarkan daripada jumlah keluasan dan kerumitan — biasanya separuh hari untuk kerja kecil, 1–2 hari untuk bilik, 2–3 hari untuk kawasan besar." },
-        { q: "Adakah anda meliputi kawasan saya?", a: "Kami meliputi seluruh KL & Selangor termasuk Cheras, Ampang, Puchong, Subang, Petaling Jaya, Shah Alam, Klang dan kawasan sekitarnya." },
-      ],
+  {
+    "q": "Bagaimana anggaran dikira?",
+    "a": "Kadar penggantian tingkap ialah RM 320 sekaki persegi. Anggaran minimum RM 450 dikenakan; bahan, keadaan, akses dan keperluan lain boleh meningkatkan anggaran. Harga akhir disahkan selepas ukuran dan pemeriksaan di tapak."
+  },
+  {
+    "q": "Adakah ini sebut harga muktamad?",
+    "a": "Tidak. Ini anggaran awal. Sebut harga akhir disahkan selepas ukuran dan pemeriksaan."
+  },
+  {
+    "q": "Adakah anggaran termasuk upah dan bahan?",
+    "a": "Anggaran menunjukkan jumlah indikatif. Sebut harga akhir mengesahkan skop, bahan dan upah."
+  },
+  {
+    "q": "Adakah anda meliputi kawasan saya?",
+    "a": "Kami meliputi KL dan Selangor termasuk Cheras, Ampang, Puchong, Subang, Petaling Jaya, Shah Alam, Klang dan kawasan sekitar."
+  }
+],
       covers: [
-        "Anggarkan kos gantian tingkap.",
-        "Anggaran langsung serta-merta",
-        "Pecahan upah berbanding bahan",
-        "Pengiraan keluasan",
-        "Anggaran tempoh",
-        "Tempahan WhatsApp",
-      ],
+  "Anggaran penggantian tingkap berdasarkan keluasan",
+  "Kadar disahkan RM 320 sekaki persegi",
+  "Minimum anggaran RM 450",
+  "Pilihan bahan, keadaan dan akses",
+  "Tempahan WhatsApp dan sebut harga akhir"
+],
       relatedServices: [
-        { label: "Perkhidmatan Tingkap", href: "/services/window-repair" },
-        { label: "Panduan Harga", href: "/pricing" }
-      ]
+  {
+    "label": "Perkhidmatan Pembaikan Tingkap",
+    "href": "/services/window-repair"
+  },
+  {
+    "label": "Panduan Harga",
+    "href": "/pricing"
+  }
+]
     },
     "glass-replacement-calculator": {
-      name: "Kalkulator Ganti Kaca",
-      heading: "Kalkulator Ganti Kaca",
-      metaTitle: "Kalkulator Kos Ganti Kaca KL",
-      metaDesc: "Anggarkan keluasan dan kos gantian kaca daripada ukuran panel, jenis kaca, ketebalan dan kuantiti. Sesuai untuk tingkap, pintu dan panel kaca tetap di KL & Selangor.",
+      name: "Permintaan Sebut Harga Penggantian Kaca",
+      heading: "Permintaan Sebut Harga Penggantian Kaca",
+      metaTitle: "Sebut Harga Penggantian Kaca | KL & Selangor",
+      metaDesc: "Minta sebut harga penggantian kaca. Hantar ukuran panel, jenis dan ketebalan kaca serta foto untuk penilaian.",
       keywords: ["kos ganti kaca Malaysia"],
-      eyebrow: "Alat kos percuma",
-      intro: "Anggarkan kos gantian kaca per kaki persegi. Satu halaman, tiada butang seterusnya. Masukkan saiz anda dan dapatkan anggaran serta-merta daripada kadar 2026 kami yang diterbitkan.",
-      directQuestion: "Berapa kos ganti kaca di KL dan Selangor?",
-      directAnswer: "Anggarkan kos gantian kaca per kaki persegi. Kalkulator percuma ini memberikan anda anggaran serta-merta daripada kadar 2026 kami yang diterbitkan. Masukkan dimensi anda dan dapatkan jumlah keluasan, upah, bahan, jumlah anggaran, julat dan tempoh.",
+      eyebrow: "Permintaan sebut harga",
+      intro: "Masukkan ukuran panel untuk membantu kami menyediakan sebut harga penggantian kaca. Jenis dan ketebalan kaca, akses serta keadaan bingkai akan dinilai oleh pasukan kami. Tiada harga segera dikira.",
+      directQuestion: "Bagaimana saya meminta sebut harga penggantian kaca?",
+      directAnswer: "Penggantian kaca disebut harga selepas ukuran panel, jenis dan ketebalan kaca, keadaan bingkai serta akses dinilai. Hantar ukuran dan foto melalui WhatsApp untuk meminta sebut harga.",
       heroAlt: "Gantian kaca",
       stats: [
-        { label: "Serta-merta", value: "Bawah 2 minit" },
-        { label: "Dari", value: "RM 280" },
-        { label: "Liputan", value: "KL & Selangor" }
-      ],
+  {
+    "label": "Harga",
+    "value": "Atas sebut harga"
+  },
+  {
+    "label": "Permintaan sebut harga",
+    "value": "WhatsApp"
+  },
+  {
+    "label": "Liputan",
+    "value": "KL & Selangor"
+  }
+],
       howTo: [
-        { title: "Masukkan saiz bilik dan keperluan anda", desc: "Semuanya dalam satu halaman. Masukkan panjang, lebar dan tinggi atau pilih pratetap. Harga dikemas kini secara langsung." },
-        { title: "Pilih bahan dan keadaan", desc: "Pilih gred ekonomi, standard atau premium serta keadaan permukaan semasa." },
-        { title: "Pilihan: akses dan kecemasan", desc: "Buka bahagian pilihan untuk ketinggian, akses dan masa. Langkau untuk harga standard." },
-        { title: "Lihat anggaran dan tempah melalui WhatsApp", desc: "Jumlah keluasan, upah, bahan, jumlah, julat dan tempoh muncul serta-merta. Tempah melalui WhatsApp." },
-      ],
-      priceTable: [
-        { scope: "Kalkulator Ganti Kaca — Standard", note: "Skop standard" },
-        { scope: "Kalkulator Ganti Kaca — Premium", note: "Skop premium dengan tambahan" },
-        { scope: "Kalkulator Ganti Kaca — Bahan", note: "Kos bahan" },
-        { scope: "Kalkulator Ganti Kaca — Upah", note: "Upah sahaja" },
-      ],
-      priceTableNote: "Kadar adalah daripada senarai harga 2026 kami yang diterbitkan dan digunakan terus oleh kalkulator ini.",
+  {
+    "title": "Masukkan ukuran panel",
+    "desc": "Kongsi anggaran lebar dan tinggi supaya pasukan kami dapat menilai keluasan kaca."
+  },
+  {
+    "title": "Beritahu jenis kaca dan keadaan bingkai",
+    "desc": "Sertakan jenis, ketebalan, kerosakan dan akses jika diketahui; foto membantu penilaian."
+  },
+  {
+    "title": "Minta sebut harga",
+    "desc": "Hantar ukuran dan foto melalui WhatsApp. Skop dan harga disahkan selepas semakan atau pemeriksaan."
+  }
+],
+      priceTable: [],
+      priceTableNote: "Tiada kadar setiap kaki persegi disahkan untuk alat ini. Semua penggantian kaca disebut harga selepas skop dinilai.",
       faqs: [
-        { q: "Bagaimana anggaran dikira?", a: "Kami menggunakan kadar diterbitkan: keluasan dinding = 2×(Panjang+Lebar)×Tinggi untuk dinding, keluasan siling = Panjang×Lebar, dan jumlah gabungan untuk dinding+siling. Upah dan bahan diasingkan daripada julat yang diterbitkan. Lihat pecahan untuk butiran." },
-        { q: "Adakah ini sebut harga muktamad?", a: "Tidak. Ini hanya harga anggaran. Sebut harga muktamad akan diberikan selepas pemeriksaan atau selepas butiran projek disahkan." },
-        { q: "Adakah anggaran termasuk upah dan bahan?", a: "Ya, anggaran termasuk upah dan bahan melainkan anda memilih bekalan sendiri. Pecahan menunjukkan kedua-duanya." },
-        { q: "Berapa lama masa kerja dijalankan?", a: "Tempoh dianggarkan daripada jumlah keluasan dan kerumitan — biasanya separuh hari untuk kerja kecil, 1–2 hari untuk bilik, 2–3 hari untuk kawasan besar." },
-        { q: "Adakah anda meliputi kawasan saya?", a: "Kami meliputi seluruh KL & Selangor termasuk Cheras, Ampang, Puchong, Subang, Petaling Jaya, Shah Alam, Klang dan kawasan sekitarnya." },
-      ],
+  {
+    "q": "Bagaimana harga penggantian kaca ditentukan?",
+    "a": "Alat ini tidak mengira harga. Jenis dan ketebalan kaca, ukuran panel, keadaan bingkai serta akses menentukan sebut harga selepas semakan atau pemeriksaan."
+  },
+  {
+    "q": "Bagaimana saya meminta sebut harga?",
+    "a": "Hantar lebar dan tinggi panel, jenis dan ketebalan kaca jika diketahui, foto kaca dan bingkai, serta lokasi anda melalui WhatsApp."
+  },
+  {
+    "q": "Adakah harga disahkan dalam talian?",
+    "a": "Tidak. Pasukan kami akan menyemak maklumat dan mengesahkan skop serta harga selepas semakan atau pemeriksaan tapak."
+  }
+],
       covers: [
-        "Anggarkan kos gantian kaca per kaki persegi.",
-        "Anggaran langsung serta-merta",
-        "Pecahan upah berbanding bahan",
-        "Pengiraan keluasan",
-        "Anggaran tempoh",
-        "Tempahan WhatsApp",
-      ],
+  "Catat anggaran ukuran panel",
+  "Kongsi jenis, ketebalan dan keadaan kaca",
+  "Minta sebut harga melalui WhatsApp",
+  "Tiada anggaran kadar setiap kaki persegi yang belum disahkan"
+],
       relatedServices: [
-        { label: "Perkhidmatan Kaca & Aluminium", href: "/services/glass-aluminium" },
-        { label: "Panduan Harga", href: "/pricing" }
-      ]
+  {
+    "label": "Pembaikan Tingkap & Penggantian Kaca",
+    "href": "/services/window-repair"
+  },
+  {
+    "label": "Panduan Harga",
+    "href": "/pricing"
+  }
+]
     },
     "flooring-area-calculator": {
       name: "Kalkulator Keluasan Lantai",
@@ -3634,100 +3694,160 @@ export const toolsContentI18n: Record<ToolLocale, Record<string, ToolContentI18n
     "window-replacement-estimator": {
       name: "窗户更换估价",
       heading: "窗户更换估价",
-      metaTitle: "窗户更换费用估价 KL",
-      metaDesc: "根据窗洞尺寸、窗框系统、玻璃选择与扇数估算窗户更换费用，并查看吉隆坡与雪兰莪的供货连安装预算区间。",
+      metaTitle: "窗户更换估价 | RM 320/平方英尺",
+      metaDesc: "按已确认的 RM 320/平方英尺费率估算窗户更换费用，最低估价 RM 450。最终报价以现场测量为准。",
       keywords: ["马来西亚窗户更换费用"],
-      eyebrow: "免费估价工具",
-      intro: "估算窗户更换费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
-      directQuestion: "吉隆坡和雪兰莪更换窗户要多少钱？",
-      directAnswer: "估算窗户更换费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      eyebrow: "费用估算",
+      intro: "已确认的窗户更换费率为 RM 320/平方英尺。标准估价最低 RM 450；实际金额会受尺寸、材料、状况与施工条件影响。",
+      directQuestion: "窗户更换的估算费率是多少？",
+      directAnswer: "窗户更换按已确认的 RM 320/平方英尺费率估算，最低估价 RM 450。现场测量与检查后确认最终范围和报价。",
       heroAlt: "窗户更换",
       stats: [
-        { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 280" },
-        { label: "覆盖区域", value: "KL & Selangor" }
-      ],
+  {
+    "label": "最低估价",
+    "value": "RM 450"
+  },
+  {
+    "label": "费率",
+    "value": "RM 320/平方英尺"
+  },
+  {
+    "label": "服务区域",
+    "value": "KL & Selangor"
+  }
+],
       howTo: [
-        { title: "输入房间尺寸和需求", desc: "所有内容都在一个页面上。输入长、宽、高或选择预设，价格实时更新。" },
-        { title: "选择材料和状况", desc: "选择经济、标准或高级等级以及当前表面状况。" },
-        { title: "可选：高度、通道与工期", desc: "打开可选部分设置高度、通道和时间。跳过则以标准价格计算。" },
-        { title: "查看估价并通过 WhatsApp 预订", desc: "总面积、人工、材料、总额、价格范围和工期立即显示。通过 WhatsApp 预订。" },
-      ],
+  {
+    "title": "输入窗户尺寸",
+    "desc": "输入测量后的长度与宽度，估价按平方英尺面积计算。"
+  },
+  {
+    "title": "选择材料和状况",
+    "desc": "选择材料等级与当前状况；这些选项可能提高估价。"
+  },
+  {
+    "title": "确认通道与时间",
+    "desc": "如适用，施工通道与时间安排会影响估价。"
+  },
+  {
+    "title": "查看估价",
+    "desc": "按 RM 320/平方英尺费率及 RM 450 最低估价计算；最终报价在现场测量后确认。"
+  }
+],
       priceTable: [
-        { scope: "窗户更换估价——标准", note: "标准范围" },
-        { scope: "窗户更换估价——高级", note: "高级范围含附加项" },
-        { scope: "窗户更换估价——材料", note: "材料费" },
-        { scope: "窗户更换估价——人工", note: "仅人工" },
-      ],
-      priceTableNote: "费率来自我们已发布的 2026 价格表，本计算器直接使用该费率。",
+  {
+    "scope": "窗户更换",
+    "note": "已确认 RM 320/平方英尺费率；最低估价 RM 450"
+  }
+],
+      priceTableNote: "估价采用已确认费率及 RM 450 最低金额；现场测量与检查后确认最终价格。",
       faqs: [
-        { q: "估价如何计算？", a: "我们使用已发布的费率：墙面面积 = 2×(长+宽)×高，天花面积 = 长×宽，墙面+天花为两者总和。人工和材料按已发布的区间拆分。详情请查看明细。" },
-        { q: "这是最终报价吗？", a: "不是。这仅是估算价格。最终报价将在现场检查或项目细节确认后提供。" },
-        { q: "估价包含人工和材料吗？", a: "是的，除非您选择自备材料，否则估价包含人工和材料。明细中会分别显示。" },
-        { q: "工程需要多长时间？", a: "工期根据总面积和复杂程度估算——小工程通常半天，房间 1–2 天，大面积 2–3 天。" },
-        { q: "你们覆盖我的地区吗？", a: "我们覆盖整个吉隆坡与雪兰莪，包括蕉赖、安邦、蒲种、梳邦、八打灵再也、莎阿南、巴生及周边地区。" },
-      ],
+  {
+    "q": "估价如何计算？",
+    "a": "窗户更换费率为 RM 320/平方英尺，最低估价 RM 450。材料、状况、通道及其他要求可能提高估价；最终金额在现场测量与检查后确认。"
+  },
+  {
+    "q": "这是最终报价吗？",
+    "a": "不是。这是初步估价；现场测量与检查后确认最终报价。"
+  },
+  {
+    "q": "估价包含人工和材料吗？",
+    "a": "工具提供参考总额；最终明细报价会确认具体范围、材料与人工。"
+  },
+  {
+    "q": "你们服务哪些地区？",
+    "a": "服务覆盖吉隆坡与雪兰莪，包括蕉赖、安邦、蒲种、梳邦、八打灵再也、莎阿南、巴生及周边地区。"
+  }
+],
       covers: [
-        "估算窗户更换费用。",
-        "即时在线估价",
-        "人工与材料拆分",
-        "面积计算",
-        "工期估算",
-        "WhatsApp 预订",
-      ],
+  "按测量面积估算窗户更换",
+  "已确认费率 RM 320/平方英尺",
+  "最低估价 RM 450",
+  "材料、状况与通道选项",
+  "WhatsApp 预约与最终报价"
+],
       relatedServices: [
-        { label: "窗户维修服务", href: "/services/window-repair" },
-        { label: "价格指南", href: "/pricing" }
-      ]
+  {
+    "label": "窗户维修服务",
+    "href": "/services/window-repair"
+  },
+  {
+    "label": "价格指南",
+    "href": "/pricing"
+  }
+]
     },
     "glass-replacement-calculator": {
-      name: "玻璃更换计算器",
-      heading: "玻璃更换计算器",
-      metaTitle: "玻璃更换费用计算器 KL",
-      metaDesc: "根据玻璃尺寸、种类、厚度与数量估算更换玻璃的面积与费用，适用于窗户、玻璃门与固定玻璃板。",
+      name: "玻璃更换报价申请",
+      heading: "玻璃更换报价申请",
+      metaTitle: "玻璃更换报价 | 吉隆坡与雪兰莪",
+      metaDesc: "申请玻璃更换报价。提交玻璃尺寸、类型、厚度与照片以便评估。",
       keywords: ["马来西亚玻璃更换费用"],
-      eyebrow: "免费费用工具",
-      intro: "按每平方英尺估算玻璃更换费用。 所有内容都在一个页面上，无需点击“下一步”。输入您的尺寸，即可根据我们已发布的 2026 费率立即获得估算。",
-      directQuestion: "吉隆坡和雪兰莪更换玻璃要多少钱？",
-      directAnswer: "按每平方英尺估算玻璃更换费用。 这款免费计算器根据我们已发布的 2026 费率立即给出估算。输入您的尺寸，即可获得总面积、人工、材料、总估价、价格范围和工期。",
+      eyebrow: "报价申请",
+      intro: "输入玻璃尺寸以便我们准备更换报价。团队会评估玻璃类型与厚度、施工通道及窗框状况；此工具不会即时计算价格。",
+      directQuestion: "如何申请玻璃更换报价？",
+      directAnswer: "我们会在审核玻璃尺寸、类型与厚度、窗框状况及施工条件后提供报价。请通过 WhatsApp 发送尺寸与照片。",
       heroAlt: "玻璃更换",
       stats: [
-        { label: "即时", value: "2分钟内" },
-        { label: "起", value: "RM 280" },
-        { label: "覆盖区域", value: "KL & Selangor" }
-      ],
+  {
+    "label": "价格",
+    "value": "按报价"
+  },
+  {
+    "label": "报价申请",
+    "value": "WhatsApp"
+  },
+  {
+    "label": "服务区域",
+    "value": "KL & Selangor"
+  }
+],
       howTo: [
-        { title: "输入房间尺寸和需求", desc: "所有内容都在一个页面上。输入长、宽、高或选择预设，价格实时更新。" },
-        { title: "选择材料和状况", desc: "选择经济、标准或高级等级以及当前表面状况。" },
-        { title: "可选：高度、通道与工期", desc: "打开可选部分设置高度、通道和时间。跳过则以标准价格计算。" },
-        { title: "查看估价并通过 WhatsApp 预订", desc: "总面积、人工、材料、总额、价格范围和工期立即显示。通过 WhatsApp 预订。" },
-      ],
-      priceTable: [
-        { scope: "玻璃更换计算器——标准", note: "标准范围" },
-        { scope: "玻璃更换计算器——高级", note: "高级范围含附加项" },
-        { scope: "玻璃更换计算器——材料", note: "材料费" },
-        { scope: "玻璃更换计算器——人工", note: "仅人工" },
-      ],
-      priceTableNote: "费率来自我们已发布的 2026 价格表，本计算器直接使用该费率。",
+  {
+    "title": "输入玻璃尺寸",
+    "desc": "提供大约的宽度与高度，帮助团队了解玻璃面积。"
+  },
+  {
+    "title": "说明玻璃与窗框情况",
+    "desc": "如已知，请提供玻璃类型、厚度、损坏情况及施工通道；照片有助评估。"
+  },
+  {
+    "title": "申请报价",
+    "desc": "通过 WhatsApp 发送尺寸与照片。团队审核或现场检查后确认范围和报价。"
+  }
+],
+      priceTable: [],
+      priceTableNote: "此工具不发布每平方英尺费率；所有玻璃更换工作均在评估范围后报价。",
       faqs: [
-        { q: "估价如何计算？", a: "我们使用已发布的费率：墙面面积 = 2×(长+宽)×高，天花面积 = 长×宽，墙面+天花为两者总和。人工和材料按已发布的区间拆分。详情请查看明细。" },
-        { q: "这是最终报价吗？", a: "不是。这仅是估算价格。最终报价将在现场检查或项目细节确认后提供。" },
-        { q: "估价包含人工和材料吗？", a: "是的，除非您选择自备材料，否则估价包含人工和材料。明细中会分别显示。" },
-        { q: "工程需要多长时间？", a: "工期根据总面积和复杂程度估算——小工程通常半天，房间 1–2 天，大面积 2–3 天。" },
-        { q: "你们覆盖我的地区吗？", a: "我们覆盖整个吉隆坡与雪兰莪，包括蕉赖、安邦、蒲种、梳邦、八打灵再也、莎阿南、巴生及周边地区。" },
-      ],
+  {
+    "q": "玻璃更换如何定价？",
+    "a": "此工具不会计算价格。玻璃类型、厚度、尺寸、窗框状况与施工条件都会影响报价，团队审核或现场检查后确认。"
+  },
+  {
+    "q": "如何申请报价？",
+    "a": "请通过 WhatsApp 发送玻璃宽度与高度、已知的玻璃类型和厚度、玻璃与窗框照片以及所在地区。"
+  },
+  {
+    "q": "可以在线确认最终价格吗？",
+    "a": "不可以。团队会审核资料，并在审核或现场检查后确认范围和报价。"
+  }
+],
       covers: [
-        "按每平方英尺估算玻璃更换费用。",
-        "即时在线估价",
-        "人工与材料拆分",
-        "面积计算",
-        "工期估算",
-        "WhatsApp 预订",
-      ],
+  "记录玻璃尺寸",
+  "提供玻璃类型、厚度与损坏情况",
+  "通过 WhatsApp 申请报价",
+  "不提供未经确认的每平方英尺估价"
+],
       relatedServices: [
-        { label: "玻璃与铝业服务", href: "/services/glass-aluminium" },
-        { label: "价格指南", href: "/pricing" }
-      ]
+  {
+    "label": "窗户维修与玻璃更换",
+    "href": "/services/window-repair"
+  },
+  {
+    "label": "价格指南",
+    "href": "/pricing"
+  }
+]
     },
     "flooring-area-calculator": {
       name: "地板面积计算器",

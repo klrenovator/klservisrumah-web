@@ -253,7 +253,7 @@ export const serviceSeo: Record<string, LocalizedServiceSeo> = {
     en: {
       title: "Door Repair & Installation KL & Selangor",
       description:
-        "Door supply, installation, planing, alignment and repair for timber, laminate and fire-rated doors across KL & Selangor. Send photos for a quote."
+        "Door supply, installation, planing, alignment and repair for timber, laminate and PVC doors across KL & Selangor. Send photos for a quote."
     }
   },
   "window-repair": {
@@ -261,13 +261,6 @@ export const serviceSeo: Record<string, LocalizedServiceSeo> = {
       title: "Window Repair & Glass Replacement KL & Selangor",
       description:
         "Glass, seal, handle, hinge and sliding-window roller replacement for common window types across KL & Selangor. Share photos and request a quote."
-    }
-  },
-  locksmith: {
-    en: {
-      title: "Locksmith & Smart Lock Services KL & Selangor",
-      description:
-        "Smart, mortice and deadbolt lock installation, replacement, re-keying and landed-house lockout help across KL & Selangor. Request assistance."
     }
   },
   "glass-aluminium": {

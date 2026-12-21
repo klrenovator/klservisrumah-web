@@ -22,7 +22,7 @@
 - **Office**: Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia
 - **Hours**: Mon–Sun · 9:00 AM – 6:00 PM (Everyday Open)
 
-## Service Offerings (29 service categories)
+## Service Offerings (28 service categories)
 All prices are the published starting prices shown on the live service pages. Final pricing is confirmed in an itemised written quote before work begins.
 
 ### House Painting Services
@@ -272,7 +272,6 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Solid Timber Door Installation — From RM 680
 - Laminate Door Installation — From RM 250
 - Door Planing & Adjustment — From RM 120
-- Fire-Rated Door Installation — From RM 950
 - Door Replacement — On Quote
 - Door Frame Repair & Replacement — On Quote
 - Bathroom & Kitchen PVC Door Replacement — On Quote
@@ -283,9 +282,9 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Window Repair & Glass Replacement
 - Page: https://www.klservisrumah.my/services/window-repair
-- Starting price: RM 280
+- Starting price: RM 450
 - Warranty: 12-Month Hardware & Seal Warranty
-- Glass Replacement — From RM 280
+- Glass Replacement — From RM 450
 - Window Seal Replacement — From RM 30 / linier ft
 - Window Handle & Hinge Repair — From RM 120
 - Sliding Window Roller Replacement — From RM 150
@@ -296,16 +295,6 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Louvre & Top-Hung Window Repair — On Quote
 - Window Waterproofing & Resealing — On Quote
 - Cost guide: https://www.klservisrumah.my/services/window-repair/cost
-
-### Locksmith & Smart Lock Services
-- Page: https://www.klservisrumah.my/services/locksmith
-- Starting price: RM 420
-- Warranty: 12-Month Lock Installation & Hardware Warranty
-- Smart Lock Installation — From RM 420
-- Mortice / Deadbolt Lock Replacement — From RM 220
-- Key Cutting & Re-Keying — From RM 30
-- Emergency Lockout (Landed House) — From RM 180
-- Cost guide: https://www.klservisrumah.my/services/locksmith/cost
 
 ### Glass & Aluminium Fabrication
 - Page: https://www.klservisrumah.my/services/glass-aluminium
@@ -462,7 +451,7 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 Broader coverage list: Kuala Lumpur, Cheras, Ampang, Setapak, Wangsa Maju, Kepong, Sri Petaling, Bukit Jalil, Mont Kiara, Bangsar, Desa ParkCity, Taman Melawati, Hulu Kelang, Petaling Jaya, Subang Jaya, Shah Alam, Puchong, Damansara, Kota Damansara, Ara Damansara, Sunway, USJ, Bandar Utama, SS2, Klang, Port Klang, Bukit Tinggi, Setia Alam, Meru, Kota Kemuning, Bukit Jelutong, Glenmarie, Batu Caves, Selayang, Rawang, Kundang, Sungai Buloh, Kajang, Semenyih, Balakong, Seri Kembangan, Pandan Indah, Bandar Puteri, Putrajaya, Cyberjaya, Dengkil, Selangor, Sentul, Bandar Botanic.
 
-## Diagnostic Problem Pages (86)
+## Diagnostic Problem Pages (83)
 Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - Peeling Paint in Malaysian Homes — https://www.klservisrumah.my/problems/peeling-paint-malaysia
 - Faded Exterior Paint After Malaysian Sun and Rain — https://www.klservisrumah.my/problems/faded-exterior-paint-malaysia
@@ -499,7 +488,6 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - Built-in Wardrobe Door Not Closing or Misaligned — https://www.klservisrumah.my/problems/wardrobe-door-not-closing
 - Door Scraping Floor or Not Latching Properly — https://www.klservisrumah.my/problems/door-scraping-floor
 - Sliding Window Stuck or Hard to Open — https://www.klservisrumah.my/problems/sliding-window-stuck
-- Smart Lock Not Responding or Battery Draining Fast — https://www.klservisrumah.my/problems/smart-lock-not-working
 - Frameless Shower Screen Leaking at Bottom — https://www.klservisrumah.my/problems/shower-screen-leaking
 - CCTV Camera Not Recording or Footage Missing — https://www.klservisrumah.my/problems/cctv-not-recording
 - Autogate Not Closing or Motor Running Continuously — https://www.klservisrumah.my/problems/autogate-not-closing
@@ -527,8 +515,6 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - Cracked or Displaced Roof Tiles — https://www.klservisrumah.my/problems/cracked-roof-tiles
 - Kitchen Cabinet Doors Sagging or Misaligned — https://www.klservisrumah.my/problems/cabinet-door-sagging
 - Wardrobe Door Jamming or Not Closing — https://www.klservisrumah.my/problems/wardrobe-door-jamming
-- Digital / Smart Lock Installation on Existing Door — https://www.klservisrumah.my/problems/digital-smart-lock-installation
-- Locked Out of Your House — https://www.klservisrumah.my/problems/locked-out-of-house
 - LED Downlight Flickering or Dying Early — https://www.klservisrumah.my/problems/downlight-flickering
 - Shower Screen Leaking Water onto the Floor — https://www.klservisrumah.my/problems/shower-screen-water-leak
 - CCTV Not Recording or Showing Blank Feed — https://www.klservisrumah.my/problems/cctv-not-recording-storage-full
@@ -551,7 +537,7 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - Uneven Concrete Subfloor Before Flooring Installation — https://www.klservisrumah.my/problems/uneven-floor-subfloor-leveling
 - Masonry Wall Settlement Cracks & Extension Separation — https://www.klservisrumah.my/problems/wall-cracks-settlement-masonry
 
-## Guides & Articles (216)
+## Guides & Articles (206)
 - 5 Tips For Choosing Modern Home Paint Colors in Malaysia — https://www.klservisrumah.my/blog/5-tips-choosing-paint-colors-malaysia
 - How To Fix A Leaking Bathroom Ceiling Without Hacking Tiles — https://www.klservisrumah.my/blog/how-to-fix-leaking-ceiling-without-tile-hacking
 - When to Repaint Your House in Malaysia (Signs, Frequency & Budget) — https://www.klservisrumah.my/blog/when-to-repaint-your-house-malaysia
@@ -565,7 +551,6 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - How to Fix a Leaking Roof in KL Before the Monsoon — https://www.klservisrumah.my/blog/how-to-fix-a-leaking-roof-in-kl
 - Kitchen Cabinet Material Guide for Malaysian Homes — https://www.klservisrumah.my/blog/kitchen-cabinet-material-guide-malaysia
 - Monsoon Home Prep Checklist for the Klang Valley — https://www.klservisrumah.my/blog/monsoon-home-prep-klang-valley
-- Smart Lock Buying Guide for Malaysian Homes (2026) — https://www.klservisrumah.my/blog/smart-lock-buying-guide-malaysia-2026
 - CCTV Buying & Installation Guide for KL Homes — https://www.klservisrumah.my/blog/cctv-installation-buying-guide-kl
 - Auto Gate Installation Guide for Malaysian Homes — https://www.klservisrumah.my/blog/auto-gate-installation-guide-malaysia
 - Condo Repaint vs Landed Terrace House Repaint: What's Different? — https://www.klservisrumah.my/blog/when-to-repaint-condo-vs-repaint-terrace-house
@@ -630,10 +615,8 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - Double Swing Autogate Installation in KL and Selangor — https://www.klservisrumah.my/blog/double-swing-autogate
 - Drain Unclogging & Cleaning Services in KL and Selangor — https://www.klservisrumah.my/blog/drain-unclogging-and-cleaning
 - Licensed Electrical Services in Kuala Lumpur & Selangor — https://www.klservisrumah.my/blog/electrical-services-kl
-- Emergency Lockout for Landed Houses in Kuala Lumpur & Selangor — https://www.klservisrumah.my/blog/emergency-lockout-landed-house-kl
 - Epoxy Floor Repair & Recoating in KL — https://www.klservisrumah.my/blog/epoxy-floor-repair-recoating-kl
 - Exterior House Painting in KL and Selangor — https://www.klservisrumah.my/blog/exterior-house-painting
-- Fire-Rated Door Installation in Kuala Lumpur & Selangor — https://www.klservisrumah.my/blog/fire-rated-door-installation-kl
 - Floor Tiling Cost & Installation Guide (2026) — KL & Selangor — https://www.klservisrumah.my/blog/floor-tiling-installation
 - Frameless Shower Screen Installation in KL & Selangor — https://www.klservisrumah.my/blog/frameless-shower-screen-kl
 - Full Condo Re-Skim Package Cost Guide (2026) — KL & Selangor — https://www.klservisrumah.my/blog/full-condo-reskim-package-kl
@@ -653,7 +636,6 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - Industrial & Shoplot Fan Installation in KL — https://www.klservisrumah.my/blog/industrial-shoplot-fan-installation-kl
 - Instant Water Heater Installation Cost Guide (2026) — KL & Selangor — https://www.klservisrumah.my/blog/instant-water-heater-installation
 - Interior House Painting Cost & Process Guide (2026) — KL & Selangor — https://www.klservisrumah.my/blog/interior-house-painting
-- Key Cutting and Lock Re-Keying in Kuala Lumpur & Selangor — https://www.klservisrumah.my/blog/key-cutting-lock-rekeying-kl
 - Kitchen & Bathroom Makeover Cost Guide (2026) — KL & Selangor — https://www.klservisrumah.my/blog/kitchen-and-bathroom-makeover
 - Kitchen Cabinet & Countertop Services in Kuala Lumpur & Selangor — https://www.klservisrumah.my/blog/kitchen-cabinet-services-kl
 - Kitchen Makeover: Doors and Hardware Only in Kuala Lumpur & Selangor — https://www.klservisrumah.my/blog/kitchen-door-hardware-makeover-kl
@@ -663,12 +645,10 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - LED Downlight Installation Cost Guide (2026) — KL & Selangor — https://www.klservisrumah.my/blog/led-downlight-installation
 - Lighting Design & Installation in KL & Selangor — https://www.klservisrumah.my/blog/lighting-design-installation
 - Lighting Point & Downlight Installation in KL and Selangor — https://www.klservisrumah.my/blog/lighting-point-and-downlight-installation
-- Locksmith & Smart Lock Services in Kuala Lumpur & Selangor — https://www.klservisrumah.my/blog/locksmith-smart-lock-services-kl
 - Luxury Vinyl Plank Installation in KL — https://www.klservisrumah.my/blog/luxury-vinyl-plank-installation-kl
 - Custom Main Gate Fabrication in KL & Selangor — https://www.klservisrumah.my/blog/main-gate-fabrication-installation-kl
 - 10ft L-Shape Modular Kitchen Cabinet in Kuala Lumpur & Selangor — https://www.klservisrumah.my/blog/10ft-l-shape-modular-kitchen-kl
 - Modular Kitchen Cabinet (10 ft L-Shape) in KL & Selangor — https://www.klservisrumah.my/blog/modular-kitchen-cabinet-kl
-- Mortice & Deadbolt Lock Replacement in KL & Selangor — https://www.klservisrumah.my/blog/mortice-deadbolt-lock-replacement-kl
 - New Ceiling Fan Installation Cost Guide (2026) — KL & Selangor — https://www.klservisrumah.my/blog/new-ceiling-fan-installation
 - New Power Point & Switch Installation Cost Guide (2026) — KL & Selangor — https://www.klservisrumah.my/blog/new-power-point-and-switch-installation
 - On-Site Welding Repair in Kuala Lumpur & Selangor — https://www.klservisrumah.my/blog/on-site-welding-repair-kl
@@ -698,7 +678,6 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - Cracked or Discoloured Tile Grout — https://www.klservisrumah.my/blog/cracked-tile-grout
 - Curtain Track Coming Loose from the Ceiling — https://www.klservisrumah.my/blog/curtain-track-falling
 - Damp Walls and Paint Bubbling: Diagnosis & Repair — https://www.klservisrumah.my/blog/damp-walls-paint-bubbling
-- Digital and Smart Lock Installation on an Existing Door — https://www.klservisrumah.my/blog/digital-smart-lock-installation
 - Door Scraping the Floor or Not Latching Properly — https://www.klservisrumah.my/blog/door-scraping-floor
 - LED Downlights Flickering or Dying Early: What Is Really Wrong — https://www.klservisrumah.my/blog/downlight-flickering
 - Epoxy Floor Yellowing or Discolouring: Why and What to Do — https://www.klservisrumah.my/blog/epoxy-floor-yellowing
@@ -706,7 +685,6 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - Flat-Pack Furniture Assembly Help: When to Call Someone In — https://www.klservisrumah.my/blog/ikea-furniture-assembly-help
 - Kitchen Cabinet Doors Misaligned or Not Closing Properly — https://www.klservisrumah.my/blog/kitchen-cabinet-door-misaligned
 - Leaking Bathroom: Wet Floor Below and Damp Walls — https://www.klservisrumah.my/blog/leaking-bathroom
-- Locked Out of Your House in KL: What to Do Safely — https://www.klservisrumah.my/blog/locked-out-of-house
 - Door Dropping, Scraping or Not Latching: Hinge Repair Explained — https://www.klservisrumah.my/blog/loose-door-hinge
 - Hollow-Sounding Floor Tiles: What the Sound Actually Means — https://www.klservisrumah.my/blog/loose-hollow-tiles
 - Loose or Sagging Metal Gate Hinges: Repair or Replace? — https://www.klservisrumah.my/blog/loose-metal-gate-hinges
@@ -722,7 +700,6 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - Sagging Plaster Ceiling: Dangers, Causes & Frame Repair — https://www.klservisrumah.my/blog/sagging-plaster-ceiling
 - Shower Screen Leaking Water onto the Floor: Causes and Fix — https://www.klservisrumah.my/blog/shower-screen-leaking
 - Sliding Window Stuck or Jamming: Causes and Repair — https://www.klservisrumah.my/blog/sliding-window-stuck
-- Smart Lock Not Responding or Battery Draining Fast — https://www.klservisrumah.my/blog/smart-lock-not-working
 - SPC or Vinyl Flooring Lifting at the Edges: Causes and Fixes — https://www.klservisrumah.my/blog/spc-flooring-peeling-edges
 - Window Lock Jammed or Handle Not Catching: Causes and Repairs — https://www.klservisrumah.my/blog/stuck-window-lock
 - Balcony and Pool Deck Leaks: Why Open Areas Fail First — https://www.klservisrumah.my/blog/swimming-pool-leak-balcony
@@ -745,7 +722,6 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - Sliding Autogate Installation & Track Repair in KL — https://www.klservisrumah.my/blog/sliding-autogate-installation-kl
 - Sliding Window Roller Replacement in Kuala Lumpur & Selangor — https://www.klservisrumah.my/blog/sliding-window-roller-replacement-kl
 - Smart Lighting & Dimmer Retrofit in KL — https://www.klservisrumah.my/blog/smart-lighting-dimmer-retrofit-kl
-- Smart Lock Installation Cost & Buying Guide (2026) — KL & Selangor — https://www.klservisrumah.my/blog/smart-lock-installation-kl
 - Solid Timber Door Installation Cost Guide (2026) — KL & Selangor — https://www.klservisrumah.my/blog/solid-timber-door-installation-kl
 - Staircase Stringer Fabrication in Kuala Lumpur & Selangor — https://www.klservisrumah.my/blog/staircase-stringer-fabrication-kl
 - Storage Tank Water Heater Installation in KL & Selangor — https://www.klservisrumah.my/blog/storage-water-heater-installation
@@ -797,7 +773,7 @@ Trilingual, single-page estimators priced from the published rate list.
 - Curtain Installation Calculator — EN https://www.klservisrumah.my/tools/curtain-installation-calculator · BM https://www.klservisrumah.my/ms/alatan/pasang-langsir · 中文 https://www.klservisrumah.my/zh/gongju/窗帘安装估价
 - Door Installation Cost Calculator — EN https://www.klservisrumah.my/tools/door-installation-cost · BM https://www.klservisrumah.my/ms/alatan/kos-pasang-pintu · 中文 https://www.klservisrumah.my/zh/gongju/门安装费用
 - Window Replacement Estimator — EN https://www.klservisrumah.my/tools/window-replacement-estimator · BM https://www.klservisrumah.my/ms/alatan/ganti-tingkap · 中文 https://www.klservisrumah.my/zh/gongju/窗户更换估价
-- Glass Replacement Calculator — EN https://www.klservisrumah.my/tools/glass-replacement-calculator · BM https://www.klservisrumah.my/ms/alatan/ganti-kaca · 中文 https://www.klservisrumah.my/zh/gongju/玻璃更换费用
+- Glass Replacement Quote Request — EN https://www.klservisrumah.my/tools/glass-replacement-calculator · BM https://www.klservisrumah.my/ms/alatan/ganti-kaca · 中文 https://www.klservisrumah.my/zh/gongju/玻璃更换费用
 - Flooring Area Calculator — EN https://www.klservisrumah.my/tools/flooring-area-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-keluasan-lantai · 中文 https://www.klservisrumah.my/zh/gongju/地板面积计算器
 - Tile Quantity Calculator — EN https://www.klservisrumah.my/tools/tile-quantity-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kuantiti-jubin · 中文 https://www.klservisrumah.my/zh/gongju/瓷砖数量计算器
 - Vinyl Flooring Cost Estimator — EN https://www.klservisrumah.my/tools/vinyl-flooring-cost-estimator · BM https://www.klservisrumah.my/ms/alatan/kos-lantai-vinyl · 中文 https://www.klservisrumah.my/zh/gongju/塑胶地板费用
@@ -848,6 +824,6 @@ KL Servis Rumah publishes fair, upfront pricing benchmarked against the Klang Va
 - Sitemap: https://www.klservisrumah.my/sitemap.xml
 
 ## Scale
-- 29 services · 222 sub-services
-- 37 area pages · 86 problem pages · 216 articles
-- 4,114 indexable pages listed in the sitemap
+- 28 services · 217 sub-services
+- 37 area pages · 83 problem pages · 206 articles
+- 3,987 indexable pages listed in the sitemap

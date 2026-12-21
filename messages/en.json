@@ -467,7 +467,6 @@
       "carpentry": "Scheduled / same-week",
       "door": "Scheduled / same-week",
       "window-repair": "Scheduled / same-week",
-      "locksmith": "Same-day for lockouts",
       "glass-aluminium": "Measure + scheduled",
       "cctv": "Site survey + scheduled",
       "autogate": "Site survey + scheduled",
@@ -915,7 +914,9 @@
       "showLeft": "Show me what is left",
       "srAnnouncement": "Current estimate {price}, range {low} to {high}. {status}",
       "srAllAnswered": "All questions answered.",
-      "srQuestionsLeft": "{n} question(s) left."
+      "srQuestionsLeft": "{n} question(s) left.",
+      "requestQuote": "Request a quote",
+      "quoteOnlyStatus": "No instant price is shown. Submit your measurements for a quote."
     },
     "result": {
       "instantEstimate": "Your instant estimate",

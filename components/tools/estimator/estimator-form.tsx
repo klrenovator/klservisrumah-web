@@ -109,28 +109,42 @@ export function EstimatorForm({ spec, translator }: { spec: EstimatorSpec; trans
       <div className="sticky top-20 z-30 -mx-1 mb-5 px-1 sm:top-24">
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-sky-200 bg-white/95 px-4 py-3 shadow-[0_10px_30px_-12px_rgba(2,31,68,0.35)] backdrop-blur">
           <div className="min-w-0">
-            <span className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-[#0EA5E9]">
-              <Sparkles className="h-3.5 w-3.5" /> {t("estimator.form.liveEstimate")}
-            </span>
-            <p className="mt-0.5 text-2xl font-black leading-none text-[#075985]">{formatMYR(result.price)}</p>
-            <p className="mt-1 truncate text-[11px] font-bold text-slate-500">
-              {t("estimator.form.liveRange", {
-                low: formatMYR(result.low),
-                high: formatMYR(result.high),
-                duration: result.duration
-              })}
-            </p>
-            {/* Price clarity: the running total already includes labour + materials. */}
-            <p className="mt-0.5 truncate text-[10px] font-black uppercase tracking-widest text-slate-400">
-              {t("estimator.result.totalInclusive")}
-            </p>
+            {result.quoteOnly ? (
+              <>
+                <p className="mt-1 text-sm font-black leading-snug text-[#075985]">{t("estimator.form.requestQuote")}</p>
+                <p className="mt-1 max-w-xl text-xs font-semibold leading-relaxed text-slate-600">
+                  {t("estimator.form.quoteOnlyStatus")}
+                </p>
+              </>
+            ) : (
+              <>
+                <span className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-[#0EA5E9]">
+                  <Sparkles className="h-3.5 w-3.5" /> {t("estimator.form.liveEstimate")}
+                </span>
+                <p className="mt-0.5 text-2xl font-black leading-none text-[#075985]">{formatMYR(result.price)}</p>
+                <p className="mt-1 truncate text-[11px] font-bold text-slate-500">
+                  {t("estimator.form.liveRange", {
+                    low: formatMYR(result.low),
+                    high: formatMYR(result.high),
+                    duration: result.duration
+                  })}
+                </p>
+                <p className="mt-0.5 truncate text-[10px] font-black uppercase tracking-widest text-slate-400">
+                  {t("estimator.result.totalInclusive")}
+                </p>
+              </>
+            )}
           </div>
           <button
             type="button"
             onClick={showResult}
             className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-xl bg-[#0EA5E9] px-5 py-3 text-sm font-black text-white shadow-lg shadow-sky-500/25 transition hover:bg-[#075985]"
           >
-            {ready ? t("estimator.form.seeBreakdown") : t("estimator.form.answerMore", { n: outstanding.length })}
+            {result.quoteOnly
+              ? t("estimator.form.requestQuote")
+              : ready
+                ? t("estimator.form.seeBreakdown")
+                : t("estimator.form.answerMore", { n: outstanding.length })}
           </button>
         </div>
       </div>

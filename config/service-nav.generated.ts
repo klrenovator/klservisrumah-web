@@ -253,26 +253,13 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "window-repair": {
     "slug": "window-repair",
     "title": "Window Repair & Glass Replacement",
-    "startPrice": "RM 280",
+    "startPrice": "RM 450",
     "i18n": {
       "ms": {
         "title": "Pembaikan Tingkap & Penggantian Kaca"
       },
       "zh": {
         "title": "窗户维修与玻璃更换"
-      }
-    }
-  },
-  "locksmith": {
-    "slug": "locksmith",
-    "title": "Locksmith & Smart Lock Services",
-    "startPrice": "RM 420",
-    "i18n": {
-      "ms": {
-        "title": "Perkhidmatan Tukang Kunci & Kunci Pintar"
-      },
-      "zh": {
-        "title": "锁匠与智能锁服务"
       }
     }
   },
@@ -385,7 +372,7 @@ export const serviceNavList = Object.values(serviceNavBySlug);
 // Number of services in the registry — the ONLY source for "N+ services" copy
 // (homepage FAQ, smart finder, /services hub). Regenerated on every prebuild,
 // so a new service can never re-create the 28+/29 drift (P3-07).
-export const SERVICE_COUNT = 29;
+export const SERVICE_COUNT = 28;
 export function getLocalizedServiceNav(item: ServiceNavItem, locale: "en" | "ms" | "zh") {
   return locale === "en" ? item : { ...item, title: item.i18n[locale].title };
 }

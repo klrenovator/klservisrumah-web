@@ -37,7 +37,9 @@ export const chromeMsDict: MessageDictionary = {
     "showLeft": "Tunjukkan yang tinggal",
     "srAnnouncement": "Anggaran semasa {price}, julat {low} hingga {high}. {status}",
     "srAllAnswered": "Semua soalan dijawab.",
-    "srQuestionsLeft": "{n} soalan lagi."
+    "srQuestionsLeft": "{n} soalan lagi.",
+    "requestQuote": "Minta sebut harga",
+    "quoteOnlyStatus": "Harga segera tidak dipaparkan. Hantar ukuran anda untuk mendapatkan sebut harga."
   },
   "result": {
     "instantEstimate": "Anggaran segera anda",

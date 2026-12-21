@@ -507,7 +507,7 @@ export const problemPages: ProblemDetail[] = [
     urgency: "Medium",
     causes: ["Loose screws in timber frame", "Worn hinges", "Humidity swelling timber door", "Misaligned latch plate"],
     solutions: ["Tighten or replace screws with stronger anchors", "Replace hinge set", "Plane swollen door edges", "Realign strike plate and test latch"],
-    whenToCall: ["Door cannot close securely", "Frame timber is cracked", "Door is heavy or has a digital lock"],
+    whenToCall: ["Door cannot close securely", "Frame timber is cracked", "Door is heavy"],
     faqs: [
       { q: "Can a scraping door be fixed without replacing it?", a: "Usually yes. Hinge adjustment, planing, or strike-plate alignment often restores smooth operation." },
       { q: "Do you supply hinges?", a: "Standard hinges can be supplied, or we can install customer-supplied hardware." },
@@ -527,7 +527,7 @@ export const problemPages: ProblemDetail[] = [
       "Keep door edges sealed and painted so humidity does not swell the timber",
       "Fix a sticking latch early — forcing the door strains the hinges"
     ],
-    costDetail: "Re-tightening with stronger screws or adding dowels to a stripped frame is the cheap end (from RM90). A full hinge-set replacement with alignment runs higher; heavy doors or doors with digital locks need stronger hinges, pushing toward RM350 and above. We confirm the approach before any work starts."
+    costDetail: "Re-tightening with stronger screws or adding dowels to a stripped frame is the lower-cost option (from RM90). A full hinge-set replacement with alignment runs higher; heavy doors may need stronger hinges, pushing toward RM350 and above. We confirm the approach before any work starts."
   },
   {
     slug: "tv-fell-off-wall",
@@ -986,10 +986,9 @@ export const problemPages: ProblemDetail[] = [
     urgency: "Medium",
     causes: ["Door swelling from humidity", "Loose hinges", "Floor level change", "Misaligned strike plate"],
     solutions: ["Plane bottom of door", "Tighten or replace hinges", "Adjust strike plate", "Add door sweep if needed"],
-    whenToCall: ["Door is heavy or has digital lock", "Multiple doors affected", "Security concern"],
+    whenToCall: ["Door is heavy", "Multiple doors affected", "Security concern"],
     faqs: [
-      { q: "Can you plane the door without removing it?", a: "Yes for minor adjustments. Heavier doors may need removal." },
-      { q: "Do you repair fire-rated doors?", a: "Yes — we maintain the fire rating during repairs." }
+      { q: "Can you plane the door without removing it?", a: "Yes for minor adjustments. Heavier doors may need removal." }
     ],
     overview: "A door that scrapes the floor has usually swollen with humidity, dropped on loose hinges, or the floor finish has raised it. Left alone, the scraping wears the door bottom, strains the hinges, and eventually stops the latch from lining up so the door no longer closes securely.",
     diyChecks: [
@@ -1004,7 +1003,7 @@ export const problemPages: ProblemDetail[] = [
       "Use a door sweep instead of trimming too much off the bottom",
       "Repaint or seal the bottom edge to slow moisture uptake"
     ],
-    costDetail: "Trimming and hinge adjustment is the cheap end (from about RM80). Heavier doors, digital-lock re-alignment, or work on fire-rated doors costs more. We quote after checking whether the door needs planning or just hinge and strike-plate work.",
+    costDetail: "Trimming and hinge adjustment is the lower-cost option (from about RM80). Heavier doors or frame alignment work can cost more. We quote after checking whether the door needs planning or only hinge and strike-plate adjustment.",
   },
 
   // WINDOW REPAIR
@@ -1039,35 +1038,6 @@ export const problemPages: ProblemDetail[] = [
   },
 
   // LOCKSMITH
-  {
-    slug: "smart-lock-not-working",
-    serviceSlug: "locksmith",
-    title: "Smart Lock Not Responding or Battery Draining Fast",
-    symptom: "Digital/smart lock is unresponsive, app not connecting, or battery drains quickly.",
-    costRange: "RM150–RM680+ depending on model and issue",
-    urgency: "High",
-    causes: ["Low or faulty battery", "App pairing issue", "Motor failure", "Wrong installation"],
-    solutions: ["Replace battery", "Re-pair with app", "Replace motor module", "Re-install correctly"],
-    whenToCall: ["Lock is completely dead", "Door cannot be opened", "Multiple locks affected"],
-    faqs: [
-      { q: "Can you install Yale, Samsung or Tuya smart locks?", a: "Yes — we install and configure all popular smart lock brands." },
-      { q: "Do you provide emergency lockout service?", a: "Yes — 24/7 emergency lockout service available." }
-    ],
-    overview: "A smart lock that stops responding can leave you locked out, or worse, leave the door unlocked without you knowing. Most failures come down to battery, motor, or pairing problems, but a lock that drains batteries fast is often misaligned and fighting the door bolt on every cycle.",
-    diyChecks: [
-      "Replace the batteries with fresh ones and check the terminal contacts",
-      "Confirm the app and lock firmware are up to date",
-      "Check that the bolt moves freely with the door open",
-      "Re-align the strike plate if the bolt scrapes when locking"
-    ],
-    prevention: [
-      "Use quality alkaline or lithium batteries and change them on schedule",
-      "Keep a physical key or backup code as a failsafe",
-      "Lubricate the bolt and keep the strike plate aligned",
-      "Avoid forcing the handle when the motor is still turning"
-    ],
-    costDetail: "Battery and re-pairing fixes are the cheap end (from about RM150). A failed motor module or a replacement lock pushes the cost toward RM680 or more, depending on the brand and model. We quote the part before replacing anything.",
-  },
 
   // GLASS & ALUMINIUM
   {
@@ -1897,7 +1867,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
       costRange: "RM90–RM350+ bergantung kepada keadaan engsel dan rangka",
       causes: ["Skru longgar dalam rangka kayu", "Engsel haus", "Kelembapan mengembangkan pintu kayu", "Plat kancing tidak sejajar"],
       solutions: ["Ketatkan atau gantikan skru dengan sauh lebih kukuh", "Gantikan set engsel", "Ratakan tepi pintu yang mengembang", "Sejajarkan plat kancing dan uji kancing"],
-      whenToCall: ["Pintu tidak boleh ditutup dengan selamat", "Kayu rangka retak", "Pintu berat atau ada kunci digital"],
+      whenToCall: ["Pintu tidak boleh ditutup dengan selamat", "Kayu rangka retak", "Pintu berat"],
       faqs: [
         { q: "Bolehkah pintu yang menggesel dibaiki tanpa menggantikannya?", a: "Biasanya ya. Pelarasan engsel, perataan, atau penjajaran plat kancing sering memulihkan operasi lancar." },
         { q: "Adakah anda membekalkan engsel?", a: "Engsel standard boleh dibekalkan, atau kami boleh memasang perkakasan yang dibekalkan pelanggan." },
@@ -1911,7 +1881,7 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
       costRange: "RM90–RM350+，视铰链和门框状况而定",
       causes: ["木框螺丝松动", "铰链磨损", "湿气导致木门膨胀", "门闩板错位"],
       solutions: ["用更牢固的锚固件紧固或更换螺丝", "更换铰链组", "刨平膨胀的门边", "调整门闩板并测试锁扣"],
-      whenToCall: ["门无法安全关闭", "门框木材开裂", "门较重或装有数字锁"],
+      whenToCall: ["门无法安全关闭", "门框木材开裂", "门较重"],
       faqs: [
         { q: "刮擦的门可以不更换就修复吗？", a: "通常可以。调整铰链、刨平或调整门闩板通常能恢复顺畅操作。" },
         { q: "你们提供铰链吗？", a: "可以提供标准铰链，也可以安装客户自备的五金件。" },
@@ -2199,10 +2169,9 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
       costRange: "RM80–RM350+ bergantung kepada kerja yang diperlukan",
       causes: ["Pintu mengembang akibat kelembapan", "Engsel longgar", "Perubahan tahap lantai", "Plat kancing tidak sejajar"],
       solutions: ["Ratakan bahagian bawah pintu", "Ketatkan atau gantikan engsel", "Laraskan plat kancing", "Tambah penyapu pintu jika perlu"],
-      whenToCall: ["Pintu berat atau ada kunci digital", "Beberapa pintu terjejas", "Kebimbangan keselamatan"],
+      whenToCall: ["Pintu berat", "Beberapa pintu terjejas", "Kebimbangan keselamatan"],
       faqs: [
-        { q: "Bolehkah anda meratakan pintu tanpa menanggalkannya?", a: "Ya untuk pelarasan kecil. Pintu lebih berat mungkin memerlukan penanggalan." },
-        { q: "Adakah anda membaiki pintu tahan api?", a: "Ya - kami mengekalkan taraf tahan api semasa pembaikan." }
+        { q: "Bolehkah anda meratakan pintu tanpa menanggalkannya?", a: "Ya untuk pelarasan kecil. Pintu lebih berat mungkin memerlukan penanggalan." }
       ]
     },
     zh: {
@@ -2211,10 +2180,9 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
       costRange: "RM80–RM350+，视所需工作而定",
       causes: ["湿气导致门膨胀", "铰链松动", "地面高度变化", "门闩板错位"],
       solutions: ["刨平门底部", "紧固或更换铰链", "调整门闩板", "必要时加装门扫"],
-      whenToCall: ["门较重或装有数字锁", "多扇门受影响", "存在安全隐患"],
+      whenToCall: ["门较重", "多扇门受影响", "存在安全隐患"],
       faqs: [
-        { q: "你们能不拆门就刨平吗？", a: "小的调整可以。较重的门可能需要拆卸。" },
-        { q: "你们维修防火门吗？", a: "会的——我们在维修过程中保持防火等级。" }
+        { q: "你们能不拆门就刨平吗？", a: "小的调整可以。较重的门可能需要拆卸。" }
       ]
     }
   },
@@ -2241,32 +2209,6 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
       faqs: [
         { q: "你们能更换窗户滚轮吗？", a: "可以——我们备有铝窗和 UPVC 窗常见滚轮尺寸。" },
         { q: "你们也修复平开窗吗？", a: "会的——所有常见窗户类型的铰链、把手与密封条均可维修。" }
-      ]
-    }
-  },
-  "smart-lock-not-working": {
-    ms: {
-      title: "Kunci Pintar Tidak Bertindak Balas atau Bateri Cepat Habis",
-      symptom: "Kunci digital/pintar tidak bertindak balas, apl tidak menyambung, atau bateri cepat habis.",
-      costRange: "RM150–RM680+ bergantung kepada model dan isu",
-      causes: ["Bateri rendah atau rosak", "Isu pemasangan apl", "Kegagalan motor", "Pemasangan salah"],
-      solutions: ["Gantikan bateri", "Pasang semula dengan apl", "Gantikan modul motor", "Pasang semula dengan betul"],
-      whenToCall: ["Kunci mati sepenuhnya", "Pintu tidak boleh dibuka", "Beberapa kunci terjejas"],
-      faqs: [
-        { q: "Bolehkah anda memasang kunci pintar Yale, Samsung atau Tuya?", a: "Ya - kami memasang dan mengkonfigurasi semua jenama kunci pintar popular." },
-        { q: "Adakah anda menyediakan perkhidmatan terkunci kecemasan?", a: "Ya - perkhidmatan terkunci kecemasan 24/7 tersedia." }
-      ]
-    },
-    zh: {
-      title: "智能锁无响应或耗电过快",
-      symptom: "数字/智能锁无响应、应用无法连接，或电池耗电过快。",
-      costRange: "RM150–RM680+，视型号和问题而定",
-      causes: ["电池电量低或故障", "应用配对问题", "电机故障", "安装不当"],
-      solutions: ["更换电池", "重新与应用配对", "更换电机模块", "正确重新安装"],
-      whenToCall: ["锁完全无反应", "门无法打开", "多把锁受影响"],
-      faqs: [
-        { q: "你们能安装 Yale、Samsung 或 Tuya 智能锁吗？", a: "可以——我们安装并配置所有主流智能锁品牌。" },
-        { q: "你们提供紧急开锁服务吗？", a: "会的——提供 24/7 紧急开锁服务。" }
       ]
     }
   },
@@ -2831,46 +2773,6 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
         { q: "可以自己修衣柜推拉门吗？", a: "清洁轨道和调整滚轮可以 DIY。更换滚轮通常需要技术人员进行正确对准。" },
         { q: "衣柜门维修多少钱？", a: "标准推拉门重新对准+轨道清洁：RM 180 至 RM 320。更换滚轮：每扇门 RM 250 至 RM 450。" },
         { q: "应该更换而不是维修吗？", a: "对于使用 8 年以上、面板变形或缺备件的入墙衣柜，更换通常更经济。" }
-      ]
-    }
-  },
-  "digital-smart-lock-installation": {
-    ms: {
-      title: "Pemasangan Kunci Digital / Pintar pada Pintu Sedia Ada",
-      costRange: "RM 250–RM 550+ setiap pintu",
-      faqs: [
-        { q: "Bolehkah mana-mana kunci pintar muat pintu saya?", a: "Tidak semestinya. Ketebalan pintu (biasa 35-55 mm), jenis mortise/tubular dan bahan semuanya penting. Kami periksa sebelum pemasangan." },
-        { q: "Berapa lama pemasangan kunci pintar?", a: "Pintu standard: 45 hingga 90 minit. Pintu logam atau tahan api: 90 hingga 150 minit." },
-        { q: "Adakah anda bantu sediakan aplikasi mudah alih?", a: "Ya — kami lengkapkan pemadanan dengan telefon anda, bantu sediakan kod pengguna dan pendaftaran cap jari." }
-      ]
-    },
-    zh: {
-      title: "在现有门上安装电子 / 智能门锁",
-      costRange: "每扇门 RM 250–RM 550+",
-      faqs: [
-        { q: "任何智能锁都能装在我的门上吗？", a: "不一定。门厚（通常 35-55 毫米）、锁体类型（防盗锁体/圆柱锁体）和门材质都很重要。安装前我们会检查。" },
-        { q: "智能锁安装需要多久？", a: "标准门：45 至 90 分钟。金属门或防火门：90 至 150 分钟。" },
-        { q: "你们帮忙设置手机应用吗？", a: "会——我们完成与您手机的配对，协助设置用户密码和指纹录入。" }
-      ]
-    }
-  },
-  "locked-out-of-house": {
-    ms: {
-      title: "Terkunci di Luar Rumah",
-      costRange: "RM 180–RM 550+ bergantung kepada jenis kunci dan masa",
-      faqs: [
-        { q: "Berapa cepat anda tiba untuk kes terkunci?", a: "Masa tindak balas biasa dalam KL/Selangor 30 hingga 75 minit. Panggilan lewat malam selepas waktu kerja: 60 hingga 90 minit." },
-        { q: "Adakah anda akan merosakkan pintu saya?", a: "Untuk 90% kunci silinder standard, kami guna pick tanpa merosakkan. Hanya kunci keselamatan tinggi atau rosak mungkin perlu digerudi silinder." },
-        { q: "Berapa kos terkunci selepas waktu kerja?", a: "Kunci standard: RM 180 hingga RM 380. Selepas waktu kerja (10 malam - 6 pagi): RM 350 hingga RM 650. Caj kecemasan dijelaskan sebelum kami tiba." }
-      ]
-    },
-    zh: {
-      title: "被反锁在家门外",
-      costRange: "RM 180–RM 550+，视锁型和时段而定",
-      faqs: [
-        { q: "被锁门外后你们多久能到？", a: "吉隆坡/雪兰莪的典型响应时间为 30 至 75 分钟。深夜非工作时间呼叫：60 至 90 分钟。" },
-        { q: "会损坏我的门吗？", a: "90% 的标准圆柱锁我们使用无损开锁技术。只有高安保或损坏的锁才可能需要钻开锁芯。" },
-        { q: "非工作时间开锁多少钱？", a: "标准开锁：RM 180 至 RM 380。非工作时间（晚上 10 点至早上 6 点）：RM 350 至 RM 650。紧急附加费会在到达前说明。" }
       ]
     }
   },

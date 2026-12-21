@@ -121,14 +121,6 @@ export const problemFaqI18n: Partial<Record<string, Partial<Record<Exclude<Local
     ms: { title: "Pintu Almari Tersangkut atau Tidak Tertutup", topic: "pintu almari yang tersangkut atau tidak tertutup" },
     zh: { title: "衣柜门卡住或关不上", topic: "衣柜门卡住问题" }
   },
-  "digital-smart-lock-installation": {
-    ms: { title: "Pemasangan Kunci Digital / Pintar pada Pintu Sedia Ada", topic: "pemasangan kunci digital atau pintar pada pintu sedia ada" },
-    zh: { title: "在现有门上安装电子 / 智能门锁", topic: "智能门锁安装工程" }
-  },
-  "locked-out-of-house": {
-    ms: { title: "Terkunci di Luar Rumah", topic: "terkunci di luar rumah" },
-    zh: { title: "被反锁在家门外", topic: "被反锁在门外的情况" }
-  },
   "downlight-flickering": {
     ms: { title: "Downlight LED Berkelip atau Cepat Rosak", topic: "downlight LED yang berkelip atau cepat rosak" },
     zh: { title: "LED 筒灯闪烁或过早损坏", topic: "LED 筒灯闪烁或过早损坏问题" }

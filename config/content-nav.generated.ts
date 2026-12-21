@@ -106,13 +106,6 @@ export const contentNavList: ContentNavItem[] = [
     "relatedServiceSlug": "handyman"
   },
   {
-    "slug": "door-lock-kl",
-    "title": "Door and Lock Repair in KL",
-    "category": "Service Cluster",
-    "intro": "A practical guide for sagging doors, hinges, latch alignment, lockset replacement, and digital lock preparation.",
-    "relatedServiceSlug": "handyman"
-  },
-  {
     "slug": "furniture-assembly-kl",
     "title": "Furniture Assembly in KL",
     "category": "Service Cluster",
@@ -571,13 +564,6 @@ export const contentNavList: ContentNavItem[] = [
     "relatedServiceSlug": "window-repair"
   },
   {
-    "slug": "locksmith-services-kl",
-    "title": "Commercial Locksmith & Smart Lock Services in KL",
-    "category": "Commercial",
-    "intro": "Offices, stockrooms and warehouses: master-key planning, cylinder changes on tenant turnover, panic-exit hardware servic",
-    "relatedServiceSlug": "locksmith"
-  },
-  {
     "slug": "glass-aluminium-services-kl",
     "title": "Commercial Glass & Aluminium Fabrication in KL",
     "category": "Commercial",
@@ -772,13 +758,6 @@ export const contentNavList: ContentNavItem[] = [
     "category": "Residential",
     "intro": "Casement, sliding and top-hung windows made smooth again: glass replacement, roller and track service, new seals, handle",
     "relatedServiceSlug": "window-repair"
-  },
-  {
-    "slug": "locksmith-services-kl",
-    "title": "Residential Locksmith & Smart Lock Services in KL",
-    "category": "Residential",
-    "intro": "Home locks, hinges and entry security: cylinder upgrades when keys outlive their owners, strike reinforcement, smart-loc",
-    "relatedServiceSlug": "locksmith"
   },
   {
     "slug": "glass-aluminium-services-kl",
@@ -1261,13 +1240,6 @@ export const contentNavList: ContentNavItem[] = [
     "relatedServiceSlug": "window-repair"
   },
   {
-    "slug": "locksmith-ultimate-guide",
-    "title": "Locksmith & Smart Lock Services Ultimate Guide for KL & Selangor",
-    "category": "AI Answer Guide",
-    "intro": "Locksmith & Smart Lock Services in KL and Selangor should be priced fairly and openly, scoped clearly, performed by insu",
-    "relatedServiceSlug": "locksmith"
-  },
-  {
     "slug": "glass-aluminium-ultimate-guide",
     "title": "Glass & Aluminium Fabrication Ultimate Guide for KL & Selangor",
     "category": "AI Answer Guide",
@@ -1464,13 +1436,6 @@ export const contentNavList: ContentNavItem[] = [
     "relatedServiceSlug": "window-repair"
   },
   {
-    "slug": "locksmith-process-kl",
-    "title": "Locksmith & Smart Lock Services Process in KL",
-    "category": "Process",
-    "intro": "A step-by-step process page for locksmith & smart lock services, including preparation, execution, quality checks, and w",
-    "relatedServiceSlug": "locksmith"
-  },
-  {
     "slug": "glass-aluminium-process-kl",
     "title": "Glass & Aluminium Fabrication Process in KL",
     "category": "Process",
@@ -1607,7 +1572,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
       },
       {
         "name": "Door, Hinge & Lockset Repair",
-        "desc": "Fixing sagging doors, replacing rusty hinges, and installing premium lever locks or smart digital locks."
+        "desc": "Fixing sagging doors, replacing rusty hinges, and installing premium lever locks."
       }
     ]
   },
@@ -1809,7 +1774,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "door": {
     "slug": "door",
     "title": "Door Repair & Installation",
-    "tagline": "Solid timber, engineered, fire-rated, and laminate doors — supply, install, plane, hinge, and lock fitting. From RM 680.",
+    "tagline": "Solid timber, engineered, and laminate doors — supply, install, plane, hinge, and lock fitting. From RM 680.",
     "subServices": [
       {
         "name": "Solid Timber Door Installation",
@@ -1824,7 +1789,7 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "window-repair": {
     "slug": "window-repair",
     "title": "Window Repair & Glass Replacement",
-    "tagline": "Casement, sliding, top-hung, awning windows — glass replacement, seal repair, handle replacement, and alignment. From RM 280.",
+    "tagline": "Casement, sliding, top-hung, awning windows — glass replacement, seal repair, handle replacement, and alignment. From RM 450.",
     "subServices": [
       {
         "name": "Glass Replacement",
@@ -1833,21 +1798,6 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
       {
         "name": "Window Seal Replacement",
         "desc": "Replacing worn or hardened EPDM rubber seals to stop water ingress and improve insulation."
-      }
-    ]
-  },
-  "locksmith": {
-    "slug": "locksmith",
-    "title": "Locksmith & Smart Lock Services",
-    "tagline": "Digital smart locks, key cutting, lock replacement, door reinforcement, and emergency lockout service. From RM 420.",
-    "subServices": [
-      {
-        "name": "Smart Lock Installation",
-        "desc": "Supply and install digital keypad, Bluetooth, Wi-Fi, or biometric fingerprint lock with app pairing and user registration."
-      },
-      {
-        "name": "Mortice / Deadbolt Lock Replacement",
-        "desc": "Remove existing mortice or deadbolt lock and install a new Yale, Imperial, or Hafele lock with 3 keys."
       }
     ]
   },

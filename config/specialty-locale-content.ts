@@ -2933,13 +2933,13 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
   "handyman/door-hinge-and-lockset-repair": {
     ms: {
       name: "Pembaikan Pintu, Engsel & Kunci",
-      tagline: "Membaiki pintu melendut, engsel berkarat dan kunci longgar, serta memasang kunci tuil atau kunci digital pintar.",
-      description: "Pintu yang senget, engsel berkarat atau kunci yang sukar dipusing adalah masalah harian yang mengganggu dan menjejaskan keselamatan rumah. Kami melaraskan semula daun pintu, menggantikan engsel yang haus, mengetatkan bingkai kayu yang longgar, dan memasang kunci baharu—daripada kunci tuil berkualiti hingga kunci digital pintar dengan kad, PIN atau cap jari. Semua kerja disemak supaya pintu menutup dengan kemas dan kunci berfungsi dengan lancar. Jenama kunci yang kami gunakan termasuk Yale, Hafele dan jenama tempatan yang dipercayai, dan pemasangan kunci digital termasuk penjajaran pintu supaya deadbolt sentiasa masuk dengan sempurna.",
+      tagline: "Membaiki pintu melendut, engsel berkarat dan kunci longgar, serta memasang kunci tuil berkualiti.",
+      description: "Pintu yang senget, engsel berkarat atau kunci yang sukar dipusing boleh menjejaskan keselamatan rumah. Kami melaraskan daun pintu, menggantikan engsel haus, mengetatkan bingkai kayu yang longgar dan memasang kunci tuil berkualiti. Semua kerja disemak supaya pintu menutup kemas dan kunci berfungsi dengan lancar.",
       highlights: [
         "Pembaikan pintu melendut, bingkai longgar dan daun pintu bergesel",
         "Penggantian engsel berkarat dengan engsel tugas berat",
-        "Pemasangan kunci tuil premium atau kunci digital pintar (Yale, Hafele)",
-        "Penjajaran pintu untuk memastikan deadbolt masuk dengan sempurna",
+        "Pemasangan kunci tuil premium (Yale, Hafele)",
+        "Pelarasan pintu dan kunci supaya selak berfungsi dengan lancar",
         "Sesuai untuk rumah teres, kondominium dan pejabat",
       ],
       process: [
@@ -2950,21 +2950,21 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "Pintu saya bergesel dengan lantai, boleh dibaiki?", a: "Boleh. Biasanya ini disebabkan engsel longgar atau daun pintu mengembang. Kami boleh menggantikan engsel, mengetatkan bingkai atau mengetam bahagian bawah pintu supaya ia membuka dan menutup dengan lancar." },
-        { q: "Adakah anda memasang kunci digital pintar?", a: "Ya. Kami memasang kunci digital daripada jenama seperti Yale dan Hafele, termasuk kunci kad, PIN dan cap jari. Pemasangan termasuk penjajaran pintu supaya deadbolt berfungsi dengan sempurna." },
-        { q: "Berapa lama masa untuk mengganti kunci?", a: "Penggantian kunci tuil standard mengambil masa 30–60 minit. Kunci digital pintar mengambil masa lebih kurang 1–2 jam kerana termasuk penjajaran dan tetapan." },
         { q: "Bolehkah semua kunci rumah diseragamkan dengan satu kunci utama?", a: "Untuk kebanyakan jenama, kami boleh menyusun semula silinder supaya beberapa kunci menggunakan satu kunci utama. Kami akan terangkan pilihan ini semasa pemeriksaan." },
+        { q: "Berapa lama pembaikan pintu biasanya mengambil masa?", a: "Pelarasan atau penggantian engsel lazimnya boleh disiapkan dalam satu lawatan. Pembaikan bingkai atau kerja yang memerlukan alat ganti khas mungkin mengambil masa lebih lama." },
+        { q: "Adakah anda memeriksa punca pintu sukar dikunci?", a: "Ya. Kami memeriksa penjajaran pintu, engsel, selak dan plat penerima supaya pembaikan menyelesaikan punca masalah, bukan sekadar memaksa kunci." },
       ],
       metaTitle: "Pembaikan Pintu, Engsel & Kunci | Dari RM120",
-      metaDesc: "Pembaikan pintu melendut, penggantian engsel berkarat dan pemasangan kunci tuil atau kunci digital pintar di KL & Selangor. Cepat, kemas dan bergaransi.",
+      metaDesc: "Pembaikan pintu melendut, penggantian engsel berkarat dan pemasangan kunci tuil di KL & Selangor. Cepat, kemas dan bergaransi.",
     },
     zh: {
       name: "房门、铰链与门锁维修",
-      tagline: "修复门扇下垂、生锈铰链与松脱门锁，并安装优质执手锁或智能门锁。",
-      description: "门扇下沉、铰链生锈或门锁难转是常见的家居困扰，既影响使用也关乎家居安全。我们调整门扇位置、更换磨损铰链、加固松动的木门框，并安装新门锁——从品质执手锁到支持刷卡、密码或指纹的智能门锁。完成后会反复测试，确保门扇关合严密、锁具转动顺畅。我们常用耶鲁、海福乐及信誉良好的本地品牌；智能门锁安装包含门扇校准，确保锁舌准确入位。",
+      tagline: "修复门扇下垂、生锈铰链与松脱门锁，并安装优质执手锁。",
+      description: "门扇下沉、铰链生锈或门锁难转会影响日常使用与家居安全。我们调整门扇位置、更换磨损铰链、加固松动门框，并安装优质执手锁。完工后会反复测试，确保门扇关合严密、锁具转动顺畅。服务适用于住宅与办公室，并按门体、门框和五金的实际状况确定维修方案。",
       highlights: [
         "修复门扇下沉、门框松动与门扇刮地问题",
         "更换生锈铰链为重型铰链",
-        "安装耶鲁、海福乐等执手锁或智能门锁",
+        "安装耶鲁、海福乐等高品质执手锁",
         "门扇校准，确保锁舌顺畅入位",
         "适合排屋、公寓及办公室",
       ],
@@ -2976,12 +2976,12 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "门扇刮地可以修吗？", a: "可以。这通常由铰链松动或门扇受潮膨胀引起。我们会更换铰链、加固门框或刨削门扇底部，让门开关顺畅。" },
-        { q: "可以安装智能门锁吗？", a: "可以。我们安装耶鲁、海福乐等品牌的智能门锁，支持刷卡、密码与指纹；安装时会对门扇进行校准，确保锁舌正常工作。" },
-        { q: "更换门锁需要多久？", a: "普通执手锁约30–60分钟；智能门锁约1–2小时，因为包含校准与功能设定。" },
         { q: "能把家里几把锁统一成同一把钥匙吗？", a: "多数品牌可以通过重排锁芯实现一匙通用。我们会在检查时向您说明这项选项。" },
+        { q: "门下沉刮地，维修通常需要多久？", a: "简单调整或更换铰链通常可在一次上门内完成。若门框需要加固或要订购专用五金，施工时间可能更长。" },
+        { q: "锁不上时会检查哪些部位？", a: "我们会检查门扇对位、铰链、锁舌与扣板，找出卡住原因后再维修，避免只靠用力转动钥匙暂时应付。" },
       ],
       metaTitle: "房门、铰链与门锁维修 | 起价RM120",
-      metaDesc: "吉隆坡与雪兰莪门扇下沉维修、生锈铰链更换及执手锁或智能门锁安装。快速、整洁，附保修。WhatsApp免费报价。",
+      metaDesc: "吉隆坡与雪兰莪门扇下沉维修、生锈铰链更换及执手锁安装。快速、整洁，附保修。WhatsApp免费报价。",
     },
   },
   "handyman/furniture-assembly-ikea-taobao": {
@@ -4858,7 +4858,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
     ms: {
       name: "Penggantian Kaca Tingkap",
       tagline:
-        "Ganti kaca tingkap retak, pecah atau mengurangkan penglihatan dengan kaca jernih, tinted, frosted atau tempered mengikut saiz dan ketebalan asal. Dari RM 200.",
+        "Ganti kaca tingkap retak, pecah atau mengurangkan penglihatan dengan kaca jernih, tinted, frosted atau tempered mengikut saiz dan ketebalan asal. Dari RM 450.",
       description:
         "Perkhidmatan penggantian kaca tingkap kami menangani kaca retak, pecah, serpih atau calar teruk yang menjejaskan keselamatan dan pemandangan. Kami memasang kaca jernih, tinted, frosted atau tempered dalam bingkai sedia ada selagi bingkai dalam keadaan baik — jauh lebih murah daripada menukar seluruh tingkap. Kami mengukur bukaan dengan tepat, memilih ketebalan yang betul (biasanya 4mm atau 5mm untuk tingkap kediaman) dan memasang dengan pita glazing, jalur getah serta pengedap silikon tahan cuaca untuk pengedapan kemas tanpa bocor. Untuk rumah landed, kami menawarkan penggantian kecemasan hari sama untuk saiz biasa yang kami bawa dalam van; untuk saiz kustom, kaca tempered atau unit dua lapisan, kami menutup bukaan dengan papan dengan selamat dan kembali dalam 2–5 hari bekerja untuk pemasangan kekal. Kami juga boleh menaik taraf kaca tunggal kepada dua lapisan untuk penebatan bunyi dan haba yang lebih baik.",
       highlights: [
@@ -4881,14 +4881,14 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "Apakah perbezaan antara kaca jernih, tinted, frosted dan tempered?", a: "Kaca jernih ialah pilihan lutsinar standard. Kaca tinted (kelabu, gangsa, hijau) mengurangkan pemanasan matahari 30–40% dan sesuai untuk tingkap menghadap barat. Kaca frosted lut cahaya tetapi memberikan privasi. Kaca tempered ialah kaca keselamatan yang pecah menjadi serpihan kecil tanpa bahaya, sesuai untuk kawasan kanak-kanak dan pintu." },
         { q: "Adakah anda menyediakan perkhidmatan penggantian kaca kecemasan?", a: "Ya, untuk rumah landed. Kami membawa saiz biasa dalam van dan boleh menggantikan kaca pecah di tempat kejadian pada hari yang sama. Untuk saiz kustom, tempered atau dua lapisan, kami menutup bukaan dengan papan dengan selamat dan kembali dalam 2–5 hari bekerja untuk pemasangan kekal." },
       ],
-      metaTitle: "Penggantian Kaca Tingkap | Dari RM 200",
+      metaTitle: "Penggantian Kaca Tingkap | Dari RM 450",
       metaDesc:
- "Ganti kaca tingkap retak atau pecah — jernih, tinted, frosted atau tempered. Kecemasan hari sama untuk rumah landed. Dari RM200. WhatsApp untuk sebut harga.",
+ "Ganti kaca tingkap retak atau pecah — jernih, tinted, frosted atau tempered. Kecemasan hari sama untuk rumah landed. Dari RM 450. WhatsApp untuk sebut harga.",
     },
     zh: {
       name: "窗户玻璃更换",
       tagline:
-        "更换开裂、碎裂或影响视线的窗玻璃——白玻、茶色玻、磨砂玻或钢化玻璃，同尺寸同厚度。从 RM 200 起。",
+        "更换开裂、碎裂或影响视线的窗玻璃——白玻、茶色玻、磨砂玻或钢化玻璃，同尺寸同厚度。从 RM 450 起。",
       description:
         "我们的窗玻璃更换服务处理玻璃开裂、碎裂、崩边或严重影响视线的划痕。只要窗框状况良好、尺寸合适，我们就在现有窗框内安装新白玻、茶色玻、磨砂玻或钢化玻璃——这比整扇换窗便宜得多。我们会精确测量开口，选择合适厚度（住宅窗户通常为 4mm 或 5mm），并使用压条胶带、橡胶条和耐候硅酮密封胶安装，确保密封严密不漏水。有地住宅提供当日紧急更换服务，服务车常备常用规格；定制尺寸、钢化玻璃或中空玻璃，我们会先安全封板，2–5 个工作日内回来正式安装。我们还可将单层玻璃升级为中空玻璃，以获得更好的隔音隔热。",
       highlights: [
@@ -4911,9 +4911,9 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { q: "白玻、茶色玻、磨砂玻和钢化玻璃有什么区别？", a: "白玻是标准透明玻璃。茶色玻（灰、青铜、绿）可减少 30–40% 太阳热量，适合西晒窗户。磨砂玻透光但保隐私。钢化玻璃是安全玻璃，碎后成细小圆粒不伤人，适合儿童房间与门扇。" },
         { q: "你们提供紧急玻璃更换服务吗？", a: "有地住宅提供。服务车常备常用规格，可当日到场更换碎玻璃。定制尺寸、钢化玻璃或中空玻璃，我们会先安全封板，2–5 个工作日内回来正式安装。" },
       ],
-      metaTitle: "窗玻璃更换 | RM200起",
+      metaTitle: "窗玻璃更换 | RM450起",
       metaDesc:
- "更换开裂或碎裂窗玻璃——白玻、茶色玻、磨砂玻或钢化玻璃。有地住宅当日紧急服务。从RM200起。",
+ "更换开裂或碎裂窗玻璃——白玻、茶色玻、磨砂玻或钢化玻璃。有地住宅当日紧急服务。从RM450起。",
     },
   },
   "window-repair/window-seal-replacement": {
@@ -5988,62 +5988,6 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
  metaDesc: "门刮地卡框刨修。电动刨削、铰链重挂、锁具调校，30–60 分钟/扇。从 RM120 起，即日可完成。",
     },
   },
-  "door/fire-rated-door-installation": {
-    ms: {
-      name: "Pemasangan Pintu Tahan Api",
-      tagline: "Pintu tahan api bertauliah 1 jam atau 2 jam dengan pengedap intumescent dan penutup sendiri untuk pematuhan peraturan bangunan. Dari RM 950.",
- description: "Pintu tahan api ialah sistem pintu dan bingkai bertauliah yang diuji untuk menahan api bagi tempoh tertentu — lazimnya 1 jam atau 2 jam — dan dikehendaki oleh peraturan bangunan untuk pintu dapur di sesetengah kondominium, pintu ke tangga kecemasan, dan premis komersial tertentu. KL Servis Rumah membekalkan dan memasang pintu tahan api daripada jenama bertauliah termasuk Sanitor, Felicia dan pengeluar tempatan yang diperakui, lengkap dengan pengedap intumescent yang mengembang apabila terkena haba, engsel keluli tahan api, dan peranti penutup sendiri. Setiap pemasangan termasuk ukuran bukaan, pengesahan rating yang diperlukan, pemasangan bingkai tahan api dengan kedapan yang betul, dan ujian tutup-sendiri sebelum serahan. Harga bermula dari RM950 setiap pintu termasuk bingkai dan aksesori asas; tempoh 14–21 hari untuk pintu kustom.",
-      highlights: [
-        "Pintu bertauliah 1 jam atau 2 jam dengan sijil pengeluar dan label rating",
-        "Pengedap intumescent yang mengembang tutup celah apabila terdedah haba/api",
-        "Jenama bertauliah Sanitor, Felicia dan pengeluar tempatan diperakui",
-        "Bingkai tahan api dengan engsel keluli dan peranti penutup sendiri",
-        "Pematuhan peraturan bangunan untuk dapur kondominium dan tangga kecemasan",
-      ],
-      process: [
-        { step: "01", title: "Semakan Keperluan Rating", desc: "Kami menyemak pelan bangunan, syarat pengurusan dan peraturan bomba untuk sahkan sama ada 1 jam atau 2 jam diperlukan." },
-        { step: "02", title: "Ukuran & Pemilihan", desc: "Bukaan diukur tepat (tinggi, lebar, kedalaman bingkai) dan model pintu tahan api yang bertauliah dipilih." },
-        { step: "03", title: "Tempahan & Kelulusan", desc: "Pintu ditempah ikut rating; tempoh 14–21 hari dengan sijil dan label rating disediakan untuk simpanan anda." },
-        { step: "04", title: "Pemasangan Bingkai & Pintu", desc: "Bingkai tahan api dipasang dengan kedapan betul, pintu digantung pada engsel tahan api dan pengedap intumescent dipasang keliling." },
-        { step: "05", title: "Peranti Tutup & Ujian", desc: "Peranti penutup sendiri dipasang dan dilaraskan, kemudian pintu diuji tutup-sendiri, latch dan jurang sebelum serahan." },
-      ],
-      faqs: [
-        { q: "Apakah pintu tahan api dan adakah saya memerlukannya?", a: "Pintu tahan api ialah sistem pintu dan bingkai bertauliah yang diuji untuk menahan api 1 jam atau 2 jam. Ia diwajibkan untuk pintu dapur di sesetengah kondominium, semua pintu ke tangga kecemasan, dan premis komersial tertentu mengikut peraturan bangunan Malaysia. Kami bekalkan pintu Sanitor, Felicia dan pengeluar tempatan bertauliah dengan pengedap intumescent dan penutup sendiri yang betul." },
-        { q: "Berapa harga pintu tahan api termasuk pemasangan?", a: "Harga bermula dari RM950 setiap pintu untuk pintu tahan api 1 jam termasuk bingkai tahan api, pengedap intumescent, engsel keluli dan pemasangan. Pintu 2 jam atau saiz kustom lebih tinggi; sebut harga terperinci diberikan selepas ukuran dan pengesahan rating." },
-        { q: "Apakah beza pintu 1 jam dan 2 jam?", a: "Pintu 1 jam diuji untuk menahan api dan asap selama 60 minit, pintu 2 jam selama 120 minit. Pilihan bergantung pada lokasi — pintu dapur kondominium biasanya 1 jam, manakala pintu tangga kecemasan dan laluan bomba sering memerlukan 2 jam mengikut pelan kelulusan bangunan." },
-        { q: "Bolehkah pintu tahan api dipasang di kondominium sedia ada?", a: "Ya. Kami mengukur bukaan sedia ada, memilih pintu yang bertauliah agar muat, dan memasang bingkai tahan api dengan kemasan yang kemas. Kami juga mengurus peranti penutup sendiri supaya pintu sentiasa tertutup rapat seperti yang dikehendaki peraturan." },
-      ],
-      metaTitle: "Pemasangan Pintu Tahan Api | Dari RM950",
- metaDesc: "Bekal & pasang pintu tahan api 1 jam/2 jam bertauliah. Jenama Sanitor/Felicia, pengedap intumescent, penutup sendiri. Dari RM950, jaminan 12 bulan.",
-    },
-    zh: {
-      name: "防火门安装",
-      tagline: "经认证的 1 小时或 2 小时防火门，配膨胀密封条与闭门器，符合建筑法规。从 RM 950 起。",
- description: "防火门是经测试可在规定时间内耐火的认证门与门框系统——通常为 1 小时或 2 小时——建筑法规要求部分公寓的厨房门、所有通往消防疏散楼梯的门以及特定商业场所必须安装。 KL Servis Rumah 供应并安装 Sanitor、Felicia 及本地认证厂商的防火门，配遇热膨胀的膨胀密封条、防火钢铰链与闭门器。每次安装均含门洞测量、所需耐火等级确认、防火门框规范安装与闭门测试。价格从每扇 RM950 起含门框与基础配件，定制门周期 14–21 天。",
-      highlights: [
-        "1 小时或 2 小时认证防火门，附制造商证书与等级标签",
-        "遇热膨胀的膨胀密封条，封堵缝隙阻隔烟火",
-        "Sanitor、Felicia 及本地认证品牌",
-        "防火门框配钢铰链与闭门器",
-        "符合公寓厨房与疏散楼梯的建筑法规",
-      ],
-      process: [
-        { step: "01", title: "确认耐火等级", desc: "核对建筑图纸、管理处要求与消防规范，确认需 1 小时还是 2 小时。" },
-        { step: "02", title: "测量与选型", desc: "精确测量门洞高宽框深，选择对应等级的认证防火门型号。" },
-        { step: "03", title: "下单与证书", desc: "按等级下单，14–21 天到货，随附证书与等级标签供存档。" },
-        { step: "04", title: "门框与门扇安装", desc: "规范安装防火门框，将门扇挂在防火铰链上，四周安装膨胀密封条。" },
-        { step: "05", title: "闭门器与测试", desc: "安装并调试闭门器，反复测试自动关闭、锁舌与缝隙后交付。" },
-      ],
-      faqs: [
-        { q: "什么是防火门？我需要吗？", a: "防火门是经测试可在 1 小时或 2 小时内耐火的认证门与门框系统。马来西亚建筑法规要求部分公寓厨房门、所有通往消防疏散楼梯的门及特定商业场所安装。我们供应 Sanitor、Felicia 及本地认证品牌的防火门，配膨胀密封条与闭门器。" },
-        { q: "防火门含安装多少钱？", a: "1 小时防火门从每扇 RM950 起，含防火门框、膨胀密封条、钢铰链与安装。2 小时或定制尺寸价格更高，现场测量并确认等级后提供逐项报价。" },
-        { q: "1 小时和 2 小时防火门有什么区别？", a: "1 小时门经测试可阻隔火焰与烟气 60 分钟，2 小时门为 120 分钟。选择取决于位置——公寓厨房门通常 1 小时，疏散楼梯与消防通道常需 2 小时，以建筑批复图纸为准。" },
-        { q: "现有公寓可以加装防火门吗？", a: "可以。我们测量现有门洞，选配合适的认证防火门，并规范安装防火门框，做好收口。闭门器会调试至按规范始终保持常闭。" },
-      ],
-      metaTitle: "防火门安装 | RM950起",
- metaDesc: "1 小时/2 小时认证防火门供应安装。Sanitor/Felicia 品牌，膨胀密封条、闭门器。从 RM950 起，12 个月保修。",
-    },
-  },
   "door/door-replacement": {
     ms: {
       name: "Penggantian Pintu",
@@ -6281,11 +6225,11 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       name: "Pemasangan Pintu Utama",
       tagline: "Set pintu utama yang lebih berat dengan engsel diperkukuh, persediaan set kunci keselamatan dan kemasan ambang kalis cuaca.",
       description:
-        "Pintu utama menanggung beban paling berat di rumah — ia lebih tebal, lebih kerap digunakan dan terdedah kepada hujan, cahaya matahari serta risiko pecah masuk. KL Servis Rumah memasang set pintu utama untuk rumah teres, semi-D, banglo dan unit kondominium: pintu kayu pepejal seperti meranti dan chengal, pintu engineered dengan kulit tahan cuaca, serta pintu logam untuk pintu belakang dan pintu keselamatan. Pemasangan menggunakan tiga hingga empat engsel bebola SS304 dengan skru panjang yang mencengkam bingkai dan struktur di belakangnya, strike plate diperkukuh, serta persediaan mortise untuk set kunci keselamatan atau kunci digital pilihan anda. Bahagian ambang dikemas supaya air hujan tidak melimpah masuk, dan jurang sekeliling dikedap. Setiap set diuji hayun, tutup dan kunci sebelum serahan.",
+        "Pintu utama menanggung beban paling berat di rumah — ia lebih tebal, lebih kerap digunakan dan terdedah kepada hujan, cahaya matahari serta risiko pecah masuk. KL Servis Rumah memasang set pintu utama untuk rumah teres, semi-D, banglo dan unit kondominium: pintu kayu pepejal seperti meranti dan chengal, pintu engineered dengan kulit tahan cuaca, serta pintu logam untuk pintu belakang dan pintu keselamatan. Pemasangan menggunakan tiga hingga empat engsel bebola SS304 dengan skru panjang yang mencengkam bingkai dan struktur di belakangnya, strike plate diperkukuh, serta persediaan mortise untuk set kunci keselamatan pilihan anda. Bahagian ambang dikemas supaya air hujan tidak melimpah masuk, dan jurang sekeliling dikedap. Setiap set diuji hayun, tutup dan kunci sebelum serahan.",
       highlights: [
         "Engsel bebola SS304 dengan skru panjang untuk daun pintu yang berat",
         "Strike plate diperkukuh untuk rintangan pecah masuk yang lebih baik",
-        "Persediaan mortise untuk set kunci keselamatan atau kunci digital",
+        "Persediaan mortise untuk set kunci keselamatan",
         "Kemasan ambang dan pengedapan sekeliling untuk hujan tempias",
         "Diuji hayun, tutup dan kunci berulang kali sebelum serahan",
       ],
@@ -6298,40 +6242,40 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       ],
       faqs: [
         { q: "Pintu jenis apa paling sesuai untuk pintu utama?", a: "Kayu pepejal seperti meranti atau chengal memberi rasa kukuh dan kedap bunyi, sesuai untuk pintu utama yang terlindung. Untuk pintu yang terdedah terus kepada hujan dan matahari, pintu engineered berkulit tahan cuaca atau pintu logam lebih stabil. Kami mencadangkan pilihan selepas melihat kedudukan pintu anda." },
-        { q: "Bolehkah kunci digital dipasang pada pintu utama baharu?", a: "Boleh. Kami menyediakan mortise dan lubang yang betul untuk kunci digital semasa pemasangan supaya tiada kerja potong tambahan kemudian. Pemasangan dan pendaftaran pengguna kunci pintar juga boleh disusun bersama pasukan locksmith kami." },
         { q: "Bagaimana menghalang air hujan masuk di bawah pintu?", a: "Kami mengekalkan jurang bawah yang betul, mengemas bahagian ambang dan boleh memasang pengedap bawah pintu atau ambang drop-down. Untuk pintu yang sangat terdedah, kanopi atau awning tambahan memberi perlindungan yang jauh lebih baik." },
         { q: "Berapa harga pemasangan pintu utama?", a: "Harga disebut selepas ukuran kerana ia bergantung pada jenis dan saiz pintu, bahan bingkai, set kunci pilihan, keperluan menukar bingkai dan kerja kemasan sekeliling. Sebut harga terperinci diberikan sebelum tempahan." },
+        { q: "Adakah pintu lama ditanggalkan semasa pemasangan?", a: "Ya, jika keadaan tapak membenarkan. Kami menanggalkan pintu lama, memeriksa bukaan dan bingkai, kemudian memasang set baharu. Sebarang isu struktur akan diterangkan sebelum kerja tambahan." },
       ],
       metaTitle: "Pemasangan Pintu Utama | Atas Sebut Harga",
-      metaDesc: "Pasang pintu utama di KL & Selangor. Engsel SS304 skru panjang, strike plate diperkukuh, persediaan kunci digital dan pengedapan ambang. Jaminan 12 bulan.",
+      metaDesc: "Pasang pintu utama di KL & Selangor. Engsel SS304 skru panjang, strike plate diperkukuh, persediaan kunci keselamatan dan pengedapan ambang. Jaminan 12 bulan.",
     },
     zh: {
       name: "入户大门安装",
       tagline: "较重的入户门成套安装，配加固铰链、安全锁具开孔准备与防风雨门槛收口。",
       description:
-        "入户大门是全屋负荷最重的门——门扇更厚、开关最频繁，还要直面日晒雨淋与防盗需求。KL Servis Rumah 为排屋、半独立式、独立洋房与公寓单位安装入户门：meranti、chengal 等实木门，带耐候贴面的工程木门，以及用于后门与安全门的金属门。安装采用 3 至 4 个 SS304 不锈钢滚珠铰链，配长螺丝穿透门框固定到后方结构，并加装加固型锁扣板，同时按您选择的机械安全锁或数字锁预留开槽与孔位。门槛部位做好收口，避免雨水倒灌，周边缝隙一并密封。每套门在交付前都会反复测试开关与锁闭。",
+        "入户大门是全屋负荷最重的门——门扇更厚、开关最频繁，还要直面日晒雨淋与防盗需求。KL Servis Rumah 为排屋、半独立式、独立洋房与公寓单位安装入户门：meranti、chengal 等实木门，带耐候贴面的工程木门，以及用于后门与安全门的金属门。安装采用 3 至 4 个 SS304 不锈钢滚珠铰链，配长螺丝穿透门框固定到后方结构，并加装加固型锁扣板，同时按所选安全锁具预留开槽与孔位。门槛部位做好收口，避免雨水倒灌，周边缝隙一并密封。每套门在交付前都会反复测试开关与锁闭。",
       highlights: [
         "SS304 滚珠铰链配长螺丝，稳稳承托厚重门扇",
         "加固型锁扣板，提升抗撬防破门能力",
-        "按机械安全锁或数字锁预留开槽与孔位",
+        "按安全锁具预留开槽与孔位",
         "门槛收口与周边密封，减少雨水倒灌",
         "交付前反复测试开关与锁闭动作",
       ],
       process: [
         { step: "01", title: "量尺与结构检查", desc: "测量洞口，检查门框与周边墙体状况，并记录雨水飘打方向。" },
-        { step: "02", title: "选门与选锁", desc: "根据安全需求与住宅风格确定门型、饰面与锁具（机械锁或数字锁）。" },
+        { step: "02", title: "选择门型与锁具", desc: "根据安全需求、门洞尺寸和房屋风格选择门扇、表面处理与机械锁具。" },
         { step: "03", title: "下单与准备", desc: "门与门框按尺寸定制；安装当天完成洞口准备并拆除旧门。" },
         { step: "04", title: "安装门套", desc: "门框按水平垂直固定，门扇挂装在 SS304 铰链上，完成锁具开槽与锁扣板安装。" },
         { step: "05", title: "密封与测试", desc: "门槛与周边缝隙密封，反复测试锁闭，交付钥匙或数字开锁权限。" },
       ],
       faqs: [
         { q: "入户大门选什么门型比较好？", a: "meranti、chengal 等实木门手感厚重、隔音好，适合有遮挡的入户位置。如果门直接受日晒雨淋，带耐候贴面的工程木门或金属门尺寸更稳定。我们会先看门的实际朝向和遮挡情况再建议。" },
-        { q: "新装大门可以装数字锁吗？", a: "可以。安装时我们会按数字锁规格提前开槽打孔，避免日后再返工切割。智能锁的安装与用户录入也可以安排我们的锁具团队一并完成。" },
         { q: "怎样防止雨水从门下渗入？", a: "我们会控制合理的门底缝隙、做好门槛收口，也可加装门底密封条或自动升降门底封。对于特别外露的门，加装雨棚或遮阳篷的防护效果会明显更好。" },
         { q: "安装入户大门要多少钱？", a: "价格在量尺后报价，取决于门型与尺寸、门框材质、所选锁具、是否需要换框以及周边收口工程量。下单前会提供逐项报价。" },
+        { q: "安装当天会拆除旧门吗？", a: "会。现场条件允许时，我们会按流程拆除旧门并检查门洞与门框，再进行新门安装；如发现结构问题，会先说明处理方案。" },
       ],
       metaTitle: "吉隆坡入户大门安装 | 依报价",
-      metaDesc: "吉隆坡与雪兰莪入户大门安装。SS304 加固铰链、加强锁扣板、数字锁开孔预留与门槛密封，12 个月保修。",
+      metaDesc: "吉隆坡与雪兰莪入户大门安装。SS304 加固铰链、加强锁扣板、安全锁具开孔预留与门槛密封，12 个月保修。",
     },
   },
   "door/door-closer-and-hardware-installation": {
@@ -6339,7 +6283,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       name: "Pemasangan Door Closer & Perkakasan",
       tagline: "Bekalan dan pemasangan door closer, floor spring, penahan pintu, pengedap dan ambang drop-down pada pintu sedia ada atau pintu baharu.",
       description:
-        "Perkakasan pintu yang betul menentukan sama ada sebuah pintu ditutup dengan lembut atau menghempas, sama ada ia menahan angin dan bunyi, dan sama ada ia kekal lurus selepas bertahun digunakan. KL Servis Rumah membekal dan memasang pelbagai perkakasan pintu: door closer atas untuk pintu pejabat, kedai dan pintu tahan api; floor spring untuk pintu kaca dan pintu berat; penahan pintu lantai atau dinding untuk melindungi dinding dan tombol; pengedap pinggir dan pengedap bawah pintu untuk mengurangkan bunyi, habuk dan tempias; serta ambang drop-down tersembunyi. Kami juga menukar engsel yang haus, memasang strike plate baharu, dan melaraskan kelajuan tutup serta daya latch door closer supaya pintu menutup rapat tanpa menghempas. Semua kerja disesuaikan dengan jenis pintu dan bingkai sedia ada.",
+        "Perkakasan pintu yang betul menentukan sama ada sebuah pintu ditutup dengan lembut atau menghempas, sama ada ia menahan angin dan bunyi, dan sama ada ia kekal lurus selepas bertahun digunakan. KL Servis Rumah membekal dan memasang pelbagai perkakasan pintu: door closer atas untuk pintu pejabat dan kedai; floor spring untuk pintu kaca dan pintu berat; penahan pintu lantai atau dinding untuk melindungi dinding dan tombol; pengedap pinggir dan pengedap bawah pintu untuk mengurangkan bunyi, habuk dan tempias; serta ambang drop-down tersembunyi. Kami juga menukar engsel yang haus, memasang strike plate baharu, dan melaraskan kelajuan tutup serta daya latch door closer supaya pintu menutup rapat tanpa menghempas. Semua kerja disesuaikan dengan jenis pintu dan bingkai sedia ada.",
       highlights: [
         "Door closer atas dan floor spring dipasang serta dilaras dengan betul",
         "Kelajuan tutup dan daya latch ditala supaya pintu tidak menghempas",
@@ -6355,7 +6299,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "05", title: "Penalaan & Ujian", desc: "Kelajuan tutup, daya latch dan penghenti dilaras, kemudian pintu diuji berulang kali sehingga menutup rapat tanpa menghempas." },
       ],
       faqs: [
-        { q: "Door closer atas atau floor spring — mana lebih sesuai?", a: "Door closer atas sesuai untuk kebanyakan pintu kayu dan logam di pejabat, kedai serta pintu tahan api, dan lebih mudah dipasang pada pintu sedia ada. Floor spring biasanya digunakan untuk pintu kaca atau pintu berat yang memerlukan kemasan lebih bersih, tetapi memerlukan persediaan lantai." },
+        { q: "Door closer atas atau floor spring — mana lebih sesuai?", a: "Door closer atas sesuai untuk kebanyakan pintu kayu dan logam di pejabat serta kedai, dan lebih mudah dipasang pada pintu sedia ada. Floor spring biasanya digunakan untuk pintu kaca atau pintu berat yang memerlukan kemasan lebih bersih, tetapi memerlukan persediaan lantai." },
         { q: "Kenapa pintu saya menghempas kuat?", a: "Biasanya kerana tiada door closer, kelajuan tutup door closer sedia ada tidak ditala, atau tekanan angin dari tingkap dan aircond terbuka. Kami melaras injap kelajuan dan daya latch, dan boleh memasang penahan pintu supaya dinding serta tombol tidak rosak." },
         { q: "Bolehkah pengedap dipasang pada pintu sedia ada?", a: "Boleh. Pengedap pinggir, berus bawah pintu dan ambang drop-down direka untuk dipasang pada pintu sedia ada dan sangat membantu mengurangkan bunyi, habuk serta tempias di bawah pintu utama dan pintu bilik." },
         { q: "Berapakah kos memasang door closer?", a: "Kos disebut harga selepas semakan kerana ia bergantung pada jenis dan jenama perkakasan, berat pintu, bilangan pintu dan sama ada engsel atau strike plate turut perlu ditukar." },
@@ -6367,7 +6311,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
       name: "闭门器与五金安装",
       tagline: "为现有门或新装门供应并安装闭门器、地弹簧、门吸、密封条与自动升降门底封。",
       description:
-        "门五金配得对不对，决定了门是轻柔回位还是砰砰甩门，能不能挡风隔音，以及用了几年后是否还能保持端正。KL Servis Rumah 供应并安装各类门五金：适用于办公室、店铺与防火门的上置闭门器；适用于玻璃门与重型门扇的地弹簧；保护墙面与门把手的地装或墙装门吸；降低噪音、灰尘与飘雨的门边密封条与门底密封；以及隐藏式自动升降门底封。我们同时可更换磨损铰链、加装新锁扣板，并调校闭门器的关门速度与终段闭合力，让门轻柔而严实地关到位。所有做法都会配合现有门扇与门框的实际条件。",
+        "门五金配得对不对，决定了门是轻柔回位还是砰砰甩门，能不能挡风隔音，以及用了几年后是否还能保持端正。KL Servis Rumah 供应并安装各类门五金：适用于办公室与店铺的上置闭门器；适用于玻璃门与重型门扇的地弹簧；保护墙面与门把手的地装或墙装门吸；降低噪音、灰尘与飘雨的门边密封条与门底密封；以及隐藏式自动升降门底封。我们同时可更换磨损铰链、加装新锁扣板，并调校闭门器的关门速度与终段闭合力，让门轻柔而严实地关到位。所有做法都会配合现有门扇与门框的实际条件。",
       highlights: [
         "上置闭门器与地弹簧规范安装并逐项调校",
         "调整关门速度与终段闭合力，避免甩门",
@@ -6383,7 +6327,7 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
         { step: "05", title: "调校测试", desc: "调整关门速度、闭合力与限位，反复测试至门能轻柔严实关到位。" },
       ],
       faqs: [
-        { q: "上置闭门器和地弹簧怎么选？", a: "办公室、店铺与防火门的大多数木门和金属门用上置闭门器就足够，且更容易加装在现有门上。地弹簧多用于玻璃门或重型门，外观更简洁，但需要提前处理地面预埋。" },
+        { q: "上置闭门器和地弹簧怎么选？", a: "办公室与店铺的大多数木门和金属门用上置闭门器就足够，且更容易加装在现有门上。地弹簧多用于玻璃门或重型门，外观更简洁，但需要提前处理地面预埋。" },
         { q: "我家的门为什么总是砰地甩上？", a: "常见原因是没有闭门器、现有闭门器速度未调，或是窗户与空调造成的室内风压。我们会调整速度阀与终段闭合力，也可加装门吸，避免撞坏墙面和把手。" },
         { q: "现有的门可以加装密封条吗？", a: "可以。门边密封条、门底毛刷条与自动升降门底封都可以加装在现有门上，对减少噪音、灰尘以及大门和房门下方的飘雨很有效。" },
         { q: "安装闭门器要多少钱？", a: "费用在检查后报价，取决于五金类型与品牌、门扇重量、安装数量，以及是否需要同时更换铰链或锁扣板。" },
@@ -7314,238 +7258,6 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
   },
 
   /* ── LOCKSMITH ─────────────────────────────────────────────────────────── */
-  "locksmith/smart-lock-installation": {
-    ms: {
-      name: "Pemasangan Kunci Pintar",
-      tagline: "Pemasangan kunci pintar digital untuk rumah dan kondominium, lengkap dengan penilaian pintu, pemasangan kemas, tetapan aplikasi dan pendaftaran pengguna.",
-      description:
-        "Kami membekalkan dan memasang kunci pintar keypad digital, RFID, Bluetooth, Wi-Fi atau cap jari biometrik untuk rumah kediaman dan premis komersial ringan di Kuala Lumpur serta Selangor. Sebelum memilih model, pasukan kami memeriksa bahan pintu, ketebalan, ukuran mortice dan keadaan bingkai supaya kunci baharu dipasang dengan selamat tanpa mengganggu operasi pintu. Pilihan termasuk Samsung, Yale, Igloohome, Solity, Hafele, Kaiser dan Philips. Setiap pemasangan merangkumi penjajaran, ujian buka-tutup, pemasangan aplikasi serta pendaftaran PIN, cap jari atau pengguna mengikut model, kemudian nombor siri dan kad jaminan diserahkan kepada pemilik.",
-      highlights: [
-        "Pilihan Samsung, Yale, Igloohome, Solity, Hafele, Kaiser dan Philips",
-        "Sokongan keypad digital, RFID, Bluetooth, Wi-Fi dan cap jari biometrik",
-        "Pemeriksaan bahan, ketebalan dan potongan pintu sebelum model dipilih",
-        "Pemasangan, penjajaran, ujian operasi dan pasangan aplikasi yang lengkap",
-        "Pendaftaran PIN, cap jari serta pengguna dan serahan kad jaminan",
-      ],
-      process: [
-        { step: "01", title: "Semak Pintu & Keperluan", desc: "Kami memeriksa bahan pintu, ukuran mortice, bingkai dan cara akses yang diperlukan sebelum mencadangkan model kunci yang sesuai." },
-        { step: "02", title: "Sebut Harga Terperinci", desc: "Sebut harga menyenaraikan kunci, aksesori, buruh pemasangan dan sebarang pengubahsuaian pintu yang mungkin diperlukan." },
-        { step: "03", title: "Tanggalkan Kunci Lama", desc: "Kunci lama ditanggalkan dengan cermat, kawasan pemasangan dibersihkan dan potongan pintu disediakan untuk perkakasan baharu." },
-        { step: "04", title: "Pasang & Konfigurasi", desc: "Kunci dipasang dan dijajarkan, kemudian aplikasi dipasangkan serta PIN, cap jari atau kad pengguna didaftarkan." },
-        { step: "05", title: "Ujian & Serahan", desc: "Kami menguji semua kaedah akses, menerangkan penggunaan harian dan menyerahkan nombor siri serta kad jaminan." },
-      ],
-      faqs: [
-        { q: "Adakah semua jenis pintu boleh dipasang kunci pintar?", a: "Kebanyakan pintu kayu padu, pintu teras berongga dan pintu logam boleh dipadankan, tetapi ukuran mortice, ketebalan daun pintu dan ruang bingkai perlu diperiksa dahulu. Kami akan mencadangkan model atau pengubahsuaian yang sesuai selepas semakan tapak." },
-        { q: "Jenama kunci pintar apakah yang anda bekalkan?", a: "Kami biasa memasang Samsung, Yale, Igloohome, Solity, Hafele, Kaiser dan Philips. Pilihan akhir bergantung pada jenis pintu, kaedah akses, bajet serta keperluan aplikasi pemilik." },
-        { q: "Berapa lama pemasangan kunci pintar mengambil masa?", a: "Penggantian pada potongan pintu yang sepadan biasanya mengambil 30 hingga 60 minit. Pemasangan baharu yang memerlukan potongan mortice mengambil kira-kira 1.5 hingga 2 jam termasuk ujian dan pendaftaran pengguna." },
-        { q: "Adakah tetapan aplikasi dan cap jari termasuk dalam pemasangan?", a: "Ya. Kami memasangkan aplikasi yang serasi, mendaftarkan PIN, cap jari atau pengguna mengikut model, menguji akses dan menerangkan cara menambah atau membuang pengguna semasa serahan." },
-      ],
-      metaTitle: "Pemasangan Kunci Pintar | Dari RM420",
- metaDesc: "Pemasangan kunci pintar Samsung, Yale, Igloohome, Solity, Hafele dan Philips. Penilaian pintu, aplikasi, PIN/cap jari dan jaminan. Dari RM420.",
-    },
-    zh: {
-      name: "智能锁安装",
-      tagline: "为住宅与公寓安装数字智能锁，包含门体检查、稳固安装、应用配对和用户权限登记。",
-      description:
-        "我们在吉隆坡与雪兰莪为住宅及轻型商业场所供应和安装数字密码、RFID、蓝牙、Wi-Fi或生物指纹智能锁。选择型号前，团队会检查门的材质、厚度、锁体尺寸和门框状况，确保新锁稳固安装并维持门的正常开合。可选品牌包括 Samsung、Yale、Igloohome、Solity、Hafele、Kaiser 与 Philips。每次安装均包含校准、开关测试、应用配对，以及按型号登记密码、指纹或用户，最后交付序列号和保修卡。",
-      highlights: [
-        "可选 Samsung、Yale、Igloohome、Solity、Hafele、Kaiser 与 Philips",
-        "支持数字密码、RFID、蓝牙、Wi-Fi 与生物指纹功能",
-        "先检查门体材质、厚度和原有开孔，再选择合适型号",
-        "包含安装、校准、操作测试与智能应用配对",
-        "登记密码、指纹与用户，并交付序列号和保修卡",
-      ],
-      process: [
-        { step: "01", title: "检查门体与需求", desc: "检查门的材质、锁体尺寸、门框和所需开门方式，再建议合适的智能锁型号。" },
-        { step: "02", title: "列明报价", desc: "报价清楚列出锁具、配件、安装人工以及让新锁正确安装所需的门体修改。" },
-        { step: "03", title: "拆除旧锁", desc: "小心拆下旧锁，清洁安装位置，并为新的锁体和面板准备门上的开孔。" },
-        { step: "04", title: "安装与设置", desc: "安装并校准锁具，配对兼容应用，再登记密码、指纹或门卡用户。" },
-        { step: "05", title: "测试与交接", desc: "测试所有开门方式，说明日常使用方法，并交付序列号与保修卡。" },
-      ],
-      faqs: [
-        { q: "所有类型的门都可以安装智能锁吗？", a: "多数实木门、空心门和金属门都可以配装，但必须先检查锁体尺寸、门扇厚度与门框空间。现场检查后，我们会建议合适型号或所需的门体修改。" },
-        { q: "你们供应哪些智能锁品牌？", a: "我们常安装 Samsung、Yale、Igloohome、Solity、Hafele、Kaiser 与 Philips。最终选择会按照门的类型、开门方式、预算和业主的应用需求决定。" },
-        { q: "安装智能锁需要多长时间？", a: "如果新锁与现有开孔相同，通常需要30至60分钟。若是全新安装并需重新开锁体孔，大约需要1.5至2小时，包含测试和用户登记。" },
-        { q: "应用配对和指纹登记包括在安装内吗？", a: "包括。我们会配对兼容应用，按型号登记密码、指纹或用户，测试权限，并在交接时说明如何添加或删除用户。" },
-      ],
-      metaTitle: "智能锁安装 | RM420起",
- metaDesc: "安装 Samsung、Yale、Igloohome、Solity、Hafele 与 Philips 智能锁。检查门体、应用配对、密码/指纹登记与保修。RM420起。",
-    },
-  },
-  "locksmith/mortice-deadbolt-lock-replacement": {
-    ms: {
-      name: "Penggantian Kunci Mortice / Deadbolt",
-      tagline: "Gantikan kunci mortice atau deadbolt yang longgar, rosak atau tidak lagi selamat dengan pemasangan tepat, tiga kunci baharu dan pengukuhan plat strike.",
-      description:
-        "Perkhidmatan ini sesuai apabila kunci mortice atau deadbolt lama sudah longgar, sukar dipusing, rosak atau perlu ditukar selepas berpindah rumah. Kami menilai jenis pintu, backset, ukuran potongan dan keadaan bingkai sebelum memilih pengganti daripada Yale, Imperial atau Hafele. Kunci lama ditanggalkan tanpa merosakkan permukaan pintu secara tidak perlu, kunci baharu dijajarkan supaya latch dan deadbolt masuk penuh ke strike plate, dan tiga kunci diserahkan. Jika bingkai memerlukan perlindungan tambahan, kami boleh memasang skru keselamatan 3 inci serta plat strike yang diperkuat sebagai sebahagian daripada cadangan keselamatan.",
-      highlights: [
-        "Pengganti Yale, Imperial atau Hafele mengikut ukuran pintu",
-        "Sesuai untuk kunci mortice dan deadbolt yang longgar atau haus",
-        "Semakan backset, potongan, latch dan strike plate sebelum pemasangan",
-        "Tiga kunci baharu diserahkan selepas pemasangan dan ujian",
-        "Cadangan skru keselamatan 3 inci dan plat strike diperkuat",
-      ],
-      process: [
-        { step: "01", title: "Ukur Pintu & Kunci", desc: "Kami mengukur backset, ketebalan pintu, potongan mortice dan kedudukan strike supaya kunci pengganti benar-benar serasi." },
-        { step: "02", title: "Pilih Model", desc: "Kami menerangkan pilihan Yale, Imperial atau Hafele serta aksesori keselamatan berdasarkan keadaan pintu dan keperluan anda." },
-        { step: "03", title: "Tanggalkan Kunci Lama", desc: "Kunci lama, silinder dan plat berkaitan ditanggalkan, kemudian kawasan pintu dibersihkan dan diperiksa untuk kerosakan." },
-        { step: "04", title: "Pasang & Jajarkan", desc: "Kunci baharu dipasang, latch dan deadbolt dijajarkan dengan strike plate, serta skru keselamatan ditambah jika diperlukan." },
-        { step: "05", title: "Uji & Serah Tiga Kunci", desc: "Kami menguji putaran dari kedua-dua sisi, memastikan pintu tertutup rapat dan menyerahkan tiga kunci selepas pemeriksaan akhir." },
-      ],
-      faqs: [
-        { q: "Bilakah kunci mortice atau deadbolt patut diganti?", a: "Gantikan apabila kunci tersekat, pemegang longgar, silinder haus, kunci hilang atau anda tidak pasti siapa yang masih memiliki salinan kunci selepas berpindah rumah." },
-        { q: "Adakah kunci baharu akan muat pada potongan pintu sedia ada?", a: "Banyak penggantian boleh menggunakan ukuran standard, tetapi backset, ketebalan pintu dan kedudukan strike perlu diukur. Jika potongan berbeza, kami akan menerangkan kerja pelarasan sebelum pemasangan." },
-        { q: "Berapa kunci yang disertakan?", a: "Pakej penggantian mortice atau deadbolt yang diterbitkan termasuk tiga kunci baharu. Bilangan tambahan atau sistem kunci lain boleh dibincangkan dalam sebut harga." },
-        { q: "Bolehkah bingkai pintu dibuat lebih tahan pecah masuk?", a: "Ya. Selepas menilai keadaan bingkai, kami boleh mencadangkan skru keselamatan 3 inci dan plat strike yang diperkuat supaya daya kunci dipindahkan dengan lebih baik ke bingkai." },
-      ],
-      metaTitle: "Penggantian Kunci Mortice & Deadbolt | Dari RM220",
- metaDesc: "Ganti kunci mortice atau deadbolt dengan Yale, Imperial atau Hafele. Ukur pintu, 3 kunci baharu, ujian jajaran dan pengukuhan strike. Dari RM220.",
-    },
-    zh: {
-      name: "插芯锁与死锁更换",
-      tagline: "为松动、损坏或需要提升安全性的插芯锁和死锁更换合适新锁，含精准校准与三把新钥匙。",
-      description:
-        "当旧插芯锁或死锁松动、难以转动、损坏，或搬入新家后想重新确保门锁安全时，可以安排这项更换服务。我们会先检查门的材质、锁距、开孔尺寸和门框，再从 Yale、Imperial 或 Hafele 中选择合适的替换锁。拆下旧锁后会清理门面，新锁安装时校准锁舌与门框扣板，确保完全进入且门扇顺畅关闭，并交付三把新钥匙。如果门框需要加强，也可建议使用3英寸安全螺丝和加固扣板提升抗撬能力。",
-      highlights: [
-        "按门体尺寸选配 Yale、Imperial 或 Hafele 替换锁",
-        "适用于松动、磨损或操作不顺的插芯锁与死锁",
-        "安装前检查锁距、开孔、锁舌与门框扣板位置",
-        "安装测试后交付三把新钥匙",
-        "可建议3英寸安全螺丝与加固门框扣板",
-      ],
-      process: [
-        { step: "01", title: "测量门锁", desc: "测量锁距、门扇厚度、插芯孔和扣板位置，确保替换锁真正适配现有门体。" },
-        { step: "02", title: "选择型号", desc: "根据门体状况和您的安全需求，说明 Yale、Imperial 或 Hafele 型号及相应配件。" },
-        { step: "03", title: "拆除旧锁", desc: "拆下旧锁、锁芯和相关扣板，清洁安装位置并检查门体是否已有损坏。" },
-        { step: "04", title: "安装与校准", desc: "安装新锁，校准锁舌、死锁和扣板；如有需要，再加装安全螺丝与加固扣板。" },
-        { step: "05", title: "测试与交接", desc: "从门内外测试转动，确认门扇平稳闭合，并在最终检查后交付三把钥匙。" },
-      ],
-      faqs: [
-        { q: "什么时候应该更换插芯锁或死锁？", a: "如果锁具卡住、把手松动、锁芯磨损、钥匙遗失，或搬入新家后不确定谁还持有旧钥匙，就应考虑更换。" },
-        { q: "新锁一定可以使用原有门孔吗？", a: "许多更换可以沿用标准开孔，但仍要测量锁距、门扇厚度与扣板位置。如果尺寸不同，我们会在施工前说明所需的门体调整。" },
-        { q: "更换配套包括几把钥匙？", a: "已公布的插芯锁或死锁更换配套包括三把新钥匙。若需要更多钥匙或其他钥匙系统，可以在报价时另外讨论。" },
-        { q: "可以加强门框的防撬能力吗？", a: "可以。检查门框后，我们可建议使用3英寸安全螺丝和加固扣板，让锁具受力更好地传递到门框结构。" },
-      ],
-      metaTitle: "插芯锁死锁更换 | RM220起",
- metaDesc: "更换 Yale、Imperial 或 Hafele 插芯锁与死锁。测量门体、三把新钥匙、校准测试及门框加固建议。RM220起。",
-    },
-  },
-  "locksmith/key-cutting-and-re-keying": {
-    ms: {
-      name: "Pemotongan Kunci & Re-Key",
-      tagline: "Potong kunci baharu atau tukar susunan silinder kepada kunci baharu supaya kunci lama tidak lagi berfungsi, bermula dari RM30.",
-      description:
-        "Kami membantu pemilik rumah yang memerlukan salinan kunci tambahan, kehilangan kunci, atau mahu menukar akses selepas berpindah masuk. Jika silinder masih berada dalam keadaan baik, kunci baharu boleh dipotong mengikut kunci atau kunci asal tanpa menggantikan seluruh set kunci. Untuk keselamatan yang lebih tinggi, kami juga boleh melakukan re-key: silinder disusun semula supaya kunci baharu berfungsi dan semua kunci lama berhenti berfungsi. Pasukan kami akan mengenal pasti jenis silinder, mengesahkan keperluan pemilik dan menguji setiap kunci pada pintu sebelum serahan.",
-      highlights: [
-        "Kunci tambahan untuk pintu rumah, bilik, stor atau pejabat kecil",
-        "Re-key menamatkan fungsi semua kunci lama tanpa tukar seluruh kunci",
-        "Sesuai selepas berpindah rumah, kehilangan kunci atau pertukaran penyewa",
-        "Pemeriksaan silinder sebelum pemotongan atau susunan semula",
-        "Setiap kunci diuji pada pintu dan diserahkan selepas operasi lancar",
-      ],
-      process: [
-        { step: "01", title: "Sahkan Jenis Kunci", desc: "Kami mengenal pasti jenis silinder dan menentukan sama ada anda memerlukan salinan kunci atau re-key keseluruhan." },
-        { step: "02", title: "Periksa Keadaan Silinder", desc: "Silinder diuji untuk memastikan ia masih sesuai dipotong atau disusun semula; kerosakan dalaman akan diterangkan dahulu." },
-        { step: "03", title: "Potong atau Re-Key", desc: "Kunci tambahan dipotong dengan ukuran yang tepat, atau silinder disusun semula untuk menerima kunci baharu." },
-        { step: "04", title: "Uji Semua Akses", desc: "Kami menguji kunci baharu dari sisi dalam dan luar, serta memastikan kunci lama tidak lagi mengendalikan silinder selepas re-key." },
-        { step: "05", title: "Serahan & Nasihat", desc: "Kunci diserahkan bersama penerangan jumlah salinan dan nasihat penyimpanan supaya akses rumah kekal terkawal." },
-      ],
-      faqs: [
-        { q: "Bolehkah saya potong kunci tanpa menggantikan lockset?", a: "Ya, jika silinder masih baik dan boleh dibaca, kami boleh memotong kunci baharu tanpa menukar seluruh set kunci. Kami akan menguji hasilnya pada pintu sebelum serahan." },
-        { q: "Apakah beza pemotongan kunci dengan re-key?", a: "Pemotongan hanya menghasilkan kunci tambahan yang berfungsi pada silinder sedia ada. Re-key menyusun semula silinder supaya kunci baharu berfungsi dan kunci lama tidak lagi boleh membuka pintu." },
-        { q: "Adakah re-key sesuai selepas berpindah ke rumah baharu?", a: "Ya. Re-key ialah pilihan praktikal apabila anda mahu menghentikan akses pemegang kunci lama tanpa membayar penggantian seluruh lockset, selagi silinder masih boleh digunakan." },
-        { q: "Berapakah harga pemotongan kunci dan re-key?", a: "Harga diterbitkan bermula RM30 untuk kerja pemotongan atau re-key asas. Sebut harga sebenar bergantung pada jenis silinder, bilangan kunci dan keadaan perkakasan di tapak." },
-      ],
-      metaTitle: "Pemotongan Kunci & Re-Key | Dari RM30",
- metaDesc: "Potong kunci tambahan atau re-key silinder di supaya kunci lama tidak berfungsi. Sesuai selepas pindah rumah atau hilang kunci. Dari RM30.",
-    },
-    zh: {
-      name: "配钥匙与锁芯重配",
-      tagline: "为现有门锁配制新钥匙，或重新排列锁芯让新钥匙生效、旧钥匙失效，适合搬家与钥匙遗失情况。",
-      description:
-        "如果需要备用钥匙、钥匙遗失，或搬入新家后想重新控制门锁，我们可以提供配钥匙与锁芯重配服务。只要锁芯状况良好，通常无需更换整套门锁，就能按照原钥匙或现有锁芯配制新钥匙。若需要更高的安全性，也可以进行 re-key（锁芯重配）：重新排列锁芯，让新钥匙可以开门，同时让所有旧钥匙失效。施工前会确认锁芯类型与业主需求，完成后在门上测试每一把钥匙再交付。",
-      highlights: [
-        "为住宅、房间、储藏室或小型办公室配制备用钥匙",
-        "锁芯重配可让所有旧钥匙失效，不必更换整套门锁",
-        "适合搬家、钥匙遗失或租户更换后的安全处理",
-        "配制或重配前先检查锁芯是否仍然适用",
-        "每把新钥匙都会在门上测试后再交付",
-      ],
-      process: [
-        { step: "01", title: "确认钥匙类型", desc: "确认锁芯类型，并判断您需要复制钥匙还是重新排列整个锁芯。" },
-        { step: "02", title: "检查锁芯状况", desc: "测试锁芯是否适合配制或重配；若内部已损坏，会先说明更换选项。" },
-        { step: "03", title: "配制或重配", desc: "按照准确尺寸配制备用钥匙，或重新排列锁芯以配合新的钥匙组合。" },
-        { step: "04", title: "测试所有权限", desc: "从门内外测试新钥匙，并确认完成重配后旧钥匙无法继续操作锁芯。" },
-        { step: "05", title: "交付与建议", desc: "交付钥匙并说明复制数量和保管方式，帮助您继续控制家中的开门权限。" },
-      ],
-      faqs: [
-        { q: "可以不更换整套门锁而配新钥匙吗？", a: "可以，只要锁芯仍然良好且能够读取，我们可以配制新钥匙而不更换整套锁具。交付前会在门上测试新钥匙。" },
-        { q: "配钥匙和锁芯重配有什么区别？", a: "配钥匙只是增加能操作现有锁芯的钥匙。锁芯重配则重新排列内部组合，让新钥匙可以开门，同时让旧钥匙无法继续开门。" },
-        { q: "搬进新家后适合做锁芯重配吗？", a: "适合。如果不希望旧钥匙持有人继续开门，且现有锁芯仍可使用，重配通常比更换整套门锁更经济实用。" },
-        { q: "配钥匙和锁芯重配的价格是多少？", a: "已公布的基础配钥匙或重配服务起价为RM30。实际报价会按锁芯类型、钥匙数量和现场五金状况确定。" },
-      ],
-      metaTitle: "配钥匙锁芯重配 | RM30起",
- metaDesc: "配制备用钥匙或重新排列锁芯，让旧钥匙失效。适合搬家与钥匙遗失，无需更换整套门锁。RM30起。",
-    },
-  },
-  "locksmith/emergency-lockout-landed-house": {
-    ms: {
-      name: "Kecemasan Pintu Terkunci Rumah Landed",
-      tagline: "Kemasukan kecemasan tanpa merosakkan untuk rumah landed yang terkunci di luar, dengan pengesahan pemilikan dan bantuan hari sama tertakluk kepada ketersediaan.",
-      description:
-        "Apabila anda terkunci di luar rumah landed kerana kunci tertinggal, silinder rosak atau pintu tertutup tanpa sengaja, pasukan kami menyediakan kemasukan kecemasan tanpa merosakkan sebagai pilihan pertama di KL dan Selangor. Juruteknik akan mengesahkan pemilikan atau kebenaran anda sebelum membuka pintu; IC, bil utiliti atau ID bergambar yang sepadan dengan alamat boleh diminta. Selepas pintu dibuka, kami memeriksa kunci dan strike, menerangkan sebarang kerosakan serta menawarkan pembaikan atau penggantian jika perlu. Perkhidmatan hari sama bergantung pada lokasi dan ketersediaan juruteknik. Untuk kondominium, kami boleh menyelaras dengan pejabat pengurusan yang memegang kunci induk.",
-      highlights: [
-        "Kemasukan tanpa merosakkan untuk rumah landed di KL & Selangor",
-        "Pengesahan pemilikan atau kebenaran sebelum pintu dibuka",
-        "Bantuan hari sama tertakluk kepada lokasi dan ketersediaan juruteknik",
-        "Pemeriksaan kunci selepas pintu dibuka sebelum cadangan diberikan",
-        "Koordinasi dengan pengurusan kondominium apabila kunci induk tersedia",
-      ],
-      process: [
-        { step: "01", title: "Terima Butiran Kecemasan", desc: "Kami merekod lokasi, jenis pintu dan keadaan terkunci supaya juruteknik membawa alat serta bantuan yang sesuai." },
-        { step: "02", title: "Sahkan Pemilikan", desc: "Sebelum kerja bermula, kami meminta IC, bil utiliti atau ID bergambar yang sepadan dengan alamat sebagai perlindungan pemilik." },
-        { step: "03", title: "Kemasukan Tanpa Rosak", desc: "Juruteknik mencuba kaedah bukan merosakkan yang sesuai untuk membuka pintu tanpa memecahkan kunci atau merosakkan pintu." },
-        { step: "04", title: "Periksa Punca Masalah", desc: "Selepas kemasukan, kunci, silinder dan strike diperiksa untuk menentukan sama ada pelarasan, re-key atau penggantian diperlukan." },
-        { step: "05", title: "Pulihkan Keselamatan", desc: "Kami menerangkan pilihan kos, menjalankan pembaikan yang diluluskan dan memastikan pintu boleh dikunci semula sebelum beredar." },
-      ],
-      faqs: [
-        { q: "Bukti apakah yang diperlukan untuk membuka rumah saya?", a: "Kami memerlukan bukti pemilikan atau kebenaran seperti IC, bil utiliti atau ID bergambar yang sepadan dengan alamat. Prosedur ini melindungi pemilik rumah dan mengelakkan kemasukan tanpa kebenaran." },
-        { q: "Adakah anda menyediakan perkhidmatan hari sama?", a: "Untuk rumah landed di KL dan Selangor, bantuan hari sama tersedia tertakluk kepada lokasi, waktu panggilan dan ketersediaan juruteknik. Kami akan mengesahkan masa ketibaan sebelum bergerak." },
-        { q: "Bolehkah anda membantu jika saya tinggal di kondominium?", a: "Ya, tetapi pejabat pengurusan biasanya mempunyai kunci induk atau prosedur akses sendiri. Kami boleh menyelaras dengan pengurusan; jika perlu, kami akan membantu selepas akses rasmi diberikan." },
-        { q: "Apa berlaku jika kunci rosak selepas pintu dibuka?", a: "Kami akan memeriksa punca dan menerangkan pilihan pelarasan, re-key atau penggantian sebelum kerja tambahan dibuat. Kos akhir disahkan selepas keadaan kunci dan pintu diketahui." },
-      ],
-      metaTitle: "Kecemasan Pintu Terkunci | Dari RM180",
- metaDesc: "Kemasukan kecemasan tanpa merosakkan untuk rumah landed. Pengesahan pemilikan, bantuan hari sama tertauk ketersediaan dan pilihan pembaikan. Dari RM180.",
-    },
-    zh: {
-      name: "有地住宅紧急开锁",
-      tagline: "为被锁在门外的有地住宅提供非破坏性紧急开门，先核实业主身份，并视技师安排提供当天支援。",
-      description:
-        "如果您因忘带钥匙、锁芯损坏或门意外关上而被锁在有地住宅外，我们在吉隆坡与雪兰莪提供紧急开锁服务，并以非破坏性开门作为首选。技师开门前会确认您的房屋所有权或授权；可能需要出示与地址相符的身份证、公共事业账单或照片证件。开门后，我们会检查锁具和门框扣板，说明损坏情况，并在需要时提供维修或更换选择。当天服务须视地点和技师供应情况而定。若是公寓，也可以先与通常持有总钥匙的管理处协调。",
-      highlights: [
-        "为吉隆坡与雪兰莪有地住宅提供非破坏性开门",
-        "开门前核实房屋所有权或住户授权",
-        "当天支援视地点、来电时间与技师供应情况而定",
-        "开门后检查锁芯与扣板，再说明处理方案",
-        "公寓可在管理处提供正式通行后协助处理",
-      ],
-      process: [
-        { step: "01", title: "记录紧急情况", desc: "记录地点、门的类型和被锁情况，让技师准备适合的工具与支援。" },
-        { step: "02", title: "核实房屋权限", desc: "开工前要求提供与地址相符的身份证、公共事业账单或照片证件，保护业主安全。" },
-        { step: "03", title: "非破坏性开门", desc: "技师会先采用合适的非破坏性方法开门，避免敲坏锁具或损伤门体。" },
-        { step: "04", title: "检查问题来源", desc: "开门后检查锁具、锁芯和门框扣板，判断需要调校、重配锁芯还是更换。" },
-        { step: "05", title: "恢复门锁安全", desc: "说明处理费用，完成获批准的维修，并在离开前确认门可以重新上锁。" },
-      ],
-      faqs: [
-        { q: "开门前需要提供什么证明？", a: "需要提供能证明房屋所有权或授权的资料，例如与地址相符的身份证、公共事业账单或照片证件。这是为了保护业主，避免未经许可进入住宅。" },
-        { q: "可以提供当天紧急开锁吗？", a: "吉隆坡与雪兰莪的有地住宅可视地点、来电时间和技师安排提供当天支援。出发前我们会先确认预计抵达时间。" },
-        { q: "公寓被锁在门外也可以协助吗？", a: "可以，但公寓管理处通常有总钥匙或自己的开门流程。我们可以先与管理处协调，并在获得正式通行后继续提供协助。" },
-        { q: "如果开门后发现锁已经损坏怎么办？", a: "我们会检查原因，并在进行额外工作前说明调校、锁芯重配或更换选项。最终费用会在确认门锁和门体状况后再确定。" },
-      ],
-      metaTitle: "住宅紧急开锁服务 | RM180起",
- metaDesc: "有地住宅非破坏性紧急开锁。核实房屋权限，当天支援视供应情况而定，并提供后续维修选择。RM180起。",
-    },
-  },
 
   /* ── AUTOGATE ───────────────────────────────────────────────────────── */
   "autogate/single-swing-autogate": {

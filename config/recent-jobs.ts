@@ -23,7 +23,6 @@ export const recentJobs: RecentJob[] = [
   { service: "Epoxy garage floor quote", location: "Shah Alam", label: "Popular local request", timeLabel: "recent" },
   { service: "Roof leak repair", location: "Sungai Buloh", label: "Popular local request", timeLabel: "recent" },
   { service: "Custom wardrobe built-in", location: "PJ Old Town", label: "Popular local request", timeLabel: "recent" },
-  { service: "Smart lock installation", location: "Bangsar", label: "Popular local request", timeLabel: "recent" },
   { service: "Window glass replacement", location: "Klang", label: "Popular local request", timeLabel: "recent" },
   { service: "Kitchen cabinet quote", location: "Subang", label: "Popular local request", timeLabel: "recent" },
   { service: "Door planing and hinge fix", location: "Cheras", label: "Popular local request", timeLabel: "recent" },

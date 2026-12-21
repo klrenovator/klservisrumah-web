@@ -125,7 +125,6 @@ export const siteConfig = {
     "Custom Carpentry & Joinery",
     "Door Repair & Installation",
     "Window Repair & Glass Replacement",
-    "Locksmith & Smart Lock Services",
     "Glass & Aluminium Fabrication",
     "CCTV & Security Camera Installation",
     "Auto Gate & Motorised Gate",

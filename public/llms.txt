@@ -24,8 +24,7 @@ KL Servis Rumah provides professional home maintenance services across Kuala Lum
 - Kitchen Cabinet & Countertop: from RM 7,500 — Modular Kitchen Cabinet (10ft L-shape), Custom Plywood Kitchen, Quartz / Granite Countertop
 - Custom Carpentry & Joinery: from RM 430 / linear ft — Built-in Wardrobe, TV Console & Feature Wall, Study Desk & Home Office
 - Door Repair & Installation: from RM 680 — Solid Timber Door Installation, Laminate Door Installation, Door Planing & Adjustment
-- Window Repair & Glass Replacement: from RM 280 — Glass Replacement, Window Seal Replacement, Window Handle & Hinge Repair
-- Locksmith & Smart Lock Services: from RM 420 — Smart Lock Installation, Mortice / Deadbolt Lock Replacement, Key Cutting & Re-Keying
+- Window Repair & Glass Replacement: from RM 450 — Glass Replacement, Window Seal Replacement, Window Handle & Hinge Repair
 - Glass & Aluminium Fabrication: from RM 420 / panel — Frameless Shower Screen, Aluminium Sliding Window, Glass Office Partition
 - CCTV & Security Camera Installation: from RM 2,200 — Condo Wi-Fi CCTV Package (4 cameras), Landed House PoE CCTV (8 cameras), Single Camera Add-On
 - Auto Gate & Motorised Gate: from RM 2,200 — Single Swing Autogate, Double Swing Autogate, Sliding Autogate
@@ -35,7 +34,7 @@ KL Servis Rumah provides professional home maintenance services across Kuala Lum
 - Bathroom Renovation: from RM 6,000 — Full Bathroom Renovation, Toilet Renovation, Bathroom Makeover
 - Awning Installation Services: from RM 1,800 — Car Porch Awning Installation, Polycarbonate Awning, Metal Deck Awning
 
-Full directory of all 29 services: https://www.klservisrumah.my/services
+Full directory of all 28 services: https://www.klservisrumah.my/services
 
 ## Service Areas
 Kuala Lumpur, Cheras, Ampang, Setapak, Wangsa Maju, Kepong, Sri Petaling, Bukit Jalil, Mont Kiara, Bangsar, Desa ParkCity, Taman Melawati, Hulu Kelang, Petaling Jaya, Subang Jaya, Shah Alam, Puchong, Damansara, Kota Damansara, Ara Damansara, Sunway, USJ, Bandar Utama, SS2, Klang, Port Klang, Bukit Tinggi, Setia Alam, Meru, Kota Kemuning, Bukit Jelutong, Glenmarie, Batu Caves, Selayang, Rawang, Kundang, Sungai Buloh, Kajang, Semenyih, Balakong, Seri Kembangan, Pandan Indah, Bandar Puteri, Putrajaya, Cyberjaya, Dengkil, Selangor, Sentul, Bandar Botanic.
@@ -92,7 +91,7 @@ Free single-page estimators priced from the published rate list — available in
 - Curtain Installation Calculator: https://www.klservisrumah.my/tools/curtain-installation-calculator · BM https://www.klservisrumah.my/ms/alatan/pasang-langsir · 中文 https://www.klservisrumah.my/zh/gongju/窗帘安装估价
 - Door Installation Cost Calculator: https://www.klservisrumah.my/tools/door-installation-cost · BM https://www.klservisrumah.my/ms/alatan/kos-pasang-pintu · 中文 https://www.klservisrumah.my/zh/gongju/门安装费用
 - Window Replacement Estimator: https://www.klservisrumah.my/tools/window-replacement-estimator · BM https://www.klservisrumah.my/ms/alatan/ganti-tingkap · 中文 https://www.klservisrumah.my/zh/gongju/窗户更换估价
-- Glass Replacement Calculator: https://www.klservisrumah.my/tools/glass-replacement-calculator · BM https://www.klservisrumah.my/ms/alatan/ganti-kaca · 中文 https://www.klservisrumah.my/zh/gongju/玻璃更换费用
+- Glass Replacement Quote Request: https://www.klservisrumah.my/tools/glass-replacement-calculator · BM https://www.klservisrumah.my/ms/alatan/ganti-kaca · 中文 https://www.klservisrumah.my/zh/gongju/玻璃更换费用
 - Flooring Area Calculator: https://www.klservisrumah.my/tools/flooring-area-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-keluasan-lantai · 中文 https://www.klservisrumah.my/zh/gongju/地板面积计算器
 - Tile Quantity Calculator: https://www.klservisrumah.my/tools/tile-quantity-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kuantiti-jubin · 中文 https://www.klservisrumah.my/zh/gongju/瓷砖数量计算器
 - Vinyl Flooring Cost Estimator: https://www.klservisrumah.my/tools/vinyl-flooring-cost-estimator · BM https://www.klservisrumah.my/ms/alatan/kos-lantai-vinyl · 中文 https://www.klservisrumah.my/zh/gongju/塑胶地板费用
@@ -126,8 +125,7 @@ One short, stable link per service (https://www.klservisrumah.my/estimate/<servi
 - Kitchen Cabinet & Countertop (from RM 7,500): https://www.klservisrumah.my/estimate/kitchen-cabinet
 - Custom Carpentry & Joinery (from RM 430 / linear ft): https://www.klservisrumah.my/estimate/carpentry
 - Door Repair & Installation (from RM 680): https://www.klservisrumah.my/estimate/door
-- Window Repair & Glass Replacement (from RM 280): https://www.klservisrumah.my/estimate/window-repair
-- Locksmith & Smart Lock Services (from RM 420): https://www.klservisrumah.my/estimate/locksmith
+- Window Repair & Glass Replacement (from RM 450): https://www.klservisrumah.my/estimate/window-repair
 - Glass & Aluminium Fabrication (from RM 420 / panel): https://www.klservisrumah.my/estimate/glass-aluminium
 - CCTV & Security Camera Installation (from RM 2,200): https://www.klservisrumah.my/estimate/cctv
 - Auto Gate & Motorised Gate (from RM 2,200): https://www.klservisrumah.my/estimate/autogate

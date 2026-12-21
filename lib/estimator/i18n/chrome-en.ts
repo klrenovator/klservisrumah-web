@@ -37,7 +37,9 @@ export const chromeEnDict: MessageDictionary = {
     "showLeft": "Show me what is left",
     "srAnnouncement": "Current estimate {price}, range {low} to {high}. {status}",
     "srAllAnswered": "All questions answered.",
-    "srQuestionsLeft": "{n} question(s) left."
+    "srQuestionsLeft": "{n} question(s) left.",
+    "requestQuote": "Request a quote",
+    "quoteOnlyStatus": "No instant price is shown. Submit your measurements for a quote."
   },
   "result": {
     "instantEstimate": "Your instant estimate",

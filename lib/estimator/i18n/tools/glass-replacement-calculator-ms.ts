@@ -1,9 +1,9 @@
 import type { MessageDictionary } from "../../../i18n";
 export const glassReplacementCalculatorMsDict: MessageDictionary = {
   "meta": {
-    "name": "Kalkulator Ganti Kaca",
-    "resultLabel": "Anggaran kos",
-    "service": "Kalkulator Ganti Kaca"
+    "name": "Permintaan Sebut Harga Penggantian Kaca",
+    "resultLabel": "Sebut harga diperlukan",
+    "service": "Penggantian Kaca"
   },
   "steps": {
     "dimensions": {
@@ -270,5 +270,17 @@ export const glassReplacementCalculatorMsDict: MessageDictionary = {
     "generic": "Isu berkaitan mungkin",
     "inspectionTitle": "Pemeriksaan disyorkan",
     "inspectionDetail": "Kami syorkan pemeriksaan di tapak."
-  }
+  },
+  "quoteOnly": {
+    "fields": { "thickness": "Ketebalan", "glassType": "Jenis kaca" },
+    "reason": "Hantar ukuran panel dan foto kepada pasukan kami melalui WhatsApp. Kami akan mengesahkan sebut harga selepas menyemak jenis dan ketebalan kaca, keadaan bingkai serta akses.",
+    "pending": "Menunggu semakan sebut harga"
+  },
+  "glassTypes": {
+    "clear": { "label": "Jernih" },
+    "tinted": { "label": "Berwarna" },
+    "frosted": { "label": "Kabus" },
+    "tempered": { "label": "Tempered" },
+    "unknown": { "label": "Tidak pasti" }
+  },
 };

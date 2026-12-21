@@ -1482,45 +1482,40 @@ export const toolsContent: Record<string, ToolContent> = {
     metaDesc: "Free window replacement cost estimator.",
     keywords: ["window replacement cost Malaysia"],
     eyebrow: "Free estimator",
-    intro: `Estimate window replacement cost. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
-    directQuestion: "How much does window replacement estimator cost?",
-    directAnswer: `Estimate window replacement cost. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
-    trilingualMs: "Window Replacement Estimator — anggaran segera untuk KL & Selangor.",
-    trilingualZh: "Window Replacement Estimator——吉隆坡与雪兰莪即时估价工具。",
-    heroImage: "/hero/home-services-handyman-kl.jpg",
-    heroAlt: "Window replacement",
+    intro: "Estimate window replacement using the confirmed RM 320 per sq ft rate. Standard estimates start at RM 450; measured area, material, condition and access affect the estimate.",
+    directQuestion: "How much does window replacement cost?",
+    directAnswer: "Window replacement uses the confirmed RM 320 per sq ft rate, with a minimum estimate of RM 450. Final scope and quote are confirmed after measurement and inspection.",
+    trilingualMs: "Penggantian tingkap pada kadar RM 320/kaki persegi; anggaran minimum RM 450.",
+    trilingualZh: "窗户更换按 RM 320/平方英尺估算，最低估价 RM 450。",
+    heroImage: "/hero-window.svg",
+    heroAlt: "Window replacement estimate",
     stats: [
       { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 280" },
+      { label: "Minimum estimate", value: "RM 450" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
-      { title: "Enter your room size and requirements", desc: "Everything is on one page. Enter length, width and height or choose a preset. The price updates live." },
-      { title: "Pick material and condition", desc: "Choose economy, standard or premium grade and current surface condition." },
-      { title: "Optional: access and urgency", desc: "Open optional section for height, access and timing. Skip for standard pricing." },
-      { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
+      { title: "Enter window dimensions", desc: "Enter the measured length and width. The estimator uses the area in square feet." },
+      { title: "Choose material and condition", desc: "Select the material grade and current condition; these options can increase the estimate." },
+      { title: "Review access and urgency", desc: "Optional access and timing details can affect the estimate when applicable." },
+      { title: "Review the estimate", desc: "The estimator applies RM 320 per sq ft and a RM 450 minimum; confirm the final quote after on-site measurement." }
     ],
     priceTable: [
-      { scope: "Window Replacement Estimator — Standard", rate: "From RM 280", note: "Standard scope" },
-      { scope: "Window Replacement Estimator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
-      { scope: "Window Replacement Estimator — Materials", rate: "From RM 280", note: "Material cost" },
-      { scope: "Window Replacement Estimator — Labour", rate: "From RM 280", note: "Labour only" }
+      { scope: "Window Replacement", rate: "RM 320 / sq ft", note: "Confirmed rate; minimum estimate RM 450" }
     ],
-    priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
+    priceTableNote: "Estimate uses the confirmed area rate and applicable RM 450 minimum; final pricing is confirmed after measurement and inspection.",
     faqs: [
-      { q: "How is the estimate calculated?", a: "We use published rates: wall area = 2×(Length+Width)×Height for walls, ceiling area = Length×Width, and combined total for walls+ceiling. Labour and materials are split from the published band. See breakdown for details." },
-      { q: "Is this a final quotation?", a: "No. This is an estimated price only. Final quotation will be provided after inspection or after confirming project details." },
-      { q: "What includes labour and material?", a: "Yes, estimate includes labour and material unless you select customer supply. Breakdown shows both." },
-      { q: "How long does the job take?", a: "Duration is estimated from total area and complexity — typically half day for small jobs, 1–2 days for rooms, 2–3 days for large areas." },
-      { q: "Do you cover my area?", a: "We cover all of KL & Selangor including Cheras, Ampang, Puchong, Subang, Petaling Jaya, Shah Alam, Klang and surrounding." }
+      { q: "How is the estimate calculated?", a: "The confirmed window replacement rate is RM 320 per sq ft. The estimate applies a minimum of RM 450; material, condition, access and urgency options can increase the estimate. Final price is confirmed after on-site measurement and inspection." },
+      { q: "Is this a final quotation?", a: "No. This is a preliminary estimate. Final quotation is confirmed after measurement and inspection." },
+      { q: "Do estimates include labour and materials?", a: "The estimator provides an indicative combined amount. The final itemised quotation confirms the exact scope, materials and labour." },
+      { q: "Do you cover my area?", a: "We cover KL & Selangor including Cheras, Ampang, Puchong, Subang, Petaling Jaya, Shah Alam, Klang and surrounding areas." }
     ],
     covers: [
-      "Estimate window replacement cost.",
-      "Instant live estimate",
-      "Labour vs materials split",
-      "Paintable area calculation",
-      "Duration estimate",
-      "WhatsApp booking"
+      "Estimate window replacement from measured area",
+      "Confirmed RM 320 per sq ft rate",
+      "RM 450 minimum estimate",
+      "Material, condition and access options",
+      "WhatsApp booking and final site quote"
     ],
     relatedTools: ["painting-calculator", "wall-area-calculator", "flooring-area-calculator"],
     relatedServices: [
@@ -1531,55 +1526,45 @@ export const toolsContent: Record<string, ToolContent> = {
   },
   "glass-replacement-calculator": {
     slug: "glass-replacement-calculator",
-    name: "Glass Replacement Calculator",
-    heading: "Glass Replacement Calculator",
-    metaTitle: "Glass Replacement Cost Calculator",
-    metaDesc: "Free glass replacement cost calculator.",
+    name: "Glass Replacement Quote Request",
+    heading: "Glass Replacement Quote Request",
+    metaTitle: "Glass Replacement Quote | KL & Selangor",
+    metaDesc: "Request a glass replacement quote. Share pane dimensions, glass type, thickness and photos for assessment.",
     keywords: ["glass replacement cost Malaysia"],
-    eyebrow: "Free cost tool",
-    intro: `Estimate glass replacement cost per sq ft. One page, no next buttons. Enter your size and get instant estimate from our published ${RATE_YEAR_LABEL} rates.`,
-    directQuestion: "How much does glass replacement calculator cost?",
-    directAnswer: `Estimate glass replacement cost per sq ft. This free calculator gives you an instant estimate from our published ${RATE_YEAR_LABEL} rates. Enter your dimensions and get total paintable area, labour, materials, total estimate, range and duration.`,
-    trilingualMs: "Glass Replacement Calculator — anggaran segera untuk KL & Selangor.",
-    trilingualZh: "Glass Replacement Calculator——吉隆坡与雪兰莪即时估价工具。",
+    eyebrow: "Quote request",
+    intro: "Enter pane measurements to help us prepare a glass replacement quote. Glass type, thickness, access and frame condition are assessed by our team; no instant price is calculated.",
+    directQuestion: "How do I request a glass replacement quote?",
+    directAnswer: "Glass replacement is quoted after reviewing pane measurements, glass type and thickness, frame condition and access. Send the dimensions and photos via WhatsApp to request a quote.",
+    trilingualMs: "Kalkulator Penggantian Kaca — minta sebut harga berdasarkan ukuran dan jenis kaca.",
+    trilingualZh: "玻璃更换报价工具——根据尺寸与玻璃类型申请报价。",
     heroImage: "/hero-glass-aluminium.svg",
     heroAlt: "Glass replacement",
     stats: [
-      { label: "Instant", value: "Under 2 minutes" },
-      { label: "From", value: "RM 280" },
+      { label: "Pricing", value: "On Quote" },
+      { label: "Quote request", value: "WhatsApp" },
       { label: "Coverage", value: "KL & Selangor" }
     ],
     howTo: [
-      { title: "Enter your room size and requirements", desc: "Everything is on one page. Enter length, width and height or choose a preset. The price updates live." },
-      { title: "Pick material and condition", desc: "Choose economy, standard or premium grade and current surface condition." },
-      { title: "Optional: access and urgency", desc: "Open optional section for height, access and timing. Skip for standard pricing." },
-      { title: "See estimate and book on WhatsApp", desc: "Total area, labour, materials, total, range and duration appear instantly. Book via WhatsApp." }
+      { title: "Enter pane dimensions", desc: "Share the approximate width and height so our team can understand the glass area." },
+      { title: "Tell us about the glass and frame", desc: "Include the glass type, thickness, damage and access details if known; photos help us assess the request." },
+      { title: "Request a quote", desc: "Send your measurements and photos to our team on WhatsApp. We will confirm the scope and quotation after review or inspection." }
     ],
-    priceTable: [
-      { scope: "Glass Replacement Calculator — Standard", rate: "From RM 280", note: "Standard scope" },
-      { scope: "Glass Replacement Calculator — Premium", rate: "From RM 280", note: "Premium scope with extras" },
-      { scope: "Glass Replacement Calculator — Materials", rate: "From RM 280", note: "Material cost" },
-      { scope: "Glass Replacement Calculator — Labour", rate: "From RM 280", note: "Labour only" }
-    ],
-    priceTableNote: `Rates are from our published ${RATE_YEAR_LABEL} price list and used directly by this calculator.`,
+    priceTable: [],
+    priceTableNote: "No per-square-foot rate is published for this calculator. All glass replacement work is quoted after scope review.",
     faqs: [
-      { q: "How is the estimate calculated?", a: "We use published rates: wall area = 2×(Length+Width)×Height for walls, ceiling area = Length×Width, and combined total for walls+ceiling. Labour and materials are split from the published band. See breakdown for details." },
-      { q: "Is this a final quotation?", a: "No. This is an estimated price only. Final quotation will be provided after inspection or after confirming project details." },
-      { q: "What includes labour and material?", a: "Yes, estimate includes labour and material unless you select customer supply. Breakdown shows both." },
-      { q: "How long does the job take?", a: "Duration is estimated from total area and complexity — typically half day for small jobs, 1–2 days for rooms, 2–3 days for large areas." },
-      { q: "Do you cover my area?", a: "We cover all of KL & Selangor including Cheras, Ampang, Puchong, Subang, Petaling Jaya, Shah Alam, Klang and surrounding." }
+      { q: "How is glass replacement priced?", a: "This tool does not calculate a price. Glass type, thickness, pane dimensions, frame condition and access determine the quotation, which is confirmed after review or inspection." },
+      { q: "How do I request a quote?", a: "Send the pane width and height, glass type and thickness if known, photos of the glass and frame, and your location via WhatsApp." },
+      { q: "Is the quote confirmed online?", a: "No. The team will review the details and confirm the scope and quotation after review or an on-site inspection." }
     ],
     covers: [
-      "Estimate glass replacement cost per sq ft.",
-      "Instant live estimate",
-      "Labour vs materials split",
-      "Paintable area calculation",
-      "Duration estimate",
-      "WhatsApp booking"
+      "Record approximate pane dimensions",
+      "Share glass type, thickness and damage details",
+      "Request a quote on WhatsApp",
+      "No unconfirmed per-square-foot estimate"
     ],
     relatedTools: ["painting-calculator", "wall-area-calculator", "flooring-area-calculator"],
     relatedServices: [
-      { label: "glass-aluminium Service", href: "/services/glass-aluminium" },
+      { label: "Window Repair & Glass Replacement", href: "/services/window-repair" },
       { label: "Pricing Guide", href: "/pricing" }
     ],
     estimatedMinutes: 2

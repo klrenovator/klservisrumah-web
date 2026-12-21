@@ -98,7 +98,6 @@ export const contentI18nMsFull: Record<string, Partial<{ title: string; intro: s
   "roof-kl": { title: "Kalis Air Bumbung di KL", intro: "Panduan kalis air bumbung dan slab konkrit — membran, pengesan retak, dan pendedahan UV.", category: "Kluster Perkhidmatan" },
   "pu-grouting-kl": { title: "Grouting PU di KL", intro: "Panduan suntikan poliuretana untuk retak konkrit aktif dan kebocoran antara tingkat.", category: "Kluster Perkhidmatan" },
   "tv-mounting-kl": { title: "Pemasangan TV di KL", intro: "Panduan pemasangan TV selamat pada dinding batu, konkrit, dan gypsum.", category: "Kluster Perkhidmatan" },
-  "door-lock-kl": { title: "Pembaikan Pintu & Kunci di KL", intro: "Panduan pembaikan pintu melendut, engsel, kunci, dan kunci pintar.", category: "Kluster Perkhidmatan" },
   "furniture-assembly-kl": { title: "Pemasangan Perabot di KL", intro: "Panduan pemasangan perabot rata, penambat dinding, dan pelarasan.", category: "Kluster Perkhidmatan" },
 
   // ─── Painting guides (2) ───
@@ -181,7 +180,6 @@ export const contentI18nMsFull: Record<string, Partial<{ title: string; intro: s
   "carpentry-services-kl": { title: "Perkhidmatan Kayu Komersial di KL", intro: "Panduan perkhidmatan kayu komersial di KL dan Selangor.", category: "Komersial" },
   "door-services-kl": { title: "Perkhidmatan Pintu Komersial di KL", intro: "Panduan perkhidmatan pintu komersial di KL dan Selangor.", category: "Komersial" },
   "window-repair-services-kl": { title: "Perkhidmatan Tingkap Komersial di KL", intro: "Panduan perkhidmatan tingkap komersial di KL dan Selangor.", category: "Komersial" },
-  "locksmith-services-kl": { title: "Perkhidmatan Tukang Kunci Komersial di KL", intro: "Panduan perkhidmatan kunci komersial di KL dan Selangor.", category: "Komersial" },
   "glass-aluminium-services-kl": { title: "Perkhidmatan Kaca & Aluminium Komersial di KL", intro: "Panduan perkhidmatan kaca komersial di KL dan Selangor.", category: "Komersial" },
   "cctv-services-kl": { title: "Perkhidmatan CCTV Komersial di KL", intro: "Panduan perkhidmatan CCTV komersial di KL dan Selangor.", category: "Komersial" },
   "autogate-services-kl": { title: "Perkhidmatan Pintu Automatik Komersial di KL", intro: "Panduan perkhidmatan autogate komersial di KL dan Selangor.", category: "Komersial" },
@@ -240,7 +238,6 @@ export const contentI18nMsFull: Record<string, Partial<{ title: string; intro: s
   "carpentry-ultimate-guide": { title: "Panduan Lengkap Kayu", intro: "Panduan lengkap perkhidmatan kayu di KL.", category: "Panduan Jawapan AI" },
   "door-ultimate-guide": { title: "Panduan Lengkap Pintu", intro: "Panduan lengkap perkhidmatan pintu di KL.", category: "Panduan Jawapan AI" },
   "window-repair-ultimate-guide": { title: "Panduan Lengkap Tingkap", intro: "Panduan lengkap pembaikan tingkap di KL.", category: "Panduan Jawapan AI" },
-  "locksmith-ultimate-guide": { title: "Panduan Lengkap Tukang Kunci", intro: "Panduan lengkap perkhidmatan kunci di KL.", category: "Panduan Jawapan AI" },
   "glass-aluminium-ultimate-guide": { title: "Panduan Lengkap Kaca & Aluminium", intro: "Panduan lengkap perkhidmatan kaca di KL.", category: "Panduan Jawapan AI" },
   "cctv-ultimate-guide": { title: "Panduan Lengkap CCTV", intro: "Panduan lengkap perkhidmatan CCTV di KL.", category: "Panduan Jawapan AI" },
   "autogate-ultimate-guide": { title: "Panduan Lengkap Pintu Automatik", intro: "Panduan lengkap perkhidmatan autogate di KL.", category: "Panduan Jawapan AI" },
@@ -267,7 +264,6 @@ export const contentI18nMsFull: Record<string, Partial<{ title: string; intro: s
   "carpentry-process-kl": { title: "Proses Kayu di KL", intro: "Panduan proses kayu langkah demi langkah.", category: "Proses" },
   "door-process-kl": { title: "Proses Pintu di KL", intro: "Panduan proses pintu langkah demi langkah.", category: "Proses" },
   "window-repair-process-kl": { title: "Proses Tingkap di KL", intro: "Panduan proses tingkap langkah demi langkah.", category: "Proses" },
-  "locksmith-process-kl": { title: "Proses Tukang Kunci di KL", intro: "Panduan proses kunci langkah demi langkah.", category: "Proses" },
   "glass-aluminium-process-kl": { title: "Proses Kaca & Aluminium di KL", intro: "Panduan proses kaca langkah demi langkah.", category: "Proses" },
   "cctv-process-kl": { title: "Proses CCTV di KL", intro: "Panduan proses CCTV langkah demi langkah.", category: "Proses" },
   "autogate-process-kl": { title: "Proses Pintu Automatik di KL", intro: "Panduan proses autogate langkah demi langkah.", category: "Proses" },
@@ -293,7 +289,6 @@ export const contentI18nZhFull: Record<string, Partial<{ title: string; intro: s
   "roof-kl": { title: "吉隆坡屋顶防水", intro: "屋顶膜、裂缝处理与紫外线防护指南。", category: "服务集群" },
   "pu-grouting-kl": { title: "吉隆坡PU注浆", intro: "聚氨酯注浆修复混凝土裂缝与楼层间漏水指南。", category: "服务集群" },
   "tv-mounting-kl": { title: "吉隆坡电视安装", intro: "在砖墙、混凝土与石膏墙安全安装电视指南。", category: "服务集群" },
-  "door-lock-kl": { title: "吉隆坡门锁维修", intro: "下垂门、铰链、锁具与智能锁准备指南。", category: "服务集群" },
   "furniture-assembly-kl": { title: "吉隆坡家具组装", intro: "板式家具组装与安全固定指南。", category: "服务集群" },
 
   // ─── Painting guides (2) ───
@@ -376,7 +371,6 @@ export const contentI18nZhFull: Record<string, Partial<{ title: string; intro: s
   "carpentry-services-kl": { title: "吉隆坡商业木工服务", intro: "吉隆坡与雪兰莪商业木工服务指南。", category: "商业" },
   "door-services-kl": { title: "吉隆坡商业门服务", intro: "吉隆坡与雪兰莪商业门服务指南。", category: "商业" },
   "window-repair-services-kl": { title: "吉隆坡商业窗户服务", intro: "吉隆坡与雪兰莪商业窗户服务指南。", category: "商业" },
-  "locksmith-services-kl": { title: "吉隆坡商业锁匠服务", intro: "吉隆坡与雪兰莪商业锁匠服务指南。", category: "商业" },
   "glass-aluminium-services-kl": { title: "吉隆坡商业玻璃铝合金服务", intro: "吉隆坡与雪兰莪商业玻璃铝合金服务指南。", category: "商业" },
   "cctv-services-kl": { title: "吉隆坡商业监控服务", intro: "吉隆坡与雪兰莪商业监控服务指南。", category: "商业" },
   "autogate-services-kl": { title: "吉隆坡商业自动门服务", intro: "吉隆坡与雪兰莪商业自动门服务指南。", category: "商业" },
@@ -429,7 +423,6 @@ export const contentI18nZhFull: Record<string, Partial<{ title: string; intro: s
   "carpentry-ultimate-guide": { title: "木工完整指南", intro: "吉隆坡木工服务完整指南。", category: "AI回答指南" },
   "door-ultimate-guide": { title: "门完整指南", intro: "吉隆坡门服务完整指南。", category: "AI回答指南" },
   "window-repair-ultimate-guide": { title: "窗户完整指南", intro: "吉隆坡窗户维修完整指南。", category: "AI回答指南" },
-  "locksmith-ultimate-guide": { title: "锁匠完整指南", intro: "吉隆坡锁匠服务完整指南。", category: "AI回答指南" },
   "glass-aluminium-ultimate-guide": { title: "玻璃铝合金完整指南", intro: "吉隆坡玻璃铝合金服务完整指南。", category: "AI回答指南" },
   "cctv-ultimate-guide": { title: "监控完整指南", intro: "吉隆坡监控服务完整指南。", category: "AI回答指南" },
   "autogate-ultimate-guide": { title: "自动门完整指南", intro: "吉隆坡自动门服务完整指南。", category: "AI回答指南" },
@@ -456,7 +449,6 @@ export const contentI18nZhFull: Record<string, Partial<{ title: string; intro: s
   "carpentry-process-kl": { title: "木工流程", intro: "木工服务分步流程指南。", category: "流程" },
   "door-process-kl": { title: "门流程", intro: "门服务分步流程指南。", category: "流程" },
   "window-repair-process-kl": { title: "窗户流程", intro: "窗户维修分步流程指南。", category: "流程" },
-  "locksmith-process-kl": { title: "锁匠流程", intro: "锁匠服务分步流程指南。", category: "流程" },
   "glass-aluminium-process-kl": { title: "玻璃铝合金流程", intro: "玻璃铝合金服务分步流程指南。", category: "流程" },
   "cctv-process-kl": { title: "监控流程", intro: "监控服务分步流程指南。", category: "流程" },
   "autogate-process-kl": { title: "自动门流程", intro: "自动门服务分步流程指南。", category: "流程" },
