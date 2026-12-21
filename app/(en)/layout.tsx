@@ -4,6 +4,7 @@ import { SiteHead } from "@/components/layout/site-head";
 import { SiteChrome } from "@/components/layout/site-chrome";
 import { siteConfig } from "@/config/site";
 import { optimizeTitle, optimizeDescription, buildAlternates } from "@/lib/seo-meta";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 export const viewport: Viewport = {
   themeColor: "#075985",
@@ -109,6 +110,7 @@ export default function RootLayout({
       </head>
       <body className="font-sans text-[#475569] bg-white min-h-screen flex flex-col justify-between antialiased">
         <SiteChrome>{children}</SiteChrome>
+        <SpeedInsights />
       </body>
     </html>
   );
