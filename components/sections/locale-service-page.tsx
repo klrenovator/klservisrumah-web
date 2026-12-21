@@ -88,7 +88,6 @@ const trilingualSublines: Record<string, { ms: string; zh: string }> = {
   carpentry: { ms: "Pertukangan & perabot tersuai di KL & Selangor", zh: "吉隆坡与雪兰莪定制木工与家具" },
   door: { ms: "Pembaikan & pasang pintu di KL & Selangor", zh: "吉隆坡与雪兰莪门维修与安装" },
   "window-repair": { ms: "Pembaikan tingkap & kaca di KL & Selangor", zh: "吉隆坡与雪兰莪窗户维修与玻璃更换" },
-  locksmith: { ms: "Kunci pintar & kunci di KL & Selangor", zh: "吉隆坡与雪兰莪智能锁与锁匠" },
   "glass-aluminium": { ms: "Kaca & aluminium di KL & Selangor", zh: "吉隆坡与雪兰莪玻璃与铝制品" },
   cctv: { ms: "Pemasangan CCTV di KL & Selangor", zh: "吉隆坡与雪兰莪监控摄像头安装" },
   autogate: { ms: "Pintu pagar automatik di KL & Selangor", zh: "吉隆坡与雪兰莪自动门安装" },

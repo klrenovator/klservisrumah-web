@@ -646,12 +646,12 @@ export const servicesData: Record<string, ServiceDetail> = {
       "Strict use of specialized anchors (plastic toggle plugs, heavy-duty metal expansion toggle bolts) for safety",
       "Precise alignment checks using professional spirit levels and electronic stud finders",
       "IKEA, Taobao, Harvey Norman, and flat-pack furniture assembly specialists",
-      "High-security door lockset, smart digital lock, and security padlock replacements",
+      "High-security door lockset and security padlock replacements",
       "Clean, polite, punctual, and fully equipped with vacuum cleaner for a spotless workspace"
     ],
     subServices: [
       { name: "Heavy TV Wall Mounting", price: "From RM 280", desc: "Safe, level wall-mounting of TVs up to 85\" on brick, concrete, or gypsum partition walls with hidden wire options." },
-      { name: "Door, Hinge & Lockset Repair", price: "From RM 120", desc: "Fixing sagging doors, replacing rusty hinges, and installing premium lever locks or smart digital locks." },
+      { name: "Door, Hinge & Lockset Repair", price: "From RM 120", desc: "Fixing sagging doors, replacing rusty hinges, and installing premium lever locks." },
       { name: "Furniture Assembly (IKEA/Taobao)", price: "From RM 120", desc: "Assembly of complex wardrobes, beds, display cabinets, office desks, and kitchen island carts." },
       { name: "Curtains, Blinds & Shelves Hanging", price: "From RM 100", desc: "Secure wall mounting of heavy curtain tracks, roman blinds, floating shelves, mirrors, and picture frames." }
     ],
@@ -684,12 +684,12 @@ export const servicesData: Record<string, ServiceDetail> = {
           "Penggunaan ketat sauh khusus (plag togel plastik, bolt togel pengembangan logam tugas berat) untuk keselamatan",
           "Pemeriksaan penjajaran tepat menggunakan aras semangat profesional dan pengesan stud elektronik",
           "Pakar pemasangan perabot IKEA, Taobao, Harvey Norman, dan flat-pack",
-          "Penggantian kunci pintu berkeselamatan tinggi, kunci digital pintar, dan mangga keselamatan",
+          "Penggantian kunci pintu berkeselamatan tinggi dan mangga keselamatan",
           "Bersih, sopan, tepat masa, dan dilengkapi sepenuhnya dengan vacuum cleaner untuk ruang kerja yang bersih"
         ],
         subServices: [
           { name: "Pemasangan Dinding TV Berat", price: "Dari RM 280", desc: "Pemasangan dinding selamat dan rata untuk TV sehingga 85\" pada dinding bata, konkrit, atau partition gypsum dengan pilihan wayar tersembunyi." },
-          { name: "Pembaikan Pintu, Engsel & Kunci", price: "Dari RM 120", desc: "Membaiki pintu melendut, menggantikan engsel berkarat, dan memasang kunci tuil premium atau kunci digital pintar." },
+          { name: "Pembaikan Pintu, Engsel & Kunci", price: "Dari RM 120", desc: "Membaiki pintu melendut, menggantikan engsel berkarat, dan memasang kunci tuil premium." },
           { name: "Pemasangan Perabot (IKEA/Taobao)", price: "Dari RM 120", desc: "Pemasangan almari kompleks, katil, kabinet paparan, meja pejabat, dan troli pulau dapur." },
           { name: "Penggantungan Langsir, Bidai & Rak", price: "Dari RM 100", desc: "Pemasangan dinding selamat untuk trek langsir berat, bidai roman, rak terapung, cermin, dan bingkai gambar." }
         ],
@@ -721,12 +721,12 @@ export const servicesData: Record<string, ServiceDetail> = {
           "严格使用专用锚固件（塑料膨胀塞、重型金属膨胀螺栓）以确保安全",
           "使用专业水平仪与电子龙骨探测器进行精确对齐检查",
           "IKEA、淘宝、Harvey Norman 及平板包装家具组装专家",
-          "高安全性门锁、智能数字锁与安全挂锁更换",
+          "高安全性门锁与安全挂锁更换",
           "干净、有礼、准时，并配备吸尘器确保工作空间一尘不染"
         ],
         subServices: [
           { name: "重型电视挂墙", price: "从 RM 280 起", desc: "在砖墙、混凝土墙或石膏隔墙上安全水平地安装最高 85 英寸的电视，可选隐藏走线。" },
-          { name: "门、铰链与锁具维修", price: "从 RM 120 起", desc: "修复下垂的门、更换生锈的铰链，并安装优质把手锁或智能数字锁。" },
+          { name: "门、铰链与锁具维修", price: "从 RM 120 起", desc: "修复下垂的门、更换生锈的铰链，并安装优质把手锁。" },
           { name: "家具组装（IKEA/淘宝）", price: "从 RM 120 起", desc: "组装复杂的衣柜、床架、展示柜、办公桌与厨房中岛推车。" },
           { name: "窗帘、百叶窗与置物架安装", price: "从 RM 100 起", desc: "安全安装重型窗帘轨道、罗马帘、悬浮置物架、镜子与相框。" }
         ],
@@ -2411,24 +2411,22 @@ export const servicesData: Record<string, ServiceDetail> = {
   "door": {
     slug: "door",
     title: "Door Repair & Installation",
-    tagline: "Solid timber, engineered, fire-rated, and laminate doors — supply, install, plane, hinge, and lock fitting. From RM 680.",
+    tagline: "Solid timber, engineered, and laminate doors — supply, install, plane, hinge, and lock fitting. From RM 680.",
     description:
-      "KL Servis Rumah supplies, installs, and repairs all types of interior and exterior doors across Kuala Lumpur and Selangor. We work with every common Malaysian door type: solid hardwood (meranti, chengal, oak), engineered timber with HDF skin, flush laminate doors, fire-rated doors (1-hour and 2-hour certified), and PVC/metal door frames for bathrooms and kitchens. Our services include new door installation (with frame, architrave, hinges, and lockset), door planing for doors that scrape or stick, hinge replacement, lockset installation, door frame repair, and full bathroom/kitchen PVC door replacement. Every installation includes proper alignment, even gaps (3–4mm top and sides, 5–8mm bottom), and a slam test before handover.",
+      "KL Servis Rumah supplies, installs, and repairs all types of interior and exterior doors across Kuala Lumpur and Selangor. We work with every common Malaysian door type: solid hardwood (meranti, chengal, oak), engineered timber with HDF skin, flush laminate doors, PVC/metal door frames for bathrooms and kitchens. Our services include new door installation (with frame, architrave, hinges, and lockset), door planing for doors that scrape or stick, hinge replacement, lockset installation, door frame repair, and full bathroom/kitchen PVC door replacement. Every installation includes proper alignment, even gaps (3–4mm top and sides, 5–8mm bottom), and a slam test before handover.",
     startPrice: "RM 680",
     icon: "door-open",
     highlights: [
-      "Solid timber, engineered, fire-rated, and laminate door specialists",
+      "Solid timber, engineered, and laminate door specialists",
       "Door planing and adjustment to fix scraping, sticking, or swollen doors",
       "Premium hinges (SS304 stainless) and locksets (Yale, Imperial, Hafele, or supplied by you)",
       "Proper alignment with 3–4mm top/side gaps and 5–8mm bottom for smooth operation",
-      "Fire-rated door installation with intumescent seals for compliance with building regs",
       "Old door and frame removal included in every replacement project"
     ],
     subServices: [
       { name: "Solid Timber Door Installation", price: "From RM 680", desc: "Solid meranti or chengal door with meranti frame, 3 SS304 hinges, architrave, and basic mortice lockset." },
       { name: "Laminate Door Installation", price: "From RM 250", desc: "HDF-skin engineered door with smooth laminate finish, ideal for budget-friendly modern interiors." },
       { name: "Door Planing & Adjustment", price: "From RM 120", desc: "Trimming a door that is scraping the floor or frame, rehanging on existing hinges, and adjusting the lockset." },
-      { name: "Fire-Rated Door Installation", price: "From RM 950", desc: "1-hour or 2-hour certified fire door with intumescent seals, suitable for kitchen, staircase, or fire-escape access." },
       { name: "Door Replacement", price: "On Quote", desc: "Like-for-like replacement of an existing door leaf on a sound frame — new door supplied, hinges renewed, lockset refitted, and gaps re-set." },
       { name: "Door Frame Repair & Replacement", price: "On Quote", desc: "Repairing rotted, cracked, or out-of-square timber frames, or supplying a new meranti or PVC frame with architrave when the old one is beyond repair." },
       { name: "Bathroom & Kitchen PVC Door Replacement", price: "On Quote", desc: "Moisture-proof PVC or aluminium door and frame sets for wet areas, sized to the existing opening and sealed against splash and humidity." },
@@ -2438,7 +2436,7 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     process: [
       { step: "01", title: "Site Measurement & Selection", desc: "We measure the existing door opening (height, width, depth of frame), check the swing direction, and recommend the right door type and size." },
-      { step: "02", title: "Door Sourcing & Lead Time", desc: "Laminate and engineered doors are available in 3–7 days. Solid timber and custom fire-rated doors take 14–21 days. We provide exact lead times at quotation." },
+      { step: "02", title: "Door Sourcing & Lead Time", desc: "Laminate and engineered doors are available in 3–7 days. Solid timber and custom doors take 14–21 days. We provide exact lead times at quotation." },
       { step: "03", title: "Old Door Removal", desc: "We carefully remove the old door, hinges, lockset, and (if needed) the architrave. Frames are left in place unless replacement is also requested." },
       { step: "04", title: "New Door Installation", desc: "The new door is hung on stainless steel ball-bearing hinges, aligned with even gaps, and the lockset is morticed and fitted. The door is tested for smooth swing and latch." },
       { step: "05", title: "Architrave & Finishing", desc: "MDF or solid timber architrave is installed with mitred corners, sealed, and ready for paint. We can also paint the door and frame for an additional fee." }
@@ -2446,32 +2444,29 @@ export const servicesData: Record<string, ServiceDetail> = {
     faqs: [
       { q: "Why is my door scraping the floor suddenly?", a: "Most common cause is humidity-related expansion — Malaysian tropical humidity makes timber doors absorb moisture and swell, especially in bathrooms and kitchens. Other causes include loose hinges (the door is sagging), a settled house frame, or a recently installed floor covering. We assess the cause and either plane the door, rehang the hinges with longer screws, or replace the door entirely if the swelling is too severe." },
       { q: "Can I keep my existing door frame and just replace the door?", a: "Yes, in most cases. As long as the frame is in good condition, square, and the right size, we can hang a new door on the existing frame. This saves the cost of frame replacement and reduces disruption. We measure the existing frame and source a door to fit (or trim the new door to fit)." },
-      { q: "What is a fire-rated door and do I need one?", a: "A fire-rated door is a certified door and frame system that has been tested to withstand fire for a specified period (typically 1 hour or 2 hours). They are required by Malaysian building regulations for kitchen doors in some condo developments, all doors leading to fire-escape staircases, and certain commercial situations. We supply and install fire-rated doors from brands including Sanitor, Felicia, and local certified manufacturers, with proper intumescent seals and self-closing devices." },
  { q: "Should I choose solid timber or laminate doors?", a: "Solid timber doors (meranti, chengal, oak) are heavier, more sound-insulating, and have a premium feel — they can also be sanded and repainted multiple times. They cost more (RM 550+) and are sensitive to humidity. Laminate/engineered doors are lighter, more dimensionally stable in humid weather, easier to maintain, and more affordable (RM 250+). For bedrooms and main doors we recommend solid timber; for bathrooms, kitchens, and rental properties we recommend laminate or PVC." }
     ],
     heroImage: "/hero-door.svg",
     metaTitle: "Door Repair & Installation Services KL & Selangor",
  metaDesc: "Solid timber door installation from RM 680 per door; laminate door options from RM 250. Door repair and fitting, with an itemised quote before work.",
-    aioSummary: "KL Servis Rumah supplies, installs, and repairs doors across KL & Selangor. Solid timber, engineered, laminate, fire-rated, PVC doors. Door planing, hinge replacement, lockset fitting, frame repair. SS304 stainless steel hardware, even alignment, slam test before handover.",
+    aioSummary: "KL Servis Rumah supplies, installs, and repairs doors across KL & Selangor. Solid timber, engineered, laminate, PVC doors. Door planing, hinge replacement, lockset fitting, frame repair. SS304 stainless steel hardware, even alignment, slam test before handover.",
     warranty: "12-Month Door Hanging & Hardware Warranty",
     i18n: {
       ms: {
         title: "Pembaikan & Pemasangan Pintu",
-        tagline: "Pintu kayu pepejal, engineered, tahan api dan laminate — bekalan, pemasangan, ketam, engsel dan pemasangan kunci. Dari RM 680.",
-        description: "KL Servis Rumah membekalkan, memasang dan membaiki semua jenis pintu dalaman dan luaran di seluruh Kuala Lumpur dan Selangor. Kami bekerja dengan setiap jenis pintu Malaysia biasa: kayu keras pepejal (meranti, chengal, oak), kayu engineered dengan kulit HDF, pintu laminate flush, pintu tahan api (bertauliah 1 jam dan 2 jam), dan bingkai pintu PVC/logam untuk bilik mandi dan dapur. Perkhidmatan kami termasuk pemasangan pintu baharu (dengan bingkai, architrave, engsel dan set kunci), ketam pintu untuk pintu yang menggesel atau melekat, penggantian engsel, pemasangan set kunci, pembaikan bingkai pintu dan penggantian penuh pintu PVC bilik mandi/dapur. Setiap pemasangan termasuk penjajaran yang betul, jurang sekata (3–4mm atas dan sisi, 5–8mm bawah) dan ujian hentam sebelum serahan.",
+        tagline: "Pintu kayu pepejal, engineered dan laminate — bekalan, pemasangan, ketam, engsel dan pemasangan kunci. Dari RM 680.",
+        description: "KL Servis Rumah membekalkan, memasang dan membaiki semua jenis pintu dalaman dan luaran di seluruh Kuala Lumpur dan Selangor. Kami bekerja dengan setiap jenis pintu Malaysia biasa: kayu keras pepejal (meranti, chengal, oak), kayu engineered dengan kulit HDF, pintu laminate flush, dan bingkai pintu PVC/logam untuk bilik mandi dan dapur. Perkhidmatan kami termasuk pemasangan pintu baharu (dengan bingkai, architrave, engsel dan set kunci), ketam pintu untuk pintu yang menggesel atau melekat, penggantian engsel, pemasangan set kunci, pembaikan bingkai pintu dan penggantian penuh pintu PVC bilik mandi/dapur. Setiap pemasangan termasuk penjajaran yang betul, jurang sekata (3–4mm atas dan sisi, 5–8mm bawah) dan ujian hentam sebelum serahan.",
         highlights: [
-          "Pakar pintu kayu pepejal, engineered, tahan api dan laminate",
+          "Pakar pintu kayu pepejal, engineered dan laminate",
           "Ketam dan pelarasan pintu untuk membaiki pintu yang menggesel, melekat atau mengembang",
           "Engsel premium (keluli tahan karat SS304) dan set kunci (Yale, Imperial, Hafele atau dibekalkan anda)",
           "Penjajaran betul dengan jurang atas/sisi 3–4mm dan bawah 5–8mm untuk operasi lancar",
-          "Pemasangan pintu tahan api dengan pengedap intumescent untuk pematuhan peraturan bangunan",
           "Penyingkiran pintu dan bingkai lama termasuk dalam setiap projek penggantian"
         ],
         subServices: [
           { name: "Pemasangan Pintu Kayu Pepejal", price: "Dari RM 680", desc: "Pintu meranti atau chengal pepejal dengan bingkai meranti, 3 engsel SS304, architrave dan set kunci mortice asas." },
           { name: "Pemasangan Pintu Laminate", price: "Dari RM 250", desc: "Pintu engineered kulit HDF dengan kemasan laminate licin, sesuai untuk dalaman moden mesra bajet." },
           { name: "Ketam & Pelarasan Pintu", price: "Dari RM 120", desc: "Memotong pintu yang menggesel lantai atau bingkai, menggantung semula pada engsel sedia ada dan melaraskan set kunci." },
-          { name: "Pemasangan Pintu Tahan Api", price: "Dari RM 950", desc: "Pintu api bertauliah 1 jam atau 2 jam dengan pengedap intumescent, sesuai untuk dapur, tangga atau akses laluan kecemasan." },
           { name: "Penggantian Pintu", price: "Atas Sebut Harga", desc: "Penggantian daun pintu sedia ada pada bingkai yang masih kukuh — pintu baharu dibekalkan, engsel diperbaharui, set kunci dipasang semula dan jurang dilaras semula." },
           { name: "Pembaikan & Penggantian Bingkai Pintu", price: "Atas Sebut Harga", desc: "Membaiki bingkai kayu reput, retak atau tidak segi empat, atau membekalkan bingkai meranti atau PVC baharu dengan architrave apabila bingkai lama tidak boleh dibaiki." },
           { name: "Penggantian Pintu PVC Bilik Mandi & Dapur", price: "Atas Sebut Harga", desc: "Set pintu dan bingkai PVC atau aluminium kalis lembapan untuk kawasan basah, dibuat mengikut bukaan sedia ada dan dikedap daripada percikan serta kelembapan." },
@@ -2481,7 +2476,7 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         process: [
           { step: "01", title: "Ukuran Tapak & Pemilihan", desc: "Kami mengukur bukaan pintu sedia ada (tinggi, lebar, kedalaman bingkai), memeriksa arah ayunan dan mengesyorkan jenis dan saiz pintu yang betul." },
-          { step: "02", title: "Perolehan Pintu & Masa Tunggu", desc: "Pintu laminate dan engineered tersedia dalam 3–7 hari. Pintu kayu pepejal dan tahan api kustom mengambil 14–21 hari. Kami menyediakan masa tunggu tepat semasa sebut harga." },
+          { step: "02", title: "Perolehan Pintu & Masa Tunggu", desc: "Pintu laminate dan engineered tersedia dalam 3–7 hari. Pintu kayu pepejal kustom mengambil 14–21 hari. Kami menyediakan masa tunggu tepat semasa sebut harga." },
           { step: "03", title: "Penyingkiran Pintu Lama", desc: "Kami menanggalkan pintu lama, engsel, set kunci dan (jika perlu) architrave dengan rapi. Bingkai dibiarkan kecuali penggantian turut diminta." },
           { step: "04", title: "Pemasangan Pintu Baharu", desc: "Pintu baharu digantung pada engsel bebola keluli tahan karat, dijajarkan dengan jurang sekata, dan set kunci di-mortice dan dipasang. Pintu diuji untuk ayunan dan latch lancar." },
           { step: "05", title: "Architrave & Kemasan", desc: "Architrave MDF atau kayu pepejal dipasang dengan sudut mitred, dikedap dan sedia untuk cat. Kami juga boleh mengecat pintu dan bingkai dengan bayaran tambahan." }
@@ -2489,31 +2484,28 @@ export const servicesData: Record<string, ServiceDetail> = {
         faqs: [
           { q: "Mengapa pintu saya tiba-tiba menggesel lantai?", a: "Punca paling biasa ialah pengembangan berkaitan kelembapan — kelembapan tropika Malaysia menyebabkan pintu kayu menyerap lembapan dan mengembang, terutamanya di bilik mandi dan dapur. Punca lain termasuk engsel longgar (pintu melendut), bingkai rumah yang mendap, atau lantai baharu yang baru dipasang. Kami menilai punca dan sama ada mengetam pintu, menggantung semula engsel dengan skru lebih panjang, atau menggantikan pintu sepenuhnya jika pengembangan terlalu teruk." },
           { q: "Boleh saya kekalkan bingkai pintu sedia ada dan hanya ganti pintu?", a: "Ya, dalam kebanyakan kes. Selagi bingkai dalam keadaan baik, segi empat tepat dan saiz betul, kami boleh menggantung pintu baharu pada bingkai sedia ada. Ini menjimatkan kos penggantian bingkai dan mengurangkan gangguan. Kami mengukur bingkai sedia ada dan mendapatkan pintu yang muat (atau memotong pintu baharu mengikut saiz)." },
-          { q: "Apakah pintu tahan api dan adakah saya memerlukannya?", a: "Pintu tahan api ialah sistem pintu dan bingkai bertauliah yang telah diuji untuk menahan api untuk tempoh tertentu (biasanya 1 jam atau 2 jam). Ia dikehendaki oleh peraturan bangunan Malaysia untuk pintu dapur di sesetengah pembangunan kondominium, semua pintu menuju tangga laluan kecemasan dan situasi komersial tertentu. Kami membekalkan dan memasang pintu tahan api daripada jenama termasuk Sanitor, Felicia dan pengeluar tempatan bertauliah, dengan pengedap intumescent dan peranti tutup-sendiri yang betul." },
  { q: "Patutkah saya memilih pintu kayu pepejal atau laminate?", a: "Pintu kayu pepejal (meranti, chengal, oak) lebih berat, lebih menebap bunyi dan mempunyai rasa premium — ia juga boleh diisar dan dicat semula berkali-kali. Kosnya lebih tinggi (RM 550+) dan sensitif kepada kelembapan. Pintu laminate/engineered lebih ringan, lebih stabil dimensi dalam cuaca lembap, lebih mudah diselenggara dan lebih berpatutan (RM 250+). Untuk bilik tidur dan pintu utama kami mengesyorkan kayu pepejal; untuk bilik mandi, dapur dan hartanah sewaan kami mengesyorkan laminate atau PVC." }
         ],
         metaTitle: "Perkhidmatan Pembaikan & Pemasangan Pintu KL & Selangor",
  metaDesc: "Pemasangan pintu kayu pepejal dari RM 680 setiap pintu; pilihan pintu laminate dari RM 250. Pembaikan dan pemasangan pintu dengan sebut harga terperinci sebelum kerja.",
-        aioSummary: "KL Servis Rumah membekalkan, memasang dan membaiki pintu di seluruh KL & Selangor. Pintu kayu pepejal, engineered, laminate, tahan api, PVC. Ketam pintu, penggantian engsel, pemasangan set kunci, pembaikan bingkai. Perkakasan keluli tahan karat SS304, penjajaran sekata, ujian hentam sebelum serahan.",
+        aioSummary: "KL Servis Rumah membekalkan, memasang dan membaiki pintu di seluruh KL & Selangor. Pintu kayu pepejal, engineered, laminate dan PVC. Ketam pintu, penggantian engsel, pemasangan set kunci, pembaikan bingkai. Perkakasan keluli tahan karat SS304, penjajaran sekata, ujian hentam sebelum serahan.",
         warranty: "Jaminan Gantungan Pintu & Perkakasan 12 Bulan"
       },
       zh: {
         title: "门维修与安装",
-        tagline: "实木、工程木、防火与防火板门——供应、安装、刨修、铰链与锁具安装。从 RM 680 起。",
-        description: "KL Servis Rumah 在吉隆坡与雪兰莪供应、安装与维修各类室内外门。我们施工马来西亚各种常见门型：实木硬木（meranti、chengal、橡木）、HDF 贴面工程木门、平板防火板门、防火门（1 小时与 2 小时认证），以及厨卫用 PVC/金属门框。服务包括新门安装（含门框、门套、铰链与锁具）、刮地卡涩门的刨修、铰链更换、锁具安装、门框维修，以及厨卫 PVC 门整体更换。每次安装都包括规范调校、均匀缝隙（顶部和两侧 3–4mm，底部 5–8mm）以及交付前的关门测试。",
+        tagline: "实木、工程木与防火板门——供应、安装、刨修、铰链与锁具安装。从 RM 680 起。",
+        description: "KL Servis Rumah 在吉隆坡与雪兰莪供应、安装与维修各类室内外门。我们施工马来西亚各种常见门型：实木硬木（meranti、chengal、橡木）、HDF 贴面工程木门、平板防火板门、以及厨卫用 PVC/金属门框。服务包括新门安装（含门框、门套、铰链与锁具）、刮地卡涩门的刨修、铰链更换、锁具安装、门框维修，以及厨卫 PVC 门整体更换。每次安装都包括规范调校、均匀缝隙（顶部和两侧 3–4mm，底部 5–8mm）以及交付前的关门测试。",
         highlights: [
-          "实木、工程木、防火与防火板门专家",
+          "实木、工程木与防火板门专家",
           "门刨修与调校，解决刮地、卡涩或膨胀问题",
           "优质铰链（SS304 不锈钢）与锁具（Yale、Imperial、Hafele 或您自备）",
           "规范调校：顶/侧缝 3–4mm、底缝 5–8mm，开关顺滑",
-          "带膨胀密封条的防火门安装，符合建筑法规",
           "每次更换项目均含旧门与门框拆除"
         ],
         subServices: [
           { name: "实木门安装", price: "从 RM 680 起", desc: "meranti 或 chengal 实木门，配 meranti 门框、3 个 SS304 铰链、门套与基础执手锁。" },
           { name: "防火板门安装", price: "从 RM 250 起", desc: "HDF 贴面工程门，防火板饰面光滑，适合经济型现代室内。" },
           { name: "门刨修与调校", price: "从 RM 120 起", desc: "刨修刮地或刮框的门，在现有铰链上重新挂门并调试锁具。" },
-          { name: "防火门安装", price: "从 RM 950 起", desc: "1 小时或 2 小时认证防火门，配膨胀密封条，适合厨房、楼梯间或消防疏散通道。" },
           { name: "门扇更换", price: "依报价", desc: "在门框仍然稳固的情况下同规格更换门扇——供应新门、更换铰链、重装锁具并重新调匀缝隙。" },
           { name: "门框维修与更换", price: "依报价", desc: "修复腐朽、开裂或不方正的木门框；若旧框无法修复，则供应新的 meranti 或 PVC 门框及门套。" },
           { name: "厨卫 PVC 门更换", price: "依报价", desc: "适用于潮湿区域的防潮 PVC 或铝合金门与门框成套，按现有门洞定制并做好防溅防潮密封。" },
@@ -2523,7 +2515,7 @@ export const servicesData: Record<string, ServiceDetail> = {
         ],
         process: [
           { step: "01", title: "现场测量与选门", desc: "我们测量现有门洞（高、宽、框深），确认开门方向，并推荐合适的门型与尺寸。" },
-          { step: "02", title: "门采购与交期", desc: "防火板门与工程门 3–7 天到货。实木门与定制防火门需 14–21 天。报价时我们提供确切交期。" },
+          { step: "02", title: "门采购与交期", desc: "防火板门与工程门 3–7 天到货。实木门与定制门需 14–21 天。报价时我们提供确切交期。" },
           { step: "03", title: "旧门拆除", desc: "我们小心拆除旧门、铰链、锁具以及（如需要）门套。除非同时要求更换，门框保留。" },
           { step: "04", title: "新门安装", desc: "新门挂在不锈钢滚珠铰链上，缝隙调匀，锁具开槽安装。测试开关与锁舌是否顺滑。" },
           { step: "05", title: "门套与收尾", desc: "MDF 或实木门套斜角拼接安装、封边，待上漆。如需给门和门框刷漆可另行收费。" }
@@ -2531,12 +2523,11 @@ export const servicesData: Record<string, ServiceDetail> = {
         faqs: [
           { q: "为什么我的门突然刮地？", a: "最常见的原因是湿度引起的膨胀——马来西亚热带湿度使木门吸潮膨胀，厨卫门尤其明显。其他原因包括铰链松动（门下垂）、房屋框架沉降或新铺的地面材料。我们判断原因后，或刨门、或用更长螺丝重挂铰链，膨胀严重则整门更换。" },
           { q: "可以保留现有门框只换门吗？", a: "大多数情况下可以。只要门框状况良好、方正且尺寸合适，我们就能在现有门框上挂新门。这样可省去换框费用，施工干扰也更小。我们测量现有门框，选配匹配的门（或将新门裁切到合适尺寸）。" },
-          { q: "什么是防火门？我需要吗？", a: "防火门是经测试能在规定时间（通常 1 小时或 2 小时）内耐火的认证门与门框系统。马来西亚建筑法规要求部分公寓项目的厨房门、所有通往消防疏散楼梯的门以及特定商业场所安装防火门。我们供应并安装 Sanitor、Felicia 及本地认证厂商的防火门，配齐膨胀密封条与闭门器。" },
  { q: "实木门和防火板门该怎么选？", a: "实木门（meranti、chengal、橡木）更重、隔音更好、质感高级——还可多次打磨重漆。价格更高（RM 550 起）且对湿度敏感。防火板/工程门更轻、潮湿天气下尺寸更稳定、更易打理、价格更实惠（RM 250 起）。卧室与大门我们建议实木门；浴室、厨房与出租物业我们建议防火板门或 PVC 门。" }
         ],
         metaTitle: "吉隆坡与雪兰莪门维修与安装服务",
  metaDesc: "实木门安装从 RM 680 / 扇起；防火板门选项从 RM 250 起。提供门维修与安装，施工前逐项确认报价。",
-        aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪供应、安装与维修各类门。实木、工程木、防火板、防火、PVC 门。门刨修、铰链更换、锁具安装、门框维修。SS304 不锈钢五金、缝隙均匀、交付前关门测试。",
+        aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪供应、安装与维修各类门。实木、工程木、防火板与 PVC 门。门刨修、铰链更换、锁具安装、门框维修。SS304 不锈钢五金、缝隙均匀、交付前关门测试。",
         warranty: "12 个月门扇安装与五金保修"
       }
     }
@@ -2546,10 +2537,10 @@ export const servicesData: Record<string, ServiceDetail> = {
   "window-repair": {
     slug: "window-repair",
     title: "Window Repair & Glass Replacement",
-    tagline: "Casement, sliding, top-hung, awning windows — glass replacement, seal repair, handle replacement, and alignment. From RM 280.",
+    tagline: "Casement, sliding, top-hung, awning windows — glass replacement, seal repair, handle replacement, and alignment. From RM 450.",
     description:
       "KL Servis Rumah repairs and replaces all types of residential and light-commercial windows across Kuala Lumpur and Selangor. We work on every common Malaysian window type: aluminium casement, sliding, top-hung (awning), and fixed glass panels. Common issues we resolve: cracked or shattered glass, broken or stiff handles and hinges, worn or hardened rubber seals causing water ingress, window frames out of alignment, missing or damaged grilles, and condensation between double-glazed units. We can also upgrade single-glazed windows to double-glazed for sound insulation, and replace old aluminium tracks with modern stainless or nylon rollers for smoother sliding. Emergency glass replacement is available same-day for landed houses, with a temporary board-up if custom glass is needed.",
-    startPrice: "RM 280",
+    startPrice: "RM 450",
     icon: "square-stack",
     highlights: [
       "All window types: casement, sliding, top-hung, awning, fixed glass, louvre",
@@ -2560,7 +2551,7 @@ export const servicesData: Record<string, ServiceDetail> = {
       "Frame alignment and track cleaning for smooth sliding operation"
     ],
     subServices: [
-      { name: "Glass Replacement", price: "From RM 280", desc: "Removing broken or cracked glass and installing new clear, tinted, frosted, or tempered glass to the same size and thickness." },
+      { name: "Glass Replacement", price: "From RM 450", desc: "Removing broken or cracked glass and installing new clear, tinted, frosted, or tempered glass to the same size and thickness." },
       { name: "Window Seal Replacement", price: "From RM 30 / linier ft", desc: "Replacing worn or hardened EPDM rubber seals to stop water ingress and improve insulation." },
       { name: "Window Handle & Hinge Repair", price: "From RM 120", desc: "Replacing broken, stiff, or corroded handles, hinges, stays, and locking mechanisms on casement or top-hung windows." },
       { name: "Sliding Window Roller Replacement", price: "From RM 150", desc: "Replacing worn nylon or steel rollers and cleaning tracks for smooth sliding operation." },
@@ -2586,13 +2577,13 @@ export const servicesData: Record<string, ServiceDetail> = {
     ],
     heroImage: "/hero-window.svg",
     metaTitle: "Window Repair & Glass Replacement KL & Selangor",
- metaDesc: "Window glass replacement, seal repair, handle/hinge/roller replacement. Casement, sliding, top-hung, awning windows. From RM 280. Same-day emergency.",
+ metaDesc: "Window glass replacement, seal repair, handle/hinge/roller replacement. Casement, sliding, top-hung, awning windows. From RM 450. Same-day emergency.",
     aioSummary: "KL Servis Rumah repairs and replaces windows across KL & Selangor. Glass replacement, seal repair, handle/hinge/roller replacement, frame alignment, single-to-double upgrade. Casement, sliding, top-hung, awning, fixed glass. Same-day emergency glass replacement for landed houses.",
     warranty: "12-Month Hardware & Seal Warranty",
     i18n: {
       ms: {
         title: "Pembaikan Tingkap & Penggantian Kaca",
-        tagline: "Tingkap casement, gelangsar, top-hung, awning — penggantian kaca, pembaikan pengedap, penggantian pemegang dan penjajaran. Dari RM 280.",
+        tagline: "Tingkap casement, gelangsar, top-hung, awning — penggantian kaca, pembaikan pengedap, penggantian pemegang dan penjajaran. Dari RM 450.",
         description: "KL Servis Rumah membaiki dan menggantikan semua jenis tingkap kediaman dan komersial ringan di seluruh Kuala Lumpur dan Selangor. Kami bekerja pada setiap jenis tingkap Malaysia biasa: casement aluminium, gelangsar, top-hung (awning) dan panel kaca tetap. Isu biasa yang kami selesaikan: kaca retak atau pecah, pemegang dan engsel rosak atau keras, pengedap getah haus atau mengeras menyebabkan kemasukan air, bingkai tingkap tidak jajar, grilles hilang atau rosak, dan kondensasi antara unit dua lapisan. Kami juga boleh menaik taraf tingkap kaca tunggal kepada dua lapisan untuk penebat bunyi, dan menggantikan trek aluminium lama dengan roller keluli tahan karat atau nilon moden untuk gelongsor lebih lancar. Penggantian kaca kecemasan tersedia hari sama untuk rumah landed, dengan papan sementara jika kaca kustom diperlukan.",
         highlights: [
           "Semua jenis tingkap: casement, gelangsar, top-hung, awning, kaca tetap, louvre",
@@ -2603,7 +2594,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           "Penjajaran bingkai dan pembersihan trek untuk operasi gelongsor lancar"
         ],
         subServices: [
-          { name: "Penggantian Kaca", price: "Dari RM 280", desc: "Menanggalkan kaca pecah atau retak dan memasang kaca jernih, tinted, frosted atau tempered baharu mengikut saiz dan ketebalan sama." },
+          { name: "Penggantian Kaca", price: "Dari RM 450", desc: "Menanggalkan kaca pecah atau retak dan memasang kaca jernih, tinted, frosted atau tempered baharu mengikut saiz dan ketebalan sama." },
           { name: "Penggantian Pengedap Tingkap", price: "Dari RM 30 / kaki linier", desc: "Menggantikan pengedap getah EPDM haus atau mengeras untuk menghentikan kemasukan air dan menambah baik penebatan." },
           { name: "Pembaikan Pemegang & Engsel Tingkap", price: "Dari RM 120", desc: "Menggantikan pemegang, engsel, stay dan mekanisme kunci rosak, keras atau berkarat pada tingkap casement atau top-hung." },
           { name: "Penggantian Roller Tingkap Gelangsar", price: "Dari RM 150", desc: "Menggantikan roller nilon atau keluli haus dan membersihkan trek untuk operasi gelongsor lancar." },
@@ -2628,13 +2619,13 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "Adakah anda menawarkan penggantian kaca kecemasan hari sama?", a: "Ya, untuk rumah landed. Kami membawa saiz biasa (kaca jernih dan tinted 4mm dan 5mm) dalam van kami dan biasanya boleh menggantikan kaca pecah di tempat kejadian. Untuk saiz kustom, kaca tempered atau unit dua lapisan, kami menutup bukaan dengan papan dengan selamat dan kembali dalam 2–5 hari bekerja untuk pemasangan kekal." }
         ],
         metaTitle: "Pembaikan Tingkap & Penggantian Kaca KL & Selangor",
- metaDesc: "Penggantian kaca tingkap, pembaikan pengedap, penggantian pemegang/engsel/roller. Tingkap casement, gelangsar, top-hung, awning. Dari RM 280. Kecemasan hari sama.",
+ metaDesc: "Penggantian kaca tingkap, pembaikan pengedap, penggantian pemegang/engsel/roller. Tingkap casement, gelangsar, top-hung, awning. Dari RM 450. Kecemasan hari sama.",
         aioSummary: "KL Servis Rumah membaiki dan menggantikan tingkap di seluruh KL & Selangor. Penggantian kaca, pembaikan pengedap, penggantian pemegang/engsel/roller, penjajaran bingkai, naik taraf tunggal-ke-ganda. Casement, gelangsar, top-hung, awning, kaca tetap. Penggantian kaca kecemasan hari sama untuk rumah landed.",
         warranty: "Jaminan Perkakasan & Pengedap 12 Bulan"
       },
       zh: {
         title: "窗户维修与玻璃更换",
-        tagline: "平开窗、推拉窗、上悬窗、外开下悬窗——玻璃更换、密封条维修、执手更换与调校。从 RM 280 起。",
+        tagline: "平开窗、推拉窗、上悬窗、外开下悬窗——玻璃更换、密封条维修、执手更换与调校。从 RM 450 起。",
         description: "KL Servis Rumah 在吉隆坡与雪兰莪维修与更换各类住宅及轻型商业窗户。我们施工马来西亚各种常见窗型：铝合金平开窗、推拉窗、上悬（外开下悬）窗与固定玻璃面板。我们解决的常见问题：玻璃开裂或碎裂、执手铰链损坏或卡涩、橡胶密封条老化变硬导致渗水、窗框错位、防护格栅缺失或损坏，以及中空玻璃内部结雾。我们还可以将单层玻璃升级为中空玻璃以提升隔音，并将旧铝合金轨道更换为现代不锈钢或尼龙滑轮，推拉更顺滑。有地住宅提供当日紧急玻璃更换，定制玻璃期间可临时封板。",
         highlights: [
           "所有窗型：平开、推拉、上悬、外开下悬、固定玻璃、百叶",
@@ -2645,7 +2636,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           "窗框调校与轨道清洁，推拉恢复顺滑"
         ],
         subServices: [
-          { name: "玻璃更换", price: "从 RM 280 起", desc: "拆除碎裂或开裂玻璃，安装相同尺寸厚度的新白玻、茶色玻、磨砂玻或钢化玻璃。" },
+          { name: "玻璃更换", price: "从 RM 450 起", desc: "拆除碎裂或开裂玻璃，安装相同尺寸厚度的新白玻、茶色玻、磨砂玻或钢化玻璃。" },
           { name: "窗户密封条更换", price: "从 RM 30 / 延英尺起", desc: "更换老化变硬的 EPDM 橡胶密封条，阻止渗水并改善保温。" },
           { name: "窗户执手与铰链维修", price: "从 RM 120 起", desc: "更换平开窗或上悬窗上损坏、卡涩或腐蚀的执手、铰链、撑挡与锁闭机构。" },
           { name: "推拉窗滑轮更换", price: "从 RM 150 起", desc: "更换磨损的尼龙或钢滑轮并清洁轨道，恢复顺滑推拉。" },
@@ -2670,7 +2661,7 @@ export const servicesData: Record<string, ServiceDetail> = {
           { q: "你们提供当日紧急玻璃更换吗？", a: "有地住宅提供。我们的服务车常备常用规格（4mm 和 5mm 白玻与茶色玻），通常可当场更换碎玻璃。定制尺寸、钢化玻璃或中空玻璃，我们会先安全封板，2–5 个工作日内回来正式安装。" }
         ],
         metaTitle: "吉隆坡与雪兰莪窗户维修与玻璃更换",
- metaDesc: "窗玻璃更换、密封条维修、执手/铰链/滑轮更换。平开窗、推拉窗、上悬窗、外开下悬窗。从 RM 280 起。当日紧急服务。",
+ metaDesc: "窗玻璃更换、密封条维修、执手/铰链/滑轮更换。平开窗、推拉窗、上悬窗、外开下悬窗。从 RM 450 起。当日紧急服务。",
         aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪维修与更换窗户。玻璃更换、密封条维修、执手/铰链/滑轮更换、窗框调校、单层升级中空。平开窗、推拉窗、上悬窗、外开下悬窗、固定玻璃。有地住宅当日紧急玻璃更换。",
         warranty: "12 个月五金与密封保修"
       }
@@ -2678,121 +2669,6 @@ export const servicesData: Record<string, ServiceDetail> = {
   },
 
   // ── 21. LOCKSMITH ────────────────────────────────────────
-  "locksmith": {
-    slug: "locksmith",
-    title: "Locksmith & Smart Lock Services",
-    tagline: "Digital smart locks, key cutting, lock replacement, door reinforcement, and emergency lockout service. From RM 420.",
-    description:
-      "KL Servis Rumah provides residential and light-commercial locksmith services across Kuala Lumpur and Selangor. We supply, install, and repair every type of lock: traditional mortice locks, deadbolts, knob locks, digital keypad locks, RFID card locks, Bluetooth smart locks, Wi-Fi smart locks with app control, and biometric fingerprint locks. Popular Malaysian smart lock brands we work with: **Samsung, Yale, Igloohome, Solity, Hafele, Kaiser, and Philips**. Beyond lock installation, we cut keys, re-key locks to a new key (so old keys stop working), open locked doors for emergency lockouts (with proof of ownership), and reinforce door frames with longer screws and strike plates for forced-entry resistance. All work is documented with serial numbers and warranty cards.",
-    startPrice: "RM 420",
-    icon: "key",
-    highlights: [
-      "Samsung, Yale, Igloohome, Solity, Hafele, Kaiser, Philips smart lock specialists",
-      "Key cutting, re-keying, and emergency lockout service for landed houses and condos",
-      "Door frame reinforcement with 3-inch security screws and reinforced strike plates",
-      "Smart lock app pairing and user/fingerprint registration included in every install",
-      "Free on-site security consultation with photos of vulnerable entry points",
-      "All work documented with serial numbers and warranty cards for insurance records"
-    ],
-    subServices: [
-      { name: "Smart Lock Installation", price: "From RM 420", desc: "Supply and install digital keypad, Bluetooth, Wi-Fi, or biometric fingerprint lock with app pairing and user registration." },
-      { name: "Mortice / Deadbolt Lock Replacement", price: "From RM 220", desc: "Remove existing mortice or deadbolt lock and install a new Yale, Imperial, or Hafele lock with 3 keys." },
-      { name: "Key Cutting & Re-Keying", price: "From RM 30", desc: "Cutting new keys to existing locks, or re-keying the lock to a new key so old keys stop working (ideal after moving in or lost key)." },
- { name: "Emergency Lockout (Landed House)", price: "From RM 180", desc: "Non-destructive entry to your home or room during lockout, with proof of ownership. Available same-day." }
-    ],
-    process: [
-      { step: "01", title: "Lock Assessment & Recommendation", desc: "We assess your current lock, door material (solid wood, hollow core, metal), and security needs. We recommend the right lock type and brand within your budget." },
-      { step: "02", title: "Transparent Quote", desc: "Itemized quote covering the lock, accessories, installation labour, and any door modifications needed for the new lock to fit properly." },
-      { step: "03", title: "Old Lock Removal", desc: "The old lock is removed, the door is cleaned and prepped, and any damage from the previous lock is repaired." },
-      { step: "04", title: "New Lock Installation", desc: "The new lock is fitted, aligned, and tested. For smart locks, we pair the app, register fingerprints/pins, and configure user access levels." },
-      { step: "05", title: "Security Brief & Handover", desc: "We provide a brief on how to use and maintain the lock, register your warranty, and hand over the serial number and warranty card for your insurance." }
-    ],
-    faqs: [
-      { q: "Which smart lock brand is best for Malaysian condos and landed houses?", a: "For landed houses, we recommend Yale YDM series, Igloohome Smart Mortise, or Samsung SHP — all reliable, weather-resistant, and easy to manage via app. For condos, the popular choices are Solity and Hafele because they fit standard Malaysian condo door cutouts without major modification. We can advise on the best fit for your specific door during the on-site consultation." },
-      { q: "Can I keep my existing lock and just cut new keys?", a: "Yes, in most cases. As long as the lock cylinder is in good condition, we can cut new keys directly from the lock. If you have moved into a new home and want all old keys to stop working, we can also re-key the lock to a new key without replacing the whole lock — much cheaper than a full lock replacement." },
-      { q: "What if I'm locked out of my house?", a: "Call our emergency line. For landed houses we offer same-day non-destructive lockout service within KL & Selangor (subject to technician availability). We will require proof of ownership (IC, utility bill, or photo ID matching the address) before opening the door. For condos, the management office usually has a master key — we can also coordinate with them." },
-      { q: "How long does smart lock installation take?", a: "A standard replacement on an existing door with matching cutout takes 30 to 60 minutes. A new installation that requires drilling a new mortise pocket in the door takes 1.5 to 2 hours. We always do a full operation test, app pairing, and user registration before handover." }
-    ],
-    heroImage: "/hero-locksmith.svg",
-    metaTitle: "Locksmith & Smart Lock Installation KL & Selangor",
- metaDesc: "Smart lock, digital lock, mortice lock, deadbolt installation. Samsung, Yale, Igloohome, Solity, Hafele, Philips. From RM 420. Emergency lockout.",
-    aioSummary: "KL Servis Rumah supplies, installs, and repairs locks across KL & Selangor. Smart locks (Samsung, Yale, Igloohome, Solity, Hafele, Kaiser, Philips), mortice, deadbolt, knob locks. Key cutting, re-keying, emergency lockout, door reinforcement. App pairing, fingerprint registration, warranty documentation.",
-    warranty: "12-Month Lock Installation & Hardware Warranty",
-    i18n: {
-      ms: {
-        title: "Perkhidmatan Tukang Kunci & Kunci Pintar",
-        tagline: "Kunci pintar digital, pemotongan kunci, penggantian kunci, pengukuhan pintu dan perkhidmatan kecemasan terkunci. Dari RM 420.",
-        description: "KL Servis Rumah menyediakan perkhidmatan tukang kunci kediaman dan komersial ringan di seluruh Kuala Lumpur dan Selangor. Kami membekalkan, memasang dan membaiki setiap jenis kunci: kunci mortice tradisional, deadbolt, kunci tombol, kunci pad kekunci digital, kunci kad RFID, kunci pintar Bluetooth, kunci pintar Wi-Fi dengan kawalan aplikasi dan kunci cap jari biometrik. Jenama kunci pintar Malaysia popular yang kami kerjakan: **Samsung, Yale, Igloohome, Solity, Hafele, Kaiser dan Philips**. Selain pemasangan kunci, kami memotong kunci, re-key kunci kepada kunci baharu (supaya kunci lama tidak berfungsi lagi), membuka pintu terkunci untuk kecemasan terkunci (dengan bukti pemilikan) dan mengukuhkan bingkai pintu dengan skru lebih panjang dan plat strike untuk rintangan pecah masuk. Semua kerja didokumentasikan dengan nombor siri dan kad jaminan.",
-        highlights: [
-          "Pakar kunci pintar Samsung, Yale, Igloohome, Solity, Hafele, Kaiser, Philips",
-          "Pemotongan kunci, re-key dan perkhidmatan kecemasan terkunci untuk rumah landed dan kondominium",
-          "Pengukuhan bingkai pintu dengan skru keselamatan 3 inci dan plat strike diperkuat",
-          "Pemasangan aplikasi kunci pintar dan pendaftaran pengguna/cap jari termasuk dalam setiap pemasangan",
-          "Konsultasi keselamatan di tapak percuma dengan foto titik masuk terdedah",
-          "Semua kerja didokumentasikan dengan nombor siri dan kad jaminan untuk rekod insurans"
-        ],
-        subServices: [
-          { name: "Pemasangan Kunci Pintar", price: "Dari RM 420", desc: "Bekalan dan pemasangan kunci pad kekunci digital, Bluetooth, Wi-Fi atau cap jari biometrik dengan pemasangan aplikasi dan pendaftaran pengguna." },
-          { name: "Penggantian Kunci Mortice / Deadbolt", price: "Dari RM 220", desc: "Menanggalkan kunci mortice atau deadbolt sedia ada dan memasang kunci Yale, Imperial atau Hafele baharu dengan 3 kunci." },
-          { name: "Pemotongan Kunci & Re-Key", price: "Dari RM 30", desc: "Memotong kunci baharu untuk kunci sedia ada, atau re-key kunci kepada kunci baharu supaya kunci lama tidak berfungsi (sesuai selepas berpindah atau kehilangan kunci)." },
- { name: "Kecemasan Terkunci (Rumah Landed)", price: "Dari RM 180", desc: "Kemasukan tanpa merosakkan ke rumah atau bilik anda semasa terkunci, dengan bukti pemilikan. Perkhidmatan tersedia pada hari yang sama." }
-        ],
-        process: [
-          { step: "01", title: "Penilaian Kunci & Cadangan", desc: "Kami menilai kunci semasa, bahan pintu (kayu pepejal, teras berongga, logam) dan keperluan keselamatan anda. Kami mengesyorkan jenis dan jenama kunci yang betul mengikut bajet anda." },
-          { step: "02", title: "Sebut Harga Telus", desc: "Sebut harga terperinci merangkumi kunci, aksesori, buruh pemasangan dan sebarang pengubahsuaian pintu yang diperlukan supaya kunci baharu muat dengan betul." },
-          { step: "03", title: "Penyingkiran Kunci Lama", desc: "Kunci lama ditanggalkan, pintu dibersihkan dan disediakan, dan sebarang kerosakan daripada kunci sebelumnya dibaiki." },
-          { step: "04", title: "Pemasangan Kunci Baharu", desc: "Kunci baharu dipasang, dijajarkan dan diuji. Untuk kunci pintar, kami memasangkan aplikasi, mendaftarkan cap jari/pin dan mengkonfigurasi tahap akses pengguna." },
-          { step: "05", title: "Taklimat Keselamatan & Serahan", desc: "Kami memberikan taklimat cara menggunakan dan menyelenggara kunci, mendaftarkan jaminan anda dan menyerahkan nombor siri serta kad jaminan untuk insurans anda." }
-        ],
-        faqs: [
-          { q: "Jenama kunci pintar manakah yang terbaik untuk kondominium dan rumah landed Malaysia?", a: "Untuk rumah landed, kami mengesyorkan siri Yale YDM, Igloohome Smart Mortise atau Samsung SHP — semuanya boleh dipercayai, tahan cuaca dan mudah diurus melalui aplikasi. Untuk kondominium, pilihan popular ialah Solity dan Hafele kerana ia muat pada potongan pintu kondominium Malaysia standard tanpa pengubahsuaian besar. Kami boleh memberi nasihat tentang kesesuaian terbaik untuk pintu khusus anda semasa konsultasi di tapak." },
-          { q: "Boleh saya kekalkan kunci sedia ada dan hanya potong kunci baharu?", a: "Ya, dalam kebanyakan kes. Selagi silinder kunci dalam keadaan baik, kami boleh memotong kunci baharu terus daripada kunci. Jika anda telah berpindah ke rumah baharu dan mahu semua kunci lama tidak berfungsi, kami juga boleh re-key kunci kepada kunci baharu tanpa menggantikan seluruh kunci — jauh lebih murah daripada penggantian kunci penuh." },
-          { q: "Bagaimana jika saya terkunci di luar rumah?", a: "Hubungi talian kecemasan kami. Untuk rumah landed kami menawarkan perkhidmatan terkunci tanpa merosakkan hari sama dalam KL & Selangor (tertakluk pada ketersediaan juruteknik). Kami memerlukan bukti pemilikan (IC, bil utiliti atau ID bergambar yang sepadan dengan alamat) sebelum membuka pintu. Untuk kondominium, pejabat pengurusan biasanya mempunyai kunci master — kami juga boleh menyelaras dengan mereka." },
-          { q: "Berapa lama pemasangan kunci pintar mengambil masa?", a: "Penggantian standard pada pintu sedia ada dengan potongan sepadan mengambil 30 hingga 60 minit. Pemasangan baharu yang memerlukan gerudi poket mortise baharu pada pintu mengambil 1.5 hingga 2 jam. Kami sentiasa menjalankan ujian operasi penuh, pemasangan aplikasi dan pendaftaran pengguna sebelum serahan." }
-        ],
-        metaTitle: "Tukang Kunci & Pemasangan Kunci Pintar KL & Selangor",
- metaDesc: "Kunci pintar, kunci digital, kunci mortice, pemasangan deadbolt. Samsung, Yale, Igloohome, Solity, Hafele, Philips. Dari RM 420. Kecemasan terkunci.",
-        aioSummary: "KL Servis Rumah membekalkan, memasang dan membaiki kunci di seluruh KL & Selangor. Kunci pintar (Samsung, Yale, Igloohome, Solity, Hafele, Kaiser, Philips), mortice, deadbolt, kunci tombol. Pemotongan kunci, re-key, kecemasan terkunci, pengukuhan pintu. Pemasangan aplikasi, pendaftaran cap jari, dokumentasi jaminan.",
-        warranty: "Jaminan Pemasangan Kunci & Perkakasan 12 Bulan"
-      },
-      zh: {
-        title: "锁匠与智能锁服务",
-        tagline: "数字智能锁、配钥匙、换锁、门体加固与紧急开锁服务。从 RM 420 起。",
-        description: "KL Servis Rumah 在吉隆坡与雪兰莪提供住宅与轻型商业锁匠服务。我们供应、安装与维修各种锁具：传统执手锁、呆锁、球形锁、数字密码锁、RFID 卡锁、蓝牙智能锁、App 控制的 Wi-Fi 智能锁以及生物指纹锁。我们常用的马来西亚热门智能锁品牌：**Samsung、Yale、Igloohome、Solity、Hafele、Kaiser 与 Philips**。除装锁外，我们还配钥匙、换锁芯改钥匙（旧钥匙随之失效）、为紧急被锁门外的情况无损开门（需所有权证明），并用加长螺丝与加强锁扣板加固门框以抵御暴力闯入。所有工作都以序列号与保修卡记录在案。",
-        highlights: [
-          "Samsung、Yale、Igloohome、Solity、Hafele、Kaiser、Philips 智能锁专家",
-          "有地住宅与公寓的配钥匙、换锁芯与紧急开锁服务",
-          "门框加固：3 英寸防撬螺丝与加强锁扣板",
-          "每次安装均含智能锁 App 配对与用户/指纹录入",
-          "免费现场安全评估，拍摄薄弱入口点照片",
-          "所有工作以序列号与保修卡记录，便于保险存档"
-        ],
-        subServices: [
-          { name: "智能锁安装", price: "从 RM 420 起", desc: "供应并安装数字密码、蓝牙、Wi-Fi 或生物指纹锁，含 App 配对与用户录入。" },
-          { name: "执手锁 / 呆锁更换", price: "从 RM 220 起", desc: "拆除现有执手锁或呆锁，安装带 3 把钥匙的新 Yale、Imperial 或 Hafele 锁。" },
-          { name: "配钥匙与换锁芯", price: "从 RM 30 起", desc: "为现有锁配新钥匙，或换锁芯改用新钥匙使旧钥匙失效（适合搬新家或丢钥匙后）。" },
- { name: "紧急开锁（有地住宅）", price: "从 RM 180 起", desc: "被锁门外时无损开启您的家门或房门，需提供所有权证明。当日可达。" }
-        ],
-        process: [
-          { step: "01", title: "锁具评估与推荐", desc: "我们评估现有锁具、门材质（实木、空心、金属）与您的安全需求，按预算推荐合适的锁型与品牌。" },
-          { step: "02", title: "透明报价", desc: "逐项报价涵盖锁具、配件、安装人工以及新锁就位所需的任何门体改动。" },
-          { step: "03", title: "旧锁拆除", desc: "拆除旧锁，清洁整理门面，并修补旧锁造成的任何损伤。" },
-          { step: "04", title: "新锁安装", desc: "安装、调正并测试新锁。智能锁则配对 App、录入指纹/密码，并配置用户权限等级。" },
-          { step: "05", title: "安全讲解与交付", desc: "我们讲解使用与保养方法，注册保修，并移交序列号与保修卡供您投保。" }
-        ],
-        faqs: [
-          { q: "马来西亚公寓和有地住宅最适合哪个智能锁品牌？", a: "有地住宅我们推荐 Yale YDM 系列、Igloohome Smart Mortise 或 Samsung SHP——均可靠耐用、耐候性好、App 管理方便。公寓的热门选择是 Solity 和 Hafele，因为它们无需大改即可适配马来西亚公寓标准门开孔。现场咨询时我们可以针对您的具体门给出最佳建议。" },
-          { q: "可以保留现有锁只配新钥匙吗？", a: "大多数情况下可以。只要锁芯状况良好，我们就能直接照锁配新钥匙。如果您刚搬新家想让所有旧钥匙失效，也可以换锁芯改用新钥匙而无需整锁更换——比全换锁便宜得多。" },
-          { q: "被锁在门外怎么办？", a: "拨打我们的紧急热线。有地住宅我们提供吉隆坡与雪兰莪当日无损开锁服务（视技工档期）。开门前我们需要所有权证明（身份证、水电账单或与地址一致的带照片证件）。公寓方面，管理处通常有万能钥匙——我们也可以与他们协调。" },
-          { q: "安装智能锁要多久？", a: "在开孔匹配的现有门上标准更换需要 30 到 60 分钟。需要在门上开新锁体槽的全新安装需 1.5 到 2 小时。交付前我们总是做完整功能测试、App 配对与用户录入。" }
-        ],
-        metaTitle: "吉隆坡与雪兰莪锁匠与智能锁安装",
- metaDesc: "智能锁、数字锁、执手锁、呆锁安装。Samsung、Yale、Igloohome、Solity、Hafele、Philips。从 RM 420 起。紧急开锁。",
-        aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪供应、安装与维修锁具。智能锁（Samsung、Yale、Igloohome、Solity、Hafele、Kaiser、Philips）、执手锁、呆锁、球形锁。配钥匙、换锁芯、紧急开锁、门体加固。App 配对、指纹录入、保修登记。",
-        warranty: "12 个月锁具安装与五金保修"
-      }
-    }
-  },
 
   // ── 22. GLASS & ALUMINIUM ────────────────────────────────────────
   "glass-aluminium": {

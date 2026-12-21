@@ -407,10 +407,10 @@ export const CONTENT_POD_FAQ_I18N: Record<string, LocalizedPodFaqSet> = {
       { q: "Berapa kerapkah saya perlu memeriksa kalis air balkoni?", a: "Setiap 6 bulan untuk rekahan yang terlihat pada lapisan dasar atau jubin, dan setiap tahun untuk kelancaran saliran — longkang balkoni yang tersumbat semasa hujan lebat boleh membanjiri ruang tamu anda dan unit di bawah serentak." }
     ],
     zh: [
-      { q: "公寓生活有哪些特有的维护项目？", a: "单元隔离阀（你的紧急断水开关）、阳台排水（你的漏水会变成邻居的天花板问题）、防火门（分层地契规则要求），以及会影响你单元进出的物业管理公司安排的工作。" },
       { q: "公寓墙内的水管由我负责吗？", a: "通常是的。你单元范围内的水管由你负责，而竖管和公共区域水管归物业管理公司。请查看分层地契图以确认确切边界，因为这决定了漏水由谁承担。" },
       { q: "装修前需要与物业协调吗？", a: "一定要。多数公寓要求装修申报、遵守施工时间限制、预约电梯并取得建筑废料清运许可。未经物业协调就开工，可能面临罚款和停工。" },
-      { q: "阳台防水应该多久检查一次？", a: "每 6 个月检查找平层或瓷砖有无可见裂缝，每年检查排水是否顺畅。暴雨时堵塞的阳台排水口，可能同时淹没你的客厅和楼下的单元。" }
+      { q: "阳台防水应该多久检查一次？", a: "每 6 个月检查找平层或瓷砖有无可见裂缝，每年检查排水是否顺畅。暴雨时堵塞的阳台排水口，可能同时淹没你的客厅和楼下的单元。" },
+      { q: "公寓公共区域的维修由谁负责？", a: "走廊、公共立管和其他共用区域通常由物业管理方安排维护；单元内部的设施则按分层管理规定划分责任。发现漏水或电气问题时，先通知管理处并确认维修边界。" }
     ]
   },
   "guidesMaintenance:landed-house-maintenance-calendar": {
@@ -430,7 +430,7 @@ export const CONTENT_POD_FAQ_I18N: Record<string, LocalizedPodFaqSet> = {
   "guidesMaintenance:rental-property-turnover-checklist": {
     ms: [
       { q: "Apakah yang perlu dibaiki tuan rumah antara penyewa?", a: "Kunci (kemas semula atau tukar silinder), keselamatan elektrik (ujian RCD, keadaan soket), kelengkapan paip (pili, hos, mekanisme tandas), keadaan cat dan pembersihan mendalam — ini ialah perkara yang menjejaskan keselamatan dan daya tarikan sewa." },
-      { q: "Perlukah saya menukar kunci antara penyewa?", a: "Sentiasa — anda tidak tahu berapa salinan kunci lama yang wujud. Mengemas semula kunci adalah murah; laporan pecah masuk daripada bekas pemegang kunci tidak. Kunci digital menjadikannya lebih mudah dengan perubahan kod." },
+      { q: "Perlukah saya menukar kunci antara penyewa?", a: "Sentiasa — anda tidak tahu berapa salinan kunci lama yang wujud. Mengemas semula kunci adalah murah; laporan pecah masuk daripada bekas pemegang kunci tidak. Pertukaran silinder memastikan kunci lama tidak lagi berfungsi." },
       { q: "Bagaimanakah saya mendokumenkan keadaan hartanah?", a: "Ambil gambar setiap bilik, kelengkapan dan pemasangan dengan cop tarikh sebelum penyewa baharu masuk, dan simpan gambar bersama perjanjian sewa. Ini bukti anda untuk potongan deposit pada akhir tempoh sewa." },
       { q: "Perlukah saya menservis penyaman udara antara penyewa?", a: "Ya — cucian kimia dan pemeriksaan gas antara penyewa memastikan penyewa baharu mewarisi unit yang berfungsi, dan rekod servis melindungi anda jika penyewa kemudian mendakwa penyaman udara rosak semasa masuk." }
     ],
@@ -1517,8 +1517,8 @@ export const CONTENT_POD_FAQ_I18N: Record<string, LocalizedPodFaqSet> = {
     zh: [
       { q: "店门到中午就垂下，能修吗？", a: "通常可以：检查铰链与转轴、安装额定正确的闭门器并重新校准；若框架或玻璃五金磨损，会以与调整同等的细致来报价更换。" },
       { q: "营业时段能施工吗？", a: "多数调整每扇门不到一小时，可安排在客流间隙；主入口的五金更换会安排在开店前或打烊后，确保前门从不处于敞开状态。" },
-      { q: "你们保养后区和防火门吗？", a: "我们维修并调校服务门的闭门器、铰链、锁舌与密封条；认证本身仍由具备资质的机构负责，当需要时我们会明确告知。" },
-      { q: "你们备有商用五金吗？", a: "闭门器、铰链、门夹及常见锁体均有备货或可快速调货，报价会写明勘察时确定的品牌与型号。" }
+      { q: "你们备有商用五金吗？", a: "闭门器、铰链、门夹及常见锁体均有备货或可快速调货，报价会写明勘察时确定的品牌与型号。" },
+      { q: "报价前需要提供哪些门的信息？", a: "请提供门的照片、尺寸、使用频率和问题描述，并说明施工时段限制。现场检查后，报价会列明五金型号、安装范围和所需工时。" }
     ]
   },
   "commercial:window-repair-services-kl": {
@@ -1533,20 +1533,6 @@ export const CONTENT_POD_FAQ_I18N: Record<string, LocalizedPodFaqSet> = {
       { q: "高层窗户能安全施工吗？", a: "可以。会根据对应高度制定作业平台方案，并把方式写入固定报价，而不是当天临时应付。" },
       { q: "你们更换起雾的双层玻璃吗？", a: "起雾意味着密封单元失效；我们勘察、订购匹配的中空玻璃，并以新的定位块和周边密封重新安装。" },
       { q: "营业期间能施工吗？", a: "临街工程安排在早间或晚间；保留一个可营运的柜台，并在当天结束时将该区域上锁固定。" }
-    ]
-  },
-  "commercial:locksmith-services-kl": {
-    ms: [
-      { q: "Bolehkah kami menyusun seluruh lantai kepada satu induk?", a: "Boleh — hierarki kunci sepadan atau satu induk dirancang mengikut jadual pintu dan tahap akses anda, dipotong dan dikeluarkan bersama daftar kunci bertandatangan semasa penyerahan." },
-      { q: "Kami menukar penyewa di tengah pajakan — apa sekarang?", a: "Kekunci semula atau tukar silinder pada pintu kongsi dan terhad pada hari yang sama jika stok mengizinkan, dan kemas kini daftar kunci supaya kunci lama tidak lagi membuka ruang aktif." },
-      { q: "Adakah anda mengendalikan kunci digital kedai?", a: "Kami memasang dan menyervis kawalan akses yang sesuai untuk unit runcit — papan kekunci dan silinder pintar dengan lampau mekanikal — dan menyerahkan kod admin yang benar-benar anda kawal." },
-      { q: "Bolehkah kami mengawal siapa memegang kunci?", a: "Daftar kunci, kosong terhad dan kod boleh ditarik adalah standard pada kerja komersial — dikeluarkan kepada penjaga bernama, bukan laci di kaunter." }
-    ],
-    zh: [
-      { q: "能把整层钥匙设为主钥匙吗？", a: "可以。我们会按您的门表和权限层级规划同钥匙或主钥匙体系，并在交付时切配并附上签字的钥匙登记册。" },
-      { q: "租约中途更换租户，怎么办？", a: "在库存允许的情况下，当天即可为共用与受限门重新配钥匙或更换锁芯，并更新登记册，确保旧钥匙不再打开使用中的空间。" },
-      { q: "你们处理店面数码锁吗？", a: "我们安装并维护适合零售场所的门禁，含密码键盘与具机械应急的智能锁芯，并让您拥有真正可控制的管理员密码。" },
-      { q: "我们能控制谁持有钥匙吗？", a: "钥匙登记册、受限钥匙坯和可撤销密码是商业项目的常规做法——发放给指定保管人，而不是放在前台抽屉。" }
     ]
   },
   "commercial:glass-aluminium-services-kl": {
@@ -1917,7 +1903,7 @@ export const CONTENT_POD_FAQ_I18N: Record<string, LocalizedPodFaqSet> = {
     ms: [
       { q: "Mengapa pintu saya menggesel hanya dalam cuaca basah?", a: "Kayu menyerap lembapan dan membengkak — biasanya pada tepi selak atau garis lantai. Pembetulannya ialah penggapaan terukur ditambah kelengkapan yang membolehkan pintu menutup tanpa paksaan, bukan mengakis hingga rosak." },
       { q: "Bolehkah pintu bilik air MDF bengkak diselamatkan?", a: "Kadangkala — jika teras masih kukuh, pengedapan tepi dan gantung semula berkesan; jika ia sudah lembut, penggantian dengan panel berkadar lembapan adalah pilihan paling bijak untuk anda, bukan pemasang." },
-      { q: "Adakah anda memasang kunci dan penutup pintu?", a: "Boleh — selak mati, persediaan kunci digital, penutup dan plat henti lembut, dengan semakan bingkai dan rebat supaya kelengkapan baharu benar-benar memegang." },
+      { q: "Adakah anda memasang kunci dan penutup pintu?", a: "Boleh — selak mati, persediaan set kunci biasa, penutup dan plat henti lembut, dengan semakan bingkai dan rebat supaya kelengkapan baharu benar-benar memegang." },
       { q: "Adakah anda turut membaiki pintu gelangsar beranda?", a: "Boleh — rel, penggelek, kunci dan penjajaran, termasuk daun yang terangkat dan pintu yang berhenti mengedap apabila angin monsun memasukinya." }
     ],
     zh: [
@@ -1939,20 +1925,6 @@ export const CONTENT_POD_FAQ_I18N: Record<string, LocalizedPodFaqSet> = {
       { q: "玻璃裂了，有多快能处理？", a: "当天先做安全封控与木板遮挡；测量好的替换玻璃一到位就装，并为高处和难触及的玻璃注明搬运要点。" },
       { q: "旧铝窗能焕然一新吗？", a: "多数可以：清理轨道、换新滚轮、换新密封并让窗扇锁合到位。若框材腐蚀或变形，会报价更换并说明原因。" },
       { q: "替换玻璃会与原窗匹配吗？", a: "会勘察框、色调与厚度做到对等更换——双层玻璃配对应的密封单元，而不是用单片冒充实心。" }
-    ]
-  },
-  "residential:locksmith-services-kl": {
-    ms: [
-      { q: "Baru berpindah — patutkah saya menukar kunci?", a: "Kekunci semula sekurang-kurangnya: anda tidak tahu berapa banyak salinan terselamat daripada penghuni sebelum. Kekunci semula murah; laporan pencerobohan jam 2 pagi lebih mahal daripada sebuah pintu." },
-      { q: "Bateri kunci digital saya mati — terperangkap?", a: "Kebanyakan unit mempunyai bekalan kuasa ganti atau kunci mekanikal; kami buka tanpa merosakkan jika boleh dan memasang kunci dengan kegagalan-selamat yang anda sebenarnya mahu." },
-      { q: "Adakah anda mengukuhkan bingkai pintu lama?", a: "Boleh — skru lebih panjang, plat senggangan keluli dan naik taraf sisi engsel menutup jurang 'tendang-masuk' tanpa menggantikan pintu yang sebaliknya masih elok." },
-      { q: "Bolehkah anda membantu sebelum penggerak saya tiba?", a: "Kekunci semula dan pemasangan kunci pintar dijadualkan mengelilingi hari pindah; tambahan respons berkunci cepat meliputi hari kunci tidak muncul." }
-    ],
-    zh: [
-      { q: "刚搬进来，应该换锁吗？", a: "至少重配钥匙：您不知道前任住户留下多少把。重配钥匙很便宜，而凌晨两点被人进屋的代价是一扇门。" },
-      { q: "我的数码锁没电了，会被困住吗？", a: "多数型号有应急供电或机械钥匙；我们尽可能无损开启，并为您装上真正想要的失效保护形式。" },
-      { q: "你们会加固旧门框吗？", a: "会。用更长螺丝、钢制锁扣板和铰链侧升级，在不更换尚好的门的情况下封住'踹门而入'的缝隙。" },
-      { q: "搬家公司来之前能帮忙吗？", a: "重配钥匙和安装智能锁会围绕搬家日安排；再加一项快速开锁响应，覆盖钥匙找不到的那天。" }
     ]
   },
   "residential:glass-aluminium-services-kl": {

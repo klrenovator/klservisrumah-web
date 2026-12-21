@@ -618,7 +618,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       {
         "name": "Door, Hinge & Lockset Repair",
         "price": "From RM 120",
-        "desc": "Fixing sagging doors, replacing rusty hinges, and installing premium lever locks or smart digital locks."
+        "desc": "Fixing sagging doors, replacing rusty hinges, and installing premium lever locks."
       },
       {
         "name": "Furniture Assembly (IKEA/Taobao)",
@@ -645,7 +645,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           {
             "name": "Pembaikan Pintu, Engsel & Kunci",
             "price": "Dari RM 120",
-            "desc": "Membaiki pintu melendut, menggantikan engsel berkarat, dan memasang kunci tuil premium atau kunci digital pintar."
+            "desc": "Membaiki pintu melendut, menggantikan engsel berkarat, dan memasang kunci tuil premium."
           },
           {
             "name": "Pemasangan Perabot (IKEA/Taobao)",
@@ -672,7 +672,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
           {
             "name": "门、铰链与锁具维修",
             "price": "从 RM 120 起",
-            "desc": "修复下垂的门、更换生锈的铰链，并安装优质把手锁或智能数字锁。"
+            "desc": "修复下垂的门、更换生锈的铰链，并安装优质把手锁。"
           },
           {
             "name": "家具组装（IKEA/淘宝）",
@@ -2457,7 +2457,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "slug": "door",
     "title": "Door Repair & Installation",
     "startPrice": "RM 680",
-    "tagline": "Solid timber, engineered, fire-rated, and laminate doors — supply, install, plane, hinge, and lock fitting. From RM 680.",
+    "tagline": "Solid timber, engineered, and laminate doors — supply, install, plane, hinge, and lock fitting. From RM 680.",
     "warranty": "12-Month Door Hanging & Hardware Warranty",
     "subServices": [
       {
@@ -2474,11 +2474,6 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
         "name": "Door Planing & Adjustment",
         "price": "From RM 120",
         "desc": "Trimming a door that is scraping the floor or frame, rehanging on existing hinges, and adjusting the lockset."
-      },
-      {
-        "name": "Fire-Rated Door Installation",
-        "price": "From RM 950",
-        "desc": "1-hour or 2-hour certified fire door with intumescent seals, suitable for kitchen, staircase, or fire-escape access."
       },
       {
         "name": "Door Replacement",
@@ -2514,7 +2509,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "i18n": {
       "ms": {
         "title": "Pembaikan & Pemasangan Pintu",
-        "tagline": "Pintu kayu pepejal, engineered, tahan api dan laminate — bekalan, pemasangan, ketam, engsel dan pemasangan kunci. Dari RM 680.",
+        "tagline": "Pintu kayu pepejal, engineered dan laminate — bekalan, pemasangan, ketam, engsel dan pemasangan kunci. Dari RM 680.",
         "warranty": "Jaminan Gantungan Pintu & Perkakasan 12 Bulan",
         "subServices": [
           {
@@ -2531,11 +2526,6 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
             "name": "Ketam & Pelarasan Pintu",
             "price": "Dari RM 120",
             "desc": "Memotong pintu yang menggesel lantai atau bingkai, menggantung semula pada engsel sedia ada dan melaraskan set kunci."
-          },
-          {
-            "name": "Pemasangan Pintu Tahan Api",
-            "price": "Dari RM 950",
-            "desc": "Pintu api bertauliah 1 jam atau 2 jam dengan pengedap intumescent, sesuai untuk dapur, tangga atau akses laluan kecemasan."
           },
           {
             "name": "Penggantian Pintu",
@@ -2571,7 +2561,7 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       "zh": {
         "title": "门维修与安装",
-        "tagline": "实木、工程木、防火与防火板门——供应、安装、刨修、铰链与锁具安装。从 RM 680 起。",
+        "tagline": "实木、工程木与防火板门——供应、安装、刨修、铰链与锁具安装。从 RM 680 起。",
         "warranty": "12 个月门扇安装与五金保修",
         "subServices": [
           {
@@ -2588,11 +2578,6 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
             "name": "门刨修与调校",
             "price": "从 RM 120 起",
             "desc": "刨修刮地或刮框的门，在现有铰链上重新挂门并调试锁具。"
-          },
-          {
-            "name": "防火门安装",
-            "price": "从 RM 950 起",
-            "desc": "1 小时或 2 小时认证防火门，配膨胀密封条，适合厨房、楼梯间或消防疏散通道。"
           },
           {
             "name": "门扇更换",
@@ -2631,13 +2616,13 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
   "window-repair": {
     "slug": "window-repair",
     "title": "Window Repair & Glass Replacement",
-    "startPrice": "RM 280",
-    "tagline": "Casement, sliding, top-hung, awning windows — glass replacement, seal repair, handle replacement, and alignment. From RM 280.",
+    "startPrice": "RM 450",
+    "tagline": "Casement, sliding, top-hung, awning windows — glass replacement, seal repair, handle replacement, and alignment. From RM 450.",
     "warranty": "12-Month Hardware & Seal Warranty",
     "subServices": [
       {
         "name": "Glass Replacement",
-        "price": "From RM 280",
+        "price": "From RM 450",
         "desc": "Removing broken or cracked glass and installing new clear, tinted, frosted, or tempered glass to the same size and thickness."
       },
       {
@@ -2689,12 +2674,12 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
     "i18n": {
       "ms": {
         "title": "Pembaikan Tingkap & Penggantian Kaca",
-        "tagline": "Tingkap casement, gelangsar, top-hung, awning — penggantian kaca, pembaikan pengedap, penggantian pemegang dan penjajaran. Dari RM 280.",
+        "tagline": "Tingkap casement, gelangsar, top-hung, awning — penggantian kaca, pembaikan pengedap, penggantian pemegang dan penjajaran. Dari RM 450.",
         "warranty": "Jaminan Perkakasan & Pengedap 12 Bulan",
         "subServices": [
           {
             "name": "Penggantian Kaca",
-            "price": "Dari RM 280",
+            "price": "Dari RM 450",
             "desc": "Menanggalkan kaca pecah atau retak dan memasang kaca jernih, tinted, frosted atau tempered baharu mengikut saiz dan ketebalan sama."
           },
           {
@@ -2746,12 +2731,12 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
       },
       "zh": {
         "title": "窗户维修与玻璃更换",
-        "tagline": "平开窗、推拉窗、上悬窗、外开下悬窗——玻璃更换、密封条维修、执手更换与调校。从 RM 280 起。",
+        "tagline": "平开窗、推拉窗、上悬窗、外开下悬窗——玻璃更换、密封条维修、执手更换与调校。从 RM 450 起。",
         "warranty": "12 个月五金与密封保修",
         "subServices": [
           {
             "name": "玻璃更换",
-            "price": "从 RM 280 起",
+            "price": "从 RM 450 起",
             "desc": "拆除碎裂或开裂玻璃，安装相同尺寸厚度的新白玻、茶色玻、磨砂玻或钢化玻璃。"
           },
           {
@@ -2798,91 +2783,6 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
             "name": "窗户防水与重新打胶",
             "price": "依报价",
             "desc": "铲除失效的周边硅胶、清洁缝隙并重新密封窗框与墙体交界，阻止风雨天渗水。"
-          }
-        ]
-      }
-    }
-  },
-  "locksmith": {
-    "slug": "locksmith",
-    "title": "Locksmith & Smart Lock Services",
-    "startPrice": "RM 420",
-    "tagline": "Digital smart locks, key cutting, lock replacement, door reinforcement, and emergency lockout service. From RM 420.",
-    "warranty": "12-Month Lock Installation & Hardware Warranty",
-    "subServices": [
-      {
-        "name": "Smart Lock Installation",
-        "price": "From RM 420",
-        "desc": "Supply and install digital keypad, Bluetooth, Wi-Fi, or biometric fingerprint lock with app pairing and user registration."
-      },
-      {
-        "name": "Mortice / Deadbolt Lock Replacement",
-        "price": "From RM 220",
-        "desc": "Remove existing mortice or deadbolt lock and install a new Yale, Imperial, or Hafele lock with 3 keys."
-      },
-      {
-        "name": "Key Cutting & Re-Keying",
-        "price": "From RM 30",
-        "desc": "Cutting new keys to existing locks, or re-keying the lock to a new key so old keys stop working (ideal after moving in or lost key)."
-      },
-      {
-        "name": "Emergency Lockout (Landed House)",
-        "price": "From RM 180",
-        "desc": "Non-destructive entry to your home or room during lockout, with proof of ownership. Available same-day."
-      }
-    ],
-    "i18n": {
-      "ms": {
-        "title": "Perkhidmatan Tukang Kunci & Kunci Pintar",
-        "tagline": "Kunci pintar digital, pemotongan kunci, penggantian kunci, pengukuhan pintu dan perkhidmatan kecemasan terkunci. Dari RM 420.",
-        "warranty": "Jaminan Pemasangan Kunci & Perkakasan 12 Bulan",
-        "subServices": [
-          {
-            "name": "Pemasangan Kunci Pintar",
-            "price": "Dari RM 420",
-            "desc": "Bekalan dan pemasangan kunci pad kekunci digital, Bluetooth, Wi-Fi atau cap jari biometrik dengan pemasangan aplikasi dan pendaftaran pengguna."
-          },
-          {
-            "name": "Penggantian Kunci Mortice / Deadbolt",
-            "price": "Dari RM 220",
-            "desc": "Menanggalkan kunci mortice atau deadbolt sedia ada dan memasang kunci Yale, Imperial atau Hafele baharu dengan 3 kunci."
-          },
-          {
-            "name": "Pemotongan Kunci & Re-Key",
-            "price": "Dari RM 30",
-            "desc": "Memotong kunci baharu untuk kunci sedia ada, atau re-key kunci kepada kunci baharu supaya kunci lama tidak berfungsi (sesuai selepas berpindah atau kehilangan kunci)."
-          },
-          {
-            "name": "Kecemasan Terkunci (Rumah Landed)",
-            "price": "Dari RM 180",
-            "desc": "Kemasukan tanpa merosakkan ke rumah atau bilik anda semasa terkunci, dengan bukti pemilikan. Perkhidmatan tersedia pada hari yang sama."
-          }
-        ]
-      },
-      "zh": {
-        "title": "锁匠与智能锁服务",
-        "tagline": "数字智能锁、配钥匙、换锁、门体加固与紧急开锁服务。从 RM 420 起。",
-        "warranty": "12 个月锁具安装与五金保修",
-        "subServices": [
-          {
-            "name": "智能锁安装",
-            "price": "从 RM 420 起",
-            "desc": "供应并安装数字密码、蓝牙、Wi-Fi 或生物指纹锁，含 App 配对与用户录入。"
-          },
-          {
-            "name": "执手锁 / 呆锁更换",
-            "price": "从 RM 220 起",
-            "desc": "拆除现有执手锁或呆锁，安装带 3 把钥匙的新 Yale、Imperial 或 Hafele 锁。"
-          },
-          {
-            "name": "配钥匙与换锁芯",
-            "price": "从 RM 30 起",
-            "desc": "为现有锁配新钥匙，或换锁芯改用新钥匙使旧钥匙失效（适合搬新家或丢钥匙后）。"
-          },
-          {
-            "name": "紧急开锁（有地住宅）",
-            "price": "从 RM 180 起",
-            "desc": "被锁门外时无损开启您的家门或房门，需提供所有权证明。当日可达。"
           }
         ]
       }

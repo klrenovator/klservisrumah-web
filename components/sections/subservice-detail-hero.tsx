@@ -35,7 +35,6 @@ const trilingualSublines: Record<string, { ms: string; zh: string }> = {
   "carpentry":         { ms: "Pertukangan tersuai", zh: "定制木工" },
   "door":              { ms: "Pemasangan & pembaikan pintu", zh: "门安装与维修" },
   "window-repair":     { ms: "Pembaikan tingkap & kaca", zh: "窗户维修与玻璃更换" },
-  "locksmith":         { ms: "Kunci & kunci pintar", zh: "锁与智能锁" },
   "glass-aluminium":          { ms: "Kaca & aluminium", zh: "玻璃与铝制品" },
   "cctv":                      { ms: "Pemasangan CCTV", zh: "监控摄像头安装" },
   "autogate":                  { ms: "Pintu pagar automatik", zh: "自动门安装" },

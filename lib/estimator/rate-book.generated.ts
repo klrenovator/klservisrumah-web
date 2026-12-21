@@ -163,7 +163,7 @@ export type ServiceScopeBook = {
 };
 
 /**
- * Published sub-service pricing for all 29 services, powering the generic
+ * Published sub-service pricing for all 28 services, powering the generic
  * per-service estimator at `/services/[slug]` and `/tools/[slug]-calculator`.
  */
 export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
@@ -398,7 +398,7 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
         "amount": 120,
         "unit": "job",
         "published": "From RM 120",
-        "desc": "Fixing sagging doors, replacing rusty hinges, and installing premium lever locks or smart digital locks."
+        "desc": "Fixing sagging doors, replacing rusty hinges, and installing premium lever locks."
       },
       {
         "name": "Furniture Assembly (IKEA/Taobao)",
@@ -1151,13 +1151,6 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
         "unit": "job",
         "published": "From RM 120",
         "desc": "Trimming a door that is scraping the floor or frame, rehanging on existing hinges, and adjusting the lockset."
-      },
-      {
-        "name": "Fire-Rated Door Installation",
-        "amount": 950,
-        "unit": "job",
-        "published": "From RM 950",
-        "desc": "1-hour or 2-hour certified fire door with intumescent seals, suitable for kitchen, staircase, or fire-escape access."
       }
     ],
     "quoteOnly": [
@@ -1188,13 +1181,13 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     ]
   },
   "window-repair": {
-    "startPrice": 280,
+    "startPrice": 450,
     "scopes": [
       {
         "name": "Glass Replacement",
-        "amount": 280,
+        "amount": 450,
         "unit": "job",
-        "published": "From RM 280",
+        "published": "From RM 450",
         "desc": "Removing broken or cracked glass and installing new clear, tinted, frosted, or tempered glass to the same size and thickness."
       },
       {
@@ -1245,40 +1238,6 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
         "desc": "Raking out failed perimeter silicone, cleaning the joint, and resealing frame-to-wall junctions to stop rain ingress in wind-driven storms."
       }
     ]
-  },
-  "locksmith": {
-    "startPrice": 420,
-    "scopes": [
-      {
-        "name": "Smart Lock Installation",
-        "amount": 420,
-        "unit": "job",
-        "published": "From RM 420",
-        "desc": "Supply and install digital keypad, Bluetooth, Wi-Fi, or biometric fingerprint lock with app pairing and user registration."
-      },
-      {
-        "name": "Mortice / Deadbolt Lock Replacement",
-        "amount": 220,
-        "unit": "job",
-        "published": "From RM 220",
-        "desc": "Remove existing mortice or deadbolt lock and install a new Yale, Imperial, or Hafele lock with 3 keys."
-      },
-      {
-        "name": "Key Cutting & Re-Keying",
-        "amount": 30,
-        "unit": "job",
-        "published": "From RM 30",
-        "desc": "Cutting new keys to existing locks, or re-keying the lock to a new key so old keys stop working (ideal after moving in or lost key)."
-      },
-      {
-        "name": "Emergency Lockout (Landed House)",
-        "amount": 180,
-        "unit": "job",
-        "published": "From RM 180",
-        "desc": "Non-destructive entry to your home or room during lockout, with proof of ownership. Available same-day."
-      }
-    ],
-    "quoteOnly": []
   },
   "glass-aluminium": {
     "startPrice": 420,

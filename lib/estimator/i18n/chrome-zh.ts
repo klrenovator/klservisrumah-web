@@ -37,7 +37,9 @@ export const chromeZhDict: MessageDictionary = {
     "showLeft": "显示剩余问题",
     "srAnnouncement": "当前估价 {price}，区间 {low} 至 {high}。{status}",
     "srAllAnswered": "所有问题已回答。",
-    "srQuestionsLeft": "还剩 {n} 个问题。"
+    "srQuestionsLeft": "还剩 {n} 个问题。",
+    "requestQuote": "索取报价",
+    "quoteOnlyStatus": "此工具不显示即时价格。请提交尺寸以获取报价。"
   },
   "result": {
     "instantEstimate": "您的即时估价",

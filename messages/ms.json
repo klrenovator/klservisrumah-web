@@ -467,7 +467,6 @@
       "carpentry": "Dijadualkan / minggu sama",
       "door": "Dijadualkan / minggu sama",
       "window-repair": "Dijadualkan / minggu sama",
-      "locksmith": "Hari sama untuk terkunci",
       "glass-aluminium": "Ukuran + dijadualkan",
       "cctv": "Tinjauan tapak + dijadualkan",
       "autogate": "Tinjauan tapak + dijadualkan",
@@ -915,7 +914,9 @@
       "showLeft": "Tunjukkan yang tinggal",
       "srAnnouncement": "Anggaran semasa {price}, julat {low} hingga {high}. {status}",
       "srAllAnswered": "Semua soalan dijawab.",
-      "srQuestionsLeft": "{n} soalan lagi."
+      "srQuestionsLeft": "{n} soalan lagi.",
+      "requestQuote": "Minta sebut harga",
+      "quoteOnlyStatus": "Harga segera tidak dipaparkan. Hantar ukuran anda untuk mendapatkan sebut harga."
     },
     "result": {
       "instantEstimate": "Anggaran segera anda",

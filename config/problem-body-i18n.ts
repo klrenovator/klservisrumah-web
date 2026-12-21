@@ -399,7 +399,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Pastikan tepi pintu bersalut cat supaya kelembapan tidak membengkakkan kayu",
       "Baiki kunci yang ketat awal — memaksa pintu menekan engsel"
     ],
-    costDetail: "Pengetatan dengan skru lebih kuat atau penambahan dowel pada bingkai yang tercabut ialah hujung murah (dari RM90). Penggantian set engsel penuh dengan pelarasan lebih mahal; pintu berat atau pintu berkunci digital memerlukan engsel lebih kuat, sehingga RM350 dan ke atas. Kami sahkan sebelum mula."
+    costDetail: "Pengetatan dengan skru lebih kuat atau penambahan dowel pada bingkai yang tercabut ialah hujung murah (dari RM90). Penggantian set engsel penuh dengan pelarasan lebih mahal; pintu yang lebih berat mungkin memerlukan engsel lebih kuat, sehingga RM350 dan ke atas. Kami sahkan sebelum mula."
   },
   "tv-fell-off-wall": {
     symptom: "TV jatuh dari dinding kerana pemasangan tidak kukuh.",
@@ -751,7 +751,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Guna door sweep dan elak memotong terlalu banyak di bahagian bawah",
       "Cat atau sapu pengedap pada tepi bawah untuk perlahan penyerapan lembapan"
     ],
-    costDetail: "Pemangkasan dan pelarasan engsel ialah hujung murah (dari kira-kira RM80). Pintu lebih berat, pelarasan semula kunci digital, atau kerja pada pintu tahan api lebih mahal. Kami sebut harga selepas memeriksa sama ada pintu perlu diketam atau sekadar kerja engsel dan strike plate.",
+    costDetail: "Pemangkasan dan pelarasan engsel ialah hujung murah (dari kira-kira RM80). Pintu lebih berat, pelarasan rangka atau kerja pada pintu yang lebih berat lebih mahal. Kami sebut harga selepas memeriksa sama ada pintu perlu diketam atau sekadar kerja engsel dan strike plate.",
   },
   "sliding-window-stuck": {
     symptom: "Tingkap gelangsar tersangkut atau sukar digerakkan.",
@@ -776,30 +776,6 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Ganti roller sebaik sahaja ada bunyi mengisar"
     ],
     costDetail: "Kebanyakan call-out ialah kerja roller atau landasan ringkas (RM90–RM420), tetapi jika bingkai sudah tidak segi atau kaca perlu ditanggalkan untuk sampai ke roller, harga akan naik. Kami sahkan angka tepat selepas melihat tingkap dan jenis roller.",
-  },
-  "smart-lock-not-working": {
-    symptom: "Kunci pintar tidak berfungsi, bateri cepat habis atau tidak dapat dikunci.",
-    causes: ["Bateri lemah", "Sambungan Bluetooth/WiFi lemah", "Perisian perlu dikemas kini", "Kunci rosak"],
-    solutions: ["Ganti bateri", "Periksa sambungan rangkaian", "Kemas kini perisian", "Reset atau ganti kunci"],
-    whenToCall: ["Kunci tidak berfungsi sama sekali", "Bateri habis dalam masa kurang dari 1 bulan", "Masalah berlaku selepas hujan"],
-    localFaq: {
-      q: "Berapa lama bateri kunci pintar biasanya bertahan?",
-      a: "Bateri biasanya bertahan 6–12 bulan bergantung pada kekerapan penggunaan dan jenama."
-    },
-    overview: "Kunci pintar yang berhenti bertindak balas boleh menyebabkan anda terkunci di luar, atau lebih teruk, pintu tidak berkunci tanpa anda sedari. Kebanyakan kegagalan berpunca daripada bateri, motor, atau masalah pairing, tetapi kunci yang cepat menghabiskan bateri selalunya tidak sejajar dan bergesel dengan bolt pintu pada setiap kitaran.",
-    diyChecks: [
-      "Ganti bateri dengan yang baharu dan periksa sesentuh terminal",
-      "Sahkan aplikasi dan firmware kunci adalah versi terkini",
-      "Periksa bolt bergerak bebas ketika pintu terbuka",
-      "Sejajarkan semula strike plate jika bolt bergesel semasa mengunci"
-    ],
-    prevention: [
-      "Guna bateri alkali atau litium berkualiti dan tukar mengikut jadual",
-      "Simpan kunci fizikal atau kod sandaran sebagai langkah keselamatan",
-      "Lincirkan bolt dan kekalkan strike plate sejajar",
-      "Elak memaksa pemegang ketika motor masih berpusing"
-    ],
-    costDetail: "Baiki bateri dan re-pairing ialah hujung murah (dari kira-kira RM150). Modul motor rosak atau kunci gantian menolak kos ke RM680 atau lebih, bergantung pada jenama dan model. Kami sebut harga alat ganti sebelum mengganti apa-apa.",
   },
   "shower-screen-leaking": {
     symptom: "Skrin pancuran mandi bocor di bahagian bawah atau sisi.",
@@ -1393,54 +1369,6 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Simpan barang berat rendah dan seimbang supaya bingkai tidak senget"
     ],
     costDetail: "Pembersihan track dan pelarasan semula bermula sekitar RM180. Penggantian roda RM250–RM450 setiap pintu; gantung semula pintu berengsel dengan engsel baharu lebih kurang sama. Jika panel telah bengkak atau pecah, penggantian mungkin lebih mahal daripada pembaikan — kami periksa keadaan pintu sebelum sebut harga."
-  },
-  "digital-smart-lock-installation": {
-    symptom: "Kunci pintar tidak berfungsi, bateri cepat habis, WiFi/Bluetooth tidak stabil atau kunci tidak boleh dikunci/dibuka.",
-    causes: ["Bateri lemah atau habis", "Sambungan WiFi/Bluetooth lemah", "Software perlu dikemas kini", "Pemasangan tidak betul pada pintu"],
-    solutions: ["Ganti bateri dengan yang baru", "Periksa dan kukuhkan sambungan rangkaian", "Kemas kini firmware melalui aplikasi pengeluar", "Pasang semula dan kalibrasi kunci"],
-    whenToCall: ["Kunci langsung tidak berfungsi", "Bateri habis dalam masa kurang 1 bulan", "Kunci tidak mengesan jari/kad dengan betul"],
-    localFaq: {
-      q: "Adakah kunci pintar selamat untuk rumah di Malaysia?",
-      a: "Ya, kunci pintar gred rumah (Yale, Samsung, Xiaomi, Philips) selamat untuk kegunaan harian. Pastikan pilih model yang sesuai dengan ketebalan pintu anda."
-    },
-    overview: "Kunci pintar hanya sekuat pemasangannya. Kunci itu sendiri — Samsung, Yale, Kaadas atau seumpamanya — baik dari rak; yang menentukan sama ada ia melindungi pintu ialah kerja persediaan: potongan mortise yang betul untuk badan kunci, penyelarasan thumb-turn yang tepat, pek bateri yang boleh dicapai, dan kod akses yang benar-benar diuji dalam setiap mod (cap jari, kad, kod, aplikasi, dan kunci kecemasan). Pada pintu logam atau tahan api, kerjanya lebih sukar kerana mortise mesti dipotong pada keluli, dan padanan buruk pada pintu short-let atau sewa bermakna tetamu terkunci di luar dan pertikaian JMB atau penyewa. Kebanyakan panggilan \"kunci pintar tidak berfungsi\" yang kami terima telus kembali kepada jalan pintas pemasangan, bukan perkakasan.",
-    diyChecks: [
-      "Ukur ketebalan pintu (35–55 mm tipikal) dan tepi bevel sebelum membeli atau menjadualkan — spesifikasi mesti sepadan dengan pintu",
-      "Periksa mortise sedia ada: jika saiz badan kunci mekanikal lama berbeza dari kunci pintar, pintu memerlukan potongan baharu",
-      "Untuk pintu logam atau tahan api, sahkan kunci dinilai untuk bahan itu — badan pintu kayu standard tidak akan memotong atau memegang dengan betul",
-      "Jika pintu adalah short-let atau Airbnb, putuskan kod akses dan ciri check-in sendiri yang anda perlukan sebelum hari pemasangan",
-    ],
-    prevention: [
-      "Simpan kunci kecemasan dengan orang dipercayai di luar hartanah, bukan dalam kotak kunci di pintu",
-      "Ganti bateri sebelum amaran bateri rendah, bukan selepas — kebanyakan jenama memberi amaran beberapa minggu sebelum",
-      "Uji semua kaedah akses setiap bulan selama 3 bulan pertama selepas pemasangan",
-      "Kemas kini firmware dan semak semula pasangan aplikasi selepas sebarang pemotongan kuasa atau pertukaran bateri",
-    ],
-    costDetail: "Pemasangan pada pintu kayu atau komposit standard mencecah RM250–RM450 setiap pintu, merangkumi potongan mortise jika diperlukan, pemasangan badan, wayar pek bateri, pasangan aplikasi, dan ujian penuh kod akses. Pintu logam atau tahan api mengambil masa lebih lama dan berada pada RM450–RM550+. Kami menyiapkan pasangan dengan telefon anda, mendaftar cap jari dan kod pengguna, serta menyerahkan kunci kecemasan dan manual. Masa tipikal: 45–90 minit standard, 90–150 minit pintu logam."
-  },
-  "locked-out-of-house": {
-    symptom: "Tidak boleh masuk ke rumah kerana kunci hilang, patah dalam lubang kunci, atau kunci rosak.",
-    causes: ["Kunci hilang atau dicuri", "Kunci patah di dalam silinder", "Mekanisme kunci rosak", "Pintu terkunci automatik tanpa kunci"],
-    solutions: ["Hubungi tukang kunci bertauliah", "Gunakan teknik kunci tanpa kerosakan (jika mungkin)", "Ganti silinder kunci jika perlu", "Pasang kunci baru selepas masuk"],
-    whenToCall: ["Kunci hilang sepenuhnya", "Kunci patah dalam lubang kunci", "Kunci rosak selepas cubaan pecah masuk"],
-    localFaq: {
-      q: "Berapa kos untuk panggil tukang kunci kecemasan?",
-      a: "Khosmestik biasa: RM 150 hingga RM 350 untuk rumah. Harga berbeza mengikut masa (lebih mahal pada waktu malam/hujung minggu) dan jenis kunci."
-    },
-    overview: "Terkunci di luar rumah ialah salah satu daripada sedikit kecemasan rumah sebenar — ia boleh meninggalkan kanak-kanak atau haiwan peliharaan tanpa pengawasan, atau anda terdampar di luar pada waktu malam. Dalam kebanyakan kes kunci tidak rosak langsung; masalahnya ialah akses. Tukang kunci yang baik akan membuka silinder standard tanpa merosakkan, dan hanya menggerudi atau menanggalkan silinder apabila kunci berkualiti tinggi, tersita atau sudah rosak.",
-    diyChecks: [
-      "Periksa tingkap dan pintu sisi yang mungkin tidak berkunci — tetapi jangan memanjat balkoni untuk masuk",
-      "Semak dengan ahli keluarga atau jiran yang mungkin memegang kunci ganti",
-      "Jika anda ada smart lock, cuba kunci fizikal sandaran, kod, atau jump kuasa bank pada terminal luaran",
-      "Hubungi kami sebelum memaksa apa-apa — kunci dan pintu rosak lebih mahal daripada panggilan"
-    ],
-    prevention: [
-      "Simpan kunci ganti dengan jiran yang dipercayai, bukan bawah tikar",
-      "Pasang key safe atau smart lock dengan kod sandaran untuk akses keluarga",
-      "Ganti kunci haus sebelum ia patah di dalam silinder",
-      "Simpan nombor tukang kunci sebelum anda memerlukannya"
-    ],
-    costDetail: "Lockout waktu siang standard dengan bukaan tanpa kerosakan RM180–RM380. Selepas waktu kerja (10 malam–6 pagi) dan hujung minggu lebih mahal, sehingga RM550+; penggantian silinder atau kunci yang digerudi kerana rosak menambah bahagian. Kami sahkan harga sebelum tiba dan tunjukkan kaedah bukaan sebelum kerja."
   },
   "downlight-flickering": {
     symptom: "Downlight berkelip-kelip, menyala dan padam, atau tidak menyala dengan terang.",
@@ -2379,7 +2307,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "保持门边油漆完好，防止湿气使木材膨胀",
       "锁舌卡滞要及早维修——用力推门会拉伤铰链"
     ],
-    costDetail: "用加长螺丝重新固定或向滑丝的孔位打入木塞，费用约 RM90 起。整套更换铰链并重新对准较贵；重型门或带智能锁的门需要更坚固的铰链，费用可达 RM350 以上。开工前我们会先确认方案。"
+    costDetail: "用加长螺丝重新固定或向滑丝的孔位打入木塞，费用约 RM90 起。整套更换铰链并重新对准较贵；重型门或较重的门需要更坚固的铰链，费用可达 RM350 以上。开工前我们会先确认方案。"
   },
   "tv-fell-off-wall": {
     symptom: "电视从墙上掉落，因为安装不牢固。",
@@ -2731,7 +2659,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "使用门底挡条，避免把门底削得过多",
       "给门底边缘刷漆或封边以减缓吸潮"
     ],
-    costDetail: "刨门和调整铰链是较便宜的方案（约 RM80 起）。较重的门、智能锁重新对位或防火门维修费用更高。我们会检查后确认是刨门还是仅调整铰链与锁扣板。",
+    costDetail: "刨门和调整铰链是较便宜的方案（约 RM80 起）。较重的门、门框校正或较重门扇维修费用更高。我们会检查后确认是刨门还是仅调整铰链与锁扣板。",
   },
   "sliding-window-stuck": {
     symptom: "推拉窗卡住或难以移动。",
@@ -2756,30 +2684,6 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "一出现异响就更换滑轮"
     ],
     costDetail: "多数上门是简单的滑轮或轨道维修（RM90–RM420），但若窗框已变形，或需拆下玻璃才能更换滑轮，价格会上调。我们会在查看窗户和滑轮型号后确认具体价格。",
-  },
-  "smart-lock-not-working": {
-    symptom: "智能锁不工作、电池快速耗尽或无法上锁。",
-    causes: ["电池电量低", "蓝牙/WiFi 连接弱", "软件需要更新", "锁具损坏"],
-    solutions: ["更换电池", "检查网络连接", "更新软件", "重置或更换锁具"],
-    whenToCall: ["锁完全不工作", "电池在不到 1 个月内耗尽", "雨后出现问题"],
-    localFaq: {
-      q: "智能锁电池通常能使用多久？",
-      a: "电池通常可使用 6–12 个月，具体取决于使用频率和品牌。"
-    },
-    overview: "智能锁停止响应可能让您被锁在门外，更糟的是门在您不知情时未上锁。大多数故障来自电池、电机或配对问题，但电池耗电过快的锁通常安装不正，每次开合都与锁舌摩擦。",
-    diyChecks: [
-      "更换新电池并检查电池触点",
-      "确认 App 和门锁固件为最新版本",
-      "开门状态下检查锁舌能否自由伸缩",
-      "若锁舌上锁时刮擦，重新调整锁扣板"
-    ],
-    prevention: [
-      "使用优质碱性或锂电池并按周期更换",
-      "保留实体钥匙或备用密码作为应急方案",
-      "润滑锁舌并保持锁扣板对位",
-      "电机运转时不要强行扳动手柄"
-    ],
-    costDetail: "更换电池和重新配对是较便宜的方案（约 RM150 起）。电机模块故障或整锁更换会升至 RM680 或更高，视品牌和型号而定。更换前我们会先报零件价格。",
   },
   "shower-screen-leaking": {
     symptom: "淋浴屏风底部或侧面漏水。",
@@ -3373,54 +3277,6 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "重物放低层并保持平衡，避免柜体变形"
     ],
     costDetail: "轨道清洁和重新调整约 RM180 起。更换滑轮每扇门 RM250–RM450；平开门换铰链重挂费用相近。如果板材已膨胀或开裂，更换可能比维修更划算——我们先检查门的状态再报价。"
-  },
-  "digital-smart-lock-installation": {
-    symptom: "智能锁不工作、电池快速耗尽、WiFi/蓝牙不稳定或无法上锁/开锁。",
-    causes: ["电池弱或耗尽", "WiFi/蓝牙连接弱", "软件需要更新", "门上安装不正确"],
-    solutions: ["更换新电池", "检查并加强网络连接", "通过制造商应用更新固件", "重新安装并校准锁"],
-    whenToCall: ["锁完全不工作", "电池不到 1 个月耗尽", "锁无法正确识别指纹/卡"],
-    localFaq: {
-      q: "智能锁在马来西亚安全吗？",
-      a: "是的，家用级智能锁（Yale、Samsung、Xiaomi、Philips）日常使用安全。确保选择适合您门厚度的型号。"
-    },
-    overview: "智能锁的安全程度取决于安装质量。锁本身——三星、耶鲁、凯迪仕或其他——出厂都没问题；决定它能否真正守住门的是前期工艺：锁体开槽是否精准、反锁旋钮对位是否正确、电池仓是否便于更换、以及指纹/卡片/密码/APP/应急钥匙每种模式是否真正测试过。金属门或防火门更难，因为要在钢板上开槽；短租或出租房的门若装得不合格，意味着客人被锁门外和 JMB 或租客纠纷。我们接到的\"智能锁不工作\"报修，大多能追溯到安装取巧，而非硬件本身。",
-    diyChecks: [
-      "购买或约装前测量门厚（常见 35–55 毫米）与斜边——规格书必须与门匹配",
-      "检查现有锁孔：旧机械锁锁体尺寸与智能锁不同时，门需要重新开槽",
-      "金属或防火门务必确认锁体适用于该材质——木门锁体在钢板上切不好也装不牢",
-      "短租或民宿门先确定需要哪些门禁码与自助入住功能，再定安装日",
-    ],
-    prevention: [
-      "应急钥匙交给物业外的可信人保管，不要放在门口钥匙盒",
-      "低电量警告出现前换电池——多数品牌会提前数周预警",
-      "安装后头 3 个月每月测试所有开锁方式",
-      "断电或换电池后更新固件并复查 APP 配对",
-    ],
-    costDetail: "标准木门或复合门安装 RM250–RM450/樘，含必要开槽、锁体定位、电池仓接线、APP 配对与全模式门禁码测试。金属或防火门耗时更长，约 RM450–RM550+。我们会完成手机配对、录入指纹与用户码，并交付应急钥匙与说明书。常规 45–90 分钟，金属门 90–150 分钟。"
-  },
-  "locked-out-of-house": {
-    symptom: "因钥匙丢失、断在锁孔内或锁损坏而无法进入房屋。",
-    causes: ["钥匙丢失或被盗", "钥匙断在锁芯内", "锁机构损坏", "门自动锁上但没带钥匙"],
-    solutions: ["联系持证锁匠", "使用无损开锁技术（如可能）", "必要时更换锁芯", "进入后安装新锁"],
-    whenToCall: ["钥匙完全丢失", "钥匙断在锁孔内", "attempted break-in 后锁损坏"],
-    localFaq: {
-      q: "紧急叫锁匠多少钱？",
-      a: "房屋通常 RM 150 至 RM 350。价格因时间（夜间/周末更贵）和锁类型而异。"
-    },
-    overview: "被锁在门外是少数真正的家庭紧急情况之一——可能让孩子或宠物无人看管，或让你深夜流落门外。多数情况下锁本身没有坏，问题只是进不了门。有经验的锁匠会用无损方式打开标准锁芯，只有遇到高安保锁、卡死或已损坏的锁才会钻孔或拆锁芯。",
-    diyChecks: [
-      "检查可能没锁的窗户和侧门——但切勿攀爬阳台进屋",
-      "联系可能持有备用钥匙的家人或邻居",
-      "如果使用智能锁，尝试备用钥匙、密码或对外接线用充电宝临时供电",
-      "先打电话再动手撬——弄坏锁和门比叫锁匠更贵"
-    ],
-    prevention: [
-      "备用钥匙放在信任的邻居处，而不是门垫下",
-      "安装钥匙保险箱，或为智能锁设置家人备用密码",
-      "磨损的钥匙及时更换，避免断在锁芯里",
-      "提前保存锁匠电话，别等需要时再找"
-    ],
-    costDetail: "白天标准开锁（无损）RM180–RM380。夜间（晚上 10 点至早上 6 点）和周末更贵，可达 RM550+；更换锁芯或因锁损坏而钻孔另计配件费。我们会在到场前确认价格，开工前说明开锁方式。"
   },
   "downlight-flickering": {
     symptom: "筒灯闪烁、反复亮灭或亮度不足。",

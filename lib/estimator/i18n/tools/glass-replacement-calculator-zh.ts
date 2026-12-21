@@ -1,9 +1,9 @@
 import type { MessageDictionary } from "../../../i18n";
 export const glassReplacementCalculatorZhDict: MessageDictionary = {
   "meta": {
-    "name": "玻璃更换计算器",
-    "resultLabel": "预估费用",
-    "service": "玻璃更换计算器"
+    "name": "玻璃更换报价申请",
+    "resultLabel": "需要报价",
+    "service": "玻璃更换"
   },
   "steps": {
     "dimensions": {
@@ -270,5 +270,17 @@ export const glassReplacementCalculatorZhDict: MessageDictionary = {
     "generic": "可能相关问题",
     "inspectionTitle": "建议现场检查",
     "inspectionDetail": "建议现场检查。"
-  }
+  },
+  "quoteOnly": {
+    "fields": { "thickness": "厚度", "glassType": "玻璃类型" },
+    "reason": "请通过 WhatsApp 发送玻璃尺寸和照片。我们会审核玻璃类型、厚度、窗框状况及施工条件后确认报价。",
+    "pending": "等待报价审核"
+  },
+  "glassTypes": {
+    "clear": { "label": "透明玻璃" },
+    "tinted": { "label": "茶色玻璃" },
+    "frosted": { "label": "磨砂玻璃" },
+    "tempered": { "label": "钢化玻璃" },
+    "unknown": { "label": "不确定" }
+  },
 };

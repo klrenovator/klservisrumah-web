@@ -155,16 +155,9 @@
     {
       "slug": "window-repair",
       "title": "Window Repair & Glass Replacement",
-      "startPrice": "RM 280",
+      "startPrice": "RM 450",
       "warranty": "12-Month Hardware & Seal Warranty",
       "path": "/services/window-repair"
-    },
-    {
-      "slug": "locksmith",
-      "title": "Locksmith & Smart Lock Services",
-      "startPrice": "RM 420",
-      "warranty": "12-Month Lock Installation & Hardware Warranty",
-      "path": "/services/locksmith"
     },
     {
       "slug": "glass-aluminium",
@@ -464,7 +457,7 @@
     },
     {
       "slug": "glass-replacement-calculator",
-      "heading": "Glass Replacement Calculator",
+      "heading": "Glass Replacement Quote Request",
       "urls": {
         "en": "/tools/glass-replacement-calculator",
         "ms": "/ms/alatan/ganti-kaca",
@@ -617,12 +610,12 @@
     }
   ],
   "counts": {
-    "services": 29,
-    "subServices": 222,
+    "services": 28,
+    "subServices": 217,
     "areaPages": 37,
-    "problemPages": 86,
-    "blogPosts": 216,
-    "indexablePages": 4114
+    "problemPages": 83,
+    "blogPosts": 206,
+    "indexablePages": 3987
   },
   "pricingPrinciple": "fair, itemised pricing confirmed in writing before work begins",
   "hours": "Mon–Sun · 9:00 AM – 6:00 PM (Everyday Open)",

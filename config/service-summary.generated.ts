@@ -1679,7 +1679,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "title": "Door Repair & Installation",
     "startPrice": "RM 680",
     "icon": "door-open",
-    "tagline": "Solid timber, engineered, fire-rated, and laminate doors — supply, install, plane, hinge, and lock fitting. From RM 680.",
+    "tagline": "Solid timber, engineered, and laminate doors — supply, install, plane, hinge, and lock fitting. From RM 680.",
     "subServices": [
       {
         "name": "Solid Timber Door Installation"
@@ -1689,9 +1689,6 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       {
         "name": "Door Planing & Adjustment"
-      },
-      {
-        "name": "Fire-Rated Door Installation"
       },
       {
         "name": "Door Replacement"
@@ -1716,7 +1713,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Pembaikan & Pemasangan Pintu",
-        "tagline": "Pintu kayu pepejal, engineered, tahan api dan laminate — bekalan, pemasangan, ketam, engsel dan pemasangan kunci. Dari RM 680.",
+        "tagline": "Pintu kayu pepejal, engineered dan laminate — bekalan, pemasangan, ketam, engsel dan pemasangan kunci. Dari RM 680.",
         "subServices": [
           {
             "name": "Pemasangan Pintu Kayu Pepejal"
@@ -1726,9 +1723,6 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
           },
           {
             "name": "Ketam & Pelarasan Pintu"
-          },
-          {
-            "name": "Pemasangan Pintu Tahan Api"
           },
           {
             "name": "Penggantian Pintu"
@@ -1753,7 +1747,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "门维修与安装",
-        "tagline": "实木、工程木、防火与防火板门——供应、安装、刨修、铰链与锁具安装。从 RM 680 起。",
+        "tagline": "实木、工程木与防火板门——供应、安装、刨修、铰链与锁具安装。从 RM 680 起。",
         "subServices": [
           {
             "name": "实木门安装"
@@ -1763,9 +1757,6 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
           },
           {
             "name": "门刨修与调校"
-          },
-          {
-            "name": "防火门安装"
           },
           {
             "name": "门扇更换"
@@ -1793,9 +1784,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "window-repair": {
     "slug": "window-repair",
     "title": "Window Repair & Glass Replacement",
-    "startPrice": "RM 280",
+    "startPrice": "RM 450",
     "icon": "square-stack",
-    "tagline": "Casement, sliding, top-hung, awning windows — glass replacement, seal repair, handle replacement, and alignment. From RM 280.",
+    "tagline": "Casement, sliding, top-hung, awning windows — glass replacement, seal repair, handle replacement, and alignment. From RM 450.",
     "subServices": [
       {
         "name": "Glass Replacement"
@@ -1832,7 +1823,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
     "i18n": {
       "ms": {
         "title": "Pembaikan Tingkap & Penggantian Kaca",
-        "tagline": "Tingkap casement, gelangsar, top-hung, awning — penggantian kaca, pembaikan pengedap, penggantian pemegang dan penjajaran. Dari RM 280.",
+        "tagline": "Tingkap casement, gelangsar, top-hung, awning — penggantian kaca, pembaikan pengedap, penggantian pemegang dan penjajaran. Dari RM 450.",
         "subServices": [
           {
             "name": "Penggantian Kaca"
@@ -1869,7 +1860,7 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
       },
       "zh": {
         "title": "窗户维修与玻璃更换",
-        "tagline": "平开窗、推拉窗、上悬窗、外开下悬窗——玻璃更换、密封条维修、执手更换与调校。从 RM 280 起。",
+        "tagline": "平开窗、推拉窗、上悬窗、外开下悬窗——玻璃更换、密封条维修、执手更换与调校。从 RM 450 起。",
         "subServices": [
           {
             "name": "玻璃更换"
@@ -1903,68 +1894,6 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
           }
         ],
         "warranty": "12 个月五金与密封保修"
-      }
-    }
-  },
-  "locksmith": {
-    "slug": "locksmith",
-    "title": "Locksmith & Smart Lock Services",
-    "startPrice": "RM 420",
-    "icon": "key",
-    "tagline": "Digital smart locks, key cutting, lock replacement, door reinforcement, and emergency lockout service. From RM 420.",
-    "subServices": [
-      {
-        "name": "Smart Lock Installation"
-      },
-      {
-        "name": "Mortice / Deadbolt Lock Replacement"
-      },
-      {
-        "name": "Key Cutting & Re-Keying"
-      },
-      {
-        "name": "Emergency Lockout (Landed House)"
-      }
-    ],
-    "warranty": "12-Month Lock Installation & Hardware Warranty",
-    "i18n": {
-      "ms": {
-        "title": "Perkhidmatan Tukang Kunci & Kunci Pintar",
-        "tagline": "Kunci pintar digital, pemotongan kunci, penggantian kunci, pengukuhan pintu dan perkhidmatan kecemasan terkunci. Dari RM 420.",
-        "subServices": [
-          {
-            "name": "Pemasangan Kunci Pintar"
-          },
-          {
-            "name": "Penggantian Kunci Mortice / Deadbolt"
-          },
-          {
-            "name": "Pemotongan Kunci & Re-Key"
-          },
-          {
-            "name": "Kecemasan Terkunci (Rumah Landed)"
-          }
-        ],
-        "warranty": "Jaminan Pemasangan Kunci & Perkakasan 12 Bulan"
-      },
-      "zh": {
-        "title": "锁匠与智能锁服务",
-        "tagline": "数字智能锁、配钥匙、换锁、门体加固与紧急开锁服务。从 RM 420 起。",
-        "subServices": [
-          {
-            "name": "智能锁安装"
-          },
-          {
-            "name": "执手锁 / 呆锁更换"
-          },
-          {
-            "name": "配钥匙与换锁芯"
-          },
-          {
-            "name": "紧急开锁（有地住宅）"
-          }
-        ],
-        "warranty": "12 个月锁具安装与五金保修"
       }
     }
   },

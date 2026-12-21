@@ -1,30 +1,23 @@
-import { RATES, clamp, roundMoney, withinBand } from "../pricing";
 import type { Answers, EstimateResult, EstimatorSpec } from "../types";
 import { num, type Translator } from "./shared";
 
-function durationLabel(t: Translator, price: number): string {
-  if (price < 500) return t("durations.halfDay");
-  if (price < 1500) return t("durations.oneDay");
-  if (price < 4000) return t("durations.twoDays");
-  return t("durations.threeToFive");
-}
-
+/**
+ * Glass replacement is quote-only: dimensions help the team assess the pane,
+ * but glass type, thickness, frame condition and access prevent a reliable
+ * customer-facing price from being calculated without review.
+ */
 export function buildGlassReplacementCalculatorSpec(t: Translator): EstimatorSpec {
-  const unit: string = "sqft";
-  const rate = 45;
   return {
     slug: "glass-replacement-calculator",
     name: t("meta.name"),
-    serviceSlug: "glass-aluminium",
+    serviceSlug: "window-repair",
     defaults: {
-      area: 120,
       length: 12,
       width: 10,
-      quantity: 1,
-      material: "standard",
-      condition: "good",
-      access: "easy",
-      urgency: "standard"
+      thickness: 5,
+      glassType: "clear",
+      condition: "damaged",
+      access: "easy"
     },
     steps: [
       {
@@ -33,91 +26,78 @@ export function buildGlassReplacementCalculatorSpec(t: Translator): EstimatorSpe
         subtitle: t("steps.size.subtitle"),
         icon: "📐",
         fields: [
-          ...(unit === "sqft" ? [
-            { id: "length", kind: "number" as const, label: t("fields.length.label"), min: 1, max: 500, defaultValue: 12, suffix: "ft" },
-            { id: "width", kind: "number" as const, label: t("fields.width.label"), min: 1, max: 500, defaultValue: 10, suffix: "ft" }
-          ] : [
-            { id: "quantity", kind: "slider" as const, label: t("fields.quantity.label"), min: 1, max: 100, step: 1, defaultValue: 1, format: (v:number)=> `${v} ${unit}` }
-          ])
+          { id: "length", kind: "number", label: t("fields.length.label"), min: 1, max: 500, defaultValue: 12, suffix: "ft" },
+          { id: "width", kind: "number", label: t("fields.width.label"), min: 1, max: 500, defaultValue: 10, suffix: "ft" },
+          { id: "thickness", kind: "number", label: t("quoteOnly.fields.thickness"), min: 1, max: 100, defaultValue: 5, suffix: "mm" },
+          {
+            id: "glassType",
+            kind: "select",
+            label: t("quoteOnly.fields.glassType"),
+            choices: [
+              { value: "clear", label: t("glassTypes.clear.label") },
+              { value: "tinted", label: t("glassTypes.tinted.label") },
+              { value: "frosted", label: t("glassTypes.frosted.label") },
+              { value: "tempered", label: t("glassTypes.tempered.label") },
+              { value: "unknown", label: t("glassTypes.unknown.label") }
+            ]
+          }
         ]
       },
       {
-        id: "options",
-        title: t("steps.options.title"),
-        subtitle: t("steps.options.subtitle"),
-        icon: "🎚️",
+        id: "condition",
+        title: t("steps.condition.title"),
+        subtitle: t("steps.condition.subtitle"),
+        icon: "🔎",
         fields: [
-          { id: "material", kind: "cards", label: t("fields.material.label"), choices: [
-            { value: "economy", label: t("materials.economy.label"), hint: t("materials.economy.hint") },
-            { value: "standard", label: t("materials.standard.label"), hint: t("materials.standard.hint"), popular: true },
-            { value: "premium", label: t("materials.premium.label"), hint: t("materials.premium.hint") }
-          ]},
-          { id: "condition", kind: "select", label: t("fields.condition.label"), choices: [
-            { value: "good", label: t("conditions.good.label") },
-            { value: "worn", label: t("conditions.worn.label") },
-            { value: "damaged", label: t("conditions.damaged.label") }
-          ]}
-        ]
-      },
-      {
-        id: "access",
-        advanced: true,
-        title: t("steps.access.title"),
-        subtitle: t("steps.access.subtitle"),
-        icon: "🪜",
-        fields: [
-          { id: "access", kind: "select", label: t("fields.access.label"), choices: [
-            { value: "easy", label: t("access.easy.label") },
-            { value: "difficult", label: t("access.difficult.label") }
-          ]},
-          { id: "urgency", kind: "cards", label: t("fields.urgency.label"), choices: [
-            { value: "standard", label: t("urgency.standard.label"), popular: true },
-            { value: "urgent", label: t("urgency.urgent.label") }
-          ]}
+          {
+            id: "condition",
+            kind: "select",
+            label: t("fields.condition.label"),
+            choices: [
+              { value: "good", label: t("conditions.good.label") },
+              { value: "worn", label: t("conditions.worn.label") },
+              { value: "damaged", label: t("conditions.damaged.label") }
+            ]
+          },
+          {
+            id: "access",
+            kind: "select",
+            label: t("fields.access.label"),
+            choices: [
+              { value: "easy", label: t("access.easy.label") },
+              { value: "difficult", label: t("access.difficult.label") }
+            ]
+          }
         ]
       }
     ],
-    compute: (answers) => {
-      const L = num(answers.length, 12);
-      const W = num(answers.width, 10);
-      const qty = unit === "sqft" ? L * W : num(answers.quantity, 1);
-      const mat = String(answers.material ?? "standard");
-      const matMult: Record<string, number> = { economy: 0.85, standard: 1, premium: 1.35 };
-      const cond = String(answers.condition ?? "good");
-      const condMult: Record<string, number> = { good: 1, worn: 1.15, damaged: 1.32 };
-      const access = String(answers.access ?? "easy");
-      const accessMult = access === "difficult" ? 1.2 : 1;
-      const urgency = String(answers.urgency ?? "standard");
-      const urgencyMult = urgency === "urgent" ? 1.15 : 1;
-      const base = qty * rate;
-      const total = base * (matMult[mat] ?? 1) * (condMult[cond] ?? 1) * accessMult * urgencyMult;
-      const price = roundMoney(total);
-      const low = roundMoney(price * 0.85);
-      const high = roundMoney(price * 1.25);
-      const materials = roundMoney(price * 0.38);
-      const labour = price - materials;
-      const breakdown = [
-        { label: t("breakdown.qty"), value: unit === "sqft" ? `${L}×${W} ft = ${qty} ${unit}` : `${qty} ${unit}`, note: `${rate} per ${unit}` },
-        { label: t("breakdown.material"), value: t(`materials.${mat}.label`), note: `${((matMult[mat]??1)*100-100).toFixed(0)}%` },
-        { label: t("breakdown.totalArea"), value: `${qty} ${unit}`, note: t("breakdown.estimated") }
-      ];
+    compute: (answers: Answers): EstimateResult => {
+      const length = num(answers.length, 12);
+      const width = num(answers.width, 10);
+      const thickness = num(answers.thickness, 5);
       return {
-        price,
-        low,
-        high,
-        labour,
-        materials,
-        duration: durationLabel(t, price),
+        price: 0,
+        low: 0,
+        high: 0,
+        labour: 0,
+        materials: 0,
+        duration: t("quoteOnly.pending"),
         recommendedService: t("meta.service"),
         packageName: t("packages.standard"),
-        serviceHref: "/services/glass-aluminium",
-        breakdown,
+        serviceHref: "/services/window-repair",
+        quoteOnly: true,
+        quoteOnlyReason: t("quoteOnly.reason"),
+        breakdown: [
+          { label: t("breakdown.dimensions"), value: `${length} × ${width} ft`, note: `${length * width} sq ft (measurement only)` },
+          { label: t("quoteOnly.fields.thickness"), value: `${thickness} mm`, note: t(`glassTypes.${String(answers.glassType ?? "unknown")}.label`) },
+          { label: t("fields.condition.label"), value: t(`conditions.${String(answers.condition ?? "damaged")}.label`), note: t(`access.${String(answers.access ?? "easy")}.label`) }
+        ],
         addOns: [],
         related: [
-          { label: t("related.service.label"), href: "/services/glass-aluminium", desc: t("related.service.desc") },
+          { label: t("related.service.label"), href: "/services/window-repair", desc: t("related.service.desc") },
           { label: t("related.allTools.label"), href: "/tools", desc: t("related.allTools.desc") }
         ],
-        assumptions: [t("assumptions.measured")],
+        assumptions: [t("quoteOnly.reason")],
         articles: []
       };
     }

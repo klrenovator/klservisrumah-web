@@ -261,14 +261,20 @@ function validate(spec: EstimatorSpec, answers: Answers, label: string): Estimat
   const result = spec.compute(answers);
   const tag = `[${spec.slug}] ${label}`;
 
-  assert(Number.isFinite(result.price) && result.price > 0, `${tag}: price must be positive and finite (got ${result.price})`);
-  assert(result.low <= result.price, `${tag}: low (${result.low}) must not exceed price (${result.price})`);
-  assert(result.high >= result.price, `${tag}: high (${result.high}) must not be below price (${result.price})`);
-  assert(result.low > 0, `${tag}: low must be positive (got ${result.low})`);
-  assert(
-    result.labour + result.materials === result.price,
-    `${tag}: labour (${result.labour}) + materials (${result.materials}) must equal price (${result.price})`
-  );
+  if (result.quoteOnly && spec.slug === "glass-replacement-calculator") {
+    assert(result.price === 0 && result.low === 0 && result.high === 0, `${tag}: glass quote-only result must not expose a numeric price`);
+    assert(result.labour === 0 && result.materials === 0, `${tag}: glass quote-only result must not expose priced labour or materials`);
+    assert(Boolean(result.quoteOnlyReason?.trim()), `${tag}: glass quote-only result needs a clear explanation`);
+  } else {
+    assert(Number.isFinite(result.price) && result.price > 0, `${tag}: price must be positive and finite (got ${result.price})`);
+    assert(result.low <= result.price, `${tag}: low (${result.low}) must not exceed price (${result.price})`);
+    assert(result.high >= result.price, `${tag}: high (${result.high}) must not be below price (${result.price})`);
+    assert(result.low > 0, `${tag}: low must be positive (got ${result.low})`);
+    assert(
+      result.labour + result.materials === result.price,
+      `${tag}: labour (${result.labour}) + materials (${result.materials}) must equal price (${result.price})`
+    );
+  }
   assert(result.labour >= 0 && result.materials >= 0, `${tag}: labour and materials must be non-negative`);
   assert(Boolean(result.duration?.trim()), `${tag}: duration must be populated`);
   assert(Boolean(result.recommendedService?.trim()), `${tag}: recommendedService must be populated`);
@@ -1226,6 +1232,24 @@ for (const tool of toolI18n) {
     }
   }
   console.log(`  ✓ ${tool.slug} — ${enKeys.length} keys × 3 locales, ${tool.samples.length} parity combos`);
+}
+
+// Explicit regression guards for the confirmed window minimum and quote-only glass flow.
+{
+  const windowSpec = buildWindowReplacementEstimatorSpec(createStaticTranslator(windowReplacementEstimatorEnDict));
+  for (const answers of [
+    { ...windowSpec.defaults, length: 1, width: 1, material: "economy", condition: "good", access: "easy", urgency: "standard" },
+    { ...windowSpec.defaults, length: 2, width: 2, material: "standard", condition: "good", access: "easy", urgency: "standard" },
+    { ...windowSpec.defaults, length: 10, width: 12, material: "premium", condition: "damaged", access: "difficult", urgency: "urgent" }
+  ]) {
+    const result = windowSpec.compute(answers);
+    assert(result.price >= 450 && result.low >= 450, `window replacement must keep price and lower range at or above RM 450 (got ${result.price}/${result.low})`);
+  }
+  const glassSpec = buildGlassReplacementCalculatorSpec(createStaticTranslator(glassReplacementCalculatorEnDict));
+  const glassResult = glassSpec.compute({ ...glassSpec.defaults, length: 3, width: 4, glassType: "tempered", thickness: 10, access: "difficult" });
+  assert(glassResult.quoteOnly === true, "glass replacement must always be quote-only");
+  assert(glassResult.price === 0 && glassResult.low === 0 && glassResult.high === 0, "glass quote-only flow must not expose an estimated price or range");
+  assert(glassResult.breakdown.some((row) => row.value.includes("3 × 4")), "glass quote request should retain pane measurements");
 }
 
 /* ── Chrome sync: standalone deep-tool chrome modules vs messages/*.json ── */

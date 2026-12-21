@@ -91,9 +91,11 @@ export function buildWindowReplacementEstimatorSpec(t: Translator): EstimatorSpe
       const urgencyMult = urgency === "urgent" ? 1.15 : 1;
       const base = qty * rate;
       const total = base * (matMult[mat] ?? 1) * (condMult[cond] ?? 1) * accessMult * urgencyMult;
-      const price = roundMoney(total);
-      const low = roundMoney(price * 0.85);
-      const high = roundMoney(price * 1.25);
+      // Published service starting price is RM 450. Keep both the displayed
+      // estimate and its lower bound at or above that minimum for every input.
+      const price = Math.max(450, roundMoney(total));
+      const low = Math.max(450, roundMoney(price * 0.85));
+      const high = Math.max(low, roundMoney(price * 1.25));
       const materials = roundMoney(price * 0.38);
       const labour = price - materials;
       const breakdown = [

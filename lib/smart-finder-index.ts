@@ -375,22 +375,6 @@ export const SMART_SERVICE_TAXONOMY: Record<string, ServiceTaxonomyEntry> = {
       zh: ["6毫米/8毫米SIRIM安全认证防爆钢化玻璃", "1.2毫米足厚全静电粉末喷涂抗压铝合金墙型材", "汽车级三元乙丙密封防水耐老化胶条"]
     }
   },
-  locksmith: {
-    serviceSlug: "locksmith",
-    category: "security",
-    priceType: "Starting From",
-    calculatorSlugs: ["door-installation-cost"],
-    synonyms: {
-      en: ["locksmith", "smart lock installation", "digital lock install", "door lock repair", "emergency unlock", "deadbolt installation", "key cylinder change"],
-      ms: ["tukang kunci", "pasang smart lock", "pasang kunci digital", "baiki kunci pintu", "buka pintu terkunci", "tukar silinder kunci"],
-      zh: ["开锁匠", "安装智能指纹锁", "密码锁安装", "换门锁芯", "紧急上门开锁", "防盗锁安装", "电子智能门锁系统"]
-    },
-    materials: {
-      en: ["Mortise Smart Locks (Fingerprint/PIN/RFID/App)", "Heavy-Duty Stainless Steel Lock Bodies", "Anti-Drill Brass Lock Cylinders"],
-      ms: ["Kunci Pintar Mortise (Cap Jari/PIN/RFID/App)", "Badan Kunci Keluli Tahan Karat Tugas Berat", "Silinder Kunci Kuningan Anti-Gerudi"],
-      zh: ["C级锁芯智能感应插芯锁(指纹/密码/刷卡/APP联动)", "超纯304全精铸不锈钢防暴力防撬锁体", "纯铜纯钢防打孔抗磁扰备用锁芯"]
-    }
-  },
   "glass-aluminium": {
     serviceSlug: "glass-aluminium",
     category: "doors-windows",

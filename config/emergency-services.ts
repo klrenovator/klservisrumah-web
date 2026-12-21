@@ -437,131 +437,6 @@ export const EMERGENCY_SERVICES: Record<string, LocalizedEmergencyContent> = {
   },
 
   // ── locksmith ──────────────────────────────────────────────────────────
-  locksmith: {
-    en: {
-      emergencies: [
-        "Locked out with a child, elderly person, or pet inside",
-        "A key snapped off inside the lock, leaving the door unusable",
-        "A door that will not lock after a break-in or forced entry",
-        "A smart lock that is dead or jammed with the door shut",
-        "Lost keys with the home unsecured overnight",
-      ],
-      immediateSteps: [
-        "Do not force the lock — a snapped key or damaged cylinder makes it worse",
-        "If someone is locked inside, stay calm and talk to them through the door",
-        "Check for a safe alternative entry, but never climb to a high window",
-        "Keep proof of address (IC, utility bill, or rental agreement) ready for verification",
-      ],
-      whenToCall: [
-        "You are locked out and cannot secure or enter the property",
-        "A key has snapped in the lock or the cylinder is damaged",
-        "The door will not lock and the property cannot be left unsecured",
-        "A smart lock is unresponsive, jammed, or giving low-battery lockout",
-      ],
-      costNote:
-        "Locksmith call-outs are priced on time of day, the lock type, and whether the cylinder or handle needs replacing. Proof of ownership or tenancy is verified before we open or re-key any door — no exceptions.",
-      faqs: [
-        {
-          q: "How do you verify it is really my house?",
-          a: "We ask for proof of ownership or tenancy — an IC with the matching address, a utility bill, or a rental agreement. This is required before we open or re-key any door.",
-        },
-        {
-          q: "Can you open a smart lock that has run out of battery?",
-          a: "Most smart locks have an emergency power or key bypass. If not, we can open the lock with minimal damage and then repair or replace it.",
-        },
-        {
-          q: "Will opening the door damage my lock?",
-          a: "We use non-destructive techniques first. Some locks must be drilled, but we always confirm with you and price the replacement before doing so.",
-        },
-        {
-          q: "Do you re-key after a break-in?",
-          a: "Yes. Re-keying or replacing the cylinder after forced entry is the standard way to make the property secure again, and we can do it in the same visit.",
-        },
-      ],
-    },
-    ms: {
-      emergencies: [
-        "Terkunci di luar dengan anak, warga emas atau haiwan peliharaan di dalam",
-        "Kunci patah di dalam mangga, menjadikan pintu tidak boleh digunakan",
-        "Pintu tidak boleh dikunci selepas pecah masuk atau masuk paksa",
-        "Kunci pintar mati atau tersekat ketika pintu tertutup",
-        "Kunci hilang dan rumah tidak selamat semalaman",
-      ],
-      immediateSteps: [
-        "Jangan paksa mangga — kunci patah atau silinder rosak akan memburukkan keadaan",
-        "Jika ada orang terkunci di dalam, bertenang dan bercakap dengan mereka melalui pintu",
-        "Periksa laluan masuk alternatif yang selamat, tetapi jangan panjat tingkap tinggi",
-        "Sediakan bukti alamat (IC, bil utiliti atau perjanjian sewa) untuk pengesahan",
-      ],
-      whenToCall: [
-        "Anda terkunci di luar dan tidak dapat masuk atau mengunci hartanah",
-        "Kunci patah dalam mangga atau silinder rosak",
-        "Pintu tidak boleh dikunci dan hartanah tidak boleh dibiarkan tidak selamat",
-        "Kunci pintar tidak bertindak balas, tersekat atau terkunci kerana bateri lemah",
-      ],
-      costNote:
-        "Call-out tukang kunci dicaj ikut masa hari, jenis kunci dan sama ada silinder atau pemegang perlu diganti. Bukti pemilikan atau penyewaan disahkan sebelum kami buka atau re-key mana-mana pintu — tiada pengecualian.",
-      faqs: [
-        {
-          q: "Bagaimana anda sahkan ia memang rumah saya?",
-          a: "Kami minta bukti pemilikan atau penyewaan — IC dengan alamat yang sepadan, bil utiliti atau perjanjian sewa. Ini wajib sebelum kami buka atau re-key mana-mana pintu.",
-        },
-        {
-          q: "Bolehkah anda buka kunci pintar yang kehabisan bateri?",
-          a: "Kebanyakan kunci pintar ada bekalan kecemasan atau pintasan kunci. Jika tiada, kami boleh buka dengan kerosakan minimum kemudian baiki atau ganti.",
-        },
-        {
-          q: "Adakah membuka pintu akan merosakkan kunci saya?",
-          a: "Kami guna teknik tanpa musnah dahulu. Sesetengah kunci perlu digerudi, tetapi kami sentiasa sahkan dengan anda dan tetapkan harga penggantian sebelum berbuat demikian.",
-        },
-        {
-          q: "Adakah anda re-key selepas pecah masuk?",
-          a: "Ya. Re-key atau ganti silinder selepas masuk paksa ialah cara standard untuk menjadikan hartanah selamat semula, dan kami boleh lakukannya dalam lawatan yang sama.",
-        },
-      ],
-    },
-    zh: {
-      emergencies: [
-        "被锁在门外，而屋内还有小孩、老人或宠物",
-        "钥匙断在锁芯里，门无法使用",
-        "遭入室或强行进入后，门无法上锁",
-        "门关着时智能锁没电或卡死",
-        "钥匙丢失，房屋整夜无法上锁",
-      ],
-      immediateSteps: [
-        "不要强行开锁——钥匙断裂或锁芯损坏会让情况更糟",
-        "若有人被锁在屋内，保持冷静并隔着门与其沟通",
-        "检查安全的替代入口，但切勿攀爬高处的窗户",
-        "准备好地址证明（身份证、水电账单或租约）以便核实",
-      ],
-      whenToCall: [
-        "被锁在门外，无法进入或锁好房屋",
-        "钥匙断在锁里或锁芯损坏",
-        "门无法上锁，房屋不能无人看管",
-        "智能锁无反应、卡死或因低电量锁死",
-      ],
-      costNote:
-        "开锁上门服务按时段、锁的类型以及是否需要更换锁芯或把手计费。开锁或换锁前我们会核实产权或租住证明——无一例外。",
-      faqs: [
-        {
-          q: "你们如何核实这是我的房子？",
-          a: "我们会要求提供产权或租住证明——地址相符的身份证、水电账单或租约。开锁或换锁前必须核实。",
-        },
-        {
-          q: "智能锁没电了，你们能打开吗？",
-          a: "大多数智能锁有应急电源或钥匙旁路。若没有，我们可尽量无损伤开锁，然后维修或更换。",
-        },
-        {
-          q: "开门会损坏我的锁吗？",
-          a: "我们优先采用无损技术。部分锁必须钻孔，但会事先与您确认并报出更换价格。",
-        },
-        {
-          q: "入室后你们能换锁芯吗？",
-          a: "可以。遭强行进入后换锁芯或更换锁体是恢复安全的常规做法，我们可在同一次上门完成。",
-        },
-      ],
-    },
-  },
 
   // ── roof-repair ────────────────────────────────────────────────────────
   "roof-repair": {
@@ -854,10 +729,6 @@ export const EMERGENCY_SERVICES: Record<string, LocalizedEmergencyContent> = {
           q: "My door was kicked in — what should I do first?",
           a: "Secure the opening, document the damage, and if it was a crime, report it to the police before repairs. We can board and re-secure the door immediately.",
         },
-        {
-          q: "Do you work with condo fire-rated doors?",
-          a: "Yes. We respect management fire-safety requirements and use approved hardware for fire-rated door sets.",
-        },
       ],
     },
     ms: {
@@ -895,10 +766,6 @@ export const EMERGENCY_SERVICES: Record<string, LocalizedEmergencyContent> = {
           q: "Pintu saya ditendang masuk — apa perlu saya buat dahulu?",
           a: "Selamatkan bukaan, dokumentasikan kerosakan, dan jika ia jenayah, laporkan kepada polis sebelum pembaikan. Kami boleh tutup dan selamatkan semula pintu dengan segera.",
         },
-        {
-          q: "Adakah anda kerja dengan pintu tahan api kondo?",
-          a: "Ya. Kami patuhi keperluan keselamatan kebakaran pengurusan dan gunakan perkakasan yang diluluskan untuk set pintu tahan api.",
-        },
       ],
     },
     zh: {
@@ -935,10 +802,6 @@ export const EMERGENCY_SERVICES: Record<string, LocalizedEmergencyContent> = {
         {
           q: "我的门被踹开了，先做什么？",
           a: "先封住开口、记录损坏情况，若涉及犯罪请先报警再维修。我们可以立即封板并重新加固房门。",
-        },
-        {
-          q: "你们处理公寓的防火门吗？",
-          a: "处理。我们会遵守管理处的消防安全要求，并使用经认可的防火门五金件。",
         },
       ],
     },

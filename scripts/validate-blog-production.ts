@@ -25,7 +25,7 @@ const unique = (values: string[], label: string) => {
   }
 };
 
-if (blogPosts.length !== 216) errors.push(`expected 216 published topics, found ${blogPosts.length}`);
+if (blogPosts.length !== 206) errors.push(`expected 206 published topics after retiring specialty articles, found ${blogPosts.length}`);
 unique(blogPosts.map((post) => post.slug), "English slug");
 unique(blogPosts.map((post) => post.title), "English title");
 for (const locale of locales) {

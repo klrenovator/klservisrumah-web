@@ -149,8 +149,65 @@ const RETIRED_EMERGENCY_REDIRECTS: Record<string, string> = Object.fromEntries(
  *
  * `scripts/bp1-consolidation-audit.ts` fails the build if any of this regresses.
  */
+const RETIRED_LOCKSMITH_SLUGS = new Set([
+  "emergency-lockout-landed-house-kl", "terkunci-kecemasan-rumah-bertanah-kl", "you-di-zhu-zhai-jin-ji-kai-suo-kl",
+  "key-cutting-lock-rekeying-kl", "pemotongan-kunci-tukar-silinder-kl", "pei-yao-shi-suo-xin-chong-pei-kl",
+  "locksmith-smart-lock-services-kl", "perkhidmatan-tukang-kunci-kunci-pintar-kl", "suo-jiang-zhi-neng-suo-fu-wu-kl",
+  "mortice-deadbolt-lock-replacement-kl", "penggantian-kunci-mortice-deadbolt-kl", "zhi-shou-suo-dai-suo-geng-huan-kl",
+  "digital-smart-lock-installation", "pemasangan-kunci-digital-pintu-sedia-ada", "jiu-men-an-zhuang-shu-ma-suo",
+  "locked-out-of-house", "terkunci-luar-rumah", "bei-suo-zai-men-wai",
+  "smart-lock-not-working", "kunci-pintar-tidak-berfungsi", "zhi-neng-suo-gu-zhang",
+  "smart-lock-installation-kl", "pemasangan-kunci-pintar-kl", "zhi-neng-suo-an-zhuang-kl",
+  "smart-lock-buying-guide-malaysia-2026"
+]);
+const FIRE_DOOR_BLOG_SLUGS = new Set([
+  "fire-rated-door-installation-kl", "pemasangan-pintu-tahan-api-kl", "fang-huo-men-an-zhuang-kl"
+]);
+const FIRE_DOOR_SUBSERVICE_SLUGS = new Set([
+  "fire-rated-door-installation", "pemasangan-pintu-tahan-api", "fang-huo-men-an-zhuang"
+]);
+
+function localizedDoorServicePath(pathname: string): string {
+  if (pathname.startsWith("/ms/")) return "/ms/services/door";
+  if (pathname.startsWith("/zh/")) return "/zh/services/door";
+  return "/services/door";
+}
+
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
+  const cleanPath = pathname.replace(/\/+$/, "") || "/";
+  const segments = cleanPath.split("/").filter(Boolean);
+  const normalizedSegments = segments.map((segment) => segment.toLowerCase());
+
+  // Retired locksmith and smart-lock pages have no equivalent active service.
+  // Return a genuine 410 rather than sending them to an unrelated page.
+  if (
+    normalizedSegments.includes("locksmith") ||
+    normalizedSegments.some((segment) => RETIRED_LOCKSMITH_SLUGS.has(segment))
+  ) {
+    return new NextResponse(null, { status: 410 });
+  }
+
+  // Fire-rated door service URLs consolidate to the active general door page;
+  // fire-door blog URLs consolidate to the equivalent general door guide.
+  const fireBlogIndex = normalizedSegments.findIndex((segment) => FIRE_DOOR_BLOG_SLUGS.has(segment));
+  if (fireBlogIndex !== -1) {
+    const target = pathname.startsWith("/ms/")
+      ? "/ms/blog/pembaikan-pemasangan-pintu-kl"
+      : pathname.startsWith("/zh/")
+        ? "/zh/bo-ke/men-wei-xiu-yu-an-zhuang-kl"
+        : "/blog/door-repair-installation-kl";
+    const targetUrl = request.nextUrl.clone();
+    targetUrl.pathname = target;
+    targetUrl.search = "";
+    return NextResponse.redirect(targetUrl, 301);
+  }
+  if (normalizedSegments.includes("door") && normalizedSegments.some((segment) => FIRE_DOOR_SUBSERVICE_SLUGS.has(segment))) {
+    const targetUrl = request.nextUrl.clone();
+    targetUrl.pathname = localizedDoorServicePath(cleanPath);
+    targetUrl.search = "";
+    return NextResponse.redirect(targetUrl, 301);
+  }
 
   // Retired programmatic duplicate → its canonical parent. Path-only target so
   // the redirect never moves a visitor between www and non-www.

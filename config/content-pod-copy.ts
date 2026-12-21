@@ -198,7 +198,7 @@ export const commercialCopy: Record<string, PodCopy> = {
     faqs: [
       { q: "Our shopfront door drops by lunchtime — fixable?", a: "Usually yes: hinge and pivot inspection, correct-rated closers and realignment; where the frame or glass hardware is worn out, replacement is quoted with the same care as the adjustment." },
       { q: "Can works happen during trading hours?", a: "Most adjustments take under an hour per door and can run between rushes; hardware swaps on main entrances are scheduled before or after trade so the front is never left open." },
-      { q: "Do you service back-of-house and fire doors?", a: "We repair and tune closers, hinges, latches and seals on service doors; certification itself stays with the accredited party, and we will tell you when that is what you actually need." },
+      { q: "Do you service back-of-house doors?", a: "We repair and tune closers, hinges, latches and seals on service doors; certification itself stays with the accredited party, and we will tell you when that is what you actually need." },
       { q: "Do you stock commercial hardware?", a: "Closers, hinges, patch fittings and common lock cases are kept or sourced fast, and the quote names the make and model that was decided at survey." }
     ]
   },
@@ -210,16 +210,6 @@ export const commercialCopy: Record<string, PodCopy> = {
       { q: "Can upper-floor windows be done safely?", a: "Yes — with planned access for the elevation involved, and the access method written into the fixed quote, not improvised on the day." },
       { q: "Do you replace fogged double glazing?", a: "Fogging means the sealed unit failed; we survey, order the matching IGU and refit with new setting blocks and perimeter seals." },
       { q: "Can works happen while we trade?", a: "Frontage works run early or late; one bay stays serviceable, and the day ends with the elevation secured and locked." }
-    ]
-  },
-  "locksmith": {
-    intro: "Offices, stockrooms and warehouses: master-key planning, cylinder changes on tenant turnover, panic-exit hardware service and after-hours lockout response.",
-    bullets: ["Master key systems per floor plan", "Cylinder swaps on lease changeover", "Exit-device and thumbturn service", "Priority lockout response"],
-    faqs: [
-      { q: "Can we key our whole floor to one master?", a: "Yes — a keyed-alike or master-keyed hierarchy is planned against your door schedule and access levels, cut and issued with a signed key register at handover." },
-      { q: "We changed tenants mid-lease — what now?", a: "Re-key or swap cylinders across shared and restricted doors the same day where stock allows, and update the key register so old keys stop opening live spaces." },
-      { q: "Do you handle shopfront digital locks?", a: "We fit and service access control that suits retail units — keypad and smart cylinders with mechanical override — and leave you admin codes you actually control." },
-      { q: "Can we control who holds keys?", a: "Key registers, restricted blanks and revocable codes are standard on commercial jobs — issued to a named custodian, not a drawer in reception." }
     ]
   },
   "glass-aluminium": {
@@ -491,7 +481,7 @@ export const residentialCopy: Record<string, PodCopy> = {
     faqs: [
       { q: "Why does my door scrape only in wet weather?", a: "Timber absorbs moisture and swells — usually at the latch edge or floor line. The fix is measured relief plus hardware that lets the door close without force, not shaving it to failure." },
       { q: "Can a swollen MDF bathroom door be saved?", a: "Sometimes — if the core is sound, edge-sealing and re-hanging works; if it's sponge now, replacement with a moisture-rated slab is the last laugh for you, not the fitter." },
-      { q: "Do you fit locks and door closers?", a: "Yes — deadbolts, digital-lock prep, closers and soft-latch strikes, with frame and rebate checks so the new hardware actually holds." },
+      { q: "Do you fit locks and door closers?", a: "Yes — deadbolts, lockset preparation, closers and soft-latch strikes, with frame and rebate checks so the new hardware actually holds." },
       { q: "Do you repair sliding patio doors too?", a: "Yes — tracks, rollers, locks and alignment, including lifted sashes and doors that stop sealing when the monsoon wind gets into them." }
     ]
   },
@@ -503,16 +493,6 @@ export const residentialCopy: Record<string, PodCopy> = {
       { q: "The glass is cracked — how fast?", a: "Same-day securing and board-up for safety; measured replacement glass fitted as soon as it's ready, with handling notes for upstairs and hard-to-reach panels." },
       { q: "Can old aluminium windows feel new?", a: "Frequently: clean tracks, new rollers, fresh seals and a locked-true sash restore most. Where frames are corroded or bent, replacement is quoted — with the reasons." },
       { q: "Is replacement glass matched to the old?", a: "Frames, tints and thickness are surveyed for a like-for-like fit — double glazing gets the matching sealed unit, not a single pane pretending." }
-    ]
-  },
-  "locksmith": {
-    intro: "Home locks, hinges and entry security: cylinder upgrades when keys outlive their owners, strike reinforcement, smart-lock prep and same-day lockout help.",
-    bullets: ["Re-key on move-in or staff changeover", "Strikes and hinges reinforced", "Smart-lock prep and fitting", "Non-destructive entry when possible"],
-    faqs: [
-      { q: "Just moved in — should I change the locks?", a: "Re-key at minimum: you don't know how many copies survived the previous occupants. A re-key costs little; an entry report at 2 a.m. costs a door." },
-      { q: "My digital lock battery died — trapped?", a: "Most units have override power or mechanical keys; we open non-destructively where possible and fit a lock with the fail-safe you actually want." },
-      { q: "Do you reinforce old door frames?", a: "Yes — longer screws, steel strike plates and hinge-side upgrades close the 'kick-it-in' gap without replacing a door that is otherwise fine." },
-      { q: "Can you help before my movers arrive?", a: "Re-keys and smart-lock fitting schedule around moving day; a quick lockout-response add-on covers the day the keys do not turn up." }
     ]
   },
   "glass-aluminium": {

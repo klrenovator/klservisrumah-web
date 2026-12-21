@@ -709,9 +709,9 @@ export const maintenanceCopy: Record<string, Batch2PodCopy> = {
   },
   "condo-maintenance-checklist": {
     intro: "A condo maintenance checklist for Malaysian high-rise living: the items specific to strata properties that JMB rules and shared systems add to your home upkeep.",
-    bullets: ["Check unit isolation valves and stopcocks", "Inspect balcony drainage and waterproofing", "Verify smoke detectors and fire-rated doors", "Review JMB maintenance schedule for shared systems"],
+    bullets: ["Check unit isolation valves and stopcocks", "Inspect balcony drainage and waterproofing", "Test smoke detectors and alarms", "Review JMB maintenance schedule for shared systems"],
     faqs: [
-      { q: "What maintenance is unique to condo living?", a: "Unit isolation valves (your emergency water shutoff), balcony drainage (your leak becomes the neighbour's ceiling), fire-rated doors (required by strata rules), and JMB-scheduled works that affect your unit's access." },
+      { q: "What maintenance is unique to condo living?", a: "Unit isolation valves (your emergency water shutoff), balcony drainage (your leak becomes the neighbour's ceiling), and JMB-scheduled works that affect your unit's access." },
       { q: "Am I responsible for pipes inside my condo walls?", a: "Generally yes — pipes within your unit's boundary are your responsibility, while risers and common-area pipes belong to the JMB. Check your strata plan for the exact boundary, because it decides who pays for leaks." },
       { q: "Should I coordinate with JMB before renovations?", a: "Always — most condos require renovation notification, working hour restrictions, lift booking and debris routing approval. Starting without JMB coordination risks fines and work stoppages." },
       { q: "How often should I check my balcony waterproofing?", a: "Every 6 months for visible cracks in the screed or tile, and annually for drainage flow — a blocked balcony drain during heavy rain can flood your living room and the unit below simultaneously." }
@@ -732,7 +732,7 @@ export const maintenanceCopy: Record<string, Batch2PodCopy> = {
     bullets: ["Full electrical safety check and RCD test", "Plumbing fixture inspection and flexible hose replacement", "Lock re-key or cylinder change for security", "Paint touch-up and deep clean for viewing-ready condition"],
     faqs: [
       { q: "What should a landlord fix between tenants?", a: "Locks (re-key or change cylinders), electrical safety (RCD test, socket condition), plumbing fixtures (taps, hoses, toilet mechanisms), paint condition and deep cleaning — these are the items that affect both safety and rental appeal." },
-      { q: "Should I change locks between tenants?", a: "Always — you do not know how many copies of the old keys exist. A re-key is affordable; a break-in report from a former key holder is not. Digital locks make this even easier with code changes." },
+      { q: "Should I change locks between tenants?", a: "Always — you do not know how many copies of the old keys exist. A re-key is affordable; a break-in report from a former key holder is not. A cylinder change or re-key ensures old keys no longer work." },
       { q: "How do I document the property condition?", a: "Photograph every room, fixture and fitting with date stamps before the new tenant moves in, and keep the photos with the tenancy agreement. This is your evidence for deposit deductions at the end of the tenancy." },
       { q: "Should I service aircons between tenants?", a: "Yes — a chemical wash and gas check between tenants ensures the new tenant inherits a functioning unit, and the service record protects you if the tenant later claims the aircon was faulty on move-in." }
     ]
