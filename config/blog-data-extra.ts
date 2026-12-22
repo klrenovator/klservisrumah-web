@@ -932,16 +932,16 @@ WhatsApp us to book — early September is the sweet spot.
   post({
     slug: "cctv-installation-buying-guide-kl",
     date: "July 17, 2026",
-    title: "CCTV Buying & Installation Guide for KL Homes",
-    excerpt: "Analog vs IP, 4-channel vs 8-channel, cloud vs local storage — here's how to specify a home CCTV system that actually works when you need it.",
+    title: "Planning CCTV for KL Homes: System Types, Compatibility & Quote Checklist",
+    excerpt: "Compare IP PoE, Analog HD and Wi-Fi CCTV, check recorder and storage compatibility, and learn which details to share for a clear itemized installation quote.",
     category: "Guide",
     coverImage: "/hero-cctv.svg",
-    metaTitle: "CCTV Installation Guide KL — Analog vs IP, Storage, Cost",
-    metaDesc: "How to plan a home CCTV system in Kuala Lumpur: camera types, channel count, storage, night vision, and cost breakdown from KL Servis Rumah.",
+    metaTitle: "CCTV Planning Guide KL: Types, Compatibility & Quote Details",
+    metaDesc: "Compare CCTV system types, recorder and storage compatibility, and the details to prepare for an itemized CCTV installation quote in Kuala Lumpur and Selangor.",
     content: `
-Every week we install CCTV for a homeowner who bought the wrong system online. The kit costs less upfront but doesn't cover the entry points, doesn't record enough days, or produces footage too blurry to identify anyone.
+Choosing CCTV starts with matching the camera type, recorder, cabling, storage and network to the property. Product features and recording duration vary by model and configuration, so confirm them against the selected equipment rather than relying on a generic kit description.
 
-Here's how our KL Servis Rumah CCTV specialists actually spec a home system.
+This guide explains the decisions to prepare before requesting an itemized quote from KL Servis Rumah.
 
 ---
 
@@ -949,80 +949,65 @@ Here's how our KL Servis Rumah CCTV specialists actually spec a home system.
 
 Walk around your house and note:
 
-- **Main gate**: needs number-plate recognition capability (2 MP+ with strong zoom).
-- **Front door**: needs face-level clarity (2-4 MP).
-- **Driveway/carport**: wide-angle to cover the whole area.
-- **Side gates and rear**: wide-angle security overview.
-- **Living room** (indoor): for peace-of-mind + pet monitoring.
+- **Main gate / entrance**: note where people or vehicles enter and what you need to see.
+- **Front door**: consider the likely approach direction, lighting and any obstructions.
+- **Driveway / carport**: mark the area and any blind spots you want covered.
+- **Side gates and rear**: note access points and suitable mounting locations.
+- **Indoor areas**: include only locations where monitoring is appropriate and permitted.
 
-Most 3-bedroom terrace homes need **4-6 cameras**; a bungalow typically needs **6-10**.
+Camera count depends on the property layout, desired coverage, mounting positions and selected lens. A site-specific plan is more reliable than a room-count rule.
 
 ---
 
 ### Step 2 — Analog vs IP
 
-**Analog (TVI/AHD)**
-- Coax cable, no network setup.
-- Cheaper per camera.
-- Max 5 MP resolution typically.
-- No cloud, purely local recording.
-- **Best for**: Budget systems, replacing older systems, sites without network.
+**Analog HD**
+- Uses coaxial cabling with a compatible DVR and camera format.
+- Existing coax may be reusable after checking its condition, connectors, power and recorder compatibility.
+- Package pricing has not been published; the system is quoted after equipment and site requirements are confirmed.
 
-**IP (Network)**
-- CAT6 cable with PoE (single cable for power + data).
-- Higher resolution options (4K available).
-- Optional cloud backup.
-- Camera-level intelligence (motion zones, line crossing).
-- **Best for**: New installs, modern homes, integration with smart home.
+**IP PoE**
+- Uses network cabling; compatible PoE equipment can carry data and power over one cable.
+- Camera, NVR, channel count, PoE budget, storage and network compatibility must match.
+- Selected Hikvision reference package prices are published on our CCTV page; other camera counts or configurations require a custom quote.
 
-Our recommendation for most Malaysian homes: **IP with local NVR + optional cloud backup**.
+**Wireless / Wi-Fi cameras**
+- Camera setup depends on the selected model, power method and site Wi-Fi coverage.
+- Published wireless package pricing covers camera supply and standard mounting only; wiring, accessories, app/network setup and access work are quoted separately unless listed.
 
 ---
 
 ### Step 3 — Storage & recording days
 
-Standard formula:
-- 4 MP camera at 24/7 continuous = ~15 GB/day per camera.
-- 4 cameras × 30 days = ~1.8 TB.
-- 8 cameras × 30 days = ~3.6 TB.
-
-We always recommend purpose-built CCTV hard drives (WD Purple, Seagate SkyHawk) — regular desktop drives fail within 12 months of 24/7 CCTV use.
+Recording duration depends on the camera resolution, bitrate, recording schedule, number of cameras, codec and installed drive capacity. Confirm the supported drive type and expected retention with the selected recorder and configuration; do not assume a fixed number of days from camera count alone.
 
 ---
 
-### Step 4 — Night vision that actually works
+### Step 4 — Check low-light requirements
 
-- Ordinary IR cameras produce grainy black-and-white footage at night.
-- **Colour night vision (Ambarella IMX415 sensor)** produces full colour footage down to 0.05 lux — massively better for facial ID.
-- Cost premium: about 25-40% more per camera, worth it for main entry points.
+Night-time image quality depends on the selected model, sensor, lighting, lens, installation position and recording settings. Review the manufacturer specifications for the exact camera and consider the available ambient light at each location; do not assume that every model provides colour night vision or the same low-light performance.
 
 ---
 
-### 2026 KL Servis Rumah CCTV pricing (installed)
+### CCTV quotation and package scope
 
-| System                              | Approx cost         |
-|-------------------------------------|---------------------|
-| 4-channel analog kit, 4 MP cameras  | RM 1,600 – RM 2,800 |
-| 4-channel IP kit, 4 MP + PoE        | RM 2,400 – RM 3,800 |
-| 8-channel IP kit, 4 MP + PoE + 2 TB HDD | RM 3,600 – RM 5,800 |
-| 8-channel IP kit, 4K + colour night vision | RM 5,800 – RM 9,500 |
+Selected IP PoE packages have fixed reference prices on the [CCTV installation page](/services/cctv). The published price applies only to its listed camera count, resolution, inclusions and allowances; it should not be extrapolated to unlisted quantities or models. Analog HD and unlisted IP configurations require a custom quotation.
 
-*Prices include cabling, installation, DVR/NVR setup, mobile app configuration and 1-year workmanship warranty.*
+Wireless package prices, where listed, cover camera supply and standard mounting only. Other setup, accessories, wiring and access charges are excluded unless explicitly itemized.
+
+A final quotation should identify the selected equipment and model, camera quantity, recorder/storage, included cable and casing allowances, labour, mobile-device setup, exclusions and any additional charges. Ask for any warranty terms to be stated in writing for the specific quoted equipment and work.
 
 ---
 
-### 4 install rules we never break
+### Confirm installation requirements
 
-1. **Cables run in concealed conduit** — never exposed cables anyone can cut.
-2. **NVR in a secure location** — not visible from the front door.
-3. **UPS on the NVR** — 30-60 minute battery backup for power cuts.
-4. **Weatherproof outdoor cameras only** — IP66 minimum rating.
+Cable routing and casing depend on the property, approved route and quoted allowance. Recorder placement, backup power and outdoor equipment protection should be checked against the selected equipment, the installation environment and the customer's requirements before work begins.
 
 ---
 
-### Ready for a quote?
+### Ready to request a quote?
 
-WhatsApp us a photo of your house exterior + a rough floor plan. We come back with a 2-3 camera-position options and a fixed quote in 24 hours.
+Share your property type and location, a rough floor plan or photos, preferred camera positions, existing equipment details, internet availability and any building restrictions. We will review the information and confirm what else is needed to prepare a quotation. Final scope and price depend on equipment compatibility and site conditions.
 `
   }),
 

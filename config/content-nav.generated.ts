@@ -572,7 +572,7 @@ export const contentNavList: ContentNavItem[] = [
   },
   {
     "slug": "cctv-services-kl",
-    "title": "Commercial CCTV & Security Camera Installation in KL",
+    "title": "Commercial CCTV Installation, Repair & Maintenance in KL",
     "category": "Commercial",
     "intro": "Retail and warehouse coverage: camera planning against your floor plan, recorder retention settings and remote view — co",
     "relatedServiceSlug": "cctv"
@@ -768,7 +768,7 @@ export const contentNavList: ContentNavItem[] = [
   },
   {
     "slug": "cctv-services-kl",
-    "title": "Residential CCTV & Security Camera Installation in KL",
+    "title": "Residential CCTV Installation, Repair & Maintenance in KL",
     "category": "Residential",
     "intro": "Home CCTV the honest way: coverage from porch to drive, discreet cabling, recorder placement agreed with you and phone v",
     "relatedServiceSlug": "cctv"
@@ -1248,9 +1248,9 @@ export const contentNavList: ContentNavItem[] = [
   },
   {
     "slug": "cctv-ultimate-guide",
-    "title": "CCTV & Security Camera Installation Ultimate Guide for KL & Selangor",
+    "title": "CCTV Installation, Repair & Maintenance Ultimate Guide for KL & Selangor",
     "category": "AI Answer Guide",
-    "intro": "CCTV & Security Camera Installation in KL and Selangor should be priced fairly and openly, scoped clearly, performed by ",
+    "intro": "CCTV scope, equipment compatibility, pricing and installation terms should be confirmed in a written quotation before wo",
     "relatedServiceSlug": "cctv"
   },
   {
@@ -1444,9 +1444,9 @@ export const contentNavList: ContentNavItem[] = [
   },
   {
     "slug": "cctv-process-kl",
-    "title": "CCTV & Security Camera Installation Process in KL",
+    "title": "CCTV Installation, Repair & Maintenance Process in KL",
     "category": "Process",
-    "intro": "A step-by-step process page for cctv & security camera installation, including preparation, execution, quality checks, a",
+    "intro": "A practical sequence for choosing a CCTV configuration, confirming compatibility and site scope, and reviewing the writt",
     "relatedServiceSlug": "cctv"
   },
   {
@@ -1818,16 +1818,16 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   },
   "cctv": {
     "slug": "cctv",
-    "title": "CCTV & Security Camera Installation",
-    "tagline": "Hikvision, Dahua, Ezviz, TP-Link, Tuya CCTV supply, install, network setup, and remote viewing. From RM 2,200.",
+    "title": "CCTV Installation, Repair & Maintenance",
+    "tagline": "IP PoE packages, wireless Wi-Fi cameras, repairs and clear itemized quotations across KL, Selangor and Putrajaya.",
     "subServices": [
       {
-        "name": "Condo Wi-Fi CCTV Package (4 cameras)",
-        "desc": "4x 4MP Wi-Fi cameras with cloud storage, mobile app setup, and remote viewing. Ideal for 1,000-1,500 sqft condos."
+        "name": "IP CCTV",
+        "desc": "IP PoE cameras send digital video over network cable to a compatible NVR. A wired system is suitable where a stable, locally recorded multi-camera setup is preferred. Final model, NVR channels, PoE power and storage are checked together before confirmation."
       },
       {
-        "name": "Landed House PoE CCTV (8 cameras)",
-        "desc": "8x 4MP PoE bullet cameras, 8-channel NVR with 2TB HDD, 1-week continuous recording, full cable routing."
+        "name": "Analog CCTV",
+        "desc": "Analog HD uses coaxial video cabling and a compatible DVR. It can be suitable for replacing cameras on a working legacy installation, but the existing cable, power and recorder format must be inspected first."
       }
     ]
   },

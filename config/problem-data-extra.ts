@@ -1149,7 +1149,7 @@ export const extraProblemPages: ProblemDetail[] = [
     serviceSlug: "cctv",
     title: "CCTV Not Recording or Showing Blank Feed",
     symptom: "Your CCTV cameras show no live feed, are stuck on a static image, or the DVR/NVR won't play back recordings.",
-    costRange: "RM 180–RM 850+ depending on system fault",
+    costRange: "Custom quotation after equipment and site inspection.",
     urgency: "High",
     causes: [
       "Hard drive full or failed",
@@ -1169,9 +1169,7 @@ export const extraProblemPages: ProblemDetail[] = [
       "You suspect intentional tampering"
     ],
     faqs: [
-      { q: "How long do CCTV hard drives last?", a: "Purpose-built CCTV hard drives (WD Purple, Seagate SkyHawk) typically last 4-7 years with 24/7 operation." },
-      { q: "How much to replace a full 8-channel DVR system?", a: "Full 8-channel DVR + hard drive + install: RM 850 to RM 1,800 excluding cameras." },
-      { q: "Can you recover footage from a failed DVR?", a: "For hard drive failures, professional data recovery can retrieve most footage — RM 350 to RM 1,200 depending on damage." }
+                  { q: "Can you recover footage from a failed DVR?", a: "Footage recovery is not guaranteed. We assess the recorder and drive first; any recovery work requires a separate quotation." }
     ],
     overview: "A CCTV system that shows live video but records nothing is a storage or power fault, and it is easy to miss — the live view looks fine, so most people only discover the problem when they need footage for an incident or insurance report. The usual causes are a full or failed hard drive, a DVR/NVR power supply that drops under load, a loose cable, or a camera that has frozen and stopped sending frames.",
     diyChecks: [
@@ -1186,7 +1184,7 @@ export const extraProblemPages: ProblemDetail[] = [
       "Test playback monthly — check last week's recording, not just the live view",
       "Put the DVR/NVR on a surge-protected socket; power failures corrupt drives"
     ],
-    costDetail: "A hard-drive or power-supply replacement with testing starts around RM180–RM400. A full 8-channel DVR + drive + install runs RM850–RM1,800; data recovery from a failed drive is quoted separately (RM350–RM1,200) depending on damage. We test the whole system before leaving so recording is confirmed working."
+    costDetail: "Cost depends on the fault, equipment model, parts and site conditions. We inspect and provide a written quotation before replacing parts. Footage recovery is not guaranteed and requires a separate quotation if available."
   },
 
   // ── AUTOGATE extras ──────────────────────────────────────────────────────

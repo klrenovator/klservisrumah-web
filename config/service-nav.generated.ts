@@ -278,14 +278,14 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   },
   "cctv": {
     "slug": "cctv",
-    "title": "CCTV & Security Camera Installation",
-    "startPrice": "RM 2,200",
+    "title": "CCTV Installation, Repair & Maintenance",
+    "startPrice": "RM 1,590",
     "i18n": {
       "ms": {
         "title": "Pemasangan CCTV & Kamera Keselamatan"
       },
       "zh": {
-        "title": "CCTV 与监控摄像头安装"
+        "title": "CCTV监控与安防摄像头安装"
       }
     }
   },

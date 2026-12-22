@@ -1299,38 +1299,82 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     ]
   },
   "cctv": {
-    "startPrice": 2200,
-    "scopes": [
+    "startPrice": 1590,
+    "scopes": [],
+    "quoteOnly": [
       {
-        "name": "Condo Wi-Fi CCTV Package (4 cameras)",
-        "amount": 2200,
-        "unit": "job",
-        "published": "From RM 2,200",
-        "desc": "4x 4MP Wi-Fi cameras with cloud storage, mobile app setup, and remote viewing. Ideal for 1,000-1,500 sqft condos."
+        "name": "IP CCTV",
+        "desc": "IP PoE cameras send digital video over network cable to a compatible NVR. A wired system is suitable where a stable, locally recorded multi-camera setup is preferred. Final model, NVR channels, PoE power and storage are checked together before confirmation."
       },
       {
-        "name": "Landed House PoE CCTV (8 cameras)",
-        "amount": 4200,
-        "unit": "job",
-        "published": "From RM 4,200",
-        "desc": "8x 4MP PoE bullet cameras, 8-channel NVR with 2TB HDD, 1-week continuous recording, full cable routing."
+        "name": "Analog CCTV",
+        "desc": "Analog HD uses coaxial video cabling and a compatible DVR. It can be suitable for replacing cameras on a working legacy installation, but the existing cable, power and recorder format must be inspected first."
       },
       {
-        "name": "Single Camera Add-On",
-        "amount": 420,
-        "unit": "job",
-        "published": "From RM 420",
-        "desc": "Adding one more camera to an existing system (Hikvision/Dahua/Ezviz/Tapo) including cable, mounting, and app pairing."
+        "name": "Wireless CCTV",
+        "desc": "Wireless CCTV removes the camera-to-recorder data cable, but cameras still need power and reliable Wi-Fi. The listed base packages include the selected camera supply and standard mounting only; app setup, memory cards, cloud plans, extension wiring and high-ceiling work are not included by default."
       },
       {
-        "name": "CCTV System Health Check & Relocation",
-        "amount": 220,
-        "unit": "job",
-        "published": "From RM 220",
-        "desc": "On-site health check, cleaning, re-aim, app reconfiguration, or relocation of existing CCTV cameras."
+        "name": "Hikvision",
+        "desc": "Hikvision is the base reference for the IP PoE package prices shown on this page. Exact product families and models depend on current availability and the selected recorder configuration."
+      },
+      {
+        "name": "Dahua",
+        "desc": "Dahua IP cameras can be supplied where a suitable camera and recorder configuration is available. The published adjustment applies only to supported 4/6/8-camera package quantities; it is not extrapolated to other counts."
+      },
+      {
+        "name": "Uniview",
+        "desc": "Uniview (UNV) IP cameras and compatible NVRs are quoted against the selected model and availability. Package adjustments are limited to 4/6/8-camera quantities."
+      },
+      {
+        "name": "Tiandy",
+        "desc": "Tiandy wired IP equipment can be quoted when a compatible camera/NVR combination is available. The provisional customer price adjustment applies only to 4/6/8-camera packages."
+      },
+      {
+        "name": "TP-Link VIGI",
+        "desc": "TP-Link VIGI is a wired surveillance range. Model-specific camera and recorder compatibility is confirmed before the package is finalized."
+      },
+      {
+        "name": "TP-Link Tapo",
+        "desc": "Tapo cameras are Wi-Fi products for compatible home monitoring. Power, recording method, local card support and cloud options vary by model."
+      },
+      {
+        "name": "Imou",
+        "desc": "Imou offers app-connected camera options with feature sets that vary by model. Verify power, Wi-Fi, storage, outdoor rating and recorder integration before selection."
+      },
+      {
+        "name": "EZVIZ",
+        "desc": "EZVIZ camera features depend on the exact device. Cloud recording, local card support, battery/solar options and smart detection must be confirmed per model."
+      },
+      {
+        "name": "Reolink",
+        "desc": "Reolink has several camera families; Wi-Fi, wired, battery or solar features are model-specific. The selected model's power and recording method must be confirmed before installation."
+      },
+      {
+        "name": "CCTV Repair",
+        "desc": "Diagnosis for blank feeds, intermittent cameras, failed recording, NVR/DVR errors, storage problems, power or app connectivity. Inspection is not a promise that a repair or replacement part is included."
+      },
+      {
+        "name": "CCTV Upgrade",
+        "desc": "Upgrade planning for additional channels, higher resolution, larger HDD or a change from analog to IP. The existing recorder, cameras, cable routes and power are checked before recommending replacements."
+      },
+      {
+        "name": "CCTV Wiring",
+        "desc": "New CAT6 copper runs for IP systems or compatible coax/power routes are planned around the building. Standard package allowance is 20m per camera where applicable; additional copper CAT6 is RM10/m. Concealed hacking and extra casing are separate."
+      },
+      {
+        "name": "CCTV Relocation",
+        "desc": "Relocation of existing compatible cameras is assessed per camera and site conditions. New cable, casing, hacking, high ceiling, equipment access and re-aiming requirements may change the final quote."
+      },
+      {
+        "name": "CCTV Maintenance",
+        "desc": "Planned maintenance can include cleaning accessible camera lenses and checking system condition. Cleaning is not a guarantee that faults or recording problems will be repaired within the visit price."
+      },
+      {
+        "name": "CCTV Quotation Estimator",
+        "desc": "Select system type, brand, resolution, quantity, cable route, storage, monitor, accessories and labour. Fixed totals appear only for approved package combinations; others remain custom quotations."
       }
-    ],
-    "quoteOnly": []
+    ]
   },
   "autogate": {
     "startPrice": 2200,

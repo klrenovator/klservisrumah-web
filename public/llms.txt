@@ -26,7 +26,7 @@ KL Servis Rumah provides professional home maintenance services across Kuala Lum
 - Door Repair & Installation: from RM 680 — Solid Timber Door Installation, Laminate Door Installation, Door Planing & Adjustment
 - Window Repair & Glass Replacement: from RM 450 — Glass Replacement, Window Seal Replacement, Window Handle & Hinge Repair
 - Glass & Aluminium Fabrication: from RM 420 / panel — Frameless Shower Screen, Aluminium Sliding Window, Glass Office Partition
-- CCTV & Security Camera Installation: from RM 2,200 — Condo Wi-Fi CCTV Package (4 cameras), Landed House PoE CCTV (8 cameras), Single Camera Add-On
+- CCTV Installation, Repair & Maintenance: selected Hikvision IP PoE packages from RM 1,590; Analog HD and unlisted configurations require a custom quotation — IP CCTV, Analog CCTV, Wireless CCTV
 - Auto Gate & Motorised Gate: from RM 2,200 — Single Swing Autogate, Double Swing Autogate, Sliding Autogate
 - Welding & Metal Fabrication: from RM 42 / sq ft — Custom Window Grille, Main Gate Fabrication, On-Site Welding Repair
 - Aircon Service, Repair & Installation: from RM 129 — Basic Servicing, Chemical Wash, Chemical Overhaul
@@ -127,7 +127,7 @@ One short, stable link per service (https://www.klservisrumah.my/estimate/<servi
 - Door Repair & Installation (from RM 680): https://www.klservisrumah.my/estimate/door
 - Window Repair & Glass Replacement (from RM 450): https://www.klservisrumah.my/estimate/window-repair
 - Glass & Aluminium Fabrication (from RM 420 / panel): https://www.klservisrumah.my/estimate/glass-aluminium
-- CCTV & Security Camera Installation (from RM 2,200): https://www.klservisrumah.my/estimate/cctv
+- CCTV quotation estimator (short link redirects here): https://www.klservisrumah.my/services/cctv/cctv-quotation-estimator · https://www.klservisrumah.my/estimate/cctv
 - Auto Gate & Motorised Gate (from RM 2,200): https://www.klservisrumah.my/estimate/autogate
 - Welding & Metal Fabrication (from RM 42 / sq ft): https://www.klservisrumah.my/estimate/welding
 - Aircon Service, Repair & Installation (from RM 129): https://www.klservisrumah.my/estimate/aircon

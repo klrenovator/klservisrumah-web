@@ -5,6 +5,9 @@ import { getLocalizedService } from "@/lib/service-i18n";
 import { buildMetadata } from "@/lib/seo-meta";
 import { LocaleServicePage, localizedServiceLanguageUrls } from "@/components/sections/locale-service-page";
 import { getServiceSeo } from "@/config/service-seo";
+import { CctvMainPage } from "@/components/cctv/cctv-main-page";
+import { Breadcrumbs } from "@/components/ui/breadcrumbs";
+import { getFAQSchema, getServiceSchema } from "@/lib/seo";
 
 /**
  * Real, indexable Bahasa Malaysia service pages — part of the H3 pilot that
@@ -48,5 +51,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function MsServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   if (!servicesData[slug]) notFound();
+  if (slug === "cctv") {
+    const service = servicesData.cctv;
+    const localized = getLocalizedService(service, "ms");
+    const schema = getServiceSchema({ title: localized.title, description: localized.description, startPrice: service.startPrice, slug, path: `/ms/services/${slug}`, subServices: localized.subServices });
+    return <><Breadcrumbs items={[{ name: "Perkhidmatan", href: "/ms/services" }, { name: localized.title, href: `/ms/services/${slug}` }]} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getFAQSchema(localized.faqs)) }} /><CctvMainPage locale="ms" /></>;
+  }
   return <LocaleServicePage locale="ms" slug={slug} />;
 }

@@ -11,6 +11,8 @@ import { LocaleServiceView } from "@/components/sections/locale-service-view";
 import { TrustBar } from "@/components/trust-bar";
 import { localeSpecialtyPaths } from "@/components/sections/locale-specialty-page";
 import { hasSpecialtyLocaleContent } from "@/config/specialty-locale-content";
+import { CCTV_PAGES } from "@/config/cctv-catalog";
+import { CctvDetailPage } from "@/components/cctv/cctv-detail-page";
 
 // Every valid param is enumerated in `generateStaticParams()`, so anything
 // else must 404 rather than be rendered on demand and cached as a 200
@@ -33,6 +35,18 @@ export async function generateMetadata(props: { params: Promise<{ slug: string; 
   const sub = service?.subServices.find((item) => slugify(item.name) === params.subservice);
   const cluster = clusterPages.find((page) => page.relatedServiceSlug === params.slug && page.slug === params.subservice);
   if (!service) return {};
+  const cctvPage = params.slug === "cctv" ? CCTV_PAGES[params.subservice] : undefined;
+  if (cctvPage) {
+    const content = cctvPage.en;
+    return buildMetadata({
+      title: `${content.name} | CCTV KL & Selangor`,
+      description: content.overview,
+      path: `/services/cctv/${params.subservice}`,
+      image: service.heroImage,
+      languageUrls: localeSpecialtyPaths("cctv", params.subservice),
+      keywords: [content.name, `${content.name} KL`, `${content.name} Selangor`, "CCTV quotation"],
+    });
+  }
   if (cluster) {
     return buildMetadata({
       title: cluster.title,
@@ -66,6 +80,9 @@ export default async function SubServicePage(props: { params: Promise<{ slug: st
   const sub = service?.subServices.find((item) => slugify(item.name) === params.subservice);
   const cluster = clusterPages.find((page) => page.relatedServiceSlug === params.slug && page.slug === params.subservice);
   if (!service) notFound();
+  if (params.slug === "cctv" && CCTV_PAGES[params.subservice]) {
+    return <CctvDetailPage slug={params.subservice} locale="en" />;
+  }
   if (cluster && !sub) {
     return (
       <>

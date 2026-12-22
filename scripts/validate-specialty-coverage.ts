@@ -3,21 +3,26 @@
  *
  * `validate-specialty-locale.ts` gates the *quality* of each authored block;
  * this companion gates *coverage*: every subService in `services-data` must
- * have a matching `specialtyLocaleContent` entry (keyed `<service>/<slug>`),
- * and no specialty key may exist without a matching subService (orphan key —
- * dead data, and historically a symptom of a renamed subservice whose
- * hardcoded links then 404, e.g. the house-renovation/condo-renovation case).
+ * have a matching native MS/ZH page. Most services use `specialtyLocaleContent`
+ * (keyed `<service>/<slug>`); CCTV uses its dedicated localized catalog. No
+ * specialty key may exist without a matching subService/catalog page (orphan
+ * key — dead data and often a symptom of a renamed route).
  *
  * Run via `npm run prebuild` (after audit:specialty-locale).
  */
 import { servicesData } from "@/config/services-data";
 import { specialtyLocaleContent } from "@/config/specialty-locale-content";
+import { CCTV_PAGE_IDS } from "@/config/cctv-catalog";
 import { slugify } from "@/lib/utils";
 
 const issues: string[] = [];
 const validKeys = new Set<string>();
 
 for (const [slug, service] of Object.entries(servicesData)) {
+  if (slug === "cctv") {
+    for (const pageSlug of CCTV_PAGE_IDS) validKeys.add(`cctv/${pageSlug}`);
+    continue;
+  }
   for (const sub of service.subServices) {
     const key = `${slug}/${slugify(sub.name)}`;
     validKeys.add(key);

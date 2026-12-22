@@ -2015,63 +2015,189 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   },
   "cctv": {
     "slug": "cctv",
-    "title": "CCTV & Security Camera Installation",
-    "startPrice": "RM 2,200",
+    "title": "CCTV Installation, Repair & Maintenance",
+    "startPrice": "RM 1,590",
     "icon": "camera",
-    "tagline": "Hikvision, Dahua, Ezviz, TP-Link, Tuya CCTV supply, install, network setup, and remote viewing. From RM 2,200.",
+    "tagline": "IP PoE packages, wireless Wi-Fi cameras, repairs and clear itemized quotations across KL, Selangor and Putrajaya.",
     "subServices": [
       {
-        "name": "Condo Wi-Fi CCTV Package (4 cameras)"
+        "name": "IP CCTV"
       },
       {
-        "name": "Landed House PoE CCTV (8 cameras)"
+        "name": "Analog CCTV"
       },
       {
-        "name": "Single Camera Add-On"
+        "name": "Wireless CCTV"
       },
       {
-        "name": "CCTV System Health Check & Relocation"
+        "name": "Hikvision"
+      },
+      {
+        "name": "Dahua"
+      },
+      {
+        "name": "Uniview"
+      },
+      {
+        "name": "Tiandy"
+      },
+      {
+        "name": "TP-Link VIGI"
+      },
+      {
+        "name": "TP-Link Tapo"
+      },
+      {
+        "name": "Imou"
+      },
+      {
+        "name": "EZVIZ"
+      },
+      {
+        "name": "Reolink"
+      },
+      {
+        "name": "CCTV Repair"
+      },
+      {
+        "name": "CCTV Upgrade"
+      },
+      {
+        "name": "CCTV Wiring"
+      },
+      {
+        "name": "CCTV Relocation"
+      },
+      {
+        "name": "CCTV Maintenance"
+      },
+      {
+        "name": "CCTV Quotation Estimator"
       }
     ],
-    "warranty": "12-Month Camera & Installation Warranty",
+    "warranty": "Hardware warranty follows the selected manufacturer's documented terms. Workmanship coverage and duration, if approved, are stated in the written quotation.",
     "i18n": {
       "ms": {
         "title": "Pemasangan CCTV & Kamera Keselamatan",
-        "tagline": "Bekalan, pemasangan, persediaan rangkaian dan tontonan jauh CCTV Hikvision, Dahua, Ezviz, TP-Link, Tuya. Dari RM 2,200.",
+        "tagline": "Pakej IP PoE Hikvision dan pilihan wayarles dengan skop, pengecualian dan kadar pemasangan yang jelas.",
         "subServices": [
           {
-            "name": "Pakej CCTV Wi-Fi Kondominium (4 kamera)"
+            "name": "CCTV IP PoE Profesional"
           },
           {
-            "name": "CCTV PoE Rumah Landed (8 kamera)"
+            "name": "Pemasangan CCTV Analog HD"
           },
           {
-            "name": "Tambahan Kamera Tunggal"
+            "name": "Pemasangan CCTV Wayarles Wi-Fi"
           },
           {
-            "name": "Pemeriksaan Kesihatan & Pemindahan Sistem CCTV"
+            "name": "Pemasangan CCTV Hikvision"
+          },
+          {
+            "name": "Pemasangan CCTV Dahua"
+          },
+          {
+            "name": "Pemasangan CCTV Uniview (UNV)"
+          },
+          {
+            "name": "Pemasangan CCTV Tiandy"
+          },
+          {
+            "name": "Pemasangan CCTV TP-Link VIGI"
+          },
+          {
+            "name": "Pemasangan CCTV TP-Link Tapo"
+          },
+          {
+            "name": "Pemasangan CCTV Imou"
+          },
+          {
+            "name": "Pemasangan CCTV EZVIZ"
+          },
+          {
+            "name": "Pemasangan CCTV Reolink"
+          },
+          {
+            "name": "Pembaikan & Penyelesaian Masalah CCTV"
+          },
+          {
+            "name": "Naik Taraf Sistem CCTV"
+          },
+          {
+            "name": "Pendawaian & Kabel CCTV"
+          },
+          {
+            "name": "Pemindahan CCTV"
+          },
+          {
+            "name": "Penyelenggaraan CCTV"
+          },
+          {
+            "name": "Penganggar Sebut Harga CCTV"
           }
         ],
-        "warranty": "Jaminan Kamera & Pemasangan 12 Bulan"
+        "warranty": "Jaminan perkakasan mengikut syarat pengilang bagi model sebenar; sebarang perlindungan kerja dan tempoh dinyatakan dalam sebut harga bertulis."
       },
       "zh": {
-        "title": "CCTV 与监控摄像头安装",
-        "tagline": "Hikvision、Dahua、Ezviz、TP-Link、Tuya 监控的供应、安装、网络设置与远程查看。从 RM 2,200台起。",
+        "title": "CCTV监控与安防摄像头安装",
+        "tagline": "Hikvision IP PoE套餐与无线方案，清楚说明范围、排除项目和人工费。",
         "subServices": [
           {
-            "name": "公寓 Wi-Fi 监控套餐（4 台）"
+            "name": "专业IP PoE监控"
           },
           {
-            "name": "有地住宅 PoE 监控（8 台）"
+            "name": "模拟高清CCTV安装"
           },
           {
-            "name": "单台加装摄像头"
+            "name": "无线Wi-Fi监控安装"
           },
           {
-            "name": "监控系统健康检查与移机"
+            "name": "Hikvision监控安装"
+          },
+          {
+            "name": "Dahua大华监控安装"
+          },
+          {
+            "name": "Uniview (UNV)监控安装"
+          },
+          {
+            "name": "Tiandy天地伟业监控安装"
+          },
+          {
+            "name": "TP-Link VIGI监控安装"
+          },
+          {
+            "name": "TP-Link Tapo监控安装"
+          },
+          {
+            "name": "Imou乐橙监控安装"
+          },
+          {
+            "name": "EZVIZ萤石监控安装"
+          },
+          {
+            "name": "Reolink监控安装"
+          },
+          {
+            "name": "CCTV维修与故障排查"
+          },
+          {
+            "name": "CCTV系统升级"
+          },
+          {
+            "name": "CCTV布线与线缆"
+          },
+          {
+            "name": "CCTV摄像头移位"
+          },
+          {
+            "name": "CCTV维护保养"
+          },
+          {
+            "name": "CCTV报价估算器"
           }
         ],
-        "warranty": "12 个月摄像头与安装保修"
+        "warranty": "硬件保修依实际型号的制造商条款；施工保修范围与期限须写入正式报价。"
       }
     }
   },
