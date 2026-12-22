@@ -1,3 +1,5 @@
+import { CCTV_SERVICE_I18N, CCTV_SERVICE_SUBSERVICES } from "@/config/cctv-catalog";
+
 export type SubService = {
   name: string;
   price: string;
@@ -2808,121 +2810,41 @@ export const servicesData: Record<string, ServiceDetail> = {
   // ── 23. CCTV INSTALLATION ────────────────────────────────────────
   "cctv": {
     slug: "cctv",
-    title: "CCTV & Security Camera Installation",
-    tagline: "Hikvision, Dahua, Ezviz, TP-Link, Tuya CCTV supply, install, network setup, and remote viewing. From RM 2,200.",
-    description:
-      "KL Servis Rumah provides residential and small-business CCTV installation across Kuala Lumpur and Selangor. We supply and install industry-standard IP cameras from Hikvision, Dahua, Ezviz, TP-Link (Tapo), and Tuya — covering both wired (PoE NVR) and wireless (Wi-Fi cloud) systems. Every installation includes: site survey and camera positioning, cable routing (CAT6 for wired, discreet trunking for wireless), NVR or cloud storage configuration, mobile app pairing, and remote viewing setup on your phone. We specialize in landed-house and shoplot installations with 4 to 16 cameras, condo installations (1–4 cameras with Wi-Fi cloud storage), and small-office installations with access-control integration. All work is documented with camera position photos, password handover, and a written warranty.",
-    startPrice: "RM 2,200",
+    title: "CCTV Installation, Repair & Maintenance",
+    tagline: "IP PoE packages, wireless Wi-Fi cameras, repairs and clear itemized quotations across KL, Selangor and Putrajaya.",
+    description: "KL Servis Rumah provides professional IP PoE, Analog HD and wireless Wi-Fi CCTV installation, repair, upgrades, cabling, relocation and maintenance. Published IP packages apply only to the listed resolution and camera quantities. Analog systems and unsupported configurations require a custom quotation. Each quote explains the selected equipment, installation scope, cable allowance, exclusions and possible site-dependent charges before work is confirmed.",
+    startPrice: "RM 1,590",
     icon: "camera",
     highlights: [
-      "Hikvision, Dahua, Ezviz, TP-Link (Tapo), and Tuya certified installer",
-      "Wired (PoE NVR) and wireless (Wi-Fi cloud) systems for every property type",
-      "Site survey and camera positioning for maximum coverage with minimum blind spots",
-      "Concealed cable routing through trunking or ceiling voids — no ugly surface cables",
-      "Mobile app pairing and remote viewing setup on your phone (iOS + Android)",
-      "Documentation with camera position photos, password handover, and written warranty"
+      "Published Hikvision-reference IP PoE packages for specified camera counts and resolutions",
+      "Wireless camera packages clearly limited to camera supply and standard mounting",
+      "100% copper CAT6 allowance, extra cable, PVC casing and hacking rates itemized",
+      "Separate repair, upgrade, relocation and maintenance scopes",
+      "Multilingual estimator that sends selected options and inclusions to WhatsApp"
     ],
-    subServices: [
-      { name: "Condo Wi-Fi CCTV Package (4 cameras)", price: "From RM 2,200", desc: "4x 4MP Wi-Fi cameras with cloud storage, mobile app setup, and remote viewing. Ideal for 1,000-1,500 sqft condos." },
-      { name: "Landed House PoE CCTV (8 cameras)", price: "From RM 4,200", desc: "8x 4MP PoE bullet cameras, 8-channel NVR with 2TB HDD, 1-week continuous recording, full cable routing." },
-      { name: "Single Camera Add-On", price: "From RM 420", desc: "Adding one more camera to an existing system (Hikvision/Dahua/Ezviz/Tapo) including cable, mounting, and app pairing." },
-      { name: "CCTV System Health Check & Relocation", price: "From RM 220", desc: "On-site health check, cleaning, re-aim, app reconfiguration, or relocation of existing CCTV cameras." }
-    ],
+    subServices: CCTV_SERVICE_SUBSERVICES,
     process: [
-      { step: "01", title: "Site Survey & Camera Plan", desc: "We visit your property, identify entry points, blind spots, and high-risk areas, and propose a camera position plan with coverage notes." },
-      { step: "02", title: "Transparent Quote", desc: "Itemized quote covering cameras, NVR or cloud subscription, cabling, mounting brackets, and any access equipment needed for high locations." },
-      { step: "03", title: "Cable Routing", desc: "For wired systems, CAT6 cable is run through ceiling voids, trunking, or conduit. For wireless systems, we position each camera within Wi-Fi range and use discreet trunking for the power cable." },
-      { step: "04", title: "Camera Mounting & Configuration", desc: "Cameras are mounted with vandal-resistant brackets, aimed and focused, and connected to the NVR or cloud. Mobile app is installed on your phone and tested for remote viewing." },
-      { step: "05", title: "Documentation & Handover", desc: "You receive a written report with camera position photos, default and admin passwords, app setup instructions, and warranty documentation." }
+      { step: "01", title: "Choose a system", desc: "Select IP PoE, Analog HD or wireless Wi-Fi, then choose a resolution, camera count and intended camera positions." },
+      { step: "02", title: "Review the scope", desc: "Check package inclusions, exclusions, cable routes, storage, optional equipment, labour and potential additional charges." },
+      { step: "03", title: "Build an estimate", desc: "The estimator calculates only approved fixed packages and published add-ons. Unsupported combinations are marked for custom quotation." },
+      { step: "04", title: "Confirm the site details", desc: "The technical team confirms equipment models, compatibility, stock, cable route, power and access before final pricing." },
+      { step: "05", title: "Install and test", desc: "The written quote states the agreed mounting, wiring, configuration, testing and handover scope before work begins." }
     ],
     faqs: [
-      { q: "How many CCTV cameras do I need for my landed house?", a: "Most landed houses in KL/Selangor benefit from 6–8 cameras: front door, back door, garage, side gate, driveway, living room, and one or two perimeter coverage points. For a typical 2-storey terrace with a small garden, 4–6 cameras are usually sufficient. We do a free site survey and propose a tailored plan based on your property layout, not a one-size-fits-all number." },
-      { q: "Wired (PoE) or wireless (Wi-Fi) — which is better for me?", a: "Wired PoE systems are more reliable (no Wi-Fi dropouts, no battery concerns), record 24/7 to a local NVR (no cloud subscription), and typically last 7+ years. They are best for new installations and larger properties. Wireless Wi-Fi systems are easier to retrofit (no cable routing), record to the cloud, and are best for renters, condos, and small spaces. We recommend wired for landed houses and wireless for condos." },
-      { q: "Can I view my cameras on my phone when I'm overseas?", a: "Yes. All our systems support remote viewing via mobile app (iOS and Android). We set up the app on your phone before handover and walk you through the live view, playback, and notification features. As long as your home has internet and your phone has internet (Wi-Fi or 4G/5G), you can view your cameras from anywhere in the world." },
-      { q: "Is CCTV legal in Malaysian condos?", a: "CCTV inside your own condo unit is fully legal. CCTV in common areas (corridor, lobby) requires management approval and usually must be installed by a management-approved contractor. We help you submit the management application with the camera specification and position plan, and we have experience working with all major KL/Selangor condo managements." }
+      { q: "Do CCTV package prices include installation?", a: "Fixed IP packages include standard labour, a compatible NVR, the relevant HDD allowance, standard cable/casing allowance, basic NVR configuration, first mobile setup and complete system testing. Listed wireless packages include camera supply and standard mounting only; app setup and other options are separate selections." },
+      { q: "Do Analog HD systems have a fixed package price?", a: "No. Analog HD is quoted after checking the actual camera/DVR format, cable condition, resolution and compatibility. IP package rates do not apply." },
+      { q: "How much cable is included?", a: "Applicable wired packages include up to 20 metres of 100% copper CAT6 per camera. Extra CAT6 is RM10 per metre. The actual route and casing requirements are confirmed before installation." },
+      { q: "How long will CCTV recordings be kept?", a: "Recording duration depends on resolution, frame rate, compression, recording schedule, motion detection, camera count and actual HDD capacity. A fixed number of days is not guaranteed without a verified configuration." },
+      { q: "Are repair parts included in inspection prices?", a: "No, unless specifically listed. Troubleshooting and inspection charges are separate from replacement cameras, HDDs, power supplies, cables and repair work." },
+      { q: "What warranty applies?", a: "Hardware warranty follows the selected manufacturer's documented terms. Any workmanship coverage and its duration are stated in the confirmed written quotation; no duration is assumed here." }
     ],
     heroImage: "/hero/home-services-cctv-kl.jpg",
-    metaTitle: "CCTV & Security Camera Installation KL & Selangor",
- metaDesc: "CCTV packages from RM 2,200 per system; single-camera add-ons from RM 420. Wired PoE, wireless Wi-Fi, NVR and mobile app. Free site survey.",
-    aioSummary: "KL Servis Rumah supplies and installs CCTV across KL & Selangor. Hikvision, Dahua, Ezviz, TP-Link (Tapo), Tuya. Wired PoE NVR and wireless Wi-Fi cloud systems. Free site survey, camera position plan, concealed cable routing, mobile app pairing, remote viewing, full documentation.",
-    warranty: "12-Month Camera & Installation Warranty",
-    i18n: {
-      ms: {
-        title: "Pemasangan CCTV & Kamera Keselamatan",
-        tagline: "Bekalan, pemasangan, persediaan rangkaian dan tontonan jauh CCTV Hikvision, Dahua, Ezviz, TP-Link, Tuya. Dari RM 2,200.",
-        description: "KL Servis Rumah menyediakan pemasangan CCTV kediaman dan perniagaan kecil di seluruh Kuala Lumpur dan Selangor. Kami membekalkan dan memasang kamera IP standard industri daripada Hikvision, Dahua, Ezviz, TP-Link (Tapo) dan Tuya — merangkumi sistem berwayar (PoE NVR) dan tanpa wayar (awan Wi-Fi). Setiap pemasangan termasuk: tinjauan tapak dan penempatan kamera, laluan kabel (CAT6 untuk berwayar, saluran diskret untuk tanpa wayar), konfigurasi NVR atau storan awan, pemasangan aplikasi mudah alih dan persediaan tontonan jauh pada telefon anda. Kami pakar dalam pemasangan rumah landed dan lot kedai dengan 4 hingga 16 kamera, pemasangan kondominium (1–4 kamera dengan storan awan Wi-Fi) dan pemasangan pejabat kecil dengan integrasi kawalan akses. Semua kerja didokumentasikan dengan foto kedudukan kamera, serahan kata laluan dan jaminan bertulis.",
-        highlights: [
-          "Pemasang bertauliah Hikvision, Dahua, Ezviz, TP-Link (Tapo) dan Tuya",
-          "Sistem berwayar (PoE NVR) dan tanpa wayar (awan Wi-Fi) untuk setiap jenis hartanah",
-          "Tinjauan tapak dan penempatan kamera untuk liputan maksimum dengan titik buta minimum",
-          "Laluan kabel tersembunyi melalui saluran atau rongga siling — tiada kabel permukaan hodoh",
-          "Pemasangan aplikasi mudah alih dan persediaan tontonan jauh pada telefon anda (iOS + Android)",
-          "Dokumentasi dengan foto kedudukan kamera, serahan kata laluan dan jaminan bertulis"
-        ],
-        subServices: [
-          { name: "Pakej CCTV Wi-Fi Kondominium (4 kamera)", price: "Dari RM 2,200", desc: "4x kamera Wi-Fi 4MP dengan storan awan, persediaan aplikasi mudah alih dan tontonan jauh. Sesuai untuk kondominium 1,000-1,500 kaki persegi." },
-          { name: "CCTV PoE Rumah Landed (8 kamera)", price: "Dari RM 4,200", desc: "8x kamera bullet PoE 4MP, NVR 8 saluran dengan HDD 2TB, rakaman berterusan 1 minggu, laluan kabel penuh." },
-          { name: "Tambahan Kamera Tunggal", price: "Dari RM 420", desc: "Menambah satu lagi kamera pada sistem sedia ada (Hikvision/Dahua/Ezviz/Tapo) termasuk kabel, pemasangan dan pemasangan aplikasi." },
-          { name: "Pemeriksaan Kesihatan & Pemindahan Sistem CCTV", price: "Dari RM 220", desc: "Pemeriksaan kesihatan di tapak, pembersihan, sasaran semula, konfigurasi semula aplikasi atau pemindahan kamera CCTV sedia ada." }
-        ],
-        process: [
-          { step: "01", title: "Tinjauan Tapak & Pelan Kamera", desc: "Kami melawat hartanah anda, mengenal pasti titik masuk, titik buta dan kawasan berisiko tinggi, dan mencadangkan pelan kedudukan kamera dengan nota liputan." },
-          { step: "02", title: "Sebut Harga Telus", desc: "Sebut harga terperinci merangkumi kamera, NVR atau langganan awan, kabel, pendakap pemasangan dan sebarang peralatan akses yang diperlukan untuk lokasi tinggi." },
-          { step: "03", title: "Laluan Kabel", desc: "Untuk sistem berwayar, kabel CAT6 disalurkan melalui rongga siling, saluran atau konduit. Untuk sistem tanpa wayar, kami menempatkan setiap kamera dalam julat Wi-Fi dan menggunakan saluran diskret untuk kabel kuasa." },
-          { step: "04", title: "Pemasangan & Konfigurasi Kamera", desc: "Kamera dipasang dengan pendakap tahan vandal, disasarkan dan difokuskan, dan disambungkan ke NVR atau awan. Aplikasi mudah alih dipasang pada telefon anda dan diuji untuk tontonan jauh." },
-          { step: "05", title: "Dokumentasi & Serahan", desc: "Anda menerima laporan bertulis dengan foto kedudukan kamera, kata laluan lalai dan admin, arahan persediaan aplikasi dan dokumentasi jaminan." }
-        ],
-        faqs: [
-          { q: "Berapa banyak kamera CCTV yang saya perlukan untuk rumah landed saya?", a: "Kebanyakan rumah landed di KL/Selangor mendapat manfaat daripada 6–8 kamera: pintu depan, pintu belakang, garaj, pintu pagar sisi, laluan kereta, ruang tamu dan satu atau dua titik liputan perimeter. Untuk teres 2 tingkat dengan taman kecil, 4–6 kamera biasanya mencukupi. Kami menjalankan tinjauan tapak percuma dan mencadangkan pelan yang disesuaikan berdasarkan susun atur hartanah anda, bukan nombor satu-saiz-untuk-semua." },
-          { q: "Berwayar (PoE) atau tanpa wayar (Wi-Fi) — mana lebih baik untuk saya?", a: "Sistem PoE berwayar lebih boleh dipercayai (tiada gangguan Wi-Fi, tiada kebimbangan bateri), merakam 24/7 ke NVR tempatan (tiada langganan awan) dan biasanya bertahan 7+ tahun. Ia terbaik untuk pemasangan baharu dan hartanah lebih besar. Sistem Wi-Fi tanpa wayar lebih mudah retrofit (tiada laluan kabel), merakam ke awan dan terbaik untuk penyewa, kondominium dan ruang kecil. Kami mengesyorkan berwayar untuk rumah landed dan tanpa wayar untuk kondominium." },
-          { q: "Boleh saya melihat kamera saya pada telefon semasa di luar negara?", a: "Ya. Semua sistem kami menyokong tontonan jauh melalui aplikasi mudah alih (iOS dan Android). Kami menyediakan aplikasi pada telefon anda sebelum serahan dan menerangkan ciri tontonan langsung, main semula dan pemberitahuan. Selagi rumah anda mempunyai internet dan telefon anda mempunyai internet (Wi-Fi atau 4G/5G), anda boleh melihat kamera anda dari mana-mana di dunia." },
-          { q: "Adakah CCTV sah di kondominium Malaysia?", a: "CCTV di dalam unit kondominium anda sendiri adalah sah sepenuhnya. CCTV di kawasan bersama (koridor, lobi) memerlukan kelulusan pengurusan dan biasanya mesti dipasang oleh kontraktor yang diluluskan pengurusan. Kami membantu anda mengemukakan permohonan pengurusan dengan spesifikasi kamera dan pelan kedudukan, dan kami berpengalaman bekerja dengan semua pengurusan kondominium utama KL/Selangor." }
-        ],
-        metaTitle: "Pemasangan CCTV & Kamera Keselamatan KL & Selangor",
- metaDesc: "Pakej CCTV di dari RM 2,200 setiap sistem; kamera tambahan dari RM 420 seunit. PoE berwayar, Wi-Fi, NVR dan aplikasi mudah alih. Tinjauan tapak percuma.",
-        aioSummary: "KL Servis Rumah membekalkan dan memasang CCTV di seluruh KL & Selangor. Hikvision, Dahua, Ezviz, TP-Link (Tapo), Tuya. Sistem NVR PoE berwayar dan awan Wi-Fi tanpa wayar. Tinjauan tapak percuma, pelan kedudukan kamera, laluan kabel tersembunyi, pemasangan aplikasi mudah alih, tontonan jauh, dokumentasi penuh.",
-        warranty: "Jaminan Kamera & Pemasangan 12 Bulan"
-      },
-      zh: {
-        title: "CCTV 与监控摄像头安装",
-        tagline: "Hikvision、Dahua、Ezviz、TP-Link、Tuya 监控的供应、安装、网络设置与远程查看。从 RM 2,200台起。",
-        description: "KL Servis Rumah 在吉隆坡与雪兰莪提供住宅与小型商业监控安装。我们供应并安装 Hikvision、Dahua、Ezviz、TP-Link (Tapo) 与 Tuya 的行业标准 IP 摄像头——涵盖有线（PoE NVR）与无线（Wi-Fi 云）两大系统。每次安装包括：现场勘察与摄像头定位、布线（有线用 CAT6，无线用隐蔽线槽）、NVR 或云存储配置、手机 App 配对与手机远程查看设置。我们专长于有地住宅与店铺安装（4 到 16 个摄像头）、公寓安装（1–4 个摄像头配 Wi-Fi 云存储）以及带门禁集成的小型办公室安装。所有工作都以摄像头位置照片、密码移交与书面保修记录在案。",
-        highlights: [
-          "Hikvision、Dahua、Ezviz、TP-Link (Tapo) 与 Tuya 认证安装商",
-          "有线（PoE NVR）与无线（Wi-Fi 云）系统覆盖各类物业",
-          "现场勘察与摄像头定位，覆盖最大化、盲区最小化",
-          "线槽或吊顶空腔隐蔽布线——没有难看的明线",
-          "手机 App 配对与远程查看设置（iOS + Android）",
-          "交付摄像头位置照片、密码与书面保修的完整文档"
-        ],
-        subServices: [
-          { name: "公寓 Wi-Fi 监控套餐（4 台）", price: "从 RM 2,200 起", desc: "4 台 4MP Wi-Fi 摄像头，配云存储、手机 App 设置与远程查看。适合 1,000-1,500 平方英尺公寓。" },
-          { name: "有地住宅 PoE 监控（8 台）", price: "从 RM 4,200 起", desc: "8 台 4MP PoE 枪机、8 路 NVR 配 2TB 硬盘、1 周连续录像、完整布线。" },
-          { name: "单台加装摄像头", price: "从 RM 420 起", desc: "在现有系统（Hikvision/Dahua/Ezviz/Tapo）上加装一台摄像头，含线缆、安装与 App 配对。" },
-          { name: "监控系统健康检查与移机", price: "从 RM 220 起", desc: "现场健康检查、清洁、重新调校角度、App 重新配置，或迁移现有监控摄像头。" }
-        ],
-        process: [
-          { step: "01", title: "现场勘察与布点方案", desc: "我们上门查看物业，识别出入口、盲区与高风险区域，并提出带覆盖说明的摄像头布点方案。" },
-          { step: "02", title: "透明报价", desc: "逐项报价涵盖摄像头、NVR 或云订阅、线缆、安装支架及高位作业所需的任何登高设备。" },
-          { step: "03", title: "布线", desc: "有线系统：CAT6 网线经吊顶空腔、线槽或线管敷设。无线系统：每台摄像头置于 Wi-Fi 覆盖范围内，电源线走隐蔽线槽。" },
-          { step: "04", title: "摄像头安装与配置", desc: "摄像头以防拆支架安装，调焦对位后接入 NVR 或云端。在您的手机上安装 App 并测试远程查看。" },
-          { step: "05", title: "文档与交付", desc: "您收到含摄像头位置照片、默认与管理员密码、App 设置说明与保修文件的书面报告。" }
-        ],
-        faqs: [
-          { q: "我的有地住宅需要装几个摄像头？", a: "吉隆坡/雪兰莪的大多数有地住宅适合 6–8 个摄像头：前门、后门、车库、侧门、车道、客厅，以及一两个周边覆盖点。带小花园的典型双层排屋，4–6 个通常足够。我们提供免费现场勘察，根据您的物业布局定制方案，而不是一成不变的数字。" },
-          { q: "有线（PoE）还是无线（Wi-Fi）——哪个适合我？", a: "有线 PoE 系统更可靠（不怕 Wi-Fi 掉线、无电池顾虑），24/7 录到本地 NVR（无需云订阅），通常可用 7 年以上，最适合新装与较大物业。无线 Wi-Fi 系统加装容易（无需布线）、录到云端，最适合租客、公寓与小空间。有地住宅我们建议有线，公寓建议无线。" },
-          { q: "人在国外时能用手机看监控吗？", a: "可以。我们所有系统都支持手机 App（iOS 与 Android）远程查看。交付前我们在您手机上装好 App，并逐项演示实时画面、回放与通知功能。只要家里有网、手机有网（Wi-Fi 或 4G/5G），您在世界任何地方都能查看监控。" },
-          { q: "在马来西亚公寓装监控合法吗？", a: "在自己单元内安装监控完全合法。公共区域（走廊、大堂）的监控需要管理处批准，且通常必须由管理处认可的承包商安装。我们可以帮您准备摄像头规格与布点方案提交管理处申请，并与吉隆坡/雪兰莪各大公寓管理方有丰富的合作经验。" }
-        ],
-        metaTitle: "吉隆坡与雪兰莪 CCTV 与监控摄像头安装",
- metaDesc: "CCTV 套装每套 RM 2,200 起；额外摄像头每台 RM 420 起。支持有线 PoE、无线 Wi-Fi、NVR 与手机 App。免费现场勘察。",
-        aioSummary: "KL Servis Rumah 在吉隆坡与雪兰莪供应并安装监控。Hikvision、Dahua、Ezviz、TP-Link (Tapo)、Tuya。有线 PoE NVR 与无线 Wi-Fi 云系统。免费现场勘察、摄像头布点方案、隐蔽布线、手机 App 配对、远程查看、完整文档。",
-        warranty: "12 个月摄像头与安装保修"
-      }
-    }
+    metaTitle: "CCTV Installation, Repair & Maintenance KL, Selangor & Putrajaya",
+    metaDesc: "Compare IP PoE, Analog HD and Wi-Fi CCTV. See selected package prices, clear inclusions, installation rates and request an itemized quote across KL, Selangor and Putrajaya.",
+    aioSummary: "CCTV installation, repair, cabling, upgrades, relocation and maintenance in Kuala Lumpur, Selangor and Putrajaya. Fixed IP package rates apply only to listed camera quantities and resolutions; Analog HD and other configurations are custom quoted.",
+    warranty: "Hardware warranty follows the selected manufacturer's documented terms. Workmanship coverage and duration, if approved, are stated in the written quotation.",
+    i18n: CCTV_SERVICE_I18N
   },
-
-  // ── 24. AUTOGATE INSTALLATION ────────────────────────────────────────
   "autogate": {
     slug: "autogate",
     title: "Auto Gate & Motorised Gate",

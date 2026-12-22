@@ -1076,14 +1076,14 @@ export const problemPages: ProblemDetail[] = [
     serviceSlug: "cctv",
     title: "CCTV Camera Not Recording or Footage Missing",
     symptom: "Cameras show live view but no recordings, or footage is corrupted/missing.",
-    costRange: "RM180–RM850+ depending on NVR/HDD issue",
+    costRange: "Custom quotation after equipment and site inspection.",
     urgency: "High",
     causes: ["HDD failure", "NVR settings error", "Network issue", "Power supply problem", "Camera firmware issue"],
     solutions: ["Check and replace HDD", "Reconfigure recording schedule", "Update firmware", "Check network and power"],
     whenToCall: ["No recordings for several days", "Multiple cameras affected", "Important footage needed"],
     faqs: [
-      { q: "Can you recover lost footage?", a: "Sometimes — we attempt data recovery from the HDD before replacement." },
-      { q: "Do you install Hikvision and Dahua systems?", a: "Yes — we are experienced with Hikvision, Dahua, Ezviz and Tuya systems." }
+      { q: "Can you recover lost footage?", a: "Footage recovery is not guaranteed. We can assess the recorder and drive first; any recovery work and its cost require a separate quotation." },
+      { q: "Do you install Hikvision and Dahua systems?", a: "We assess the exact brand, model, recorder and compatibility before confirming service scope." }
     ],
     overview: "Cameras that show a live picture but record nothing usually point to storage — a failed hard drive, a full or misconfigured schedule, or a power supply that drops under load. Because the live view works, the problem is easy to miss until you actually need the footage.",
     diyChecks: [
@@ -1098,7 +1098,7 @@ export const problemPages: ProblemDetail[] = [
       "Keep the recorder in a ventilated spot",
       "Review a clip once a month to catch silent failures early"
     ],
-    costDetail: "A settings or power fix is the cheaper end (from RM180). A failed hard drive or NVR pushes the cost up to RM850 or more with a surveillance-grade replacement. We attempt data recovery from the old drive before swapping it.",
+    costDetail: "Pricing depends on the fault, equipment model, parts and site conditions. We inspect and confirm a written quotation before replacing parts. Footage recovery is not guaranteed and is quoted separately if available.",
   },
 
   // AUTOGATE
@@ -2242,25 +2242,25 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
     ms: {
       title: "Kamera CCTV Tidak Merakam atau Rakaman Hilang",
       symptom: "Kamera menunjukkan paparan langsung tetapi tiada rakaman, atau rakaman rosak/hilang.",
-      costRange: "RM180–RM850+ bergantung kepada isu NVR/HDD",
+      costRange: "Sebut harga selepas pemeriksaan peralatan dan tapak.",
       causes: ["Kegagalan HDD", "Ralat tetapan NVR", "Isu rangkaian", "Masalah bekalan kuasa", "Isu firmware kamera"],
       solutions: ["Periksa dan gantikan HDD", "Konfigurasi semula jadual rakaman", "Kemas kini firmware", "Periksa rangkaian dan kuasa"],
       whenToCall: ["Tiada rakaman untuk beberapa hari", "Beberapa kamera terjejas", "Rakaman penting diperlukan"],
       faqs: [
-        { q: "Bolehkah anda memulihkan rakaman hilang?", a: "Kadangkala - kami cuba pemulihan data daripada HDD sebelum penggantian." },
-        { q: "Adakah anda memasang sistem Hikvision dan Dahua?", a: "Ya - kami berpengalaman dengan sistem Hikvision, Dahua, Ezviz dan Tuya." }
+        { q: "Bolehkah anda memulihkan rakaman hilang?", a: "Pemulihan rakaman tidak dijamin. Kami akan menilai peralatan terlebih dahulu; sebarang kerja pemulihan memerlukan sebut harga berasingan." },
+        { q: "Adakah anda memasang sistem Hikvision dan Dahua?", a: "Kami menyemak jenama, model, perakam dan keserasian sebenar sebelum mengesahkan skop servis." }
       ]
     },
     zh: {
       title: "CCTV 摄像头无法录像或录像丢失",
       symptom: "摄像头能显示实时画面但无录像，或录像损坏/丢失。",
-      costRange: "RM180–RM850+，视 NVR/硬盘问题而定",
+      costRange: "检查设备与现场后提供报价。",
       causes: ["硬盘故障", "NVR 设置错误", "网络问题", "电源供应问题", "摄像头固件问题"],
       solutions: ["检查并更换硬盘", "重新配置录像计划", "更新固件", "检查网络与电源"],
       whenToCall: ["数天无录像", "多个摄像头受影响", "需要重要录像资料"],
       faqs: [
-        { q: "你们能恢复丢失的录像吗？", a: "有时可以——在更换硬盘前我们会尝试进行数据恢复。" },
-        { q: "你们安装 Hikvision 和 Dahua 系统吗？", a: "会的——我们熟悉 Hikvision、Dahua、Ezviz 和 Tuya 系统。" }
+        { q: "你们能恢复丢失的录像吗？", a: "录像恢复无法保证。我们会先检查设备；如可进行恢复，须另行报价。" },
+        { q: "你们安装 Hikvision 和 Dahua 系统吗？", a: "我们会先核对具体品牌、型号、录像机和兼容性，再确认服务范围。" }
       ]
     }
   },
@@ -2819,20 +2819,20 @@ export const problemI18n: Partial<Record<string, Partial<Record<"ms" | "zh", Par
   "cctv-not-recording-storage-full": {
     ms: {
       title: "CCTV Tidak Merakam atau Paparan Kosong",
-      costRange: "RM 180–RM 850+ bergantung kepada kerosakan sistem",
+      costRange: "Sebut harga selepas pemeriksaan peralatan dan tapak.",
       faqs: [
-        { q: "Berapa lama cakera keras CCTV tahan?", a: "Cakera keras CCTV khusus (WD Purple, Seagate SkyHawk) biasanya tahan 4-7 tahun dengan operasi 24/7." },
-        { q: "Berapa kos mengganti sistem DVR 8 saluran penuh?", a: "DVR 8 saluran penuh + cakera keras + pemasangan: RM 850 hingga RM 1,800 tidak termasuk kamera." },
-        { q: "Bolehkah anda pulihkan rakaman dari DVR yang gagal?", a: "Untuk kegagalan cakera keras, pemulihan data profesional boleh mendapatkan semula kebanyakan rakaman — RM 350 hingga RM 1,200 bergantung kepada kerosakan." }
+        { q: "Berapa lama cakera keras CCTV tahan?", a: "Jangka hayat pemacu berbeza mengikut model, keadaan operasi dan penggunaan. Rujuk panduan pengilang bagi peranti sebenar." },
+        { q: "Berapa kos mengganti sistem DVR 8 saluran penuh?", a: "Kos bergantung pada kerosakan, model peralatan, alat ganti dan keadaan tapak. Pemeriksaan dan sebut harga bertulis dibuat sebelum penggantian." },
+        { q: "Bolehkah anda pulihkan rakaman dari DVR yang gagal?", a: "Pemulihan rakaman tidak dijamin. Peralatan akan dinilai terlebih dahulu; sebarang kerja pemulihan memerlukan sebut harga berasingan." }
       ]
     },
     zh: {
       title: "CCTV 无法录像或画面空白",
-      costRange: "RM 180–RM 850+，视系统故障而定",
+      costRange: "检查设备与现场后提供报价。",
       faqs: [
-        { q: "CCTV 专用硬盘的寿命有多长？", a: "专用 CCTV 硬盘（西数紫盘、希捷 SkyHawk）在 24/7 运行下通常可使用 4-7 年。" },
-        { q: "更换整套 8 路 DVR 系统多少钱？", a: "完整 8 路 DVR+硬盘+安装：RM 850 至 RM 1,800，不含摄像头。" },
-        { q: "能从故障 DVR 中恢复录像吗？", a: "对于硬盘故障，专业数据恢复可以找回大部分录像——RM 350 至 RM 1,200，视损坏程度而定。" }
+        { q: "CCTV 专用硬盘的寿命有多长？", a: "硬盘寿命因型号、运行环境和使用方式而异；请参考具体设备制造商的说明。" },
+        { q: "更换整套 8 路 DVR 系统多少钱？", a: "费用取决于故障、设备型号、零件与现场条件。更换前会先检查并提供书面报价。" },
+        { q: "能从故障 DVR 中恢复录像吗？", a: "录像恢复无法保证。我们会先检查设备；如可进行恢复，须另行报价。" }
       ]
     }
   },

@@ -79,9 +79,11 @@ function keyServiceLines(limit: number): string[] {
       .slice(0, 3)
       .map((sub) => sub.name)
       .join(", ");
+    if (service.slug === "cctv") {
+      return `- ${service.title}: selected Hikvision IP PoE packages from ${service.startPrice}; Analog HD and unlisted configurations require a custom quotation — ${scope}`;
+    }
     const priced = /RM\s*\d/.test(service.startPrice);
-    // Quote-only services (e.g. awning installation) publish no numeric rate;
-    // say so honestly instead of emitting "from On Quote".
+    // Quote-only services publish no numeric rate; say so honestly instead of emitting "from On Quote".
     return `- ${service.title}: ${priced ? `from ${service.startPrice}` : "project-quoted"} — ${scope}`;
   });
 }
@@ -96,10 +98,10 @@ function buildLlms(): string {
 
   const estimateLines = buildEstimateLinks()
     .filter((link) => link.kind === "generic")
-    // Quote-only services have no estimator — their /estimate/<slug> route 404s,
-    // so linking it here would hand LLMs a dead URL.
-    .filter((link) => /RM\s*\d/.test(link.startPrice))
-    .map((link) => `- ${link.title} (from ${link.startPrice}): ${url(link.path)}`);
+    .filter((link) => link.slug === "cctv" || /RM\s*\d/.test(link.startPrice))
+    .map((link) => link.slug === "cctv"
+      ? `- CCTV quotation estimator (short link redirects here): ${url("/services/cctv/cctv-quotation-estimator")} · ${url(link.path)}`
+      : `- ${link.title} (from ${link.startPrice}): ${url(link.path)}`);
 
   return `# ${siteConfig.name} — AI Context
 > ${siteConfig.metaDescription}

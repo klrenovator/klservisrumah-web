@@ -55,6 +55,8 @@ const testTranslator = createTranslator(
   "en"
 );
 import { servicesData, isQuoteOnlyService } from "../config/services-data.ts";
+import { CCTV_PRICING, cctvExtraCableCharge, cctvHackingCharge, cctvHddAdditionalCharge, cctvMobileSetupCharge, cctvPackagePrice, cctvPvcCharge } from "../config/cctv-pricing.ts";
+import { CCTV_PAGE_IDS } from "../config/cctv-catalog.ts";
 import { toolsContent } from "../config/tools-data.ts";
 import {
   blockingMessage,
@@ -256,6 +258,30 @@ function hasNaN(value: unknown): boolean {
   if (value && typeof value === "object") return Object.values(value).some(hasNaN);
   return false;
 }
+
+console.log("• CCTV package pricing and estimator math");
+assert(CCTV_PAGE_IDS.length === 18, `CCTV catalog should expose 18 localized detail routes (got ${CCTV_PAGE_IDS.length})`);
+for (const cameras of [1, 4, 6, 8]) {
+  for (const resolution of CCTV_PRICING.resolutions) {
+    const result = cctvPackagePrice({ system: "ip", brand: "hikvision", resolution, cameras });
+    assert(result.amount !== null && result.amount > 0, `Hikvision ${resolution}/${cameras} fixed IP package should have a price`);
+  }
+}
+for (const cameras of [2, 3, 5, 7, 9, 10, 20]) {
+  assert(cctvPackagePrice({ system: "ip", brand: "hikvision", resolution: "4mp", cameras }).amount === null, `IP ${cameras}-camera price must route to custom quote`);
+}
+assert(cctvPackagePrice({ system: "analog", brand: "hikvision", resolution: "4mp", cameras: 4 }).amount === null, "Analog HD must not inherit IP pricing");
+assert(cctvPackagePrice({ system: "ip", brand: "dahua", resolution: "4mp", cameras: 1 }).amount === null, "Brand adjustments must not be extrapolated to one camera");
+assert(cctvPackagePrice({ system: "wireless", brand: "tp-link-tapo", resolution: "2mp", cameras: 3 }).amount === null, "Unlisted wireless quantities must route to custom quote");
+assert(cctvHackingCharge(0) === 0 && cctvHackingCharge(1) === 300 && cctvHackingCharge(8) === 300, "Hacking minimum charge must be RM300 for 1–8m");
+assert(cctvHackingCharge(9) === 315 && cctvHackingCharge(10) === 350 && cctvHackingCharge(20) === 700 && cctvHackingCharge(30) === 1050, "Hacking charge must equal max(RM300, metres × RM35)");
+assert(cctvMobileSetupCharge(1) === 0 && cctvMobileSetupCharge(2) === 40 && cctvMobileSetupCharge(20) === 760, "Mobile setup must charge RM40 only for devices after the first");
+assert(cctvHddAdditionalCharge({ packageIncluded: true, includedCapacity: 2, selectedCapacity: 0 }) === 0, "Package HDD allowance must not be charged again by default");
+assert(cctvHddAdditionalCharge({ packageIncluded: true, includedCapacity: 2, selectedCapacity: 4 }) === 250, "Only the HDD upgrade difference should be charged on an included package");
+assert(cctvHddAdditionalCharge({ packageIncluded: false, includedCapacity: 1, selectedCapacity: 0 }) === 0, "Custom-quote configurations must not add an unselected suggested HDD");
+assert(cctvHddAdditionalCharge({ packageIncluded: false, includedCapacity: 0, selectedCapacity: 2 }) === 500, "Customer-supplied equipment add-on HDD should show its full listed price");
+assert(cctvExtraCableCharge(10) === 100 && cctvPvcCharge("20x10", 1) === 80 && cctvPvcCharge("20x10", 20) === 120, "Extra cable and casing prices must honor the published rates and casing minimum");
+console.log("  fixed/custom package boundaries, hacking, mobile setup, cable and casing rates verified");
 
 function validate(spec: EstimatorSpec, answers: Answers, label: string): EstimateResult {
   const result = spec.compute(answers);
@@ -690,6 +716,11 @@ console.log("• Per-service estimators");
 let serviceSpecs = 0;
 let serviceCases = 0;
 for (const service of Object.values(servicesData)) {
+  if (service.slug === "cctv") {
+    assert(CCTV_PAGE_IDS.includes("cctv-quotation-estimator"), "CCTV service must expose the dedicated trilingual quotation estimator");
+    console.log("  [cctv] dedicated localized CCTV quotation estimator");
+    continue;
+  }
   if (!hasServiceEstimator(service.slug)) {
     // Quote-only services (e.g. awning installation) deliberately publish no
     // numeric rates: their page routes customers to a project quotation rather
@@ -1297,6 +1328,11 @@ console.log("\n• Shareable estimator links (/estimate/*)");
   let genericCount = 0;
   let quoteOnlyCount = 0;
   for (const slug of serviceSlugs) {
+    if (slug === "cctv") {
+      assert(CCTV_PAGE_IDS.includes("cctv-quotation-estimator"), "CCTV estimator detail route must remain in the catalog");
+      dedicatedCount += 1;
+      continue;
+    }
     const dedicated = DEDICATED_TOOL_BY_SERVICE[slug];
     if (dedicated) {
       dedicatedCount += 1;

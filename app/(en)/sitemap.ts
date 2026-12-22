@@ -18,6 +18,7 @@ import { TOOLS_INDEX_PATH, toolLocaleUrls } from "@/config/tools-i18n";
 import { slugify, toIsoDate, DEFAULT_CONTENT_DATE } from "@/lib/utils";
 import { hasSpecialtyLocaleContent } from "@/config/specialty-locale-content";
 import { isEmergencyService } from "@/config/emergency-services";
+import { CCTV_PAGE_IDS } from "@/config/cctv-catalog";
 
 const baseUrl = "https://www.klservisrumah.my";
 
@@ -188,7 +189,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const subSlug = slugify(sub.name);
       // Priority tranche specialties have real MS/ZH twins — emit the full
       // three-URL hreflang cluster for EN + the two localized members.
-      const hasLocale = hasSpecialtyLocaleContent(service.slug, subSlug, "ms");
+      const hasLocale = (service.slug === "cctv" && CCTV_PAGE_IDS.includes(subSlug)) || hasSpecialtyLocaleContent(service.slug, subSlug, "ms");
       const languages = hasLocale
         ? {
             en: `/services/${service.slug}/${subSlug}`,
@@ -201,7 +202,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Localized members of the priority specialty hreflang clusters.
     ...service.subServices.flatMap((sub) => {
       const subSlug = slugify(sub.name);
-      if (!hasSpecialtyLocaleContent(service.slug, subSlug, "ms")) return [];
+      if (!((service.slug === "cctv" && CCTV_PAGE_IDS.includes(subSlug)) || hasSpecialtyLocaleContent(service.slug, subSlug, "ms"))) return [];
       const languages = {
         en: `/services/${service.slug}/${subSlug}`,
         ms: `/ms/services/${service.slug}/${subSlug}`,

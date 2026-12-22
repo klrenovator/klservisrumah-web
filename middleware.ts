@@ -24,6 +24,19 @@ const ESTIMATE_TOOL_REDIRECTS: Record<string, string> = Object.fromEntries(
     `/tools/${toolSlug}`
   ])
 );
+ESTIMATE_TOOL_REDIRECTS["/estimate/cctv"] = "/services/cctv/cctv-quotation-estimator";
+
+const CCTV_LEGACY_PAGE_REDIRECTS: Record<string, string> = {
+  "condo-wi-fi-cctv-package-4-cameras": "wireless-cctv",
+  "landed-house-poe-cctv-8-cameras": "ip-cctv",
+  "single-camera-add-on": "ip-cctv",
+  "cctv-system-health-check-and-relocation": "cctv-maintenance",
+};
+const CCTV_PUBLIC_SLUGS = new Set([
+  "ip-cctv", "analog-cctv", "wireless-cctv", "hikvision", "dahua", "uniview", "tiandy",
+  "tp-link-vigi", "tp-link-tapo", "imou", "ezviz", "reolink", "cctv-repair", "cctv-upgrade",
+  "cctv-wiring", "cctv-relocation", "cctv-maintenance", "cctv-quotation-estimator"
+]);
 
 /**
  * Locale-prefixed subtrees that serve REAL, fully-localised, indexable pages
@@ -178,6 +191,27 @@ export async function middleware(request: NextRequest) {
   const cleanPath = pathname.replace(/\/+$/, "") || "/";
   const segments = cleanPath.split("/").filter(Boolean);
   const normalizedSegments = segments.map((segment) => segment.toLowerCase());
+
+  // Keep the suggested CCTV URL family as concise 301 aliases to the existing
+  // canonical service hierarchy. This preserves /services/cctv and avoids two
+  // indexable copies of the same pages.
+  const cctvAlias = cleanPath.match(/^\/(?:(ms|zh)\/)?cctv-installation(?:\/([^/]+))?$/);
+  const cctvLegacy = cleanPath.match(/^\/(?:(ms|zh)\/)?services\/cctv\/([^/]+)$/);
+  const cctvLocale = (cctvAlias?.[1] ?? cctvLegacy?.[1]) as "ms" | "zh" | undefined;
+  const cctvAliasChild = cctvAlias?.[2]?.toLowerCase();
+  const cctvLegacyChild = cctvLegacy?.[2]?.toLowerCase();
+  const cctvTargetChild = cctvAliasChild && CCTV_PUBLIC_SLUGS.has(cctvAliasChild)
+    ? cctvAliasChild
+    : cctvLegacyChild ? CCTV_LEGACY_PAGE_REDIRECTS[cctvLegacyChild] : undefined;
+  if ((cctvAlias && (!cctvAliasChild || CCTV_PUBLIC_SLUGS.has(cctvAliasChild))) || cctvTargetChild) {
+    const prefix = cctvLocale === "ms" ? "/ms" : cctvLocale === "zh" ? "/zh" : "";
+    const targetUrl = request.nextUrl.clone();
+    targetUrl.pathname = cctvTargetChild
+      ? `${prefix}/services/cctv/${cctvTargetChild}`
+      : `${prefix}/services/cctv`;
+    targetUrl.search = "";
+    return NextResponse.redirect(targetUrl, 301);
+  }
 
   // Retired locksmith and smart-lock pages have no equivalent active service.
   // Return a genuine 410 rather than sending them to an unrelated page.

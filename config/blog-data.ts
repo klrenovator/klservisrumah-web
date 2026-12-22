@@ -174,11 +174,12 @@ import { extraBlogPosts } from "@/config/blog-data-extra";
 import { batch4BlogPosts } from "@/config/blog-data-batch4";
 import { awningBlogPosts } from "@/config/blog-data-awning";
 import productionBlogRecords from "@/config/blog-production.generated.json" with { type: "json" };
+import { sanitizeCctvEnglishPost } from "@/config/cctv-blog-sanitize";
 (blogPosts as BlogPost[]).push(
  ...extraBlogPosts,
  ...batch4BlogPosts,
  ...awningBlogPosts,
- ...(productionBlogRecords.map((record) => record.en) as BlogPost[])
+ ...(productionBlogRecords.map((record) => sanitizeCctvEnglishPost(record.en as BlogPost)) as BlogPost[])
 );
 
 export const blogCategories = [

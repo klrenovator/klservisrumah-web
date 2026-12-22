@@ -12,6 +12,7 @@ import { LocaleServiceView } from "@/components/sections/locale-service-view";
 import { localizedServiceLanguageUrls } from "@/components/sections/locale-service-page";
 import { getServiceSeo } from "@/config/service-seo";
 import { SERVICE_SCOPES } from "@/lib/estimator/rate-book.generated";
+import { CctvMainPage } from "@/components/cctv/cctv-main-page";
 
 export const dynamicParams = false;
 
@@ -74,6 +75,18 @@ async function ServiceSlugPageResolver({
   });
 
   const faqSchema = getFAQSchema(service.faqs);
+
+  if (slug === "cctv") {
+    return (
+      <>
+        <TrustBar />
+        <Breadcrumbs items={[{ name: "Services", href: "/services" }, { name: service.title, href: "/services/cctv" }]} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+        <CctvMainPage />
+      </>
+    );
+  }
 
   return (
     <>

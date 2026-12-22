@@ -1449,116 +1449,58 @@ Berikut senarai semak **KL Servis Rumah** untuk memastikan rumah anda selamat se
   "cctv-installation-buying-guide-kl": {
     ms: {
       slug: "panduan-beli-pasang-cctv-kl",
-      title: "Panduan Pembelian & Pemasangan CCTV di KL (2026)", category: "Elektrikal",
-      excerpt: "Sistem CCTV yang betul untuk rumah atau kedai anda di KL — jenis kamera, kos pemasangan dan apa yang perlu dicari.",
-      metaTitle: "Panduan CCTV KL & Selangor — Belian & Pemasangan", metaDesc: "Sistem CCTV terbaik untuk rumah atau kedai di KL? Panduan lengkap jenis kamera, kos pemasangan dan ciri penting.",
-      content: `CCTV telah menjadi keperluan asas untuk rumah dan perniagaan di Klang Valley. Tetapi memilih sistem yang betul boleh memeningkan — HD, 4K, IP, analog, PoE, WiFi, penyimpanan awan vs tempatan.
+      title: "Panduan Merancang CCTV di KL: Jenis Sistem, Keserasian & Sebut Harga", category: "Panduan",
+      excerpt: "Bandingkan sistem IP PoE, Analog HD dan Wi-Fi, semak keserasian perakam/storan, dan sediakan maklumat untuk sebut harga pemasangan terperinci.",
+      metaTitle: "Panduan CCTV KL: Jenis, Keserasian & Sebut Harga", metaDesc: "Panduan memilih jenis sistem CCTV, menyemak keserasian kamera dan perakam, serta menyediakan maklumat untuk sebut harga di KL dan Selangor.",
+      content: `Panduan ini membantu anda merancang sistem CCTV berdasarkan lokasi kamera, perakam, kabel, storan dan rangkaian. Ciri produk, kualiti imej malam, aplikasi telefon dan tempoh simpanan rakaman berbeza mengikut model serta konfigurasi. Sahkan spesifikasi peralatan sebenar sebelum memilih.
 
-Berikut panduan **KL Servis Rumah** untuk memilih dan memasang CCTV yang betul.
+## Pilihan sistem
 
----
+**IP PoE:** Kamera IP disambungkan ke NVR serasi melalui kabel rangkaian. Model PoE yang serasi boleh menghantar data dan kuasa melalui CAT6. Semak bilangan saluran NVR, port dan bajet kuasa PoE, jalur lebar serta sokongan HDD.
 
-### Jenis kamera
+**Analog HD:** Kamera menggunakan kabel sepaksi dan DVR yang serasi. Kabel sedia ada mungkin boleh digunakan selepas keadaan kabel, penyambung, bekalan kuasa dan format DVR diperiksa. Harga pakej IP tidak terpakai; Analog HD memerlukan sebut harga tersuai.
 
-- **IP (kamera internet):** Kualiti terbaik, resolusi tinggi, boleh diakses dari telefon. Paling popular untuk rumah dan pejabat moden.
-- **Analog (HDCVI/TVI/AHD):** Lebih murah, baik untuk sistem lama. Memerlukan DVR.
-- **PTZ (Pan-Tilt-Zoom):** Boleh putar dan zum. Sesuai untuk kawasan besar seperti gudang atau tempat letak kereta.
-- **Bullet vs dome:** Bullet untuk luar (lebih ketara), dome untuk dalam (lebih diskret).
+**Wi-Fi tanpa wayar:** Kamera masih memerlukan bekalan kuasa dan isyarat Wi-Fi yang sesuai. Harga pakej tanpa wayar yang disenaraikan hanya merangkumi bekalan kamera dan pemasangan standard. Kad memori, langganan awan, tetapan aplikasi, pendawaian tambahan dan kerja akses khas tidak termasuk melainkan dinyatakan dalam sebut harga.
 
----
+## Rancang lokasi kamera dan rakaman
 
-### Ciri penting
+Senaraikan kawasan yang mahu dilihat seperti pintu masuk, car porch, pintu sisi, halaman belakang atau ruang dalaman. Foto atau pelan ringkas membantu menyemak sudut pandangan, halangan, kuasa dan laluan kabel. Jangan pilih sistem berdasarkan bilangan kamera sahaja; lokasi dan liputan sebenar turut menentukan kesesuaian.
 
-1. **Resolusi:** Minimum 2MP (1080p), ideal 4MP–8MP (4K).
-2. **Penglihatan malam:** IR sekurang-kurangnya 30 meter.
-3. **Kalis cuaca:** IP66 atau IP67 untuk luar.
-4. **Pengesanan gerakan:** Mengurangkan rakaman tidak perlu.
-5. **Audio dua hala:** Bercakap melalui kamera — berguna untuk pintu depan.
-6. **Penyimpanan:** NVR tempatan (lebih selamat) atau awan (lebih mudah).
+Tempoh rakaman bergantung pada resolusi, kadar bingkai, pemampatan, jadual rakaman, bilangan kamera dan kapasiti HDD. Tiada bilangan hari tetap boleh dijamin tanpa konfigurasi yang disahkan. Semak keserasian HDD dengan NVR/DVR dan nyatakan sama ada anda mahukan rakaman berterusan atau berdasarkan gerakan.
 
----
+## Maklumat untuk sebut harga
 
-### Kos typical di KL (2026)
+Harga pakej IP PoE terpilih, skop dan pengecualian diterangkan pada [halaman pemasangan CCTV](/ms/services/cctv). Harga tetap hanya untuk konfigurasi yang disenaraikan; jangan ekstrapolasi kepada kuantiti lain. Sebut harga akhir patut menyatakan model peralatan, bilangan kamera, perakam, elaun HDD, kabel/casing, buruh, persediaan telefon, pengecualian dan caj tapak.
 
-| Pakej | Kos |
-|-------|-----|
-| 4 kamera asas (1080p, DVR, pasang) | RM 1,200 – RM 2,500 |
-| 8 kamera sederhana (4MP, NVR, pasang) | RM 3,000 – RM 6,000 |
-| 16 kamera premium (4K, PoE, NVR) | RM 7,000 – RM 15,000 |
-| Kamera tambahan (setiap unit, pasang) | RM 200 – RM 600 |
-
----
-
-### Di mana letakkan kamera
-
-- **Pintu depan / pintu masuk** — paling penting.
-- **Garaj / tempat letak kereta.**
-- **Halaman belakang / balki.**
-- **Kawasan perniagaan:** kaunter, pintu masuk, stok.
-
----
-
-### Pemasangan profesional KL Servis Rumah
-
-Setiap pemasangan termasuk kabel tersembunyi, konfigurasi app telefon dan latihan pengguna. Jaminan kerja 12 bulan.
-
-**WhatsApp kami pelan lantai anda dan bilangan kamera yang diingini untuk sebut harga tetap.**`
+Kongsi lokasi, jenis hartanah, foto atau pelan, kedudukan kamera, model peralatan sedia ada, keadaan internet/kuasa dan sekatan pengurusan bangunan. Skop akhir disahkan selepas keserasian dan keadaan tapak diperiksa. Jaminan perkakasan mengikut terma bertulis pengilang; sebarang perlindungan kerja dan tempohnya mesti dinyatakan dalam sebut harga bertulis yang disahkan.`
     },
     zh: {
-      slug: "ji-long-cctv-an-zhuang-gou-mai-zhi-nan", title: "吉隆坡CCTV安装与购买指南（2026年）", category: "电气工程",
-      excerpt: "为您的吉隆坡住宅或商铺选择正确的CCTV系统——摄像头类型、安装费用和需要关注的功能。",
-      metaTitle: "吉隆坡和雪兰莪CCTV指南——购买与安装", metaDesc: "吉隆坡住宅或商铺最适合的CCTV系统？摄像头类型、安装费用和重要功能的完整指南。",
-      content: `CCTV已成为巴生谷住宅和商业的基本需求。但选择正确的系统可能令人头疼——高清、4K、IP、模拟、PoE、WiFi、云存储vs本地存储。
+      slug: "ji-long-cctv-an-zhuang-gou-mai-zhi-nan", title: "吉隆坡CCTV规划指南：系统类型、兼容性与报价", category: "指南",
+      excerpt: "比较IP PoE、模拟高清与Wi-Fi系统，核对摄像头、录像机和存储兼容性，并准备清晰报价所需资料。",
+      metaTitle: "吉隆坡CCTV指南：系统类型、兼容性与报价", metaDesc: "了解CCTV系统类型、摄像头与录像机兼容性，并准备吉隆坡和雪兰莪安装报价所需资料。",
+      content: `规划CCTV时，应同时考虑摄像头、录像机、线缆、存储和网络条件。功能、夜视效果、手机App、录像方式与保留时长因具体型号和配置而异；请以所选产品的实际规格为准。
 
-以下是 **KL Servis Rumah** 选择和安装正确CCTV的指南。
+## 常见系统类型
 
----
+**IP PoE：** 摄像头经网络线连接兼容NVR。支持PoE的型号可通过CAT6同时传输数据与电力。须核对NVR通道、PoE端口/功率、带宽、硬盘支持和网络路径。
 
-### 摄像头类型
+**模拟高清（Analog HD）：** 通过同轴线连接兼容DVR。现有线缆、接头、电源与录像机格式需先检查。模拟系统不套用IP套餐价；须根据设备和现场情况报价。
 
-- **IP（网络摄像头）：** 最佳质量、高分辨率、可从手机访问。现代住宅和办公室最流行。
-- **模拟（HDCVI/TVI/AHD）：** 更便宜、适合旧系统。需要DVR。
-- **PTZ（云台变焦）：** 可旋转和变焦。适合仓库或停车场等大面积区域。
-- **枪机vs半球：** 枪机用于室外（更显眼），半球用于室内（更隐蔽）。
+**无线Wi-Fi：** 可减少摄像头到录像机的数据线，但多数型号仍需电源与稳定Wi-Fi。已列无线套餐仅含摄像头供应和标准安装；App配置、存储卡、云服务、电源延长、额外布线和高处施工不含，除非报价明确列出。
 
----
+## 规划摄像头位置
 
-### 重要功能
+先列出希望覆盖的入口、车道、侧门、后院或室内位置，并说明各角度的监控区域。照片或简单平面图有助于讨论视角、遮挡、供电和布线路径。不要只按摄像头数量选择配置；安装位置和镜头视角同样重要。
 
-1. **分辨率：** 最低2MP（1080p），理想4MP–8MP（4K）。
-2. **夜视：** 至少30米红外。
-3. **防水等级：** 室外IP66或IP67。
-4. **运动检测：** 减少不必要的录像。
-5. **双向语音：** 通过摄像头通话——前门很有用。
-6. **存储：** 本地NVR（更安全）或云存储（更方便）。
+## 录像机与存储
 
----
+摄像头数量、分辨率、录像计划、压缩方式和硬盘容量都会影响录像保留时长。未核实设备配置前，不应假设固定录像天数。请确认硬盘与所选NVR/DVR兼容，并说明需要连续录像还是移动侦测录像。
 
-### 吉隆坡典型费用（2026年）
+## 报价范围
 
-| 套餐 | 费用 |
-|------|------|
-| 4个基础摄像头（1080p，DVR，含安装） | RM 1,200 – RM 2,500 |
-| 8个中端摄像头（4MP，NVR，含安装） | RM 3,000 – RM 6,000 |
-| 16个高端摄像头（4K，PoE，NVR） | RM 7,000 – RM 15,000 |
-| 额外摄像头（每台含安装） | RM 200 – RM 600 |
+吉隆坡与雪兰莪指定IP PoE套餐价格、包含项目和附加费用见[CCTV安装服务页](/zh/services/cctv)。固定价格只适用于已列配置，不能推算至未列数量。模拟高清和其他配置须另行报价。正式报价应逐项列出设备型号、摄像头数量、NVR/DVR、硬盘额度、线缆/线槽额度、人工、手机设置、排除项目与现场附加费。
 
----
-
-### 摄像头安装位置
-
-- **前门/入口** ——最重要。
-- **车库/停车位。**
-- **后院/阳台。**
-- **商业区域：** 柜台、入口、仓库。
-
----
-
-### KL Servis Rumah 专业安装
-
-每次安装包括隐藏走线、手机App配置和用户培训。12个月施工保修。
-
-**WhatsApp 我们您的平面图和期望的摄像头数量，获取固定报价。**`
+申请报价时，请提供所在地区、物业类型、平面图或照片、摄像头位置、现有设备型号、网络与供电情况，以及物业管理限制。设备兼容性和现场条件确认后，最终范围与价格应以书面报价说明。硬件保修按具体产品制造商书面条款；任何施工保修范围与期限都须写入确认后的报价。`
     }
   },
 
@@ -5109,11 +5051,18 @@ Beritahu kami bahan awning, apa yang bermasalah dan lokasi anda. Hantar foto di 
 // the production article store. Keeping full bodies here is safe because every
 // browser-side consumer uses the lightweight generated blog index instead.
 import productionBlogRecords from "@/config/blog-production.generated.json" with { type: "json" };
+import { CCTV_LEGACY_BLOG_SLUGS, sanitizeCctvBlogText } from "@/config/cctv-blog-sanitize";
 for (const record of productionBlogRecords) {
-  blogI18n[record.en.slug] = {
-    ms: record.ms as LocalizedBlogPost,
-    zh: record.zh as LocalizedBlogPost
-  };
+  const localized = { ms: record.ms as LocalizedBlogPost, zh: record.zh as LocalizedBlogPost };
+  if (CCTV_LEGACY_BLOG_SLUGS.has(record.en.slug)) {
+    for (const locale of ["ms", "zh"] as const) {
+      const copy = localized[locale];
+      for (const key of ["title", "excerpt", "metaTitle", "metaDesc", "content"] as const) {
+        if (typeof copy[key] === "string") copy[key] = sanitizeCctvBlogText(copy[key], locale) as never;
+      }
+    }
+  }
+  blogI18n[record.en.slug] = localized;
 }
 
 export function getLocalizedBlogPost(englishSlug: string, locale: BlogLocale) { return blogI18n[englishSlug]?.[locale]; }

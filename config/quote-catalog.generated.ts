@@ -2965,84 +2965,294 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
   },
   "cctv": {
     "slug": "cctv",
-    "title": "CCTV & Security Camera Installation",
-    "startPrice": "RM 2,200",
-    "tagline": "Hikvision, Dahua, Ezviz, TP-Link, Tuya CCTV supply, install, network setup, and remote viewing. From RM 2,200.",
-    "warranty": "12-Month Camera & Installation Warranty",
+    "title": "CCTV Installation, Repair & Maintenance",
+    "startPrice": "RM 1,590",
+    "tagline": "IP PoE packages, wireless Wi-Fi cameras, repairs and clear itemized quotations across KL, Selangor and Putrajaya.",
+    "warranty": "Hardware warranty follows the selected manufacturer's documented terms. Workmanship coverage and duration, if approved, are stated in the written quotation.",
     "subServices": [
       {
-        "name": "Condo Wi-Fi CCTV Package (4 cameras)",
-        "price": "From RM 2,200",
-        "desc": "4x 4MP Wi-Fi cameras with cloud storage, mobile app setup, and remote viewing. Ideal for 1,000-1,500 sqft condos."
+        "name": "IP CCTV",
+        "price": "See package pricing / custom quote by configuration",
+        "desc": "IP PoE cameras send digital video over network cable to a compatible NVR. A wired system is suitable where a stable, locally recorded multi-camera setup is preferred. Final model, NVR channels, PoE power and storage are checked together before confirmation."
       },
       {
-        "name": "Landed House PoE CCTV (8 cameras)",
-        "price": "From RM 4,200",
-        "desc": "8x 4MP PoE bullet cameras, 8-channel NVR with 2TB HDD, 1-week continuous recording, full cable routing."
+        "name": "Analog CCTV",
+        "price": "See package pricing / custom quote by configuration",
+        "desc": "Analog HD uses coaxial video cabling and a compatible DVR. It can be suitable for replacing cameras on a working legacy installation, but the existing cable, power and recorder format must be inspected first."
       },
       {
-        "name": "Single Camera Add-On",
-        "price": "From RM 420",
-        "desc": "Adding one more camera to an existing system (Hikvision/Dahua/Ezviz/Tapo) including cable, mounting, and app pairing."
+        "name": "Wireless CCTV",
+        "price": "See package pricing / custom quote by configuration",
+        "desc": "Wireless CCTV removes the camera-to-recorder data cable, but cameras still need power and reliable Wi-Fi. The listed base packages include the selected camera supply and standard mounting only; app setup, memory cards, cloud plans, extension wiring and high-ceiling work are not included by default."
       },
       {
-        "name": "CCTV System Health Check & Relocation",
-        "price": "From RM 220",
-        "desc": "On-site health check, cleaning, re-aim, app reconfiguration, or relocation of existing CCTV cameras."
+        "name": "Hikvision",
+        "price": "Model-specific quotation",
+        "desc": "Hikvision is the base reference for the IP PoE package prices shown on this page. Exact product families and models depend on current availability and the selected recorder configuration."
+      },
+      {
+        "name": "Dahua",
+        "price": "Model-specific quotation",
+        "desc": "Dahua IP cameras can be supplied where a suitable camera and recorder configuration is available. The published adjustment applies only to supported 4/6/8-camera package quantities; it is not extrapolated to other counts."
+      },
+      {
+        "name": "Uniview",
+        "price": "Model-specific quotation",
+        "desc": "Uniview (UNV) IP cameras and compatible NVRs are quoted against the selected model and availability. Package adjustments are limited to 4/6/8-camera quantities."
+      },
+      {
+        "name": "Tiandy",
+        "price": "Model-specific quotation",
+        "desc": "Tiandy wired IP equipment can be quoted when a compatible camera/NVR combination is available. The provisional customer price adjustment applies only to 4/6/8-camera packages."
+      },
+      {
+        "name": "TP-Link VIGI",
+        "price": "Model-specific quotation",
+        "desc": "TP-Link VIGI is a wired surveillance range. Model-specific camera and recorder compatibility is confirmed before the package is finalized."
+      },
+      {
+        "name": "TP-Link Tapo",
+        "price": "Model-specific quotation",
+        "desc": "Tapo cameras are Wi-Fi products for compatible home monitoring. Power, recording method, local card support and cloud options vary by model."
+      },
+      {
+        "name": "Imou",
+        "price": "Model-specific quotation",
+        "desc": "Imou offers app-connected camera options with feature sets that vary by model. Verify power, Wi-Fi, storage, outdoor rating and recorder integration before selection."
+      },
+      {
+        "name": "EZVIZ",
+        "price": "Model-specific quotation",
+        "desc": "EZVIZ camera features depend on the exact device. Cloud recording, local card support, battery/solar options and smart detection must be confirmed per model."
+      },
+      {
+        "name": "Reolink",
+        "price": "Model-specific quotation",
+        "desc": "Reolink has several camera families; Wi-Fi, wired, battery or solar features are model-specific. The selected model's power and recording method must be confirmed before installation."
+      },
+      {
+        "name": "CCTV Repair",
+        "price": "See service rates / quote after inspection",
+        "desc": "Diagnosis for blank feeds, intermittent cameras, failed recording, NVR/DVR errors, storage problems, power or app connectivity. Inspection is not a promise that a repair or replacement part is included."
+      },
+      {
+        "name": "CCTV Upgrade",
+        "price": "See service rates / quote after inspection",
+        "desc": "Upgrade planning for additional channels, higher resolution, larger HDD or a change from analog to IP. The existing recorder, cameras, cable routes and power are checked before recommending replacements."
+      },
+      {
+        "name": "CCTV Wiring",
+        "price": "See service rates / quote after inspection",
+        "desc": "New CAT6 copper runs for IP systems or compatible coax/power routes are planned around the building. Standard package allowance is 20m per camera where applicable; additional copper CAT6 is RM10/m. Concealed hacking and extra casing are separate."
+      },
+      {
+        "name": "CCTV Relocation",
+        "price": "See service rates / quote after inspection",
+        "desc": "Relocation of existing compatible cameras is assessed per camera and site conditions. New cable, casing, hacking, high ceiling, equipment access and re-aiming requirements may change the final quote."
+      },
+      {
+        "name": "CCTV Maintenance",
+        "price": "See service rates / quote after inspection",
+        "desc": "Planned maintenance can include cleaning accessible camera lenses and checking system condition. Cleaning is not a guarantee that faults or recording problems will be repaired within the visit price."
+      },
+      {
+        "name": "CCTV Quotation Estimator",
+        "price": "Interactive itemized estimator",
+        "desc": "Select system type, brand, resolution, quantity, cable route, storage, monitor, accessories and labour. Fixed totals appear only for approved package combinations; others remain custom quotations."
       }
     ],
     "i18n": {
       "ms": {
         "title": "Pemasangan CCTV & Kamera Keselamatan",
-        "tagline": "Bekalan, pemasangan, persediaan rangkaian dan tontonan jauh CCTV Hikvision, Dahua, Ezviz, TP-Link, Tuya. Dari RM 2,200.",
-        "warranty": "Jaminan Kamera & Pemasangan 12 Bulan",
+        "tagline": "Pakej IP PoE Hikvision dan pilihan wayarles dengan skop, pengecualian dan kadar pemasangan yang jelas.",
+        "warranty": "Jaminan perkakasan mengikut syarat pengilang bagi model sebenar; sebarang perlindungan kerja dan tempoh dinyatakan dalam sebut harga bertulis.",
         "subServices": [
           {
-            "name": "Pakej CCTV Wi-Fi Kondominium (4 kamera)",
-            "price": "Dari RM 2,200",
-            "desc": "4x kamera Wi-Fi 4MP dengan storan awan, persediaan aplikasi mudah alih dan tontonan jauh. Sesuai untuk kondominium 1,000-1,500 kaki persegi."
+            "name": "CCTV IP PoE Profesional",
+            "price": "See package pricing / custom quote by configuration",
+            "desc": "Kamera IP PoE menghantar video digital melalui kabel rangkaian ke NVR yang serasi. Sistem berwayar sesuai apabila pelanggan mahukan rakaman setempat yang stabil untuk beberapa kamera. Model, saluran NVR, kuasa PoE dan storan disemak bersama sebelum pengesahan."
           },
           {
-            "name": "CCTV PoE Rumah Landed (8 kamera)",
-            "price": "Dari RM 4,200",
-            "desc": "8x kamera bullet PoE 4MP, NVR 8 saluran dengan HDD 2TB, rakaman berterusan 1 minggu, laluan kabel penuh."
+            "name": "Pemasangan CCTV Analog HD",
+            "price": "See package pricing / custom quote by configuration",
+            "desc": "Sistem Analog HD menggunakan kabel video sepaksi dan DVR yang serasi. Ia mungkin sesuai untuk menggantikan kamera pada pemasangan lama yang masih berfungsi, tetapi kabel, bekalan kuasa dan format perakam sedia ada perlu diperiksa dahulu."
           },
           {
-            "name": "Tambahan Kamera Tunggal",
-            "price": "Dari RM 420",
-            "desc": "Menambah satu lagi kamera pada sistem sedia ada (Hikvision/Dahua/Ezviz/Tapo) termasuk kabel, pemasangan dan pemasangan aplikasi."
+            "name": "Pemasangan CCTV Wayarles Wi-Fi",
+            "price": "See package pricing / custom quote by configuration",
+            "desc": "CCTV wayarles tidak memerlukan kabel data dari kamera ke perakam, tetapi kamera masih memerlukan kuasa dan Wi-Fi yang stabil. Harga pakej asas hanya merangkumi bekalan kamera pilihan dan pemasangan standard; persediaan aplikasi, kad memori, pelan awan, sambungan kuasa dan kerja siling tinggi tidak termasuk secara automatik."
           },
           {
-            "name": "Pemeriksaan Kesihatan & Pemindahan Sistem CCTV",
-            "price": "Dari RM 220",
-            "desc": "Pemeriksaan kesihatan di tapak, pembersihan, sasaran semula, konfigurasi semula aplikasi atau pemindahan kamera CCTV sedia ada."
+            "name": "Pemasangan CCTV Hikvision",
+            "price": "Model-specific quotation",
+            "desc": "Hikvision ialah jenama asas rujukan bagi harga pakej IP PoE yang dipaparkan. Siri dan model sebenar bergantung pada stok semasa serta konfigurasi perakam yang dipilih."
+          },
+          {
+            "name": "Pemasangan CCTV Dahua",
+            "price": "Model-specific quotation",
+            "desc": "Kamera IP Dahua boleh dibekalkan apabila konfigurasi kamera dan perakam yang sesuai tersedia. Pelarasan harga hanya digunakan pada pakej 4/6/8 kamera; tidak diekstrapolasi kepada kuantiti lain."
+          },
+          {
+            "name": "Pemasangan CCTV Uniview (UNV)",
+            "price": "Model-specific quotation",
+            "desc": "Kamera IP Uniview (UNV) dan NVR serasi disebut harga mengikut model pilihan dan ketersediaan. Pelarasan pakej terhad kepada kuantiti 4/6/8 kamera."
+          },
+          {
+            "name": "Pemasangan CCTV Tiandy",
+            "price": "Model-specific quotation",
+            "desc": "Peralatan IP berwayar Tiandy boleh disebut harga apabila kombinasi kamera/NVR serasi tersedia. Pelarasan harga pelanggan sementara hanya terpakai bagi pakej 4/6/8 kamera."
+          },
+          {
+            "name": "Pemasangan CCTV TP-Link VIGI",
+            "price": "Model-specific quotation",
+            "desc": "TP-Link VIGI ialah rangkaian pengawasan berwayar. Keserasian kamera/perakam mengikut model disahkan sebelum pakej dimuktamadkan."
+          },
+          {
+            "name": "Pemasangan CCTV TP-Link Tapo",
+            "price": "Model-specific quotation",
+            "desc": "Kamera Tapo ialah produk Wi-Fi untuk pemantauan rumah yang serasi. Kuasa, kaedah rakaman, sokongan kad setempat dan pilihan awan berbeza mengikut model."
+          },
+          {
+            "name": "Pemasangan CCTV Imou",
+            "price": "Model-specific quotation",
+            "desc": "Imou menawarkan kamera bersambung aplikasi dengan fungsi berbeza mengikut model. Sahkan kuasa, Wi-Fi, storan, kadar perlindungan luar dan integrasi perakam sebelum memilih."
+          },
+          {
+            "name": "Pemasangan CCTV EZVIZ",
+            "price": "Model-specific quotation",
+            "desc": "Fungsi kamera EZVIZ bergantung pada peranti tepat. Rakaman awan, kad setempat, pilihan bateri/solar dan pengesanan pintar mesti disahkan mengikut model."
+          },
+          {
+            "name": "Pemasangan CCTV Reolink",
+            "price": "Model-specific quotation",
+            "desc": "Reolink mempunyai beberapa keluarga kamera; fungsi Wi-Fi, berwayar, bateri atau solar bergantung pada model. Kaedah kuasa dan rakaman model pilihan mesti disahkan sebelum pemasangan."
+          },
+          {
+            "name": "Pembaikan & Penyelesaian Masalah CCTV",
+            "price": "See service rates / quote after inspection",
+            "desc": "Diagnosis bagi paparan kosong, kamera terputus-putus, rakaman gagal, ralat NVR/DVR, storan, kuasa atau sambungan aplikasi. Caj pemeriksaan tidak bermakna pembaikan atau alat ganti termasuk."
+          },
+          {
+            "name": "Naik Taraf Sistem CCTV",
+            "price": "See service rates / quote after inspection",
+            "desc": "Perancangan naik taraf bagi saluran tambahan, resolusi lebih tinggi, HDD lebih besar atau pertukaran Analog kepada IP. Perakam, kamera, laluan kabel dan kuasa sedia ada diperiksa sebelum cadangan penggantian."
+          },
+          {
+            "name": "Pendawaian & Kabel CCTV",
+            "price": "See service rates / quote after inspection",
+            "desc": "Laluan CAT6 kuprum baharu bagi sistem IP atau laluan sepaksi/kuasa serasi dirancang mengikut bangunan. Elaun pakej standard ialah 20m setiap kamera jika berkenaan; CAT6 tambahan RM10/m. Hacking tersembunyi dan casing tambahan dikira berasingan."
+          },
+          {
+            "name": "Pemindahan CCTV",
+            "price": "See service rates / quote after inspection",
+            "desc": "Pemindahan kamera serasi sedia ada dinilai mengikut bilangan kamera dan keadaan tapak. Kabel/casing baharu, hacking, siling tinggi, akses peralatan dan keperluan sasaran semula boleh mengubah sebut harga akhir."
+          },
+          {
+            "name": "Penyelenggaraan CCTV",
+            "price": "See service rates / quote after inspection",
+            "desc": "Penyelenggaraan terancang boleh merangkumi pembersihan kanta kamera yang boleh dicapai dan pemeriksaan keadaan sistem. Pembersihan tidak menjamin kerosakan atau rakaman akan dibaiki dalam harga lawatan."
+          },
+          {
+            "name": "Penganggar Sebut Harga CCTV",
+            "price": "Interactive itemized estimator",
+            "desc": "Pilih jenis sistem, jenama, resolusi, kuantiti, laluan kabel, storan, monitor, aksesori dan buruh. Jumlah tetap hanya dipaparkan bagi kombinasi pakej yang diluluskan; selebihnya perlu sebut harga tersuai."
           }
         ]
       },
       "zh": {
-        "title": "CCTV 与监控摄像头安装",
-        "tagline": "Hikvision、Dahua、Ezviz、TP-Link、Tuya 监控的供应、安装、网络设置与远程查看。从 RM 2,200台起。",
-        "warranty": "12 个月摄像头与安装保修",
+        "title": "CCTV监控与安防摄像头安装",
+        "tagline": "Hikvision IP PoE套餐与无线方案，清楚说明范围、排除项目和人工费。",
+        "warranty": "硬件保修依实际型号的制造商条款；施工保修范围与期限须写入正式报价。",
         "subServices": [
           {
-            "name": "公寓 Wi-Fi 监控套餐（4 台）",
-            "price": "从 RM 2,200 起",
-            "desc": "4 台 4MP Wi-Fi 摄像头，配云存储、手机 App 设置与远程查看。适合 1,000-1,500 平方英尺公寓。"
+            "name": "专业IP PoE监控",
+            "price": "See package pricing / custom quote by configuration",
+            "desc": "IP PoE摄像头通过网线把数字影像传送至兼容NVR。若需要稳定的多摄像头本地录像，有线系统通常更合适。确认前会一并核对摄像头/NVR型号、通道、PoE功率与存储容量。"
           },
           {
-            "name": "有地住宅 PoE 监控（8 台）",
-            "price": "从 RM 4,200 起",
-            "desc": "8 台 4MP PoE 枪机、8 路 NVR 配 2TB 硬盘、1 周连续录像、完整布线。"
+            "name": "模拟高清CCTV安装",
+            "price": "See package pricing / custom quote by configuration",
+            "desc": "模拟高清系统通过同轴线缆和兼容DVR传输视频。若旧有同轴系统仍正常，可能适合更换摄像头；但须先检查现有线缆、电源与录像机格式。"
           },
           {
-            "name": "单台加装摄像头",
-            "price": "从 RM 420 起",
-            "desc": "在现有系统（Hikvision/Dahua/Ezviz/Tapo）上加装一台摄像头，含线缆、安装与 App 配对。"
+            "name": "无线Wi-Fi监控安装",
+            "price": "See package pricing / custom quote by configuration",
+            "desc": "无线监控省去摄像头到录像机的数据线，但仍需要供电和稳定Wi-Fi。所列基础套餐仅含所选摄像头供应及标准安装；App设置、存储卡、云订阅、电源延长线和高处施工默认不含。"
           },
           {
-            "name": "监控系统健康检查与移机",
-            "price": "从 RM 220 起",
-            "desc": "现场健康检查、清洁、重新调校角度、App 重新配置，或迁移现有监控摄像头。"
+            "name": "Hikvision监控安装",
+            "price": "Model-specific quotation",
+            "desc": "Hikvision是本页已发布IP PoE套餐价格的基准品牌。具体产品系列与型号取决于当前库存及所选录像机配置。"
+          },
+          {
+            "name": "Dahua大华监控安装",
+            "price": "Model-specific quotation",
+            "desc": "有合适摄像头与录像机配置时可提供Dahua IP摄像头。已发布调整价仅适用于4/6/8台套餐，不外推至其他数量。"
+          },
+          {
+            "name": "Uniview (UNV)监控安装",
+            "price": "Model-specific quotation",
+            "desc": "Uniview (UNV) IP摄像头和兼容NVR依具体型号及库存报价。套餐调整仅适用于4/6/8台。"
+          },
+          {
+            "name": "Tiandy天地伟业监控安装",
+            "price": "Model-specific quotation",
+            "desc": "有兼容摄像头/NVR组合时可报价Tiandy有线IP设备。暂定客户价格调整仅适用于4/6/8台套餐。"
+          },
+          {
+            "name": "TP-Link VIGI监控安装",
+            "price": "Model-specific quotation",
+            "desc": "TP-Link VIGI是有线监控产品系列。套餐确认前会核对具体摄像头与录像机兼容性。"
+          },
+          {
+            "name": "TP-Link Tapo监控安装",
+            "price": "Model-specific quotation",
+            "desc": "Tapo是用于家庭监控的Wi-Fi摄像头。供电、录像方式、本地存储卡与云服务因型号不同。"
+          },
+          {
+            "name": "Imou乐橙监控安装",
+            "price": "Model-specific quotation",
+            "desc": "Imou提供联网摄像头，功能依型号而异。选型前核对供电、Wi-Fi、存储、室外等级及录像机集成。"
+          },
+          {
+            "name": "EZVIZ萤石监控安装",
+            "price": "Model-specific quotation",
+            "desc": "EZVIZ摄像头功能取决于具体设备。云录像、本地卡、太阳能/电池和智能侦测须逐型号确认。"
+          },
+          {
+            "name": "Reolink监控安装",
+            "price": "Model-specific quotation",
+            "desc": "Reolink有多个摄像头系列；Wi-Fi、有线、电池或太阳能功能依型号而异。安装前须确认所选型号的供电与录像方式。"
+          },
+          {
+            "name": "CCTV维修与故障排查",
+            "price": "See service rates / quote after inspection",
+            "desc": "适用于黑屏、摄像头间歇离线、录像失败、NVR/DVR错误、存储、电源或App连接问题。检查费不代表维修或配件已包含。"
+          },
+          {
+            "name": "CCTV系统升级",
+            "price": "See service rates / quote after inspection",
+            "desc": "适用于增加通道、提高分辨率、扩大硬盘容量或从模拟系统升级至IP。提出更换建议前会检查现有录像机、摄像头、布线路径和电源。"
+          },
+          {
+            "name": "CCTV布线与线缆",
+            "price": "See service rates / quote after inspection",
+            "desc": "为IP系统规划新的纯铜CAT6线路，或为兼容模拟设备安排同轴/电源路线。适用标准套餐每台摄像头含20米额度；额外CAT6为RM10/米。暗线开槽与额外线槽另计。"
+          },
+          {
+            "name": "CCTV摄像头移位",
+            "price": "See service rates / quote after inspection",
+            "desc": "现有兼容摄像头移位按数量与现场条件评估。新线缆/线槽、开槽、高处作业、设备通道和重新调整角度都会影响最终报价。"
+          },
+          {
+            "name": "CCTV维护保养",
+            "price": "See service rates / quote after inspection",
+            "desc": "定期维护可包括清洁可安全接近的摄像头镜头并检查系统状况。清洁不代表能在该次服务价格内修复故障或录像问题。"
+          },
+          {
+            "name": "CCTV报价估算器",
+            "price": "Interactive itemized estimator",
+            "desc": "选择系统类型、品牌、分辨率、数量、布线路径、存储、显示器、配件与人工。只有已批准套餐组合显示固定总价；其他配置需定制报价。"
           }
         ]
       }

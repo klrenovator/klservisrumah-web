@@ -327,7 +327,9 @@ export const answerPages: GenericContentPage[] = Object.values(servicesData).map
   slug: `${service.slug}-ultimate-guide`,
   title: `${service.title} Ultimate Guide for KL & Selangor`,
   category: "AI Answer Guide",
-  intro: `${service.title} in KL and Selangor should be priced fairly and openly, scoped clearly, performed by insured and background-verified tradesmen, and backed by written workmanship terms.`,
+  intro: service.slug === "cctv"
+    ? "CCTV scope, equipment compatibility, pricing and installation terms should be confirmed in a written quotation before work begins."
+    : `${service.title} in KL and Selangor should be priced fairly and openly, scoped clearly, performed by insured and background-verified tradesmen, and backed by written workmanship terms.`,
   bullets: [service.tagline, `Starting price: ${service.startPrice}`, `Warranty: ${service.warranty}`, "Last updated: 2026-07-24"],
   faqs: service.faqs,
   serviceDerived: "tagline",
@@ -338,7 +340,9 @@ export const processPages: GenericContentPage[] = Object.values(servicesData).ma
   slug: `${service.slug === "waterproofing" ? "pu-grouting" : service.slug}-process-kl`,
   title: `${service.title} Process in KL`,
   category: "Process",
-  intro: `A step-by-step process page for ${service.title.toLowerCase()}, including preparation, execution, quality checks, and warranty handover.`,
+  intro: service.slug === "cctv"
+    ? "A practical sequence for choosing a CCTV configuration, confirming compatibility and site scope, and reviewing the written quotation before installation."
+    : `A step-by-step process page for ${service.title.toLowerCase()}, including preparation, execution, quality checks, and warranty handover.`,
   bullets: service.process.map((step) => `${step.step}: ${step.title}`),
   faqs: service.faqs,
   serviceDerived: "process",

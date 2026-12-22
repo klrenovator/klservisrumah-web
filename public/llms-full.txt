@@ -312,14 +312,28 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Glass Repair & Reglazing — On Quote
 - Cost guide: https://www.klservisrumah.my/services/glass-aluminium/cost
 
-### CCTV & Security Camera Installation
+### CCTV Installation, Repair & Maintenance
 - Page: https://www.klservisrumah.my/services/cctv
-- Starting price: RM 2,200
-- Warranty: 12-Month Camera & Installation Warranty
-- Condo Wi-Fi CCTV Package (4 cameras) — From RM 2,200
-- Landed House PoE CCTV (8 cameras) — From RM 4,200
-- Single Camera Add-On — From RM 420
-- CCTV System Health Check & Relocation — From RM 220
+- Starting price: RM 1,590
+- Warranty: Hardware warranty follows the selected manufacturer's documented terms. Workmanship coverage and duration, if approved, are stated in the written quotation.
+- IP CCTV — See package pricing / custom quote by configuration
+- Analog CCTV — See package pricing / custom quote by configuration
+- Wireless CCTV — See package pricing / custom quote by configuration
+- Hikvision — Model-specific quotation
+- Dahua — Model-specific quotation
+- Uniview — Model-specific quotation
+- Tiandy — Model-specific quotation
+- TP-Link VIGI — Model-specific quotation
+- TP-Link Tapo — Model-specific quotation
+- Imou — Model-specific quotation
+- EZVIZ — Model-specific quotation
+- Reolink — Model-specific quotation
+- CCTV Repair — See service rates / quote after inspection
+- CCTV Upgrade — See service rates / quote after inspection
+- CCTV Wiring — See service rates / quote after inspection
+- CCTV Relocation — See service rates / quote after inspection
+- CCTV Maintenance — See service rates / quote after inspection
+- CCTV Quotation Estimator — Interactive itemized estimator
 - Cost guide: https://www.klservisrumah.my/services/cctv/cost
 
 ### Auto Gate & Motorised Gate
@@ -551,7 +565,7 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - How to Fix a Leaking Roof in KL Before the Monsoon — https://www.klservisrumah.my/blog/how-to-fix-a-leaking-roof-in-kl
 - Kitchen Cabinet Material Guide for Malaysian Homes — https://www.klservisrumah.my/blog/kitchen-cabinet-material-guide-malaysia
 - Monsoon Home Prep Checklist for the Klang Valley — https://www.klservisrumah.my/blog/monsoon-home-prep-klang-valley
-- CCTV Buying & Installation Guide for KL Homes — https://www.klservisrumah.my/blog/cctv-installation-buying-guide-kl
+- Planning CCTV for KL Homes: System Types, Compatibility & Quote Checklist — https://www.klservisrumah.my/blog/cctv-installation-buying-guide-kl
 - Auto Gate Installation Guide for Malaysian Homes — https://www.klservisrumah.my/blog/auto-gate-installation-guide-malaysia
 - Condo Repaint vs Landed Terrace House Repaint: What's Different? — https://www.klservisrumah.my/blog/when-to-repaint-condo-vs-repaint-terrace-house
 - How to Hire an Honest Home Contractor in Malaysia (Red Flag Guide) — https://www.klservisrumah.my/blog/how-to-hire-honest-contractor-malaysia
@@ -824,6 +838,6 @@ KL Servis Rumah publishes fair, upfront pricing benchmarked against the Klang Va
 - Sitemap: https://www.klservisrumah.my/sitemap.xml
 
 ## Scale
-- 28 services · 217 sub-services
+- 28 services · 231 sub-services
 - 37 area pages · 83 problem pages · 206 articles
-- 3,987 indexable pages listed in the sitemap
+- 4,029 indexable pages listed in the sitemap

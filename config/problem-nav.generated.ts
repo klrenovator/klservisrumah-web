@@ -704,17 +704,17 @@ export const problemNavList: ProblemNavItem[] = [
     "serviceSlug": "cctv",
     "title": "CCTV Camera Not Recording or Footage Missing",
     "symptom": "Cameras show live view but no recordings, or footage is corrupted/missing.",
-    "costRange": "RM180–RM850+ depending on NVR/HDD issue",
+    "costRange": "Custom quotation after equipment and site inspection.",
     "i18n": {
       "ms": {
         "title": "Kamera CCTV Tidak Merakam atau Rakaman Hilang",
         "symptom": "Kamera menunjukkan paparan langsung tetapi tiada rakaman, atau rakaman rosak/hilang.",
-        "costRange": "RM180–RM850+ bergantung kepada isu NVR/HDD"
+        "costRange": "Sebut harga selepas pemeriksaan peralatan dan tapak."
       },
       "zh": {
         "title": "CCTV 摄像头无法录像或录像丢失",
         "symptom": "摄像头能显示实时画面但无录像，或录像损坏/丢失。",
-        "costRange": "RM180–RM850+，视 NVR/硬盘问题而定"
+        "costRange": "检查设备与现场后提供报价。"
       }
     }
   },
@@ -1236,17 +1236,17 @@ export const problemNavList: ProblemNavItem[] = [
     "serviceSlug": "cctv",
     "title": "CCTV Not Recording or Showing Blank Feed",
     "symptom": "Your CCTV cameras show no live feed, are stuck on a static image, or the DVR/NVR won't play back recordings.",
-    "costRange": "RM 180–RM 850+ depending on system fault",
+    "costRange": "Custom quotation after equipment and site inspection.",
     "i18n": {
       "ms": {
         "title": "CCTV Tidak Merakam atau Paparan Kosong",
         "symptom": "Your CCTV cameras show no live feed, are stuck on a static image, or the DVR/NVR won't play back recordings.",
-        "costRange": "RM 180–RM 850+ bergantung kepada kerosakan sistem"
+        "costRange": "Sebut harga selepas pemeriksaan peralatan dan tapak."
       },
       "zh": {
         "title": "CCTV 无法录像或画面空白",
         "symptom": "Your CCTV cameras show no live feed, are stuck on a static image, or the DVR/NVR won't play back recordings.",
-        "costRange": "RM 180–RM 850+，视系统故障而定"
+        "costRange": "检查设备与现场后提供报价。"
       }
     }
   },

@@ -272,9 +272,19 @@ export const serviceSeo: Record<string, LocalizedServiceSeo> = {
   },
   cctv: {
     en: {
-      title: "CCTV Installation Services KL & Selangor",
+      title: "CCTV Installation, Repair & Maintenance KL, Selangor & Putrajaya",
       description:
-        "Wired PoE and wireless CCTV installation, NVR, mobile-app setup, camera additions and system checks across KL & Selangor. Request a site quote."
+        "Compare IP PoE, Analog HD and Wi-Fi CCTV. View selected package prices, inclusions, installation rates and request an itemized quote across KL, Selangor and Putrajaya."
+    },
+    ms: {
+      title: "Pemasangan CCTV KL, Selangor & Putrajaya | Harga & Sebut Harga",
+      description:
+        "Pemasangan IP PoE, Analog HD dan CCTV Wi-Fi dengan harga pakej terpilih, skop jelas, penganggar dan sebut harga WhatsApp di KL, Selangor & Putrajaya."
+    },
+    zh: {
+      title: "吉隆坡、雪兰莪与布城CCTV安装｜价格与报价",
+      description:
+        "提供IP PoE、模拟高清与Wi-Fi监控安装，含指定套餐价、清晰范围、报价估算器及WhatsApp询价服务。覆盖吉隆坡、雪兰莪与布城。"
     }
   },
   autogate: {

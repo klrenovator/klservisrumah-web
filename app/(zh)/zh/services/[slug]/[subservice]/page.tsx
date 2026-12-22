@@ -9,6 +9,8 @@ import {
   localeSpecialtyStaticParams,
 } from "@/components/sections/locale-specialty-page";
 import { getSpecialtyLocaleContent } from "@/config/specialty-locale-content";
+import { CCTV_PAGE_IDS, CCTV_PAGES } from "@/config/cctv-catalog";
+import { CctvDetailPage } from "@/components/cctv/cctv-detail-page";
 
 /**
  * Real, indexable Chinese (ZH) specialty pages for the priority
@@ -19,13 +21,18 @@ import { getSpecialtyLocaleContent } from "@/config/specialty-locale-content";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return localeSpecialtyStaticParams("zh");
+  return [...localeSpecialtyStaticParams("zh"), ...CCTV_PAGE_IDS.map((subservice) => ({ slug: "cctv", subservice }))];
 }
 
 export async function generateMetadata(props: { params: Promise<{ slug: string; subservice: string }> }) {
   const { slug, subservice } = await props.params;
   const service = servicesData[slug];
   if (!service) return {};
+  const cctvPage = slug === "cctv" ? CCTV_PAGES[subservice] : undefined;
+  if (cctvPage) {
+    const content = cctvPage.zh;
+    return buildMetadata({ title: `${content.name} | CCTV 吉隆坡与雪兰莪`, description: content.overview, path: `/zh/services/cctv/${subservice}`, image: service.heroImage, languageUrls: localeSpecialtyPaths("cctv", subservice), ogLocale: "zh_MY", ogAlternateLocales: ["en_MY", "ms_MY"], keywords: [content.name, `${content.name} 吉隆坡`, `${content.name} 雪兰莪`] });
+  }
   const content = getSpecialtyLocaleContent(slug, subservice, "zh");
   if (!content) return {};
   const localized = getLocalizedService(service, "zh");
@@ -44,6 +51,7 @@ export async function generateMetadata(props: { params: Promise<{ slug: string; 
 export default async function ZhSpecialtyPage(props: { params: Promise<{ slug: string; subservice: string }> }) {
   const { slug, subservice } = await props.params;
   if (!servicesData[slug]) notFound();
+  if (slug === "cctv" && CCTV_PAGES[subservice]) return <CctvDetailPage locale="zh" slug={subservice} />;
   const hasContent = Boolean(getSpecialtyLocaleContent(slug, subservice, "zh"));
   if (!hasContent) notFound();
   return <LocaleSpecialtyPage locale="zh" slug={slug} subservice={subservice} />;

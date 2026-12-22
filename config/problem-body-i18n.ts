@@ -808,7 +808,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     whenToCall: ["Kamera tidak merakam sama sekali", "Rakaman hilang secara tiba-tiba", "Masalah berlaku di beberapa kamera"],
     localFaq: {
       q: "Berapa lama rakaman CCTV biasanya disimpan?",
-      a: "Bergantung pada saiz kad SD dan tetapan. Kad 128GB biasanya boleh menyimpan 7–14 hari rakaman berterusan."
+      a: "Tempoh simpanan bergantung pada kapasiti, tetapan dan konfigurasi kamera. Tiada bilangan hari tetap boleh dijamin tanpa semakan sistem."
     },
     overview: "Kamera yang menunjukkan imej langsung tetapi tiada rakaman biasanya menunjuk kepada storan — cakera keras rosak, jadual penuh atau salah konfigurasi, atau bekalan kuasa yang jatuh ketika beban. Kerana imej langsung berfungsi, masalah mudah terlepas sehingga anda benar-benar memerlukan rakaman itu.",
     diyChecks: [
@@ -823,7 +823,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Letak perakam di tempat berventilasi",
       "Semak satu klip sebulan sekali untuk kesan kegagalan senyap awal"
     ],
-    costDetail: "Pembaikan tetapan atau kuasa ialah hujung murah (dari RM180). Cakera keras atau NVR rosak menolak kos ke RM850 atau lebih dengan penggantian gred pengawasan. Kami cuba pulihkan data dari cakera lama sebelum menukarnya.",
+    costDetail: "Kos bergantung pada punca kerosakan, model peralatan, alat ganti dan keadaan tapak. Pemeriksaan dan sebut harga bertulis dibuat sebelum alat ganti diganti. Pemulihan rakaman tidak dijamin dan memerlukan sebut harga berasingan jika tersedia.",
   },
   "autogate-not-closing": {
     symptom: "Pagar automatik tidak tertutup atau terbuka sendiri.",
@@ -1411,7 +1411,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     whenToCall: ["Perlu CCTV untuk laporan insurans/insiden", "Siaran telah mati lebih 24 jam", "Syak gangguan sengaja"],
     localFaq: {
       q: "Berapa lama hard disk CCTV bertahan?",
-      a: "Hard disk CCTV gred khas (WD Purple, Seagate SkyHawk) biasanya bertahan 4–7 tahun dengan operasi 24/7."
+      a: "Jangka hayat pemacu berbeza mengikut model, keadaan operasi dan penggunaan. Rujuk panduan pengilang bagi peranti sebenar."
     },
     overview: "Sistem CCTV yang menunjukkan video langsung tetapi tidak merakam apa-apa ialah masalah storan atau bekalan kuasa, dan ia mudah terlepas pandang — paparan langsung nampak baik, jadi kebanyakan orang hanya menyedari masalah apabila perlu rakaman untuk laporan insiden atau insurans. Punca biasa ialah hard disk penuh atau gagal, bekalan kuasa DVR/NVR yang jatuh di bawah beban, kabel longgar, atau kamera yang beku dan berhenti menghantar bingkai.",
     diyChecks: [
@@ -1426,7 +1426,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       "Uji main balik setiap bulan — periksa rakaman minggu lepas, bukan hanya paparan langsung",
       "Letak DVR/NVR pada soket pelindung lonjakan; kegagalan kuasa merosakkan disk"
     ],
-    costDetail: "Penggantian hard disk atau bekalan kuasa dengan ujian bermula sekitar RM180–RM400. Sistem DVR 8 saluran penuh + disk + pemasangan RM850–RM1,800; pemulihan data dari disk gagal dinilai berasingan (RM350–RM1,200) bergantung kerosakan. Kami uji seluruh sistem sebelum meninggalkan tapak supaya rakaman disahkan berfungsi."
+    costDetail: "Kos bergantung pada punca kerosakan, model peralatan, alat ganti dan keadaan tapak. Pemeriksaan dan sebut harga bertulis dibuat sebelum alat ganti diganti. Pemulihan rakaman tidak dijamin dan memerlukan sebut harga berasingan jika tersedia."
   },
   "autogate-remote-not-working": {
     symptom: "Remot pagar automatik tidak lagi membuka pagar, atau hanya berfungsi secara sekejap-sekejap dari jarak sangat dekat.",
@@ -2716,7 +2716,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     whenToCall: ["摄像头完全不录像", "录像突然消失", "多个摄像头都有问题"],
     localFaq: {
       q: "CCTV 录像通常能保存多久？",
-      a: "取决于 SD 卡容量和设置。128GB 卡通常可保存 7–14 天的连续录像。"
+      a: "保存时长取决于容量、设置和摄像头配置。未经系统核验，不保证固定天数。"
     },
     overview: "摄像头有实时画面却没有录像，通常指向存储——硬盘故障、录像计划已满或配置错误，或电源在负载下掉压。因为实时画面正常，问题很容易被忽略，直到您真正需要回看时才被发现。",
     diyChecks: [
@@ -2731,7 +2731,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "把录像机放在通风处",
       "每月回看一段录像，及早发现隐性故障"
     ],
-    costDetail: "设置或电源维修是较便宜的方案（RM180 起）。硬盘或 NVR 故障，含监控级替换件，费用会升至 RM850 或更高。更换前我们会尝试从旧硬盘恢复数据。",
+    costDetail: "费用取决于故障、设备型号、零件与现场条件。更换前会先检查并提供书面报价。录像恢复无法保证，如可进行须另行报价。",
   },
   "autogate-not-closing": {
     symptom: "自动门无法关闭或自行打开。",
@@ -3319,7 +3319,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     whenToCall: ["需要 CCTV 用于保险/事故报告", "画面已中断超过 24 小时", "怀疑有人故意破坏"],
     localFaq: {
       q: "CCTV 硬盘能用多久？",
-      a: "专用 CCTV 硬盘（WD Purple、Seagate SkyHawk）24/7 运行通常可使用 4–7 年。"
+      a: "硬盘寿命因型号、运行环境和使用方式而异；请参考具体设备制造商的说明。"
     },
     overview: "监控系统能看实时画面但不录像，通常是存储或电源问题，而且很容易被忽略——实时画面看起来正常，多数人直到需要调取录像做事故或保险报告时才发现。常见原因包括硬盘已满或损坏、DVR/NVR 电源负载下电压跌落、线缆松动，或摄像头死机停止发送画面。",
     diyChecks: [
@@ -3334,7 +3334,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       "每月测试回放——检查上周的录像，而不是只看实时画面",
       "DVR/NVR 接防浪涌插座；断电会损坏硬盘"
     ],
-    costDetail: "更换硬盘或电源并测试约 RM180–RM400。8 路 DVR 整机加硬盘加安装 RM850–RM1,800；故障硬盘数据恢复按损坏程度单独报价（RM350–RM1,200）。我们会在离场前测试整套系统，确认录像正常。"
+    costDetail: "费用取决于故障、设备型号、零件与现场条件。更换前会先检查并提供书面报价。录像恢复无法保证，如可进行须另行报价。"
   },
   "autogate-remote-not-working": {
     symptom: "自动门遥控器不再开门、或只能在非常短的距离内间歇性工作。",

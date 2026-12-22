@@ -168,9 +168,9 @@
     },
     {
       "slug": "cctv",
-      "title": "CCTV & Security Camera Installation",
-      "startPrice": "RM 2,200",
-      "warranty": "12-Month Camera & Installation Warranty",
+      "title": "CCTV Installation, Repair & Maintenance",
+      "startPrice": "RM 1,590",
+      "warranty": "Hardware warranty follows the selected manufacturer's documented terms. Workmanship coverage and duration, if approved, are stated in the written quotation.",
       "path": "/services/cctv"
     },
     {
@@ -611,11 +611,11 @@
   ],
   "counts": {
     "services": 28,
-    "subServices": 217,
+    "subServices": 231,
     "areaPages": 37,
     "problemPages": 83,
     "blogPosts": 206,
-    "indexablePages": 3987
+    "indexablePages": 4029
   },
   "pricingPrinciple": "fair, itemised pricing confirmed in writing before work begins",
   "hours": "Mon–Sun · 9:00 AM – 6:00 PM (Everyday Open)",
