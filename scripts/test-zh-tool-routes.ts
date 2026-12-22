@@ -68,8 +68,13 @@ async function main() {
     }
     if (html.match(/<html[^>]*lang="([^"]+)"/)?.[1] !== "zh-MY") routeFailures.push("html lang is not zh-MY");
     if (JSON.stringify(actualSeo) !== JSON.stringify(expectedSeo)) routeFailures.push("metadata differs from original static page");
-    if (JSON.stringify(extractSchemas(html)) !== JSON.stringify(extractSchemas(expectedHtml))) {
+    const actualSchemas = extractSchemas(html);
+    if (JSON.stringify(actualSchemas) !== JSON.stringify(extractSchemas(expectedHtml))) {
       routeFailures.push("JSON-LD differs from original static page");
+    }
+    const schemaText = JSON.stringify(actualSchemas);
+    if (!schemaText.includes(localizedContent.name) || !schemaText.includes(localizedContent.heading)) {
+      routeFailures.push("JSON-LD does not contain the expected Chinese tool content");
     }
     if (canonical !== `https://www.klservisrumah.my${route}`) routeFailures.push(`unexpected canonical ${canonical}`);
     if (canonicals.has(canonical)) routeFailures.push("canonical URL duplicates another tool page");
