@@ -2,7 +2,7 @@ import type { MessageDictionary } from "../../../i18n";
 
 export const airconToolsEnDict: MessageDictionary = {
   "common": {
-    "duration": "Same day",
+    "duration": "Confirm after site assessment",
     "package": "Aircon Service",
     "relatedService": "Aircon Service",
     "relatedServiceDesc": "See the full aircon service page",
@@ -18,28 +18,25 @@ export const airconToolsEnDict: MessageDictionary = {
     "meta": { "name": "Aircon Installation Cost Calculator" },
     "unit": {
       "wall1": "Wall-Mounted 1.0–1.5 HP",
-      "wall2": "Wall-Mounted 2.0 HP",
-      "wall25": "Wall-Mounted 2.5 HP",
-      "wall3": "Wall-Mounted 3.0 HP",
-      "wall4": "Wall-Mounted 4.0 HP",
-      "wall5": "Wall-Mounted 5.0 HP",
-      "cassette": "Ceiling Cassette 1.0–1.5 HP",
-      "window": "Window Unit 1.0–1.5 HP"
+      "wall2": "Wall-Mounted 2.0–2.5 HP",
+      "wall25": "Wall-Mounted 2.0–2.5 HP",
+      "wall3": "Wall-Mounted 3.0–3.5 HP",
+      "cassette": "Ceiling Cassette 1.0–1.5 HP"
     },
     "steps": {
       "unit": { "title": "Which unit are you installing?", "subtitle": "Pick the type and horsepower" },
-      "extra": { "title": "Extra copper & access", "subtitle": "Copper beyond 7 ft is charged per foot" }
+      "extra": { "title": "Installation scope", "subtitle": "Confirm unit supply and material quantities in writing" }
     },
     "fields": {
       "unit": "Unit type",
-      "copper": "Extra copper pipe",
+      "copper": "Separately charged material (if required)",
       "access": "Access"
     },
     "breakdown": {
       "base": "Installation base",
-      "baseNote": "Installation only — unit not included",
+      "baseNote": "Equipment supply and included material quantities are not specified; confirm in writing",
       "copper": "Extra copper",
-      "copperNote": "per foot beyond 7 ft",
+      "copperNote": "separate published material rate; scope and quantity to be confirmed",
       "copperNone": "No extra copper"
     },
     "result": { "service": "Aircon Installation" }
@@ -48,12 +45,12 @@ export const airconToolsEnDict: MessageDictionary = {
     "meta": { "name": "Aircon Gas Top-Up Cost Calculator" },
     "steps": {
       "gas": { "title": "Which refrigerant?", "subtitle": "Check the nameplate on the outdoor unit" },
-      "amount": { "title": "How much gas?", "subtitle": "PSI required and leak check" }
+      "amount": { "title": "Enter measured PSI", "subtitle": "Use an on-site measured value after leak detection; leave at zero until confirmed" }
     },
     "fields": {
       "gas": "Refrigerant type",
       "psi": "PSI required",
-      "leak": "Include structural leak check"
+      "leak": "Leak-detection fee"
     },
     "types": {
       "r22": "R22",
@@ -68,7 +65,7 @@ export const airconToolsEnDict: MessageDictionary = {
       "gas": "Gas top-up",
       "leak": "Leak check",
       "leakNone": "Not included",
-      "leakNote": "From RM 114, included"
+      "leakNote": "RM 120 per job, shown separately from refrigerant charges"
     },
     "result": { "service": "Aircon Gas Top-Up" }
   },
@@ -92,8 +89,10 @@ export const airconToolsEnDict: MessageDictionary = {
     },
     "breakdown": {
       "area": "Room area",
-      "btu": "Recommended cooling",
-      "hp": "≈ {hp} HP"
+      "btu": "Estimated cooling load",
+      "hp": "Indicative band: {hp} — not a final equipment selection",
+      "quote": "Outside the published wall-unit capacity bands; a site assessment is needed.",
+      "method": "This is an illustrative cooling-load calculation from the inputs provided, not a formal heat-load assessment or equipment recommendation. Room construction, windows, orientation, ventilation, internal equipment and operating conditions can materially change requirements. Have a qualified technician assess the room before selecting equipment."
     },
     "result": { "service": "Aircon" }
   },
@@ -111,7 +110,7 @@ export const airconToolsEnDict: MessageDictionary = {
     "breakdown": {
       "area": "Floor area",
       "occupancy": "Occupancy",
-      "btu": "BTU required"
+      "btu": "Estimated cooling load"
     },
     "result": { "service": "Aircon" }
   },
@@ -122,12 +121,14 @@ export const airconToolsEnDict: MessageDictionary = {
     },
     "fields": {
       "hp": "Horsepower",
-      "hours": "Hours per day"
+      "inputKw": "Rated input power from the unit label",
+      "hours": "Hours per day",
+      "tariff": "Electricity tariff"
     },
     "breakdown": {
       "usage": "Daily usage",
       "monthly": "Est. monthly cost",
-      "note": "at RM 0.50/kWh — estimate only"
+      "note": "at RM {tariff}/kWh — estimate only"
     },
     "result": { "service": "Aircon" }
   },
@@ -138,13 +139,15 @@ export const airconToolsEnDict: MessageDictionary = {
     },
     "fields": {
       "hp": "Horsepower",
-      "hours": "Hours per day"
+      "inputKw": "Rated input power from the unit label",
+      "hours": "Hours per day",
+      "tariff": "Electricity tariff"
     },
     "breakdown": {
-      "saving": "Inverter saving",
-      "pct": "≈ 35% vs non-inverter",
+      "saving": "Inverter saving assumption",
+      "pct": "Illustrative 35% assumption — not guaranteed",
       "monthly": "Est. monthly saving",
-      "note": "at RM 0.50/kWh — estimate only"
+      "note": "at RM {tariff}/kWh — estimate only"
     },
     "result": { "service": "Aircon" }
   },
@@ -165,8 +168,9 @@ export const airconToolsEnDict: MessageDictionary = {
     },
     "breakdown": {
       "symptoms": "Symptoms",
-      "service": "Recommended service"
+      "service": "Recommended service",
+      "inspection": "Diagnosis / inspection before treatment"
     },
-    "findings": { "detail": "A technician will confirm the diagnosis on site." }
+    "findings": { "detail": "Symptoms do not confirm a refrigerant leak or another specific fault. Inspect and diagnose first; gas is charged by measured PSI only after a leak check." }
   }
 };

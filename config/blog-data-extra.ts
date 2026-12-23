@@ -1286,142 +1286,98 @@ Ready to hire someone who ticks all these boxes? WhatsApp us and we'll respond w
   post({
     slug: "aircon-service-price-malaysia-2026",
     date: "July 21, 2026",
-    title: "Aircon Service Price 2026: Full Price Guide",
-    excerpt: "Basic servicing from RM 129, chemical wash from RM 156, overhaul from RM 286 and installation from RM 259 — the complete aircon price list, with what each service includes.",
+    title: "Aircon Service Prices: How to Read the Published Rate Card",
+    excerpt: "Understand how aircon servicing, installation, diagnosis and materials are listed by equipment type, capacity and billing unit in the approved rate guide.",
     category: "Aircon",
     coverImage: "/hero-aircon.svg",
-    metaTitle: "Aircon Service Price 2026 — Full Price Guide",
-    metaDesc: "Complete 2026 aircon service price list. Basic servicing from RM 129, chemical wash from RM 156, overhaul from RM 286, installation from RM 259.",
-    content: `
-Every aircon price below is a minimum starting price, not a fixed figure. The actual cost depends on the nature and scope of your job, and our technical team confirms the final price after a site visit or after reviewing your photos.
+    metaTitle: "Aircon Service Prices — Guide to the Published Rate Card",
+    metaDesc: "Learn how to read published aircon rates by service, equipment type, HP capacity, unit and price type. Confirm scope and extra materials in writing.",
+    content: `## Start with the matching service and equipment type
 
-## Cleaning — Wall-Mounted Units
+The approved KL Servis Rumah rate card lists aircon prices by service and equipment category. Wall-mounted and ceiling-cassette units have separate capacity bands. A limited floor-standing service scope is also listed. Window units are not offered, and the sheet does not provide fixed rates for ducted, VRF or central systems.
 
-| Service | HP | Price |
-|---|---|---|
-| Basic Servicing | 1.0–1.5 HP | From RM 129 |
-| Basic Servicing | 2.0–2.5 HP | From RM 156 |
-| Basic Servicing | 3.0–3.5 HP | From RM 195 |
-| Pressure Chemical Wash | 1.0–1.5 HP | From RM 156 |
-| Pressure Chemical Wash | 2.0–2.5 HP | From RM 195 |
-| Pressure Chemical Wash | 3.0 HP | From RM 234 |
-| Chemical Overhaul | 1.0–1.5 HP | From RM 286 |
-| Chemical Overhaul | 2.0–2.5 HP | From RM 364 |
-| Chemical Overhaul | 3.0–3.5 HP | From RM 455 |
+Choose the row that matches the actual service, unit type and capacity printed on the equipment nameplate. Do not transfer a wall-mounted rate to a cassette or floor-standing unit, and do not extrapolate a price beyond the listed capacity bands.
 
-## Gas Top-Up (Per PSI)
+## Check the price type and billing unit
 
-Gas top-up is charged on the actual PSI required after the technician inspects on site. R22 is RM 2.50 per PSI, while R410A and R32 are RM 3.00 per PSI. A structural leak check starts from RM 114 and is included.
+A fixed per-unit rate is different from a per-job diagnosis fee, a per-PSI refrigerant rate, a repair range or an annual package. Read the unit and price type shown beside each row before comparing totals. Refrigerant is charged by actual PSI used after leak checking; the sheet publishes leak detection as a separate per-job fee.
 
-## New Installation (Unit Not Included)
+The approved guide also lists installation, dismantling, relocation, parts, PCB work, extra materials and maintenance plans. Some materials have their own per-foot or per-set rates. These rows do not establish that a standard quantity is included in an installation price.
 
-Wall-mounted installation starts from RM 259 (1.0–1.5 HP) up to RM 584 (5.0 HP). Ceiling cassette installation starts from RM 377 and window units from RM 259. The price is installation only — the aircon unit is not included.
+## Confirm what the rate card does not define
 
-## Repairs & Spare Parts
+The sheet does not specify whether an aircon unit is supplied with installation or how many standard materials are included. Confirm equipment supply, materials, quantities, access conditions and the complete work scope in writing before booking. Do not rely on an assumed allowance or a legacy price copied from an older guide.
 
-Diagnostic fee starts from RM 114 and is waived if repaired the same visit. Capacitor replacement starts from RM 195, fan motors from RM 390, and compressor replacement from RM 1,040. All spare parts carry a 3-month warranty.
-
-See our [aircon service page](/services/aircon) for the full breakdown and book a quote on WhatsApp.
-`
+For the current capacity-by-capacity prices and scope notes, use the [approved Aircon pricing guide](/services/aircon).`,
   }),
   post({
     slug: "chemical-wash-vs-chemical-overhaul-aircon",
     date: "July 22, 2026",
-    title: "Chemical Wash vs Chemical Overhaul: Which Aircon Service Do You Need?",
-    excerpt: "A chemical wash cleans the coil and blower without removing the unit; an overhaul fully dismantles it. Here's how to choose the right one for your aircon and budget.",
+    title: "Chemical Wash vs Chemical Overhaul: Compare the Published Aircon Scope",
+    excerpt: "The approved rate card lists chemical wash and chemical overhaul as separate services. See how to compare their published price rows without assuming unstated inclusions.",
     category: "Aircon",
     coverImage: "/hero-aircon.svg",
-    metaTitle: "Chemical Wash vs Chemical Overhaul — Which Aircon Service?",
- metaDesc: "Chemical wash vs chemical overhaul for your aircon. Compare cost, process and when each is the right fix. Chemical wash from RM 156, overhaul from RM 286.",
-    content: `
-Choosing between a chemical wash and a chemical overhaul comes down to how deep the problem goes.
+    metaTitle: "Chemical Wash vs Overhaul — Aircon Rate Card Guide",
+    metaDesc: "Compare chemical wash and overhaul categories in the approved aircon price list. Check equipment bands and confirm the exact work scope before booking.",
+    content: `## Two separate service categories
 
-## What a Chemical Wash Does
+The approved rate card has separate rows for chemical wash and chemical overhaul. Each service has its own wall-mounted and ceiling-cassette capacity bands, and a floor-standing chemical-wash rate is also listed. Use the row that matches the equipment type and capacity on the unit nameplate.
 
-A pressure chemical wash uses an alkaline or anti-microbial solution to clean the evaporator coil, blower wheel and drain without fully removing the unit from the wall. It is the standard fix for a musty smell, mild water dripping and reduced cooling after 6–12 months of use.
+The rate card does not describe every cleaning step, standard material quantity or condition that qualifies for one service rather than the other. Avoid assuming a particular repair outcome or included component based only on the service name.
 
-Wall-mounted chemical wash starts from RM 156 for a 1.0–1.5 HP unit.
+## The overhaul price is a package
 
-## What a Chemical Overhaul Does
+The Notes tab defines each published overhaul rate as the combined price for dismantling, chemical wash and installation on the same unit and capacity. Do not add those three component prices again on top of the overhaul package. If a separate part or material is needed, ask for it to be identified and priced separately before work.
 
-An overhaul removes the entire unit from the wall, dismantles it, and deep-cleans every part individually — coil, blower, fan casing and drain pan. It is the definitive fix for chronic water leaks and heavily clogged units.
+## What to confirm before booking
 
-Chemical overhaul starts from RM 286 for a 1.0–1.5 HP unit.
+Share the unit type and capacity, describe the issue, and ask which published service row is proposed. Confirm the work steps, any separately charged material, and the total in writing. Symptoms such as weak cooling or water leakage do not by themselves identify a specific cause or guarantee that a chemical service is appropriate.
 
-## How to Choose
-
-- Choose a **chemical wash** when the unit cools but smells slightly, drips occasionally, or has simply gone too long without a clean.
-- Choose a **chemical overhaul** when the unit leaks water constantly, has not been serviced for years, or a chemical wash failed to fix it.
-
-Both are covered by our 1-month workmanship warranty. Compare the full prices on our [aircon service page](/services/aircon).
-`
+Compare the current rows in the [Aircon pricing guide](/services/aircon), then agree the written scope before dispatch.`,
   }),
   post({
     slug: "aircon-gas-topup-guide-malaysia",
     date: "July 23, 2026",
-    title: "Aircon Gas Top-Up Guide: R22, R410A & R32 Prices in Malaysia",
-    excerpt: "R22 is RM 2.50 per PSI, R410A and R32 are RM 3.00 per PSI. Learn how gas top-up is charged, why a leak check matters, and when topping up isn't the real fix.",
+    title: "Aircon Refrigerant Charges: R22, R32, R410A and Leak Detection",
+    excerpt: "The approved sheet lists refrigerant rates by actual PSI and a separate leak-detection fee. Symptoms alone do not prove low refrigerant or a leak.",
     category: "Aircon",
     coverImage: "/hero-aircon.svg",
-    metaTitle: "Aircon Gas Top-Up Guide — R22, R410A & R32 Prices",
- metaDesc: "Aircon gas top-up prices: R22 RM 2.50/PSI, R410A RM 3.00/PSI, R32 RM 3.00/PSI. How charging works and why a leak check is always included.",
-    content: `
-Gas top-up is one of the most misunderstood aircon services, so here is exactly how it works.
+    metaTitle: "Aircon Refrigerant Rates — R22, R32 & R410A",
+    metaDesc: "See approved R22, R32 and R410A per-PSI rates, the separate leak-detection fee and why inspection should come before any top-up.",
+    content: `## Published per-PSI rates
 
-## Gas Prices Per PSI
+The approved sheet lists R22 at RM 2.50 per PSI and R32 and R410A at RM 3.00 per PSI. It also lists refrigerant leak detection at RM 120 per job. The leak-detection fee is separate from the refrigerant charge.
 
-- R22 refrigerant: RM 2.50 per PSI
-- R410A refrigerant: RM 3.00 per PSI
-- R32 refrigerant: RM 3.00 per PSI
+The sheet says refrigerant is charged by the actual PSI used after a leak check; it does not publish a flat refill total. Do not enter an estimated pressure or assume a particular quantity before a technician has measured and confirmed it.
 
-Gas top-up is charged on the actual PSI required after the technician inspects on site. We only refill the amount needed, and a structural leak check (from RM 114) is included.
+## A symptom is not a refrigerant diagnosis
 
-## Why a Leak Check Matters
+Weak cooling, icing or a unit that runs continuously can have more than one cause. These symptoms do not prove the system has lost refrigerant or confirm that a leak exists. Inspection and diagnosis should establish what is happening before a top-up is recommended.
 
-Refrigerant does not simply "run out". If your unit is low on gas, there is almost always a leak somewhere in the system. Topping up without finding the leak means the gas will escape again — often within weeks.
+If a leak is found, the rate card lists leak-detection and leak-repair items separately. Ask the technician to explain the finding, the proposed repair, the actual PSI measurement and the charges before approving work.
 
-## When Gas Top-Up Isn't the Fix
-
-If the unit is not cold because of a dirty coil or failing compressor, adding gas will not help and may waste your money. A proper diagnosis first tells you whether you need gas, a chemical wash, or a part replacement.
-
-Book a gas top-up or diagnosis on our [aircon service page](/services/aircon).
-`
+See all published rates and diagnosis categories in the [Aircon pricing guide](/services/aircon).`,
   }),
   post({
     slug: "aircon-installation-cost-malaysia",
     date: "July 24, 2026",
-    title: "Aircon Installation Cost in Malaysia 2026: What's Included",
-    excerpt: "Wall-mounted installation from RM 259, ceiling cassette from RM 377. Here's exactly what's included — and why the aircon unit itself is not part of the price.",
+    title: "Aircon Installation Cost: Capacity Bands and Scope to Confirm",
+    excerpt: "The approved sheet publishes fixed installation rates for listed wall-mounted and cassette capacities. Equipment supply and included material quantities are unspecified.",
     category: "Aircon",
     coverImage: "/hero-aircon.svg",
-    metaTitle: "Aircon Installation Cost Malaysia 2026 — What's Included",
- metaDesc: "Aircon installation cost: wall-mounted from RM 259, ceiling cassette from RM 377. Installation only — unit not included. 7 ft copper pipe included.",
-    content: `
-The installation price you see is for installation only — the aircon unit is not included, and you supply your own unit.
+    metaTitle: "Aircon Installation Cost — Capacity and Scope Guide",
+    metaDesc: "Review approved wall-mounted and cassette installation bands. The sheet does not specify unit supply or included material quantities; confirm in writing.",
+    content: `## Published installation categories
 
-## Installation Prices
+The approved rate card publishes fixed installation rates for wall-mounted units through 3.0–3.5 HP and ceiling-cassette units through 5.0–6.0 HP. It does not list window-unit installation. Select the row that matches the equipment type and nameplate capacity; do not extend a price to an unlisted type or band.
 
-| Unit type | HP | Price |
-|---|---|---|
-| Wall-Mounted | 1.0–1.5 HP | From RM 259 |
-| Wall-Mounted | 2.0 HP | From RM 324 |
-| Wall-Mounted | 2.5 HP | From RM 363 |
-| Wall-Mounted | 3.0 HP | From RM 428 |
-| Wall-Mounted | 4.0 HP | From RM 519 |
-| Wall-Mounted | 5.0 HP | From RM 584 |
-| Ceiling Cassette | 1.0–1.5 HP | From RM 377 |
-| Window Unit | 1.0–1.5 HP | From RM 259 |
+## Equipment and materials must be confirmed
 
-## What's Included
+The sheet lists several material rates separately, including copper pipe by capacity and other installation materials. It does not state whether an aircon unit is supplied or how many standard materials are included in the fixed installation rate. Do not promise that the customer supplies the unit, or that any standard length of copper, wiring or drain pipe is included.
 
-Every installation includes 7 ft of copper pipe, insulation, electrical wiring, drain pipe, bracket, vacuum pump commissioning and a run/cooling test. Extra copper beyond 7 ft is charged per foot.
+Before booking, request a written quotation that confirms equipment supply, the installation work, required material types and quantities, and any separate charges. If access or site conditions affect the scope, have the provider identify the specific item and price rather than applying an assumed general allowance.
 
-## Why the Unit Isn't Included
-
-We install the aircon you already own or buy separately. This keeps the price transparent — you choose the brand and model, and we charge a clear installation rate.
-
-See the full breakdown on our [aircon service page](/services/aircon).
-`
+See every published capacity row and separate material rate in the [Aircon pricing guide](/services/aircon).`,
   }),
   post({
     slug: "how-often-to-service-aircon-malaysia",

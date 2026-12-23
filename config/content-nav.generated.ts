@@ -116,35 +116,35 @@ export const contentNavList: ContentNavItem[] = [
     "slug": "1hp-aircon-installation-kl",
     "title": "1 HP Aircon Installation",
     "category": "Service Cluster",
-    "intro": "A focused hub for installing a 1 HP wall-mounted aircon, with pricing, what's included and what the customer supplies.",
+    "intro": "A guide to matching a wall-mounted installation capacity band to the unit nameplate and confirming equipment supply, mat",
     "relatedServiceSlug": "aircon"
   },
   {
     "slug": "1-5hp-aircon-installation-kl",
     "title": "1.5 HP Aircon Installation",
     "category": "Service Cluster",
-    "intro": "A practical guide to installing a 1.5 HP wall-mounted aircon — the most common size for Malaysian bedrooms and small liv",
+    "intro": "A practical guide to checking the published wall-mounted capacity band for a 1.5 HP nameplate and confirming installatio",
     "relatedServiceSlug": "aircon"
   },
   {
     "slug": "2hp-aircon-installation-kl",
     "title": "2 HP Aircon Installation",
     "category": "Service Cluster",
-    "intro": "Guidance for installing a 2 HP wall-mounted aircon for larger rooms, including pricing and copper pipe allowances.",
+    "intro": "Guidance for matching a 2 HP wall-mounted unit to the published 2.0–2.5 HP installation band and confirming materials an",
     "relatedServiceSlug": "aircon"
   },
   {
     "slug": "ceiling-cassette-installation-kl",
     "title": "Ceiling Cassette Installation",
     "category": "Service Cluster",
-    "intro": "A hub for commercial and high-ceiling ceiling cassette installation, covering 1.0–1.5 HP and larger cassette pricing.",
+    "intro": "A guide to checking published ceiling-cassette capacity bands and confirming equipment supply, materials and installatio",
     "relatedServiceSlug": "aircon"
   },
   {
     "slug": "commercial-aircon-installation-kl",
     "title": "Commercial Aircon Installation in KL",
     "category": "Service Cluster",
-    "intro": "A guide to commercial aircon installation for offices, shops and restaurants, including ceiling cassettes and multi-unit",
+    "intro": "A guide to matching listed wall-mounted and cassette installation bands for commercial jobs and confirming unlisted syst",
     "relatedServiceSlug": "aircon"
   },
   {
@@ -1864,15 +1864,15 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
   "aircon": {
     "slug": "aircon",
     "title": "Aircon Service, Repair & Installation",
-    "tagline": "Air-conditioner basic servicing, chemical wash, chemical overhaul, gas top-up, repair, new installation and dismantling for homes and offices. From RM 129.",
+    "tagline": "Air-conditioner servicing, chemical cleaning, diagnosis, repair, installation and relocation for homes and businesses across KL, Selangor and Putrajaya.",
     "subServices": [
       {
         "name": "Basic Servicing",
-        "desc": "Filter and coil cleaning, drainage check, gas pressure and cooling test for wall-mounted units from RM 129."
+        "desc": "Routine service for wall-mounted units; the complete equipment and capacity table appears in the approved price guide."
       },
       {
         "name": "Chemical Wash",
-        "desc": "Pressure chemical wash of coils and blower without full dismantling, from RM 156."
+        "desc": "Deeper coil and blower cleaning, with rates shown separately for wall-mounted, ceiling-cassette and floor-standing equipment."
       }
     ]
   },

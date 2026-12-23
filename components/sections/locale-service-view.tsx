@@ -11,6 +11,7 @@ import { SubserviceDetailContent } from "@/components/sections/subservice-detail
 import type { SubService } from "@/config/services-data";
 import { ServiceEstimatorBlock } from "@/components/tools/service-estimator-block";
 import { NapContactStrip } from "@/components/content/nap-contact-strip";
+import { AirconPricingCatalog } from "@/components/sections/aircon-pricing-catalog";
 
 type LocaleServiceViewProps = {
   service: ServiceDetail;
@@ -44,6 +45,7 @@ export function LocaleServiceView({ service, sub, scopeSummary }: LocaleServiceV
       <>
         <SubserviceDetailHero service={localized} sub={localizedSub} />
         <SubserviceDetailContent service={localized} sub={localizedSub} baseService={service} />
+        {service.slug === "aircon" && <AirconPricingCatalog subservice={sub.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "")} />}
         {/* Audit P4-15 — NAP contact strip at the end of the content block. */}
         <NapContactStrip service={localized.title} />
       </>
@@ -56,13 +58,14 @@ export function LocaleServiceView({ service, sub, scopeSummary }: LocaleServiceV
       {/* Uses the localized title/warranty (not the raw English service) so the
           estimator wizard, package name and share-bar text stay in the
           visitor's language. */}
-      <ServiceEstimatorBlock slug={service.slug} title={localized.title} warranty={localized.warranty} />
+      {service.slug !== "aircon" && <ServiceEstimatorBlock slug={service.slug} title={localized.title} warranty={localized.warranty} />}
       
       {/* Hero section comes AFTER estimator */}
       <ServiceDetailHero service={localized} />
       
       {/* Rest of content (overviews, FAQs, etc.) */}
       <ServiceDetailContent service={localized} scopeSummary={scopeSummary} />
+      {service.slug === "aircon" && <AirconPricingCatalog all />}
 
       {/* Audit P4-15 — NAP contact strip at the end of the content block. */}
       <NapContactStrip service={localized.title} />

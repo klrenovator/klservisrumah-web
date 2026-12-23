@@ -318,10 +318,10 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
   "aircon": {
     "slug": "aircon",
     "title": "Aircon Service, Repair & Installation",
-    "startPrice": "RM 129",
+    "startPrice": "From RM 120",
     "i18n": {
       "ms": {
-        "title": "Servis, Baiki & Pemasangan Aircond"
+        "title": "Servis, Pembaikan & Pemasangan Aircond"
       },
       "zh": {
         "title": "空调保养、维修与安装"

@@ -29,7 +29,7 @@ KL Servis Rumah provides professional home maintenance services across Kuala Lum
 - CCTV Installation, Repair & Maintenance: selected Hikvision IP PoE packages from RM 1,590; Analog HD and unlisted configurations require a custom quotation — IP CCTV, Analog CCTV, Wireless CCTV
 - Auto Gate & Motorised Gate: from RM 2,200 — Single Swing Autogate, Double Swing Autogate, Sliding Autogate
 - Welding & Metal Fabrication: from RM 42 / sq ft — Custom Window Grille, Main Gate Fabrication, On-Site Welding Repair
-- Aircon Service, Repair & Installation: from RM 129 — Basic Servicing, Chemical Wash, Chemical Overhaul
+- Aircon Service, Repair & Installation: from From RM 120 — Basic Servicing, Chemical Wash, Chemical Overhaul
 - Kitchen Renovation: from RM 8,000 — Full Kitchen Renovation, Kitchen Cabinet Installation, Kitchen Countertop Replacement
 - Bathroom Renovation: from RM 6,000 — Full Bathroom Renovation, Toilet Renovation, Bathroom Makeover
 - Awning Installation Services: from RM 1,800 — Car Porch Awning Installation, Polycarbonate Awning, Metal Deck Awning
@@ -101,7 +101,7 @@ Free single-page estimators priced from the published rate list — available in
 - Room Renovation Estimator: https://www.klservisrumah.my/tools/room-renovation-estimator · BM https://www.klservisrumah.my/ms/alatan/renovasi-bilik · 中文 https://www.klservisrumah.my/zh/gongju/房间装修估价
 - Kitchen Renovation Estimator: https://www.klservisrumah.my/tools/kitchen-renovation-estimator · BM https://www.klservisrumah.my/ms/alatan/renovasi-dapur · 中文 https://www.klservisrumah.my/zh/gongju/厨房装修估价
 - Bathroom Renovation Estimator: https://www.klservisrumah.my/tools/bathroom-renovation-estimator · BM https://www.klservisrumah.my/ms/alatan/renovasi-bilik-air · 中文 https://www.klservisrumah.my/zh/gongju/浴室装修估价
-- Aircon Installation Cost Calculator for: https://www.klservisrumah.my/tools/aircon-installation-cost · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kos-pemasangan-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调安装费用计算器
+- Aircon Installation Cost Calculator: https://www.klservisrumah.my/tools/aircon-installation-cost · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kos-pemasangan-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调安装费用计算器
 - Aircon Gas Top-Up Cost Calculator for: https://www.klservisrumah.my/tools/aircon-gas-topup-cost · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kos-topup-gas-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调加雪种费用计算器
 - Aircon Size Calculator — What HP Do You Need?: https://www.klservisrumah.my/tools/aircon-size-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-saiz-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调匹数计算器
 - Aircon BTU Calculator for Malaysian Rooms: https://www.klservisrumah.my/tools/aircon-btu-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-btu-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调BTU计算器
@@ -130,7 +130,7 @@ One short, stable link per service (https://www.klservisrumah.my/estimate/<servi
 - CCTV quotation estimator (short link redirects here): https://www.klservisrumah.my/services/cctv/cctv-quotation-estimator · https://www.klservisrumah.my/estimate/cctv
 - Auto Gate & Motorised Gate (from RM 2,200): https://www.klservisrumah.my/estimate/autogate
 - Welding & Metal Fabrication (from RM 42 / sq ft): https://www.klservisrumah.my/estimate/welding
-- Aircon Service, Repair & Installation (from RM 129): https://www.klservisrumah.my/estimate/aircon
+- Aircon Service, Repair & Installation (from From RM 120): https://www.klservisrumah.my/estimate/aircon
 - Kitchen Renovation (from RM 8,000): https://www.klservisrumah.my/estimate/kitchen-renovation
 - Bathroom Renovation (from RM 6,000): https://www.klservisrumah.my/estimate/bathroom-renovation
 - Awning Installation Services (from RM 1,800): https://www.klservisrumah.my/estimate/awning-installation

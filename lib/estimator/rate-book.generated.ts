@@ -1470,63 +1470,63 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
     ]
   },
   "aircon": {
-    "startPrice": 129,
+    "startPrice": 120,
     "scopes": [
       {
         "name": "Basic Servicing",
-        "amount": 129,
+        "amount": 120,
         "unit": "job",
-        "published": "From RM 129",
-        "desc": "Filter and coil cleaning, drainage check, gas pressure and cooling test for wall-mounted units from RM 129."
+        "published": "From RM 120",
+        "desc": "Routine service for wall-mounted units; the complete equipment and capacity table appears in the approved price guide."
       },
       {
         "name": "Chemical Wash",
-        "amount": 156,
+        "amount": 160,
         "unit": "job",
-        "published": "From RM 156",
-        "desc": "Pressure chemical wash of coils and blower without full dismantling, from RM 156."
+        "published": "From RM 160",
+        "desc": "Deeper coil and blower cleaning, with rates shown separately for wall-mounted, ceiling-cassette and floor-standing equipment."
       },
       {
         "name": "Chemical Overhaul",
-        "amount": 286,
+        "amount": 640,
         "unit": "job",
-        "published": "From RM 286",
-        "desc": "Full dismantle-and-wash overhaul that deep-cleans every part and fixes chronic water leaks, from RM 286."
+        "published": "From RM 640",
+        "desc": "Published package price for the supported wall-mounted and cassette capacity bands; includes the combined overhaul scope stated in the rate card."
       },
       {
         "name": "Gas Top-Up",
         "amount": 2.5,
         "unit": "job",
         "published": "RM 2.50–3.00 / PSI",
-        "desc": "R22, R410A and R32 refill charged per PSI, with a structural leak check included from RM 114."
-      },
-      {
-        "name": "Installation",
-        "amount": 259,
-        "unit": "job",
-        "published": "From RM 259",
-        "desc": "Wall-mounted, cassette and window installation from RM 259 — installation only, unit not included."
+        "desc": "R22, R32 and R410A are charged by actual PSI used after leak checking. Leak detection and leak repair are listed separately."
       },
       {
         "name": "Repair",
-        "amount": 114,
+        "amount": 120,
         "unit": "job",
-        "published": "From RM 114",
-        "desc": "Diagnostic fee from RM 114 (waived if repaired same visit) plus spare parts from RM 195 to RM 1,040."
+        "published": "From RM 120",
+        "desc": "Fixed diagnosis fees and published parts-repair ranges. The cause and any part price are confirmed before repair."
+      },
+      {
+        "name": "Installation",
+        "amount": 360,
+        "unit": "job",
+        "published": "From RM 360",
+        "desc": "New wall-mounted and ceiling-cassette installation, by approved capacity band. The approved sheet does not specify equipment-supply or included-material quantities; confirm exact scope in writing."
       },
       {
         "name": "Ceiling Cassette",
-        "amount": 195,
+        "amount": 160,
         "unit": "job",
-        "published": "From RM 195",
-        "desc": "Commercial ceiling cassette servicing, chemical wash, overhaul and installation from RM 195."
+        "published": "From RM 160",
+        "desc": "Dedicated cassette servicing, chemical wash, overhaul, installation, dismantling and relocation rates."
       },
       {
-        "name": "Dismantling & Relocation",
-        "amount": 117,
+        "name": "Dismantling and Relocation",
+        "amount": 120,
         "unit": "job",
-        "published": "From RM 117",
-        "desc": "Dismantle only from RM 117, nearby reinstall from RM 325, and different-location relocation from RM 455."
+        "published": "From RM 120",
+        "desc": "Dismantling by capacity; same-address reinstallation uses dismantling plus installation. Relocation includes the published transport component."
       }
     ],
     "quoteOnly": []

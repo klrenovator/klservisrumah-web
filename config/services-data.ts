@@ -1,4 +1,11 @@
 import { CCTV_SERVICE_I18N, CCTV_SERVICE_SUBSERVICES } from "@/config/cctv-catalog";
+import { getAirconStartingPrice, type AirconServiceKey, type AirconUnit } from "@/config/aircon-pricing";
+
+const requiredAirconStartingPrice = (service: AirconServiceKey, unit?: AirconUnit) => {
+  const row = getAirconStartingPrice(service, unit);
+  if (!row) throw new Error(`[aircon-services] Missing approved rate: ${service}/${unit ?? "any"}`);
+  return row.amount;
+};
 
 export type SubService = {
   name: string;
@@ -3096,141 +3103,128 @@ export const servicesData: Record<string, ServiceDetail> = {
     }
   },
 
-  // ── 26. AIRCON SERVICES ──────────────────────────────────────────────
+  // ── AIRCON SERVICES — prices are looked up from the approved rate card ────
   "aircon": {
     slug: "aircon",
     title: "Aircon Service, Repair & Installation",
- tagline: "Air-conditioner basic servicing, chemical wash, chemical overhaul, gas top-up, repair, new installation and dismantling for homes and offices. From RM 129.",
-    description:
- "KL Servis Rumah provides complete air-conditioner servicing, repair and installation, covering every major brand — Daikin, Panasonic, Mitsubishi Electric, York, Acson, Carrier, Midea, Haier, Toshiba, Hitachi, Samsung, LG, Sharp, Fujitsu, Gree, National, Hisense, Aux, TCL and Isonic, in both inverter and non-inverter models. Our technicians handle wall-mounted split units, window units and commercial ceiling cassettes. Every service starts from a transparent minimum price: basic servicing from RM 129, pressure chemical wash from RM 156, full chemical overhaul from RM 286, gas top-up from RM 2.50 per PSI, repair diagnosis from RM 114 and new installation from RM 259. These are minimum starting prices — the actual cost depends on the nature and scope of your job, and our technical team confirms the final price after a site visit or after reviewing your photos. Prices include labour and standard/basic materials; premium brands or higher-grade materials are charged extra and quoted separately. Every service and repair is covered by a 1-month workmanship warranty, with a 3-month warranty on spare parts.",
-    startPrice: "RM 129",
+    tagline: "Air-conditioner servicing, chemical cleaning, diagnosis, repair, installation and relocation for homes and businesses across KL, Selangor and Putrajaya.",
+    description: "KL Servis Rumah provides air-conditioner servicing, cleaning, fault diagnosis, repair, installation, dismantling and relocation. Published prices are by equipment type and approved capacity band, with the full scope, extra materials and annual maintenance packages shown in the rate tables below. Wall-mounted and ceiling-cassette systems have separate bands; floor-standing units have published normal-service and chemical-wash rates. Ducted, VRF and central plant systems are assessed and quoted because this rate card does not publish a fixed rate for them. Window units are not offered. Refrigerant is charged per PSI actually used only after leak checking; a symptom alone does not establish that gas is needed. Inverter status does not create a separate price band in the approved rate card.",
+    startPrice: `From RM ${requiredAirconStartingPrice("servicing", "wall")}`,
     icon: "snowflake",
     highlights: [
-      "All 20 major aircon brands serviced — inverter and non-inverter, wall, window and cassette",
-      "Transparent minimum starting prices with the final quote confirmed after inspection or photo review",
-      "1-month workmanship warranty on service and repair, 3-month warranty on spare parts",
-      "Full chemical overhaul that fully dismantles and deep-cleans the unit to fix chronic water leaks",
-      "New installation includes 7 ft copper pipe, insulation, wiring, drain pipe, bracket, vacuum commissioning and a run/cooling test",
-      "Brand-agnostic repair with genuine spare parts, from capacitors and fan motors to compressors and PCB boards"
+      "Published rates by service, equipment type and approved HP capacity",
+      "Separate price tables for wall-mounted, ceiling cassette and floor-standing units",
+      "Leak check and diagnosis before recommending refrigerant or repair work",
+      "Installation, dismantling, relocation and extra-material charges shown separately",
+      "Annual home and commercial maintenance packages available from the approved price list",
+      "Ducted, VRF and central plant systems require a site assessment and written quotation"
     ],
     subServices: [
-      { name: "Basic Servicing", price: "From RM 129", desc: "Filter and coil cleaning, drainage check, gas pressure and cooling test for wall-mounted units from RM 129." },
-      { name: "Chemical Wash", price: "From RM 156", desc: "Pressure chemical wash of coils and blower without full dismantling, from RM 156." },
-      { name: "Chemical Overhaul", price: "From RM 286", desc: "Full dismantle-and-wash overhaul that deep-cleans every part and fixes chronic water leaks, from RM 286." },
-      { name: "Gas Top-Up", price: "RM 2.50–3.00 / PSI", desc: "R22, R410A and R32 refill charged per PSI, with a structural leak check included from RM 114." },
-      { name: "Installation", price: "From RM 259", desc: "Wall-mounted, cassette and window installation from RM 259 — installation only, unit not included." },
-      { name: "Repair", price: "From RM 114", desc: "Diagnostic fee from RM 114 (waived if repaired same visit) plus spare parts from RM 195 to RM 1,040." },
-      { name: "Ceiling Cassette", price: "From RM 195", desc: "Commercial ceiling cassette servicing, chemical wash, overhaul and installation from RM 195." },
-      { name: "Dismantling & Relocation", price: "From RM 117", desc: "Dismantle only from RM 117, nearby reinstall from RM 325, and different-location relocation from RM 455." }
+      { name: "Basic Servicing", price: `From RM ${requiredAirconStartingPrice("servicing", "wall")}`, desc: "Routine service for wall-mounted units; the complete equipment and capacity table appears in the approved price guide." },
+      { name: "Chemical Wash", price: `From RM ${requiredAirconStartingPrice("chemical-wash", "wall")}`, desc: "Deeper coil and blower cleaning, with rates shown separately for wall-mounted, ceiling-cassette and floor-standing equipment." },
+      { name: "Chemical Overhaul", price: `From RM ${requiredAirconStartingPrice("chemical-overhaul", "wall")}`, desc: "Published package price for the supported wall-mounted and cassette capacity bands; includes the combined overhaul scope stated in the rate card." },
+      { name: "Gas Top-Up", price: "RM 2.50–3.00 / PSI", desc: "R22, R32 and R410A are charged by actual PSI used after leak checking. Leak detection and leak repair are listed separately." },
+      { name: "Repair", price: `From RM ${requiredAirconStartingPrice("diagnosis")}`, desc: "Fixed diagnosis fees and published parts-repair ranges. The cause and any part price are confirmed before repair." },
+      { name: "Installation", price: `From RM ${requiredAirconStartingPrice("installation")}`, desc: "New wall-mounted and ceiling-cassette installation, by approved capacity band. The approved sheet does not specify equipment-supply or included-material quantities; confirm exact scope in writing." },
+      { name: "Ceiling Cassette", price: `From RM ${requiredAirconStartingPrice("servicing", "cassette")}`, desc: "Dedicated cassette servicing, chemical wash, overhaul, installation, dismantling and relocation rates." },
+      { name: "Dismantling and Relocation", price: `From RM ${requiredAirconStartingPrice("dismantling")}`, desc: "Dismantling by capacity; same-address reinstallation uses dismantling plus installation. Relocation includes the published transport component." },
     ],
     process: [
-      { step: "01", title: "Inspection & Diagnosis", desc: "We inspect the unit, check airflow, gas pressure, drainage and cooling performance, and confirm the exact scope and price before starting." },
-      { step: "02", title: "Transparent Quote", desc: "You receive a clear minimum starting price up front, with the final figure confirmed after the technician reviews the unit or your photos." },
-      { step: "03", title: "Servicing or Repair", desc: "For servicing we clean the filters, coils and blower; for repair we replace the faulty part and re-test the whole system." },
-      { step: "04", title: "Gas, Leak & Cooling Test", desc: "We top up refrigerant to the correct PSI, run a leak check, and verify the unit cools properly and drains without leaking." },
-      { step: "05", title: "Handover & Warranty", desc: "We walk you through what was done, confirm the warranty terms, and leave the area clean with the unit running at full cooling capacity." }
+      { step: "01", title: "Identify the equipment", desc: "Confirm unit type, nameplate capacity, refrigerant type, number of units and access before selecting a published row." },
+      { step: "02", title: "Diagnose and scope", desc: "For faults or low cooling, check the likely causes first. A low-cooling symptom by itself is not proof of a refrigerant leak." },
+      { step: "03", title: "Confirm the written price", desc: "Match the approved service and HP band, disclose any relevant extra material or quote-only condition, and agree the scope before work." },
+      { step: "04", title: "Complete and test", desc: "Carry out the agreed maintenance, cleaning, repair or installation scope and test the unit and drainage as applicable." },
+      { step: "05", title: "Handover", desc: "Explain the completed work and provide the warranty terms that apply to the accepted KL Servis Rumah quotation." }
     ],
     faqs: [
-      { q: "Are your aircon prices fixed or starting prices?", a: "Every price on this page is a minimum starting price, not a fixed figure. The actual cost depends on the nature and scope of your job, and our technical team confirms the final price after a site visit or after reviewing your photos." },
-      { q: "Is the aircon unit included in your installation price?", a: "No. Our installation price covers installation only — the aircon unit is not included, and you supply your own unit. Installation includes 7 ft of copper pipe, insulation, electrical wiring, drain pipe, bracket, vacuum pump commissioning and a run/cooling test. Extra copper beyond 7 ft is charged per foot." },
-      { q: "How is gas top-up charged?", a: "Gas top-up is charged on the actual PSI required after the technician inspects on site. R22 is RM 2.50/PSI while R410A and R32 are RM 3.00/PSI. We only refill the amount needed, and a leak check is included." },
-      { q: "What warranty do you provide on aircon work?", a: "Every aircon service and repair carries a 1-month workmanship warranty, and spare parts such as capacitors, motors and PCB boards carry a 3-month warranty. If the same issue returns within the warranty period, we return to fix it free of charge." },
-      { q: "Which aircon brands do you service?", a: "We service all 20 major brands in inverter and non-inverter models: Daikin, Panasonic, Mitsubishi Electric, York, Acson, Carrier, Midea, Haier, Toshiba, Hitachi, Samsung, LG, Sharp, Fujitsu, Gree, National, Hisense, Aux, TCL and Isonic — across wall-mounted, window and ceiling cassette units." }
+      { q: "How are aircon prices determined?", a: "Published prices are listed by service, unit type and capacity band in the tables on this page. Per-job diagnosis, repair parts, extra materials and annual plans use their own stated units and price types. Any scope not priced in the approved list is quoted after assessment." },
+      { q: "Do you service window air-conditioners?", a: "No. Window units are excluded from the approved service list and no window-unit price is published." },
+      { q: "Do you service floor-standing air-conditioners?", a: "The approved rate list publishes normal servicing and chemical wash for floor-standing units from 3.0–5.0 HP. Other services or capacity bands require a written quotation." },
+      { q: "How is refrigerant charged?", a: "R22, R32 and R410A are charged per PSI actually used after a leak check. Low cooling alone does not confirm a leak or mean a top-up is required." },
+      { q: "Is reinstallation a separate published product?", a: "No. Same-address reinstallation is calculated from the published dismantling and new-installation rows, without relocation transport. A different-address relocation has its own published total." },
+      { q: "Are inverter units priced differently?", a: "The approved rate list does not split prices by inverter status. The diagnosis price depends on the diagnostic type; inverter system diagnosis has its own published rate." },
+      { q: "Do you work on ducted or VRF/central systems?", a: "The supplied rate card does not publish fixed prices for these systems. They require a site assessment and a written quotation; no wall-unit or cassette price is applied to them." }
     ],
     heroImage: "/hero-aircon.svg",
-    metaTitle: "Aircon Service, Repair & Installation KL & Selangor",
- metaDesc: "Aircon servicing, chemical wash, overhaul, gas top-up, repair and installation. From RM 129. 20 brands, 1-month workmanship warranty. Request a quote.",
- aioSummary: "KL Servis Rumah provides aircon servicing, chemical wash, chemical overhaul, gas top-up, repair and installation. Basic servicing from RM 129, chemical wash from RM 156, overhaul from RM 286, installation from RM 259. 20 brands, inverter and non-inverter. 1-month workmanship warranty, 3-month parts warranty.",
-    warranty: "1-Month Workmanship Warranty (3-Month Parts Warranty)",
+    metaTitle: "Aircon Servicing, Repair & Installation | KL, Selangor & Putrajaya",
+    metaDesc: "Aircon servicing, chemical wash, overhaul, diagnosis, repair, installation and relocation with prices by unit type and HP from the approved rate card.",
+    aioSummary: "KL Servis Rumah publishes aircon service prices by equipment and capacity, including wall-mounted and ceiling-cassette service, chemical wash and overhaul; installation, dismantling, relocation, diagnosis, parts, materials and maintenance plans. Window units are not offered. Ducted and VRF/central systems require a site quotation.",
+    warranty: "Warranty terms stated in the accepted written quotation",
     i18n: {
       ms: {
-        title: "Servis, Baiki & Pemasangan Aircond",
- tagline: "Servis asas, cucian kimia, overhaul kimia, top-up gas, pembaikan, pemasangan baharu dan pembongkaran penghawa dingin untuk rumah dan pejabat. Dari RM 129.",
-        description:
- "KL Servis Rumah menyediakan servis, pembaikan dan pemasangan penghawa dingin yang lengkap merangkumi setiap jenama utama — Daikin, Panasonic, Mitsubishi Electric, York, Acson, Carrier, Midea, Haier, Toshiba, Hitachi, Samsung, LG, Sharp, Fujitsu, Gree, National, Hisense, Aux, TCL dan Isonic, untuk model inverter dan bukan inverter. Juruteknik kami mengendalikan unit split dinding, unit tingkap dan kaset siling komersial. Setiap servis bermula dari harga minimum yang telus: servis asas dari RM 129, cucian kimia tekanan dari RM 156, overhaul kimia penuh dari RM 286, top-up gas dari RM 2.50 setiap PSI, diagnosis pembaikan dari RM 114 dan pemasangan baharu dari RM 259. Ini adalah harga permulaan minimum — kos sebenar bergantung pada sifat dan skop kerja anda, dan pasukan teknikal kami mengesahkan harga akhir selepas lawatan tapak atau selepas menyemak foto anda. Harga termasuk tenaga kerja dan bahan standard/asas; jenama premium atau bahan gred lebih tinggi dikenakan caj tambahan dan disebut harga berasingan. Setiap servis dan pembaikan dilindungi jaminan kerja 1 bulan, dengan jaminan 3 bulan pada alat ganti.",
-        highlights: [
-          "Semua 20 jenama aircond utama diservis — inverter dan bukan inverter, dinding, tingkap dan kaset",
-          "Harga permulaan minimum yang telus dengan sebut harga akhir disahkan selepas pemeriksaan atau semakan foto",
-          "Jaminan kerja 1 bulan untuk servis dan pembaikan, jaminan 3 bulan pada alat ganti",
-          "Overhaul kimia penuh yang membuka dan mencuci unit secara menyeluruh untuk membaiki kebocoran air kronik",
-          "Pemasangan baharu termasuk paip tembaga 7 kaki, penebat, pendawaian, paip saliran, braket, pentauliahan pam vakum dan ujian penyejukan",
-          "Pembaikan tanpa mengira jenama dengan alat ganti asli, dari kapasitor dan motor kipas hingga pemampat dan papan PCB"
-        ],
+        title: "Servis, Pembaikan & Pemasangan Aircond",
+        tagline: "Servis, cucian kimia, diagnosis, pembaikan, pemasangan dan pindahan aircond untuk rumah dan premis di KL, Selangor dan Putrajaya.",
+        description: "KL Servis Rumah menyediakan servis, cucian, diagnosis kerosakan, pembaikan, pemasangan, pembongkaran dan pindahan penghawa dingin. Harga diterbitkan mengikut jenis unit dan jalur kapasiti yang diluluskan, bersama skop, bahan tambahan dan pakej penyelenggaraan tahunan. Unit dinding dan kaset siling mempunyai jalur harga berasingan; servis biasa dan cucian kimia unit berdiri lantai turut disenaraikan. Sistem berduct, VRF dan loji pusat perlu dinilai serta disebut harga kerana senarai ini tidak menetapkan kadar tetap. Unit tingkap tidak ditawarkan. Bahan pendingin dicaj mengikut PSI sebenar selepas pemeriksaan kebocoran; gejala semata-mata tidak membuktikan gas perlu ditambah. Status inverter tidak mengubah jalur harga yang diterbitkan.",
+        highlights: ["Harga diterbitkan mengikut servis, jenis unit dan kapasiti HP", "Jadual berasingan untuk unit dinding, kaset siling dan unit berdiri lantai", "Pemeriksaan kebocoran dan diagnosis sebelum cadangan gas atau pembaikan", "Caj pemasangan, pembongkaran, pindahan dan bahan tambahan dipaparkan berasingan", "Pakej penyelenggaraan tahunan rumah dan komersial tersedia dalam senarai harga", "Sistem berduct, VRF dan loji pusat memerlukan penilaian tapak dan sebut harga"],
         subServices: [
-          { name: "Servis Asas", price: "Dari RM 129", desc: "Pembersihan penapis dan gegelung, pemeriksaan saliran, tekanan gas dan ujian penyejukan untuk unit dinding dari RM 129." },
-          { name: "Cucian Kimia", price: "Dari RM 156", desc: "Cucian kimia tekanan gegelung dan blower tanpa pembongkaran penuh, dari RM 156." },
-          { name: "Overhaul Kimia", price: "Dari RM 286", desc: "Overhaul buka-dan-cuci penuh yang membersihkan setiap bahagian dan membaiki kebocoran air kronik, dari RM 286." },
-          { name: "Top-Up Gas", price: "RM 2.50–3.00 / PSI", desc: "Isian R22, R410A dan R32 dikenakan setiap PSI, dengan pemeriksaan kebocoran struktur disertakan dari RM 114." },
-          { name: "Pemasangan", price: "Dari RM 259", desc: "Pemasangan unit dinding, kaset dan tingkap dari RM 259 — pemasangan sahaja, unit tidak termasuk." },
-          { name: "Pembaikan", price: "Dari RM 114", desc: "Yuran diagnosis dari RM 114 (diketepikan jika dibaiki lawatan sama) serta alat ganti dari RM 195 hingga RM 1,040." },
-          { name: "Kaset Siling", price: "Dari RM 195", desc: "Servis, cucian kimia, overhaul dan pemasangan kaset siling komersial dari RM 195." },
-          { name: "Pembongkaran & Pindahan", price: "Dari RM 117", desc: "Bongkar sahaja dari RM 117, pasang semula berdekatan dari RM 325, dan pindahan lokasi berbeza dari RM 455." }
+          { name: "Servis Asas", price: `Dari RM ${requiredAirconStartingPrice("servicing", "wall")}`, desc: "Servis rutin untuk unit dinding; jadual lengkap jenis unit dan kapasiti terdapat dalam panduan harga." },
+          { name: "Cucian Kimia", price: `Dari RM ${requiredAirconStartingPrice("chemical-wash", "wall")}`, desc: "Pembersihan gegelung dan blower yang lebih menyeluruh dengan kadar berasingan mengikut jenis unit." },
+          { name: "Overhaul Kimia", price: `Dari RM ${requiredAirconStartingPrice("chemical-overhaul", "wall")}`, desc: "Harga pakej yang diterbitkan untuk jalur kapasiti unit dinding dan kaset; skop gabungan mengikut senarai harga." },
+          { name: "Top-Up Gas", price: "RM 2.50–3.00 / PSI", desc: "R22, R32 dan R410A dicaj mengikut PSI sebenar selepas pemeriksaan kebocoran. Pengesanan dan pembaikan kebocoran disenaraikan berasingan." },
+          { name: "Pembaikan", price: `Dari RM ${requiredAirconStartingPrice("diagnosis")}`, desc: "Yuran diagnosis tetap serta julat harga alat ganti yang diterbitkan. Punca dan harga alat ganti disahkan sebelum pembaikan." },
+          { name: "Pemasangan", price: `Dari RM ${requiredAirconStartingPrice("installation")}`, desc: "Pemasangan unit dinding dan kaset mengikut jalur kapasiti yang diluluskan. Senarai harga tidak menyatakan kuantiti bahan atau pembekalan unit; sahkan skop secara bertulis." },
+          { name: "Kaset Siling", price: `Dari RM ${requiredAirconStartingPrice("servicing", "cassette")}`, desc: "Kadar khusus untuk servis, cucian kimia, overhaul, pemasangan, pembongkaran dan pindahan kaset." },
+          { name: "Pembongkaran dan Pindahan", price: `Dari RM ${requiredAirconStartingPrice("dismantling")}`, desc: "Pembongkaran mengikut kapasiti; pasang semula di lokasi sama menggunakan kadar pembongkaran dan pemasangan tanpa caj pengangkutan." },
         ],
         process: [
-          { step: "01", title: "Pemeriksaan & Diagnosis", desc: "Kami memeriksa unit, menyemak aliran udara, tekanan gas, saliran dan prestasi penyejukan, lalu mengesahkan skop dan harga yang tepat sebelum bermula." },
-          { step: "02", title: "Sebut Harga Telus", desc: "Anda menerima harga permulaan minimum yang jelas, dengan angka akhir disahkan selepas juruteknik menyemak unit atau foto anda." },
-          { step: "03", title: "Servis atau Pembaikan", desc: "Untuk servis kami membersihkan penapis, gegelung dan blower; untuk pembaikan kami menggantikan bahagian rosak dan menguji semula keseluruhan sistem." },
-          { step: "04", title: "Ujian Gas, Kebocoran & Penyejukan", desc: "Kami menambah bahan pendingin ke PSI yang betul, menjalankan pemeriksaan kebocoran, dan mengesahkan unit menyejuk dengan betul serta mengalir tanpa bocor." },
-          { step: "05", title: "Serahan & Jaminan", desc: "Kami menerangkan apa yang telah dilakukan, mengesahkan terma jaminan, dan meninggalkan kawasan bersih dengan unit beroperasi pada kapasiti penyejukan penuh." }
+          { step: "01", title: "Kenal pasti unit", desc: "Sahkan jenis unit, kapasiti pada plat nama, jenis bahan pendingin, bilangan unit dan akses." },
+          { step: "02", title: "Diagnosis dan skop", desc: "Untuk kerosakan atau penyejukan lemah, periksa punca dahulu. Gejala sejuk lemah sahaja tidak membuktikan kebocoran bahan pendingin." },
+          { step: "03", title: "Sahkan harga bertulis", desc: "Padankan servis dan jalur HP yang diluluskan, maklumkan bahan tambahan atau syarat sebut harga, kemudian persetujui skop." },
+          { step: "04", title: "Laksanakan dan uji", desc: "Laksanakan kerja penyelenggaraan, cucian, pembaikan atau pemasangan yang dipersetujui dan uji unit serta saliran jika berkaitan." },
+          { step: "05", title: "Serahan", desc: "Terangkan kerja yang dibuat dan terma jaminan yang terpakai pada sebut harga bertulis KL Servis Rumah." }
         ],
         faqs: [
-          { q: "Adakah harga aircond anda tetap atau harga permulaan?", a: "Setiap harga di halaman ini adalah harga permulaan minimum, bukan angka tetap. Kos sebenar bergantung pada sifat dan skop kerja anda, dan pasukan teknikal kami mengesahkan harga akhir selepas lawatan tapak atau selepas menyemak foto anda." },
-          { q: "Adakah unit aircond termasuk dalam harga pemasangan anda?", a: "Tidak. Harga pemasangan kami meliputi pemasangan sahaja — unit aircond tidak termasuk, dan anda membekalkan unit sendiri. Pemasangan termasuk paip tembaga 7 kaki, penebat, pendawaian elektrik, paip saliran, braket, pentauliahan pam vakum dan ujian penyejukan. Tembaga tambahan melebihi 7 kaki dikenakan caj setiap kaki." },
-          { q: "Bagaimana top-up gas dikenakan caj?", a: "Top-up gas dikenakan pada PSI sebenar yang diperlukan selepas juruteknik memeriksa di tapak. R22 ialah RM 2.50/PSI manakala R410A dan R32 ialah RM 3.00/PSI. Kami hanya mengisi jumlah yang diperlukan, dan pemeriksaan kebocoran disertakan." },
-          { q: "Apakah jaminan yang anda berikan untuk kerja aircond?", a: "Setiap servis dan pembaikan aircond membawa jaminan kerja 1 bulan, dan alat ganti seperti kapasitor, motor dan papan PCB membawa jaminan 3 bulan. Jika masalah sama berulang dalam tempoh jaminan, kami kembali untuk membaikinya secara percuma." },
-          { q: "Jenama aircond apa yang anda servis?", a: "Kami menyervis kesemua 20 jenama utama dalam model inverter dan bukan inverter: Daikin, Panasonic, Mitsubishi Electric, York, Acson, Carrier, Midea, Haier, Toshiba, Hitachi, Samsung, LG, Sharp, Fujitsu, Gree, National, Hisense, Aux, TCL dan Isonic — merangkumi unit dinding, tingkap dan kaset siling." }
+          { q: "Bagaimanakah harga aircond ditentukan?", a: "Harga diterbitkan mengikut servis, jenis unit dan jalur kapasiti dalam jadual di halaman ini. Diagnosis, alat ganti, bahan tambahan dan pelan tahunan menggunakan unit serta jenis harga masing-masing. Skop yang tiada dalam senarai harga akan disebut selepas penilaian." },
+          { q: "Adakah anda menyervis aircond tingkap?", a: "Tidak. Unit tingkap tidak termasuk dalam senarai servis yang diluluskan dan tiada harga diterbitkan." },
+          { q: "Adakah anda menyervis unit berdiri lantai?", a: "Senarai harga menerbitkan servis biasa dan cucian kimia untuk unit berdiri lantai 3.0–5.0 HP. Servis atau kapasiti lain memerlukan sebut harga bertulis." },
+          { q: "Bagaimanakah bahan pendingin dicaj?", a: "R22, R32 dan R410A dicaj mengikut PSI sebenar selepas pemeriksaan kebocoran. Penyejukan lemah sahaja tidak mengesahkan kebocoran atau keperluan top-up." },
+          { q: "Adakah pasang semula satu produk berasingan?", a: "Tidak. Pasang semula di lokasi sama menggunakan kadar pembongkaran dan pemasangan baharu tanpa pengangkutan. Pindahan ke alamat lain mempunyai jumlah tersendiri." },
+          { q: "Adakah harga inverter berbeza?", a: "Senarai harga tidak memisahkan harga mengikut status inverter. Diagnosis sistem inverter mempunyai kadar diagnosis tersendiri." },
+          { q: "Adakah anda menerima sistem berduct atau VRF/loji pusat?", a: "Senarai kadar tidak menerbitkan harga tetap untuk sistem ini. Penilaian tapak dan sebut harga bertulis diperlukan." }
         ],
-        metaTitle: "Servis, Baiki & Pemasangan Aircond KL & Selangor",
- metaDesc: "Servis aircond, cucian kimia, overhaul, top-up gas, pembaikan dan pemasangan. Dari RM 129. 20 jenama, jaminan kerja 1 bulan. Minta sebut harga.",
- aioSummary: "KL Servis Rumah menyediakan servis aircond, cucian kimia, overhaul kimia, top-up gas, pembaikan dan pemasangan. Servis asas dari RM 129, cucian kimia dari RM 156, overhaul dari RM 286, pemasangan dari RM 259. 20 jenama, inverter dan bukan inverter. Jaminan kerja 1 bulan, jaminan alat ganti 3 bulan.",
-        warranty: "Jaminan Kerja 1 Bulan (Jaminan Alat Ganti 3 Bulan)"
+        metaTitle: "Servis, Baiki & Pemasangan Aircond | KL, Selangor & Putrajaya",
+        metaDesc: "Harga servis aircond mengikut jenis unit dan HP untuk servis, cucian, diagnosis, pembaikan, pemasangan dan pindahan.",
+        aioSummary: "KL Servis Rumah menerbitkan harga servis aircond mengikut jenis unit dan kapasiti, termasuk servis serta cucian unit dinding dan kaset, pemasangan, pembongkaran, pindahan, diagnosis, alat ganti, bahan dan pakej penyelenggaraan. Unit tingkap tidak ditawarkan; sistem berduct/VRF memerlukan sebut harga.",
+        warranty: "Terma jaminan dinyatakan dalam sebut harga bertulis yang diterima"
       },
       zh: {
         title: "空调保养、维修与安装",
- tagline: "为的住宅和办公室提供空调基本保养、化学清洗、全面大修、加雪种、维修、新安装与拆除。从 RM 129 起。",
-        description:
- "KL Servis Rumah 提供完整的空调保养、维修与安装服务，覆盖所有主流品牌——Daikin、Panasonic、Mitsubishi Electric、York、Acson、Carrier、Midea、Haier、Toshiba、Hitachi、Samsung、LG、Sharp、Fujitsu、Gree、National、Hisense、Aux、TCL 与 Isonic，并支持变频与非变频机型。我们的技术员可处理挂壁式分体机、窗式机与商用天花卡式机。每项服务都从透明的最低起价开始：基本保养从 RM 129 起，高压化学清洗从 RM 156 起，全面化学大修从 RM 286 起，加雪种从每 PSI RM 2.50 起，维修诊断从 RM 114 起，新安装从 RM 259 起。这些都是最低起价——实际费用取决于您工程的性质与范围，我们的技术团队会在现场勘查或查看您的照片后确认最终价格。价格包含人工与标准/基础材料；优质品牌或更高等级的材料需另计并单独报价。每项保养与维修均享有 1 个月工艺保修，配件享有 3 个月保修。",
-        highlights: [
-          "保养全部 20 个主流空调品牌——变频与非变频，挂壁、窗式与天花卡式",
-          "透明的最低起价，最终报价在现场勘查或照片审核后确认",
-          "保养与维修享有 1 个月工艺保修，配件享有 3 个月保修",
-          "全面化学大修，整机拆下深度清洗，根治顽固漏水问题",
-          "新安装含 7 英尺铜管、保温棉、电线、排水管、支架、真空泵调试与制冷运行测试",
-          "不限品牌的维修，使用正品配件，从电容、风扇电机到压缩机与 PCB 主板"
-        ],
+        tagline: "为吉隆坡、雪兰莪与布城的住宅及商用空间提供空调保养、清洗、检测、维修、安装与搬迁。",
+        description: "KL Servis Rumah 提供空调保养、清洗、故障检测、维修、安装、拆机与搬迁。公开价格按设备类型和获批的匹数档位列出，并说明服务范围、额外材料与年度保养配套。壁挂机与天花卡式机使用不同价格档；立柜机的常规保养和化学清洗也有列价。风管、VRF 与中央系统需要现场评估和书面报价，因为价格表没有这些系统的固定价格。不提供窗式机服务。雪种按检漏后实际使用的 PSI 收费；单凭症状不能确认需要加雪种。价格表不因变频与否而另设价格档。",
+        highlights: ["价格按服务、设备类型和匹数档位公开", "壁挂机、天花卡式机与立柜机分开列价", "建议加雪种或维修前先进行检漏与故障诊断", "安装、拆机、搬迁与额外材料费用分项列明", "价格表列有住宅及商用年度保养配套", "风管、VRF 与中央系统需现场评估和书面报价"],
         subServices: [
-          { name: "基本保养", price: "从 RM 129 起", desc: "挂壁机滤网与蒸发器清洗、排水检查、雪种压力与制冷测试，从 RM 129 起。" },
-          { name: "化学清洗", price: "从 RM 156 起", desc: "无需整机拆下的蒸发器与风轮高压化学清洗，从 RM 156 起。" },
-          { name: "化学大修", price: "从 RM 286 起", desc: "整机拆下逐件深度清洗、根治慢性漏水的大修，从 RM 286 起。" },
-          { name: "加雪种", price: "RM 2.50–3.00 / PSI", desc: "R22、R410A 与 R32 按每 PSI 计费，结构性检漏从 RM 114 起并已包含。" },
-          { name: "安装", price: "从 RM 259 起", desc: "挂壁、卡式与窗式机安装从 RM 259 起——仅含安装，不含主机。" },
-          { name: "维修", price: "从 RM 114 起", desc: "诊断费从 RM 114 起（当天维修免收），配件从 RM 195 至 RM 1,040。" },
-          { name: "天花卡式机", price: "从 RM 195 起", desc: "商用天花卡式机的保养、化学清洗、大修与安装从 RM 195 起。" },
-          { name: "拆除与搬迁", price: "从 RM 117 起", desc: "仅拆除从 RM 117 起，就近重装从 RM 325 起，异地搬迁从 RM 455 起。" }
+          { name: "常规保养", price: `从 RM ${requiredAirconStartingPrice("servicing", "wall")} 起`, desc: "壁挂机常规保养；完整设备类型与匹数价格见本页价格指南。" },
+          { name: "化学清洗", price: `从 RM ${requiredAirconStartingPrice("chemical-wash", "wall")} 起`, desc: "更深入清洗蒸发器与风轮，不同设备类型分别列价。" },
+          { name: "化学大修", price: `从 RM ${requiredAirconStartingPrice("chemical-overhaul", "wall")} 起`, desc: "适用于已列价壁挂机与卡式机匹数档位的整机拆洗套餐。" },
+          { name: "加雪种", price: "RM 2.50–3.00 / PSI", desc: "R22、R32 与 R410A 按检漏后实际使用 PSI 收费；检漏及漏点维修另行列价。" },
+          { name: "维修", price: `从 RM ${requiredAirconStartingPrice("diagnosis")} 起`, desc: "固定诊断费及公开的零件维修价格范围；维修前确认故障原因与零件价格。" },
+          { name: "安装", price: `从 RM ${requiredAirconStartingPrice("installation")} 起`, desc: "按获批匹数档安装壁挂机与天花卡式机。价格表未说明主机供应或包含材料数量，请书面确认范围。" },
+          { name: "天花卡式机", price: `从 RM ${requiredAirconStartingPrice("servicing", "cassette")} 起`, desc: "卡式机保养、化学清洗、大修、安装、拆机与搬迁的独立价格。" },
+          { name: "拆机与搬迁", price: `从 RM ${requiredAirconStartingPrice("dismantling")} 起`, desc: "拆机按匹数收费；原位重装采用拆机加安装价，不含运输费。" },
         ],
         process: [
-          { step: "01", title: "检查与诊断", desc: "我们检查主机，检测风量、雪种压力、排水与制冷性能，并在开工前确认准确范围与价格。" },
-          { step: "02", title: "透明报价", desc: "您会先拿到清晰的最低起价，最终金额在技术员检查主机或查看您的照片后确认。" },
-          { step: "03", title: "保养或维修", desc: "保养时我们清洗滤网、蒸发器与风轮；维修时更换故障部件并重新测试整个系统。" },
-          { step: "04", title: "雪种、检漏与制冷测试", desc: "我们将制冷剂加至正确 PSI，进行检漏，并确认机器正常制冷、排水无渗漏。" },
-          { step: "05", title: "交付与保修", desc: "我们向您说明所做工作、确认保修条款，并清理现场，让机器以满负荷制冷状态运行。" }
+          { step: "01", title: "确认设备", desc: "确认设备类型、铭牌匹数、雪种类型、台数与作业通道。" },
+          { step: "02", title: "检测并确认范围", desc: "针对故障或制冷不足先检查可能原因；制冷不足本身不能证明雪种泄漏。" },
+          { step: "03", title: "书面确认价格", desc: "匹配获批服务与匹数档，说明额外材料或需报价的条件，再确认工作范围。" },
+          { step: "04", title: "施工与测试", desc: "按约定进行保养、清洗、维修或安装，并按需要测试设备和排水。" },
+          { step: "05", title: "交付", desc: "说明已完成的工作，并提供KL Servis Rumah书面报价中适用的保修条款。" }
         ],
         faqs: [
-          { q: "你们的空调价格是固定价还是起价？", a: "本页所有价格都是最低起价，而非固定价。实际费用取决于您工程的性质与范围，我们的技术团队会在现场勘查或查看您的照片后确认最终价格。" },
-          { q: "安装价格包含空调主机吗？", a: "不包含。我们的安装价仅含安装——空调主机不包含在内，主机由您自备。安装包含 7 英尺铜管、保温棉、电线、排水管、支架、真空泵调试与制冷运行测试。超过 7 英尺的铜管按每英尺另计。" },
-          { q: "加雪种如何收费？", a: "加雪种按技术员现场检测后实际所需的 PSI 计费。R22 为每 PSI RM 2.50，R410A 与 R32 为每 PSI RM 3.00。我们只加所需用量，并包含检漏。" },
-          { q: "你们的空调工程提供什么保修？", a: "每项空调保养与维修享有 1 个月工艺保修，电容、电机与 PCB 主板等配件享有 3 个月保修。若同一问题在保修期内复发，我们免费上门修复。" },
-          { q: "你们保养哪些空调品牌？", a: "我们保养全部 20 个主流品牌的变频与非变频机型：Daikin、Panasonic、Mitsubishi Electric、York、Acson、Carrier、Midea、Haier、Toshiba、Hitachi、Samsung、LG、Sharp、Fujitsu、Gree、National、Hisense、Aux、TCL 与 Isonic——覆盖挂壁、窗式与天花卡式机。" }
+          { q: "空调价格如何计算？", a: "本页价格表按服务、设备类型和匹数档列出。诊断、零件、额外材料与年度配套均注明各自计费单位和价格类型；价格表未列项目需评估后书面报价。" },
+          { q: "你们维修窗式空调吗？", a: "不提供。窗式机不在获批服务范围内，也没有公开价格。" },
+          { q: "你们服务立柜式空调吗？", a: "价格表列有3.0–5.0 HP立柜机的常规保养与化学清洗；其他服务或匹数需书面报价。" },
+          { q: "雪种如何收费？", a: "R22、R32 与 R410A 在检漏后按实际使用 PSI 收费。制冷不足本身不能证明系统泄漏或需要加雪种。" },
+          { q: "原位重装是独立产品吗？", a: "不是。原位重装由拆机价加新安装价组成，不含搬迁运输费；异址搬迁有单独的价格总额。" },
+          { q: "变频机价格会不同吗？", a: "价格表没有按变频状态区分服务价；变频系统诊断有单独的诊断费。" },
+          { q: "你们承接风管或VRF/中央系统吗？", a: "价格表没有这些系统的固定价格，需要现场评估并提供书面报价。" }
         ],
-        metaTitle: "吉隆坡与雪兰莪空调保养、维修与安装",
- metaDesc: "空调保养、化学清洗、大修、加雪种、维修与安装。从 RM 129 起。20 个品牌，1 个月工艺保修。立即询价。",
- aioSummary: "KL Servis Rumah 提供空调保养、化学清洗、化学大修、加雪种、维修与安装。基本保养从 RM 129 起，化学清洗从 RM 156 起，大修从 RM 286 起，安装从 RM 259 起。20 个品牌，变频与非变频。1 个月工艺保修，3 个月配件保修。",
-        warranty: "1 个月工艺保修（3 个月配件保修）"
+        metaTitle: "空调保养、维修与安装 | 吉隆坡、雪兰莪与布城",
+        metaDesc: "按设备类型与匹数公开空调保养、清洗、诊断、维修、安装与搬迁价格。",
+        aioSummary: "KL Servis Rumah按设备类型与匹数公开空调保养、清洗、安装、拆机、搬迁、诊断、零件、额外材料与年度保养配套价格。不提供窗式机；风管及VRF/中央系统需报价。",
+        warranty: "保修条款以已接受的书面报价为准"
       }
     }
   },
-
-  // ── 27. KITCHEN RENOVATION ────────────────────────────────────────
   "kitchen-renovation": {
     slug: "kitchen-renovation",
     title: "Kitchen Renovation",

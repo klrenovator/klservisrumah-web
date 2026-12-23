@@ -121,12 +121,18 @@ export type Severity = "routine" | "soon" | "urgent" | "emergency";
 export type EstimateResult = {
   /** Mid-point estimate in MYR. */
   price: number;
+  /** Optional non-numeric result when the requested scope has no published rate. */
+  priceDisplay?: string;
+  /** Result is informational (e.g. cooling-load sizing), not a price estimate. */
+  hidePrice?: boolean;
   /** Published-band low / high in MYR. */
   low: number;
   high: number;
-  /** Labour vs materials split of `price`. */
+  /** Labour vs materials split of `price`, when the estimate has evidence for that split. */
   labour: number;
   materials: number;
+  /** Some published rates are a single service price, not a labour/material split. */
+  showCostSplit?: boolean;
   /** Human duration, e.g. "1–2 working days". */
   duration: string;
   /** Headline service we would send, e.g. "Interior Repainting — Standard". */

@@ -11,6 +11,7 @@
 import { RATE_YEAR_LABEL } from "./rate-year";
 import { RATES } from "@/lib/estimator/pricing";
 import { formatMYR } from "@/lib/estimator/format";
+import { AIRCON_PRICE_ROWS, getAirconPrice, getAirconStartingPrice, airconPriceLabel } from "@/config/aircon-pricing";
 
 export type ToolFaq = { q: string; a: string };
 
@@ -2071,41 +2072,35 @@ export const toolsContent: Record<string, ToolContent> = {
     name: "Aircon Installation Cost Calculator",
     heading: "Aircon Installation Cost Calculator for",
     metaTitle: "Aircon Installation Cost Calculator",
-    metaDesc: "Free aircon installation cost calculator. Wall-mounted from RM 259, cassette from RM 377. Installation only — unit not included.",
+    metaDesc: "Check the approved fixed installation rate for a listed wall-mounted or ceiling-cassette HP band. Confirm equipment supply, materials and scope in writing.",
     keywords: ["aircon installation cost Malaysia", "aircond installation price KL", "aircon install Selangor"],
-    eyebrow: "Free instant estimator",
-    intro: "One page, no next buttons. Pick the unit type and horsepower, add extra copper if needed — the installation price appears instantly from our published rates.",
+    eyebrow: "Approved-rate estimator",
+    intro: "Select a listed wall-mounted or ceiling-cassette capacity band to see its approved installation rate. Equipment supply, material quantities and complete scope must be confirmed in writing.",
     directQuestion: "How much does aircon installation cost?",
-    directAnswer: "Aircon installation starts from RM 259 for a 1.0–1.5 HP wall-mounted unit, up to RM 584 for a 5.0 HP unit. Ceiling cassette installation starts from RM 377 and window units from RM 259. The price is installation only — the aircon unit is not included. Every installation includes 7 ft of copper pipe, insulation, electrical wiring, drain pipe, bracket, vacuum pump commissioning and a run/cooling test.",
-    trilingualMs: "Kalkulator kos pemasangan aircond untuk KL & Selangor — pilih jenis unit dan HP untuk anggaran segera.",
-    trilingualZh: "空调安装费用计算器，适用于吉隆坡与雪兰莪——选择机型与匹数即可获得即时估价。",
+    directAnswer: "The approved rate card lists fixed installation rates by wall-mounted or ceiling-cassette unit and HP band. This calculator shows the matching published rate; the sheet does not specify equipment supply or standard included material quantities. Confirm the complete scope and any additional charges in writing before booking.",
+    trilingualMs: "Kalkulator harga pemasangan aircond — pilih jenis unit dan jalur HP yang disenaraikan untuk melihat kadar diluluskan.",
+    trilingualZh: "空调安装费用计算器——选择价格表列明的机型与匹数档，查看获批安装费。",
     heroImage: "/hero-aircon.svg",
     heroAlt: "Aircon installation cost calculator for KL and Selangor homes",
     stats: [
-      { label: "Wall-mount, from", value: "RM 259" },
-      { label: "Cassette, from", value: "RM 377" },
-      { label: "Time to finish", value: "Under 1 minute" }
+      { label: "Wall-mounted starting band", value: "RM 360" },
+      { label: "Cassette starting band", value: "RM 390" },
+      { label: "Rate basis", value: "By HP band" }
     ],
     howTo: [
-      { title: "Pick the unit type and horsepower", desc: "Choose wall-mounted (1.0–5.0 HP), ceiling cassette or window unit. The price updates live on every tap." },
-      { title: "Add extra copper if needed", desc: "Installation includes 7 ft of copper. Slide the extra copper to add pipe beyond 7 ft at the published per-foot rate." },
-      { title: "Read your estimate and book", desc: "The estimated installation cost, range and breakdown appear instantly. Book on WhatsApp or request a site survey." }
+      { title: "Check the unit nameplate", desc: "Select the wall-mounted or ceiling-cassette capacity band matching the actual equipment nameplate." },
+      { title: "Review the approved rate", desc: "The calculator displays the published fixed installation rate for that equipment type and capacity band." },
+      { title: "Confirm the written scope", desc: "The rate card does not specify equipment supply or standard material quantities. Agree all scope and additional charges in writing." }
     ],
-    priceTable: [
-      { scope: "Wall-Mounted 1.0–1.5 HP", rate: "From RM 259", note: "7 ft copper pipe included" },
-      { scope: "Wall-Mounted 2.0 HP", rate: "From RM 324", note: "Installation only" },
-      { scope: "Wall-Mounted 5.0 HP", rate: "From RM 584", note: "Largest wall unit" },
-      { scope: "Ceiling Cassette 1.0–1.5 HP", rate: "From RM 377", note: "Commercial" },
-      { scope: "Window Unit 1.0–1.5 HP", rate: "From RM 259", note: "Installation only" }
-    ],
-    priceTableNote: "These are minimum starting prices. Installation only — the unit is not included. Extra copper beyond 7 ft is charged per foot.",
+    priceTable: [],
+    priceTableNote: "Rates are fixed by published equipment and HP bands. Equipment supply and standard included material quantities are not specified; confirm the full scope and additional charges in writing.",
     faqs: [
-      { q: "Is the aircon unit included in the installation price?", a: "No. The price is installation only — the aircon unit is not included, and you supply your own unit." },
-      { q: "What does the installation price include?", a: "Every installation includes 7 ft of copper pipe, insulation, electrical wiring, drain pipe, bracket, vacuum pump commissioning and a run/cooling test." },
-      { q: "How much is extra copper pipe?", a: "Extra copper beyond the included 7 ft is charged per foot. The calculator adds this to your estimate." },
-      { q: "Is the calculator result a final quote?", a: "No. It is an estimate — the final quotation follows an on-site inspection of your wall type, distance and access." }
+      { q: "Does the rate say whether the aircon unit is supplied?", a: "The approved sheet does not specify equipment supply. Ask for the supply arrangement to be stated in the written quotation." },
+      { q: "Are standard material quantities included?", a: "The rate card does not specify standard included material quantities. Confirm the exact materials, quantities and charges in writing." },
+      { q: "Are window units covered?", a: "No. Window units are not offered in the published scope and there is no window-unit installation rate." },
+      { q: "Is the calculator result a final quote?", a: "It shows the approved installation rate for the selected band. Confirm site scope and any additional charges in the written quotation before work." }
     ],
-    covers: ["Wall-mounted split units", "Ceiling cassette units", "Window units", "Extra copper pipe"],
+    covers: ["Wall-mounted capacity bands", "Ceiling-cassette capacity bands", "Published fixed installation rates", "Written scope confirmation"],
     relatedTools: ["aircon-gas-topup-cost", "aircon-size-calculator", "aircon-btu-calculator"],
     relatedServices: [
       { label: "Aircon Service, Repair & Installation", href: "/services/aircon" },
@@ -2119,40 +2114,35 @@ export const toolsContent: Record<string, ToolContent> = {
     name: "Aircon Gas Top-Up Cost Calculator",
     heading: "Aircon Gas Top-Up Cost Calculator for",
     metaTitle: "Aircon Gas Top-Up Cost Calculator",
-    metaDesc: "Free aircon gas top-up calculator. R22 RM 2.50/PSI, R410A and R32 RM 3.00/PSI. Leak check included. Charged on actual PSI required.",
+    metaDesc: "Check approved R22, R32 and R410A per-PSI rates. Leak detection is a separate RM 120 per-job charge; enter PSI only after it is measured.",
     keywords: ["aircon gas top up price Malaysia", "aircond gas refill KL", "R32 gas price Selangor"],
-    eyebrow: "Free instant estimator",
-    intro: "Pick your refrigerant, enter the PSI required and include the leak check — the gas top-up cost appears instantly.",
-    directQuestion: "How much does aircon gas top-up cost?",
-    directAnswer: "Aircon gas top-up is charged per PSI: R22 is RM 2.50/PSI, while R410A and R32 are RM 3.00/PSI. A structural leak check starts from RM 114 and is included. Gas top-up is charged on the actual PSI required after the technician inspects on site.",
-    trilingualMs: "Kalkulator kos top-up gas aircond — R22 RM 2.50/PSI, R410A dan R32 RM 3.00/PSI.",
-    trilingualZh: "空调加雪种费用计算器——R22 每 PSI RM 2.50，R410A 与 R32 每 PSI RM 3.00。",
+    eyebrow: "Approved-rate estimator",
+    intro: "Select the refrigerant and enter the PSI actually measured after leak checking. The estimator applies the approved RM 120 per-job leak-detection charge separately.",
+    directQuestion: "How is aircon refrigerant charged?",
+    directAnswer: "The approved sheet lists R22 at RM 2.50 per PSI and R32 and R410A at RM 3.00 per PSI. Refrigerant is charged by actual PSI used after leak checking; leak detection is a separate RM 120 per-job rate. A symptom alone does not confirm a leak or the need for a top-up.",
+    trilingualMs: "Kalkulator anggaran bahan pendingin mengikut PSI sebenar selepas pemeriksaan kebocoran.",
+    trilingualZh: "按检漏后实际使用的 PSI 估算雪种费用。",
     heroImage: "/hero-aircon.svg",
-    heroAlt: "Aircon gas top-up cost calculator for KL and Selangor",
+    heroAlt: "Aircon refrigerant cost calculator for KL and Selangor",
     stats: [
       { label: "R22", value: "RM 2.50 / PSI" },
       { label: "R410A / R32", value: "RM 3.00 / PSI" },
-      { label: "Leak check", value: "From RM 114" }
+      { label: "Leak detection", value: "RM 120 / job" }
     ],
     howTo: [
-      { title: "Pick your refrigerant", desc: "R22, R410A or R32 — check the nameplate on your outdoor unit if unsure." },
-      { title: "Enter the PSI required", desc: "Slide to the PSI the technician measured. Gas is charged on the actual PSI required." },
-      { title: "Include the leak check", desc: "Toggle the structural leak check (from RM 114) — always recommended, since gas rarely runs out without a leak." }
+      { title: "Check the refrigerant nameplate", desc: "Select R22, R32 or R410A as printed on the equipment." },
+      { title: "Use a measured PSI value", desc: "Do not estimate the charge. Enter the PSI actually used after a technician checks the system." },
+      { title: "Review the separate leak-detection rate", desc: "The calculator adds the approved RM 120 per-job leak-detection rate; it is not included in the per-PSI refrigerant rate." }
     ],
-    priceTable: [
-      { scope: "R22 Gas Refill", rate: "RM 2.50 / PSI", note: "Older systems" },
-      { scope: "R410A Gas Refill", rate: "RM 3.00 / PSI", note: "Common inverter" },
-      { scope: "R32 Gas Refill", rate: "RM 3.00 / PSI", note: "Newer systems" },
-      { scope: "Structural Leak Check", rate: "From RM 114", note: "Included" }
-    ],
-    priceTableNote: "Gas top-up is charged on the actual PSI required after the technician inspects on site. Leak check included.",
+    priceTable: [],
+    priceTableNote: "Refrigerant is charged by actual PSI used after leak checking. Leak detection is a separate RM 120 per-job rate; any leak repair is a separate published item.",
     faqs: [
-      { q: "How is gas top-up charged?", a: "Gas top-up is charged on the actual PSI required after the technician inspects on site. R22 is RM 2.50/PSI, while R410A and R32 are RM 3.00/PSI." },
-      { q: "Why does my aircon keep losing gas?", a: "If gas keeps dropping, there is a leak in the system. The leak must be found and sealed, or the gas will escape again." },
-      { q: "Is the leak check included?", a: "Yes, a structural leak check from RM 114 is included with the gas top-up service." },
-      { q: "Is the calculator result a final quote?", a: "No. It is an estimate — the final price depends on the actual PSI required after inspection." }
+      { q: "How is refrigerant charged?", a: "R22 is RM 2.50 per PSI; R32 and R410A are RM 3.00 per PSI, based on the amount actually used after leak checking. Leak detection is RM 120 per job, separately." },
+      { q: "Does weak cooling prove that refrigerant is leaking?", a: "No. Cooling symptoms can have different causes. A technician must diagnose the unit and check for leaks before recommending refrigerant." },
+      { q: "Is leak detection included in the per-PSI rate?", a: "No. The approved sheet lists leak detection separately at RM 120 per job; leak repair is also a separate scope." },
+      { q: "Is the calculator result a final quote?", a: "No. It estimates using the measured PSI entered and the published rates. Confirm the diagnosis, actual amount and written scope before work." }
     ],
-    covers: ["R22 refrigerant", "R410A refrigerant", "R32 refrigerant", "Structural leak check"],
+    covers: ["R22 refrigerant rate", "R410A refrigerant rate", "R32 refrigerant rate", "Separate RM 120 leak-detection rate"],
     relatedTools: ["aircon-installation-cost", "aircon-service-picker", "aircon-size-calculator"],
     relatedServices: [
       { label: "Aircon Service, Repair & Installation", href: "/services/aircon" },
@@ -2166,40 +2156,35 @@ export const toolsContent: Record<string, ToolContent> = {
     name: "Aircon Size Calculator",
     heading: "Aircon Size Calculator — What HP Do You Need?",
     metaTitle: "Aircon Size Calculator — HP by Room Size",
-    metaDesc: "Free aircon size calculator. Enter room area, ceiling height and sun exposure to find the right BTU and horsepower for your KL & Selangor room.",
+    metaDesc: "Get a preliminary aircon cooling-load estimate from room area, occupancy, ceiling height and sun exposure. It is not a final equipment-sizing calculation.",
     keywords: ["aircon size calculator Malaysia", "aircond HP calculator", "BTU per sq ft Malaysia"],
     eyebrow: "Free instant estimator",
-    intro: "Enter your room area, ceiling height and sun exposure — we recommend the right BTU and horsepower.",
-    directQuestion: "What size aircon do I need for my room?",
-    directAnswer: "As a rule of thumb, Malaysian rooms need roughly 60 BTU per square foot. A 150 sq ft bedroom needs about 9,000 BTU (1.0–1.5 HP), while a 250 sq ft living room needs about 15,000 BTU (2.0 HP). High ceilings and west-facing sun add 15–20%.",
-    trilingualMs: "Kalkulator saiz aircond — masukkan keluasan bilik untuk cadangan BTU dan HP yang sesuai.",
-    trilingualZh: "空调匹数计算器——输入房间面积，获得适合的 BTU 与匹数建议。",
+    intro: "Enter room area, occupancy, ceiling height and sun exposure to view a preliminary cooling-load estimate. Confirm equipment selection with a site assessment.",
+    directQuestion: "How do I estimate the aircon cooling load for a room?",
+    directAnswer: "This calculator provides a preliminary cooling-load estimate from the inputs you provide; it is not a unit-sizing decision or a diagnosis. Room layout, insulation, glazing, occupancy, equipment and site conditions can change the required capacity. Have a qualified technician assess the space and confirm the suitable equipment before purchase or installation.",
+    trilingualMs: "Anggaran awal beban penyejukan sahaja; pemilihan kapasiti akhir memerlukan penilaian bilik dan tapak.",
+    trilingualZh: "仅供初步制冷负荷估算；最终设备容量应经房间与现场评估确认。",
     heroImage: "/hero-aircon.svg",
     heroAlt: "Aircon size calculator for KL and Selangor rooms",
     stats: [
-      { label: "Rule of thumb", value: "60 BTU / sq ft" },
-      { label: "Typical bedroom", value: "1.0–1.5 HP" },
+      { label: "Estimate type", value: "Illustrative only" },
+      { label: "Final equipment selection", value: "Site assessment needed" },
       { label: "Time to finish", value: "Under 1 minute" }
     ],
     howTo: [
-      { title: "Enter your room area", desc: "Slide to your room size in square feet — from a small 60 sq ft room to a large 1,200 sq ft space." },
-      { title: "Set ceiling and sun exposure", desc: "High ceilings and west-facing sun raise the cooling load, so the recommendation adjusts automatically." },
-      { title: "Read your HP recommendation", desc: "The calculator shows the recommended BTU and horsepower, plus the starting price for servicing that unit size." }
+      { title: "Enter your room area", desc: "Provide the room area as an input to an illustrative cooling-load estimate." },
+      { title: "Add room conditions", desc: "Ceiling and sun-exposure inputs affect the illustrative estimate; they do not determine final equipment selection." },
+      { title: "Review the preliminary estimate", desc: "The result is a rule-of-thumb cooling-load estimate, not a final BTU or horsepower recommendation." }
     ],
-    priceTable: [
-      { scope: "1.0–1.5 HP (up to 150 sq ft)", rate: "From RM 129", note: "Bedrooms" },
-      { scope: "2.0 HP (up to 250 sq ft)", rate: "From RM 156", note: "Living rooms" },
-      { scope: "2.5 HP (up to 350 sq ft)", rate: "From RM 195", note: "Large rooms" },
-      { scope: "3.0 HP+ (350 sq ft+)", rate: "From RM 259", note: "Open areas" }
-    ],
-    priceTableNote: "Minimum starting prices for servicing each unit size. Final cost depends on the unit and is confirmed after inspection.",
+    priceTable: [],
+    priceTableNote: "Any service rates shown are separate from this illustrative load estimate and do not select equipment. Confirm installation scope and equipment capacity after a site assessment.",
     faqs: [
-      { q: "How many BTU per square foot does Malaysia need?", a: "Around 60 BTU per square foot as a baseline, plus 15–20% for high ceilings or strong sun exposure." },
+      { q: "Does floor area alone determine the required capacity?", a: "No. Room envelope, windows, orientation, ventilation, occupancy, internal equipment and operating conditions can all affect the cooling load." },
       { q: "Is bigger always better for aircon?", a: "No. An oversized unit cools too quickly and short-cycles, leaving the room humid. Right-sizing matters." },
-      { q: "What HP is best for a bedroom?", a: "A typical 120–150 sq ft Malaysian bedroom is best served by a 1.0–1.5 HP unit." },
+      { q: "Can this result be used to choose an HP unit?", a: "No. The result is an illustrative load estimate, not an equipment recommendation. Ask a qualified technician to assess the room and confirm a suitable unit." },
       { q: "Is the calculator result final?", a: "No, it is a sizing estimate — a technician confirms the right unit after reviewing the room." }
     ],
-    covers: ["Room area to BTU", "BTU to horsepower", "Ceiling height adjustment", "Sun exposure adjustment"],
+    covers: ["Illustrative room cooling-load estimate", "Room inputs", "Selected condition inputs", "Not a final equipment selection"],
     relatedTools: ["aircon-btu-calculator", "aircon-electricity-cost", "aircon-installation-cost"],
     relatedServices: [
       { label: "Aircon Service, Repair & Installation", href: "/services/aircon" },
@@ -2213,40 +2198,35 @@ export const toolsContent: Record<string, ToolContent> = {
     name: "Aircon BTU Calculator",
     heading: "Aircon BTU Calculator for Malaysian Rooms",
     metaTitle: "Aircon BTU Calculator — Cooling Capacity",
-    metaDesc: "Free aircon BTU calculator. Enter room length, width and occupancy to work out the cooling capacity your KL & Selangor room needs.",
+    metaDesc: "Estimate preliminary aircon cooling load from room dimensions and occupancy. The result is not a formal heat-load calculation or final equipment selection.",
     keywords: ["aircon BTU calculator Malaysia", "BTU cooling capacity", "aircond BTU KL"],
     eyebrow: "Free instant estimator",
-    intro: "Enter your room length, width and how many people use it — the required BTU appears instantly.",
+    intro: "Enter room dimensions and occupancy to view a preliminary cooling-load estimate. Confirm equipment selection with a site assessment.",
     directQuestion: "How many BTU does my room need?",
-    directAnswer: "A rough estimate is 25 BTU per square foot plus 600 BTU for each additional person beyond two. A 12×12 ft room with two people needs about 3,600 BTU per hour of base cooling before sun and ceiling adjustments.",
-    trilingualMs: "Kalkulator BTU aircond — masukkan panjang dan lebar bilik untuk kapasiti penyejukan yang sesuai.",
-    trilingualZh: "空调 BTU 计算器——输入房间长宽，计算所需制冷量。",
+    directAnswer: "This tool provides an illustrative cooling-load estimate from entered room dimensions and occupancy. It is not a formal heat-load calculation or equipment recommendation; a qualified room and site assessment is needed before selecting a unit.",
+    trilingualMs: "Anggaran awal beban penyejukan berdasarkan dimensi dan penghuni; bukan pemilihan kapasiti akhir.",
+    trilingualZh: "根据房间尺寸与人数进行初步制冷负荷估算；并非最终设备选型。",
     heroImage: "/hero-aircon.svg",
     heroAlt: "Aircon BTU calculator for KL and Selangor rooms",
     stats: [
-      { label: "Base", value: "25 BTU / sq ft" },
-      { label: "Per extra person", value: "+600 BTU" },
+      { label: "Estimate type", value: "Illustrative only" },
+      { label: "Inputs", value: "Room and occupancy" },
       { label: "Time to finish", value: "Under 1 minute" }
     ],
     howTo: [
       { title: "Enter length and width", desc: "Enter the room dimensions in feet to get the floor area." },
       { title: "Set the occupancy", desc: "Add how many people regularly use the room — each extra person adds cooling load." },
-      { title: "Read the BTU", desc: "The required BTU appears instantly, with a link to the matching aircon service page." }
+      { title: "Review the estimate", desc: "The result is an illustrative cooling-load value, not a final BTU target or HP recommendation." }
     ],
-    priceTable: [
-      { scope: "Up to 9,000 BTU", rate: "From RM 129", note: "Small rooms" },
-      { scope: "9,000–12,000 BTU", rate: "From RM 129", note: "Bedrooms" },
-      { scope: "12,000–18,000 BTU", rate: "From RM 156", note: "Living rooms" },
-      { scope: "18,000+ BTU", rate: "From RM 195", note: "Large spaces" }
-    ],
-    priceTableNote: "Minimum starting prices for servicing each cooling capacity. Final cost is confirmed after inspection.",
+    priceTable: [],
+    priceTableNote: "Any service rates shown are separate from this illustrative estimate and do not determine the equipment capacity. Confirm suitable equipment after a room and site assessment.",
     faqs: [
       { q: "What is a BTU?", a: "A BTU (British Thermal Unit) measures cooling capacity. Higher BTU means the aircon can cool a larger or hotter space." },
-      { q: "How do I convert BTU to horsepower?", a: "Roughly 9,000–12,000 BTU equals 1 HP. The size calculator converts between the two for you." },
-      { q: "Does room occupancy affect BTU?", a: "Yes. Each person adds body heat, so busy rooms need more cooling capacity." },
-      { q: "Is the BTU result final?", a: "No, it is an estimate. Sun, ceiling height and insulation also affect the real requirement." }
+      { q: "Can I convert this estimate directly into an HP selection?", a: "No. BTU load estimates and equipment HP labels are not a substitute for a heat-load assessment. Confirm the model and capacity with a qualified technician." },
+      { q: "Does room occupancy affect cooling load?", a: "Occupancy can be one factor, alongside the room envelope, windows, orientation, ventilation, internal equipment and operating conditions." },
+      { q: "Is the BTU result final?", a: "No. It is an illustrative estimate only. Have a qualified technician assess the room before selecting equipment." }
     ],
-    covers: ["Room area to BTU", "Occupancy adjustment", "BTU to HP conversion", "Cooling capacity planning"],
+    covers: ["Illustrative cooling-load estimate", "Room dimensions", "Occupancy input", "Not a final equipment selection"],
     relatedTools: ["aircon-size-calculator", "aircon-electricity-cost", "aircon-savings-calculator"],
     relatedServices: [
       { label: "Aircon Service, Repair & Installation", href: "/services/aircon" },
@@ -2280,12 +2260,7 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "Set daily hours", desc: "Slide to how many hours a day the unit runs on average." },
       { title: "Read the monthly cost", desc: "The estimated monthly cost appears instantly, at the standard RM 0.50/kWh tariff." }
     ],
-    priceTable: [
-      { scope: "1.0 HP (≈ 0.8 kW)", rate: "From RM 129", note: "Service price" },
-      { scope: "1.5 HP (≈ 1.1 kW)", rate: "From RM 129", note: "Service price" },
-      { scope: "2.0 HP (≈ 1.6 kW)", rate: "From RM 156", note: "Service price" },
-      { scope: "2.5 HP (≈ 2.0 kW)", rate: "From RM 195", note: "Service price" }
-    ],
+    priceTable: [],
     priceTableNote: "These are minimum starting service prices. Running cost is estimated at RM 0.50/kWh — an estimate only.",
     faqs: [
       { q: "How much does an aircon add to my electricity bill?", a: "A 1.5 HP unit run 8 hours daily adds roughly RM 132 per month at RM 0.50/kWh. Inverter units cost less to run." },
@@ -2327,11 +2302,7 @@ export const toolsContent: Record<string, ToolContent> = {
       { title: "Set daily hours", desc: "Slide to the hours the unit runs each day." },
       { title: "Read the saving", desc: "The estimated monthly saving of an inverter unit appears instantly." }
     ],
-    priceTable: [
-      { scope: "Inverter vs non-inverter", rate: "From RM 129", note: "Service price" },
-      { scope: "Typical saving", rate: "≈ 35%", note: "Electricity" },
-      { scope: "Payback", rate: "On quote", note: "Depends on usage" }
-    ],
+    priceTable: [],
     priceTableNote: "Savings are estimated at RM 0.50/kWh. Service prices are minimum starting prices.",
     faqs: [
       { q: "Is an inverter aircon worth it?", a: "For units run many hours daily, yes — the 35% running-cost saving usually pays back the higher price over a few years." },
@@ -2353,33 +2324,27 @@ export const toolsContent: Record<string, ToolContent> = {
     name: "Which Aircon Service Do I Need?",
     heading: "Which Aircon Service Do I Need? — Diagnostic",
     metaTitle: "Which Aircon Service Do I Need? — Quiz",
-    metaDesc: "Free aircon diagnostic. Pick your symptoms to find the right service — basic servicing, chemical wash, overhaul, gas top-up or repair.",
+    metaDesc: "Select aircon symptoms for cautious next-step guidance. Symptoms do not prove a refrigerant leak or identify a fault; diagnosis comes first.",
     keywords: ["which aircon service", "aircond diagnostic tool", "aircon service finder Malaysia"],
-    eyebrow: "Free guided diagnostic",
-    intro: "Select the symptoms you are seeing — we recommend the right aircon service and starting price.",
+    eyebrow: "Symptom guidance — not a diagnosis",
+    intro: "Select symptoms to review a cautious next step. Symptoms do not confirm a specific fault or refrigerant shortage; inspection and diagnosis come first.",
     directQuestion: "Which aircon service do I need?",
-    directAnswer: "Not cold? You likely need gas top-up from RM 2.50/PSI. Water leaking or a musty smell? A chemical wash from RM 156 or an overhaul from RM 286. A unit that won't turn on or makes noise? Repair diagnosis from RM 114. Select your symptoms and we map them to the right service.",
-    trilingualMs: "Diagnostik aircond percuma — pilih gejala anda untuk cadangan servis yang sesuai.",
-    trilingualZh: "免费空调诊断——选择您的症状，获得合适的服务建议。",
+    directAnswer: "Symptoms such as weak cooling, water leakage or noise do not identify a specific fault or prove refrigerant loss. Arrange an inspection and diagnosis first; the appropriate service and charge depend on findings.",
+    trilingualMs: "Panduan gejala sahaja; gejala tidak mengesahkan punca atau kebocoran bahan pendingin. Diagnosis dahulu.",
+    trilingualZh: "仅提供症状指引；症状不能确认故障或雪种泄漏，应先检查诊断。",
     heroImage: "/hero-aircon.svg",
     heroAlt: "Which aircon service do I need diagnostic tool",
     stats: [
-      { label: "Chemical wash", value: "From RM 156" },
-      { label: "Overhaul", value: "From RM 286" },
-      { label: "Repair diagnosis", value: "From RM 114" }
+      { label: "Next step", value: "Inspection first" },
+      { label: "Refrigerant shortage", value: "Not inferred" },
+      { label: "Fault", value: "Not diagnosed by symptoms" }
     ],
     howTo: [
       { title: "Select your symptoms", desc: "Tick everything you see — not cold, leaking, noise, smell, weak airflow, won't turn on, or ice." },
-      { title: "Read the recommendation", desc: "We map your symptoms to the matching service and its minimum starting price." },
+      { title: "Review next steps", desc: "Symptoms alone cannot determine the repair; assessment is needed before treatment or pricing." },
       { title: "Book on WhatsApp", desc: "Send the result to our dispatch desk and we confirm the final price after inspection." }
     ],
-    priceTable: [
-      { scope: "Basic Servicing", rate: "From RM 129", note: "Routine clean" },
-      { scope: "Chemical Wash", rate: "From RM 156", note: "Smell / leaking" },
-      { scope: "Chemical Overhaul", rate: "From RM 286", note: "Chronic leaks" },
-      { scope: "Gas Top-Up", rate: "RM 2.50–3.00 / PSI", note: "Not cold" },
-      { scope: "Repair Diagnosis", rate: "From RM 114", note: "Won't turn on" }
-    ],
+    priceTable: [],
     priceTableNote: "Minimum starting prices. The final price depends on the nature and scope of your job and is confirmed after a site visit or photo review.",
     faqs: [
       { q: "How do I know which aircon service I need?", a: "Match your symptoms: not cold usually means gas, leaking or smell means chemical wash or overhaul, and not turning on means repair." },
@@ -2435,6 +2400,175 @@ const TOOL_META_DESCRIPTION_OVERRIDES: Record<string, string> = {
   "kitchen-renovation-estimator": "Estimate kitchen renovation cost from layout, cabinet length, worktop, fittings, electrical and plumbing scope. Build a clearer budget before design work.",
   "bathroom-renovation-estimator": "Estimate bathroom renovation cost from size, demolition, waterproofing, tiles, sanitary fittings and plumbing. Compare selected scope and budget range."
 };
+
+const requiredAirconPrice = (service: Parameters<typeof getAirconStartingPrice>[0], unit?: Parameters<typeof getAirconStartingPrice>[1]) => {
+  const row = getAirconStartingPrice(service, unit);
+  if (!row) throw new Error(`[aircon-tools] Missing approved rate: ${service}/${unit ?? "any"}`);
+  return row;
+};
+const wallServiceRows = AIRCON_PRICE_ROWS.filter((row) => row.service === "servicing" && row.unit === "wall");
+const wallInstallRows = AIRCON_PRICE_ROWS.filter((row) => row.service === "installation" && row.unit === "wall");
+const cassetteInstallRows = AIRCON_PRICE_ROWS.filter((row) => row.service === "installation" && row.unit === "cassette");
+const installRows = [...wallInstallRows, ...cassetteInstallRows];
+const refrigerantRows = AIRCON_PRICE_ROWS.filter((row) => row.service === "gas");
+const leakDetectionRow = AIRCON_PRICE_ROWS.find((row) => row.service === "diagnosis" && row.serviceLabel === "Refrigerant leak detection");
+const diagnosisRows = AIRCON_PRICE_ROWS.filter((row) => row.service === "diagnosis");
+const rateTable = (rows: typeof AIRCON_PRICE_ROWS) => rows.map((row) => ({
+  scope: `${row.serviceLabel}${row.capacity ? ` — ${row.unitLabel} ${row.capacity}` : ` — ${row.unitLabel}`}`,
+  rate: airconPriceLabel(row),
+  note: `${row.chargeUnit}${row.priceKind === "from" ? "; actual scope/quantity confirmed after assessment" : ""}`
+}));
+
+Object.assign(toolsContent["aircon-installation-cost"], {
+  heading: "Aircon Installation Cost Calculator",
+  metaDesc: "See approved aircon installation rates by equipment type and HP band. The published sheet does not specify included material quantities or unit supply; confirm the scope in writing.",
+  intro: "Select a supported wall-mounted or ceiling-cassette capacity band to view its approved fixed installation rate. Included materials and unit supply are not assumed.",
+  directAnswer: `Published installation rates start at ${airconPriceLabel(requiredAirconPrice("installation", "wall"))} for wall-mounted units and ${airconPriceLabel(requiredAirconPrice("installation", "cassette"))} for ceiling cassette, by listed HP band. The approved sheet does not specify equipment-supply or included-material quantities; confirm the exact scope and any separate material charges in writing.`,
+  stats: [
+    { label: "Wall-mounted from", value: airconPriceLabel(requiredAirconPrice("installation", "wall")) },
+    { label: "Cassette from", value: airconPriceLabel(requiredAirconPrice("installation", "cassette")) },
+    { label: "Equipment supply", value: "Not specified" }
+  ],
+  howTo: [
+    { title: "Choose a published unit band", desc: "Choose a wall-mounted band up to 3.0–3.5 HP or one of the five cassette bands. Window units are not offered." },
+    { title: "Review the listed base rate", desc: "The calculator shows only the approved fixed installation rate for the selected type and capacity." },
+    { title: "Confirm the written scope", desc: "Included equipment and material quantities are not specified in the sheet; confirm them and any separate charges before booking." }
+  ],
+  priceTable: rateTable(installRows),
+  priceTableNote: "The sheet publishes fixed installation rates by capacity and lists extra materials separately, but does not specify whether unit supply or any standard material quantity is included. Confirm the exact work scope and charges in writing; no allowance has been assumed.",
+  faqs: [
+    { q: "Is the aircon unit included?", a: "The approved sheet does not state whether equipment supply is included. Confirm this in the written quotation." },
+    { q: "Are material quantities included?", a: "The sheet lists material rates separately but does not state included quantities. Confirm the installation scope and any extra material charges in writing." },
+    { q: "Are window units installed?", a: "No. Window units are not offered and have no published installation price." },
+    { q: "Does the calculator add an access surcharge?", a: "No general access multiplier is listed in the approved price sheet; the tool does not invent one." }
+  ],
+  covers: ["Wall-mounted units up to 3.5 HP", "Ceiling-cassette units from 1.0–1.5 to 5.0–6.0 HP", "Fixed installation rates by capacity", "Separate published material rates"],
+  relatedServices: [
+    { label: "Aircon Service, Repair & Installation", href: "/services/aircon" },
+    { label: "Aircon Installation", href: "/services/aircon/installation" },
+    { label: "Full Aircon Pricing Guide", href: "/services/aircon/cost" }
+  ]
+});
+
+Object.assign(toolsContent["aircon-gas-topup-cost"], {
+  metaDesc: "Estimate refrigerant charges by measured PSI for R22, R32 or R410A, after RM 120 leak detection. A cooling symptom alone does not mean gas is needed.",
+  intro: "Enter PSI only after it has been measured on site. The calculator always includes the approved leak-detection fee first; leave PSI at zero until confirmed.",
+  directAnswer: `R22 refrigerant is ${airconPriceLabel(refrigerantRows.find((row) => row.unitLabel === "R22")!)} per PSI; R32 and R410A are ${airconPriceLabel(refrigerantRows.find((row) => row.unitLabel === "R32")!)} per PSI. Leak detection is ${airconPriceLabel(leakDetectionRow!)} per job and is included in this calculator before any top-up. Refrigerant is charged only by actual PSI used after leak checking.`,
+  stats: [
+    { label: "R22", value: airconPriceLabel(refrigerantRows.find((row) => row.unitLabel === "R22")!) + " / PSI" },
+    { label: "R32 / R410A", value: airconPriceLabel(refrigerantRows.find((row) => row.unitLabel === "R32")!) + " / PSI" },
+    { label: "Leak detection", value: airconPriceLabel(leakDetectionRow!) }
+  ],
+  howTo: [
+    { title: "Confirm the refrigerant", desc: "Use the outdoor-unit nameplate to identify R22, R32 or R410A." },
+    { title: "Do not guess PSI", desc: "Leave the input at zero until a technician measures the actual pressure and confirms a top-up is needed." },
+    { title: "Check for leaks first", desc: "Leak detection is included at the approved RM 120 fee. The calculator does not infer a gas shortage from symptoms." }
+  ],
+  priceTable: [...rateTable(refrigerantRows), ...rateTable([leakDetectionRow!])],
+  priceTableNote: "Leak detection is charged RM 120 per job. Gas is charged per actual PSI used after leak checking; no flat refill amount is published.",
+  faqs: [
+    { q: "Does low cooling mean refrigerant is low?", a: "No. Low cooling can have multiple causes and does not by itself prove a leak. Inspect and diagnose before recommending refrigerant." },
+    { q: "How is refrigerant charged?", a: "R22 is charged per actual PSI at RM 2.50; R32 and R410A at RM 3.00 per actual PSI, after leak checking." },
+    { q: "What is the leak-detection fee?", a: "RM 120 per job. The fee is shown separately from the refrigerant charge." },
+    { q: "Can I enter an estimated PSI?", a: "No. Enter a measured PSI only after on-site assessment; the default is zero." }
+  ],
+  covers: ["R22, R32 and R410A rates per PSI", "RM 120 leak detection", "Actual measured PSI only", "Diagnosis-first guidance"],
+  relatedServices: [
+    { label: "Aircon Service, Repair & Installation", href: "/services/aircon" },
+    { label: "Aircon Gas Top-Up", href: "/services/aircon/gas-top-up-leak-detection" },
+    { label: "Full Aircon Pricing Guide", href: "/services/aircon/cost" }
+  ]
+});
+
+const sizeRates = wallServiceRows.map((row) => ({
+  scope: `${row.unitLabel} ${row.capacity}`,
+  rate: airconPriceLabel(row),
+  note: "Normal servicing price only — not a room-sizing result or installation price"
+}));
+for (const slug of ["aircon-size-calculator", "aircon-btu-calculator"]) {
+  Object.assign(toolsContent[slug], {
+    directAnswer: "This tool provides an illustrative cooling-load estimate from the inputs provided. It is not a formal heat-load calculation or equipment recommendation; building construction, windows, orientation, ventilation, internal equipment and operating conditions can change requirements. Have a qualified technician assess the room before selecting a unit.",
+    priceTable: sizeRates,
+    priceTableNote: "The rows show published normal-servicing prices by wall-unit capacity, not an installation price and not a guarantee that the suggested capacity is suitable. Final sizing requires site assessment.",
+    howTo: [
+      { title: "Enter room dimensions", desc: "Provide floor area or length and width, then the occupant count." },
+      { title: "Adjust ceiling and exposure", desc: "The room-area calculator adds its selected high-ceiling and strong-sun factors. The BTU calculator assumes standard ceiling and low exposure." },
+      { title: "Review cooling load", desc: "Use the BTU and capacity band as a preliminary guide only. Above the published wall-unit bands, request a site assessment." }
+    ],
+    covers: ["Illustrative cooling-load estimate", "Room and occupancy inputs", "Selected condition inputs", "Not a final equipment selection"],
+    faqs: [
+      { q: "Is this a final aircon size selection?", a: "No. It is a rule-of-thumb estimate. Room layout, glazing, orientation, insulation, equipment and usage can change the load; an on-site assessment is recommended." },
+      { q: "Which sizing method is used?", a: "This is a simplified illustration, not a formal heat-load calculation or unit recommendation. Room construction, windows, orientation, ventilation, equipment and use can change the result; have a qualified technician assess the space." },
+      { q: "Are the listed prices installation prices?", a: "No. They are published normal-servicing rates by wall-unit capacity. Installation prices are listed separately on the Aircon cost guide." }
+    ],
+    relatedServices: [
+      { label: "Aircon Service, Repair & Installation", href: "/services/aircon" },
+      { label: "Aircon Installation", href: "/services/aircon/installation" },
+      { label: "Full Aircon Pricing Guide", href: "/services/aircon/cost" }
+    ]
+  });
+}
+
+Object.assign(toolsContent["aircon-electricity-cost"], {
+  metaDesc: "Estimate aircon electricity use from the rated input power, daily hours and tariff you enter. Actual consumption depends on the equipment and operating conditions.",
+  intro: "Enter the rated input power from the unit label, daily operating hours and your electricity tariff. This estimates electricity use only, not an aircon service price.",
+  directAnswer: "This is an electricity-use illustration, not an aircon service price. It uses the input power, hours per day, 30 days and user-entered tariff. Actual consumption varies with model, inverter operation, setpoint, room load and duty cycle.",
+  stats: [
+    { label: "Input power", value: "User-entered" },
+    { label: "Tariff", value: "User-entered" },
+    { label: "Service price", value: "Not calculated" }
+  ],
+  howTo: [
+    { title: "Use the equipment label", desc: "Enter the rated input power shown on the aircon unit." },
+    { title: "Enter your hours and tariff", desc: "Use your daily operating time and the tariff on your electricity bill." },
+    { title: "Review the illustration", desc: "The result estimates electricity use only; actual consumption may differ." }
+  ],
+  priceTable: [],
+  priceTableNote: "No service prices are used by this electricity calculator. Match the input-power value to the unit label and the tariff to your bill.",
+  faqs: [
+    { q: "Is this an aircon service price?", a: "No. It estimates electricity use only." },
+    { q: "Why can my actual bill differ?", a: "Rated input, setpoint, humidity, equipment condition and operating patterns affect consumption." },
+    { q: "Which tariff does it use?", a: "The tariff is entered by you; the calculator does not assume a fixed rate." },
+    { q: "Is this a utility-bill quote?", a: "No. It is an illustration based on the power, hours and tariff you enter." }
+  ],
+  covers: ["Estimated monthly kWh", "Adjustable tariff", "Adjustable daily hours", "Not a service price"],
+  relatedServices: [{ label: "Aircon Service, Repair & Installation", href: "/services/aircon" }, { label: "Full Aircon Pricing Guide", href: "/services/aircon/cost" }]
+});
+Object.assign(toolsContent["aircon-savings-calculator"], {
+  metaDesc: "Compare illustrative aircon electricity use using a 35% lower-consumption scenario for the inverter case. This is an assumption, not a guaranteed saving.",
+  intro: "Compare electricity-use estimates with a 35% lower-consumption scenario for the inverter case. The percentage is illustrative, not a performance claim or guarantee.",
+  directAnswer: "This comparison is illustrative and assumes 35% lower average consumption for the inverter case; it is not a guaranteed saving. Actual results depend on the specific models, room load, settings, climate and run time.",
+  stats: [
+    { label: "Scenario assumption", value: "Illustrative 35%" },
+    { label: "Tariff", value: "User-entered" },
+    { label: "Guaranteed saving", value: "None" }
+  ],
+  howTo: [
+    { title: "Enter rated input power", desc: "Use the equipment labels for the models being compared." },
+    { title: "Set hours and tariff", desc: "Enter daily operating hours and your billed electricity tariff." },
+    { title: "Review the comparison", desc: "The 35% inverter scenario is an illustration, not a guarantee for any model." }
+  ],
+  priceTable: [],
+  priceTableNote: "No aircon service prices are used here. The 35% comparison is a user-visible illustrative assumption, not a promised efficiency or saving.",
+  faqs: [
+    { q: "Does an inverter always save 35%?", a: "No. The 35% value is only the calculator's illustrative assumption. Real savings vary by matched model performance, usage, room load, setpoint and operating conditions." },
+    { q: "Does this estimate include service or installation?", a: "No. This tool compares estimated electricity use only and does not quote service, installation or equipment prices." }
+  ],
+  relatedServices: [{ label: "Aircon Service, Repair & Installation", href: "/services/aircon" }, { label: "Full Aircon Pricing Guide", href: "/services/aircon/cost" }]
+});
+Object.assign(toolsContent["aircon-service-picker"], {
+  intro: "Select symptoms to see a cautious next step. Symptoms do not identify refrigerant loss or a specific fault; diagnosis comes before treatment.",
+  directAnswer: "Aircon symptoms are not a diagnosis. Low cooling or icing does not prove a refrigerant leak, and this picker never automatically recommends gas. Use inspection and the applicable diagnosis fee first; refrigerant is charged by measured PSI after leak checking.",
+  priceTable: rateTable(diagnosisRows),
+  priceTableNote: "Diagnosis fees are per job. The correct diagnostic type is confirmed after assessment; no repair or refrigerant is automatically added.",
+  faqs: [
+    { q: "Does not-cold automatically mean gas top-up?", a: "No. A number of faults can cause weak cooling; inspect and diagnose first. The picker does not infer a leak." },
+    { q: "What is leak detection charged at?", a: "The approved rate is RM 120 per job, separate from any refrigerant charge." },
+    { q: "How is any gas charge calculated?", a: "By the refrigerant type and actual measured PSI used after leak checking; there is no flat refill price." }
+  ],
+  covers: ["Symptom triage only", "Diagnosis-first routing", "No assumed refrigerant shortage", "Published diagnosis prices"],
+  relatedServices: [{ label: "Aircon Service, Repair & Installation", href: "/services/aircon" }, { label: "Aircon Repair", href: "/services/aircon/repair" }, { label: "Full Aircon Pricing Guide", href: "/services/aircon/cost" }]
+});
 
 for (const [slug, description] of Object.entries(TOOL_META_DESCRIPTION_OVERRIDES)) {
   if (!toolsContent[slug]) throw new Error(`Unknown tool metadata override: ${slug}`);

@@ -2879,259 +2879,83 @@ Hentikan bocor bumbung di punca dengan re-bedding dan re-pointing permatang prof
   /* ── AIRCON ARTICLES ────────────────────────────────────────────────── */
   "aircon-service-price-malaysia-2026": {
     ms: {
-      slug: "harga-servis-aircond-malaysia-2026",
-      title: "Harga Servis Aircond Malaysia 2026: Panduan Harga Lengkap",
-      category: "Aircond",
-      excerpt: "Servis asas dari RM 129, cucian kimia dari RM 156, overhaul dari RM 286 dan pemasangan dari RM 259 — senarai harga aircond yang lengkap, beserta apa yang disertakan setiap servis.",
-      metaTitle: "Harga Servis Aircond Malaysia 2026 — Panduan Harga Lengkap",
-      metaDesc: "Senarai harga servis aircond 2026 yang lengkap. Servis asas dari RM 129, cucian kimia dari RM 156, overhaul dari RM 286, pemasangan dari RM 259.",
-      content: `Setiap harga aircond di bawah adalah harga permulaan minimum, bukan angka tetap. Kos sebenar bergantung pada sifat dan skop kerja anda, dan pasukan teknikal kami mengesahkan harga akhir selepas lawatan tapak atau selepas menyemak foto anda.
-
-## Pembersihan — Unit Dinding
-
-| Servis | HP | Harga |
-|---|---|---|
-| Servis Asas | 1.0–1.5 HP | Dari RM 129 |
-| Servis Asas | 2.0–2.5 HP | Dari RM 156 |
-| Servis Asas | 3.0–3.5 HP | Dari RM 195 |
-| Cucian Kimia Tekanan | 1.0–1.5 HP | Dari RM 156 |
-| Cucian Kimia Tekanan | 2.0–2.5 HP | Dari RM 195 |
-| Cucian Kimia Tekanan | 3.0 HP | Dari RM 234 |
-| Overhaul Kimia | 1.0–1.5 HP | Dari RM 286 |
-| Overhaul Kimia | 2.0–2.5 HP | Dari RM 364 |
-| Overhaul Kimia | 3.0–3.5 HP | Dari RM 455 |
-
-## Top-Up Gas (Setiap PSI)
-
-Top-up gas dikenakan pada PSI sebenar yang diperlukan selepas juruteknik memeriksa di tapak. R22 ialah RM 2.50 setiap PSI, manakala R410A dan R32 ialah RM 3.00 setiap PSI. Pemeriksaan kebocoran struktur bermula dari RM 114 dan disertakan.
-
-## Pemasangan Baharu (Unit Tidak Termasuk)
-
-Pemasangan unit dinding bermula dari RM 259 (1.0–1.5 HP) sehingga RM 584 (5.0 HP). Pemasangan kaset siling bermula dari RM 377 dan unit tingkap dari RM 259. Harga adalah untuk pemasangan sahaja — unit aircond tidak termasuk.
-
-## Pembaikan & Alat Ganti
-
-Yuran diagnosis bermula dari RM 114 dan diketepikan jika dibaiki pada lawatan sama. Penggantian kapasitor bermula dari RM 195, motor kipas dari RM 390, dan pemampat dari RM 1,040. Semua alat ganti membawa jaminan 3 bulan.
-
-Lihat [halaman servis aircond](/ms/services/aircon) kami untuk pecahan penuh dan tempah sebut harga di WhatsApp.`
+      "slug": "harga-servis-aircond-malaysia-2026",
+      "title": "Harga Servis Aircond: Cara Membaca Senarai Harga Diluluskan",
+      "category": "Aircond",
+      "excerpt": "Ketahui cara kadar servis, pemasangan, diagnosis dan bahan disenaraikan mengikut jenis unit, kapasiti serta unit caj dalam panduan harga.",
+      "metaTitle": "Harga Servis Aircond — Panduan Senarai Harga",
+      "metaDesc": "Cara membaca kadar aircond mengikut servis, jenis unit, HP, unit caj dan jenis harga. Sahkan skop serta bahan tambahan secara bertulis.",
+      "content": "## Pilih servis dan jenis unit yang sepadan\n\nSenarai harga KL Servis Rumah mengikut servis dan kategori peralatan. Unit dinding dan kaset siling mempunyai jalur kapasiti berasingan. Skop servis berdiri lantai yang terhad turut disenaraikan. Unit tingkap tidak ditawarkan, manakala sistem berduct, VRF dan pusat tiada kadar tetap dalam helaian.\n\nPilih baris yang sepadan dengan servis, jenis unit dan kapasiti pada plat nama. Jangan gunakan kadar unit dinding untuk kaset atau unit berdiri lantai, dan jangan anggarkan harga di luar jalur yang diterbitkan.\n\n## Semak jenis harga dan unit caj\n\nKadar tetap setiap unit berbeza daripada yuran diagnosis setiap kerja, kadar bahan pendingin setiap PSI, julat harga alat ganti dan pakej tahunan. Semak unit caj dan jenis harga sebelum membandingkan jumlah. Bahan pendingin dicaj mengikut PSI sebenar selepas pemeriksaan kebocoran; yuran pengesanan kebocoran disenaraikan berasingan.\n\nPanduan turut menyenaraikan pemasangan, pembongkaran, pindahan, alat ganti, PCB, bahan tambahan dan pelan penyelenggaraan. Bahan tertentu mempunyai kadar setiap kaki atau setiap set. Baris ini tidak bermaksud kuantiti standard termasuk dalam harga pemasangan.\n\n## Sahkan perkara yang tidak ditentukan\n\nHelaian tidak menyatakan sama ada unit aircond dibekalkan atau berapa kuantiti bahan standard yang termasuk. Sahkan bekalan unit, jenis dan kuantiti bahan, akses serta keseluruhan skop secara bertulis sebelum tempahan. Jangan bergantung pada elaun andaian atau harga lama.\n\nLihat kadar kapasiti semasa dan nota skop dalam [panduan harga Aircond](/ms/services/aircon)."
     },
     zh: {
-      slug: "aircon-service-price-malaysia-2026",
-      title: "马来西亚空调保养价格 2026：完整价格指南",
-      category: "空调",
-      excerpt: "基本保养从 RM 129 起、化学清洗从 RM 156 起、大修从 RM 286 起、安装从 RM 259 起——完整空调价格表，附每项服务内容。",
-      metaTitle: "马来西亚空调保养价格 2026 — 完整价格指南",
-      metaDesc: "2026 完整空调保养价格表。基本保养从 RM 129 起、化学清洗从 RM 156 起、大修从 RM 286 起、安装从 RM 259 起。",
-      content: `以下所有空调价格都是最低起价，而非固定价。实际费用取决于您工程的性质与范围，我们的技术团队会在现场勘查或查看您的照片后确认最终价格。
-
-## 清洁 — 挂壁机
-
-| 服务 | 匹数 | 价格 |
-|---|---|---|
-| 基本保养 | 1.0–1.5 HP | 从 RM 129 起 |
-| 基本保养 | 2.0–2.5 HP | 从 RM 156 起 |
-| 基本保养 | 3.0–3.5 HP | 从 RM 195 起 |
-| 高压化学清洗 | 1.0–1.5 HP | 从 RM 156 起 |
-| 高压化学清洗 | 2.0–2.5 HP | 从 RM 195 起 |
-| 高压化学清洗 | 3.0 HP | 从 RM 234 起 |
-| 化学大修 | 1.0–1.5 HP | 从 RM 286 起 |
-| 化学大修 | 2.0–2.5 HP | 从 RM 364 起 |
-| 化学大修 | 3.0–3.5 HP | 从 RM 455 起 |
-
-## 加雪种（按 PSI）
-
-加雪种按技术员现场检测后实际所需的 PSI 计费。R22 为每 PSI RM 2.50，R410A 与 R32 为每 PSI RM 3.00。结构性检漏从 RM 114 起并已包含。
-
-## 新安装（不含主机）
-
-挂壁机安装从 RM 259 起（1.0–1.5 HP）至 RM 584（5.0 HP）。天花卡式安装从 RM 377 起，窗式机从 RM 259 起。价格仅含安装——空调主机不包含在内。
-
-## 维修与配件
-
-诊断费从 RM 114 起，当天维修则免收。电容更换从 RM 195 起，风扇电机从 RM 390 起，压缩机从 RM 1,040 起。所有配件享有 3 个月保修。
-
-查看我们的[空调服务页面](/zh/services/aircon)获取完整明细并在 WhatsApp 预约报价。`
-    }
+      "slug": "aircon-service-price-malaysia-2026",
+      "title": "空调服务价格：如何阅读获批价格表",
+      "category": "空调",
+      "excerpt": "了解保养、安装、诊断与材料如何按机型、容量、计费单位及价格类型列示。",
+      "metaTitle": "空调服务价格 — 价格表阅读指南",
+      "metaDesc": "说明如何按服务、机型、HP、计费单位与价格类型查看空调费率，并书面确认范围及额外材料。",
+      "content": "## 选择匹配的服务和设备类型\n\nKL Servis Rumah 的获批价格表按服务及设备类别列出费率。壁挂机与天花卡式机使用不同容量档；价格表也列出有限的立柜机服务范围。我们不提供窗式机服务，风管、VRF 与中央系统没有固定费率。\n\n请按实际服务、设备类型及铭牌容量选择对应行。不要把壁挂机费率套用到卡式机或立柜机，也不要推算价格表未列出的容量。\n\n## 核对价格类型与计费单位\n\n每台固定费率不同于每次诊断费、每 PSI 制冷剂费、零件维修范围价或年度配套价。比较总额前，请先查看计费单位和价格类型。制冷剂按检漏后实际使用 PSI 收费，检漏费则单独按次列出。\n\n价格表还列有安装、拆机、搬迁、零件、PCB、额外材料及年度保养配套。部分材料按每英尺或每套单独计价；这不代表安装费包含标准数量。\n\n## 书面确认未说明的范围\n\n价格表没有说明安装是否供应空调主机，也没有说明包含多少标准材料。预约前请书面确认主机供应、材料种类与数量、通行条件及完整施工范围。不要依赖未获确认的材料额度或旧价格。\n\n请查看[空调价格指南](/zh/services/aircon)中的最新容量费率与范围说明。"
+    },
   },
   "chemical-wash-vs-chemical-overhaul-aircon": {
     ms: {
-      slug: "cucian-kimia-vs-overhaul-kimia-aircond",
-      title: "Cucian Kimia vs Overhaul Kimia: Servis Aircond Mana Yang Anda Perlukan?",
-      category: "Aircond",
-      excerpt: "Cucian kimia membersihkan gegelung dan blower tanpa menanggalkan unit; overhaul membuka unit sepenuhnya. Beginilah cara memilih yang sesuai untuk aircond dan bajet anda.",
-      metaTitle: "Cucian Kimia vs Overhaul Kimia — Servis Aircond Mana?",
- metaDesc: "Cucian kimia vs overhaul kimia untuk aircond anda. Bandingkan kos, proses dan bila setiap satu adalah penyelesaian yang betul. Cucian kimia dari RM 156, overhaul dari RM 286.",
-      content: `Memilih antara cucian kimia dan overhaul kimia bergantung kepada sejauh mana masalahnya.
-
-## Apa yang Cucian Kimia Lakukan
-
-Cucian kimia tekanan menggunakan larutan alkali atau anti-mikrob untuk membersihkan gegelung evaporator, roda blower dan saliran tanpa menanggalkan unit sepenuhnya dari dinding. Ia adalah penyelesaian standard untuk bau apak, titisan air ringan dan penyejukan berkurang selepas 6–12 bulan penggunaan.
-
-Cucian kimia unit dinding bermula dari RM 156 untuk unit 1.0–1.5 HP.
-
-## Apa yang Overhaul Kimia Lakukan
-
-Overhaul menanggalkan keseluruhan unit dari dinding, membukanya, dan membersihkan setiap bahagian secara mendalam — gegelung, blower, sarung kipas dan dulang saliran. Ia adalah penyelesaian muktamad untuk kebocoran air kronik dan unit yang sangat tersumbat.
-
-Overhaul kimia bermula dari RM 286 untuk unit 1.0–1.5 HP.
-
-## Cara Memilih
-
-- Pilih **cucian kimia** apabila unit menyejuk tetapi berbau sedikit, menitis sekali-sekala, atau terlalu lama tidak dicuci.
-- Pilih **overhaul kimia** apabila unit sentiasa bocor air, tidak diservis bertahun-tahun, atau cucian kimia gagal membaikinya.
-
-Kedua-duanya dilindungi jaminan kerja 1 bulan kami. Bandingkan harga penuh di [halaman servis aircond](/ms/services/aircon) kami.`
+      "slug": "cucian-kimia-vs-overhaul-kimia-aircond",
+      "title": "Cucian Kimia vs Overhaul: Bandingkan Skop Harga Aircond",
+      "category": "Aircond",
+      "excerpt": "Senarai harga meluluskan cucian kimia dan overhaul sebagai servis berasingan. Bandingkan baris harga tanpa menganggap bahan atau kerja yang tidak dinyatakan.",
+      "metaTitle": "Cucian Kimia vs Overhaul — Panduan Harga Aircond",
+      "metaDesc": "Bandingkan kategori cucian dan overhaul dalam senarai harga diluluskan. Semak kapasiti unit dan sahkan skop bertulis.",
+      "content": "## Dua kategori servis berasingan\n\nSenarai harga mempunyai kadar berasingan untuk cucian kimia dan overhaul kimia. Setiap servis mempunyai jalur kapasiti unit dinding dan kaset sendiri; kadar cucian kimia unit berdiri lantai turut disenaraikan. Pilih baris berdasarkan jenis unit dan kapasiti pada plat nama.\n\nHelaian tidak menghuraikan setiap langkah kerja, kuantiti bahan standard atau keadaan yang menentukan pilihan servis. Jangan menganggap hasil pembaikan atau komponen yang termasuk hanya berdasarkan nama servis.\n\n## Harga overhaul ialah pakej\n\nTab Notes menyatakan harga overhaul yang diterbitkan menggabungkan pembongkaran, cucian kimia dan pemasangan semula pada unit serta kapasiti yang sama. Jangan tambah tiga kadar komponen itu sekali lagi di atas harga pakej. Jika alat ganti atau bahan berasingan diperlukan, minta item dan cajnya dinyatakan sebelum kerja.\n\n## Perkara yang perlu disahkan\n\nMaklumkan jenis dan kapasiti unit serta gejala yang dilihat. Tanya baris servis yang dicadangkan dan sahkan langkah kerja, bahan bercaj berasingan serta jumlah secara bertulis. Penyejukan lemah atau kebocoran air tidak menentukan punca dengan sendirinya dan tidak menjamin servis kimia ialah penyelesaian yang sesuai.\n\nBandingkan baris semasa dalam [panduan harga Aircond](/ms/services/aircon) dan setujui skop bertulis sebelum tempahan."
     },
     zh: {
-      slug: "chemical-wash-vs-chemical-overhaul-aircon",
-      title: "化学清洗 vs 化学大修：您需要哪种空调保养？",
-      category: "空调",
-      excerpt: "化学清洗无需拆机即可清洁蒸发器和风轮；大修则整机拆下。以下是如何为您的空调和预算选择正确方案。",
-      metaTitle: "化学清洗 vs 化学大修 — 选哪种空调保养？",
- metaDesc: "空调的化学清洗 vs 化学大修。对比费用、流程以及各自适用的场景。化学清洗从 RM 156 起，大修从 RM 286 起。",
-      content: `选择化学清洗还是化学大修，取决于问题的严重程度。
-
-## 化学清洗做什么
-
-高压化学清洗使用碱性或抗菌溶液清洁蒸发器、风轮和排水，无需把整机从墙上拆下。它是霉味、轻微滴水以及使用 6–12 个月后制冷下降的标准解决方案。
-
-挂壁机化学清洗从 RM 156 起（1.0–1.5 HP）。
-
-## 化学大修做什么
-
-大修把整机从墙上拆下、逐件分解，深度清洁每个部件——蒸发器、风轮、风扇外壳和接水盘。它是顽固漏水和严重堵塞机器的根治方案。
-
-化学大修从 RM 286 起（1.0–1.5 HP）。
-
-## 如何选择
-
-- 如果机器制冷正常但有点异味、偶尔滴水，或太久没洗，选**化学清洗**。
-- 如果机器持续漏水、多年未保养，或化学清洗未能解决，选**化学大修**。
-
-两者均享有我们 1 个月工艺保修。在[空调服务页面](/zh/services/aircon)对比完整价格。`
-    }
+      "slug": "chemical-wash-vs-chemical-overhaul-aircon",
+      "title": "化学清洗与化学大修：空调价格表范围对比",
+      "category": "空调",
+      "excerpt": "获批价格表将化学清洗与化学大修列为不同服务。查看对应容量档，不要假设未说明的包含项目。",
+      "metaTitle": "化学清洗 vs 大修 — 空调价格指南",
+      "metaDesc": "查看获批价格表中的清洗与大修类别，核对设备容量并在施工前书面确认范围。",
+      "content": "## 两种独立服务类别\n\n获批价格表分别列有化学清洗与化学大修费率。壁挂机和卡式机各有对应容量档，立柜机化学清洗也有列价。请按设备铭牌上的机型和容量选择价格行。\n\n价格表没有说明所有施工步骤、标准材料数量或选择某项服务的具体条件。不要仅凭服务名称推定维修结果或包含项目。\n\n## 大修价格是套餐\n\nNotes 标签说明，每个公开大修价格已合并同一设备、同一容量的拆机、化学清洗和重新安装费用。请勿将这三项再次加到大修套餐上。如需另行使用零件或材料，应在开工前单独列明项目及收费。\n\n## 预约前请确认\n\n提供设备类型、容量及观察到的现象，询问建议使用哪一行服务价格，并书面确认施工步骤、单独收费材料与总价。制冷不足或漏水本身不能确认故障原因，也不能证明化学服务一定适用。\n\n请在[空调价格指南](/zh/services/aircon)查看最新费率，并在施工前确认书面范围。"
+    },
   },
   "aircon-gas-topup-guide-malaysia": {
     ms: {
-      slug: "panduan-topup-gas-aircond-malaysia",
-      title: "Panduan Top-Up Gas Aircond: Harga R22, R410A & R32 di Malaysia",
-      category: "Aircond",
-      excerpt: "R22 ialah RM 2.50 setiap PSI, R410A dan R32 ialah RM 3.00 setiap PSI. Ketahui cara top-up gas dikenakan, mengapa pemeriksaan kebocoran penting, dan bila top-up bukan penyelesaian sebenar.",
-      metaTitle: "Panduan Top-Up Gas Aircond — Harga R22, R410A & R32",
- metaDesc: "Harga top-up gas aircond : R22 RM 2.50/PSI, R410A RM 3.00/PSI, R32 RM 3.00/PSI. Cara caj dikira dan mengapa pemeriksaan kebocoran sentiasa disertakan.",
-      content: `Top-up gas ialah salah satu servis aircond yang paling kerap disalahfahami, jadi beginilah cara ia berfungsi.
-
-## Harga Gas Setiap PSI
-
-- Bahan pendingin R22: RM 2.50 setiap PSI
-- Bahan pendingin R410A: RM 3.00 setiap PSI
-- Bahan pendingin R32: RM 3.00 setiap PSI
-
-Top-up gas dikenakan pada PSI sebenar yang diperlukan selepas juruteknik memeriksa di tapak. Kami hanya mengisi jumlah yang diperlukan, dan pemeriksaan kebocoran struktur (dari RM 114) disertakan.
-
-## Mengapa Pemeriksaan Kebocoran Penting
-
-Bahan pendingin tidak akan "habis" dengan sendirinya. Jika unit anda kurang gas, hampir pasti terdapat kebocoran di suatu tempat dalam sistem. Top-up tanpa mencari kebocoran bermakna gas akan hilang semula — selalunya dalam beberapa minggu.
-
-## Bila Top-Up Gas Bukan Penyelesaian
-
-Jika unit tidak sejuk kerana gegelung kotor atau pemampat gagal, menambah gas tidak akan membantu dan mungkin membazirkan wang anda. Diagnosis yang betul dahulu akan memberitahu sama ada anda perlukan gas, cucian kimia, atau penggantian bahagian.
-
-Tempah top-up gas atau diagnosis di [halaman servis aircond](/ms/services/aircon) kami.`
+      "slug": "panduan-topup-gas-aircond-malaysia",
+      "title": "Caj Bahan Pendingin Aircond: R22, R32, R410A & Pengesanan Kebocoran",
+      "category": "Aircond",
+      "excerpt": "Kadar diluluskan mengikut PSI sebenar dan yuran pengesanan kebocoran berasingan. Gejala sahaja tidak membuktikan gas kurang atau kebocoran.",
+      "metaTitle": "Kadar Bahan Pendingin Aircond — R22, R32 & R410A",
+      "metaDesc": "Kadar R22, R32 dan R410A setiap PSI, yuran pengesanan kebocoran berasingan serta sebab pemeriksaan perlu dibuat dahulu.",
+      "content": "## Kadar diterbitkan mengikut PSI\n\nHelaian yang diluluskan menyenaraikan R22 pada RM 2.50 setiap PSI dan R32 serta R410A pada RM 3.00 setiap PSI. Pengesanan kebocoran disenaraikan pada RM 120 setiap kerja. Yuran pengesanan ini berasingan daripada caj bahan pendingin.\n\nGas dicaj berdasarkan PSI sebenar yang digunakan selepas pemeriksaan kebocoran; tiada jumlah isi semula tetap diterbitkan. Jangan masukkan tekanan anggaran atau mengandaikan kuantiti sebelum juruteknik mengukur dan mengesahkan bacaan.\n\n## Gejala bukan diagnosis gas\n\nPenyejukan lemah, ais atau unit yang beroperasi berterusan boleh mempunyai pelbagai punca. Gejala ini tidak membuktikan sistem kehilangan bahan pendingin atau mengesahkan kewujudan kebocoran. Pemeriksaan dan diagnosis perlu menentukan keadaan sebelum top-up disyorkan.\n\nJika kebocoran ditemui, helaian menyenaraikan pengesanan dan pembaikan kebocoran secara berasingan. Minta juruteknik menjelaskan penemuan, pembaikan dicadangkan, bacaan PSI sebenar serta caj sebelum memberi persetujuan.\n\nLihat kadar dan kategori diagnosis dalam [panduan harga Aircond](/ms/services/aircon)."
     },
     zh: {
-      slug: "aircon-gas-topup-guide-malaysia",
-      title: "空调加雪种指南：马来西亚 R22、R410A 与 R32 价格",
-      category: "空调",
-      excerpt: "R22 为每 PSI RM 2.50，R410A 与 R32 为每 PSI RM 3.00。了解加雪种如何收费、为何检漏很重要，以及何时加雪种并非真正的解决方案。",
-      metaTitle: "空调加雪种指南 — R22、R410A 与 R32 价格",
- metaDesc: "空调加雪种价格：R22 每 PSI RM 2.50、R410A 每 PSI RM 3.00、R32 每 PSI RM 3.00。计费方式及为何始终包含检漏。",
-      content: `加雪种是最常被误解的空调服务之一，以下是它的真实运作方式。
-
-## 每 PSI 雪种价格
-
-- R22 制冷剂：每 PSI RM 2.50
-- R410A 制冷剂：每 PSI RM 3.00
-- R32 制冷剂：每 PSI RM 3.00
-
-加雪种按技术员现场检测后实际所需的 PSI 计费。我们只加所需用量，并包含结构性检漏（从 RM 114 起）。
-
-## 为什么检漏很重要
-
-制冷剂不会自己"用完"。如果机器雪种不足，系统中几乎一定存在泄漏。不检漏就加雪种，意味着雪种会再次泄漏——往往几周内就发生。
-
-## 什么时候加雪种不是正解
-
-如果机器不冷是因为蒸发器脏或压缩机故障，加雪种无济于事，甚至浪费钱。先做正确诊断，才能判断需要加雪种、化学清洗还是更换配件。
-
-在[空调服务页面](/zh/services/aircon)预约加雪种或诊断。`
-    }
+      "slug": "aircon-gas-topup-guide-malaysia",
+      "title": "空调制冷剂费用：R22、R32、R410A 与检漏",
+      "category": "空调",
+      "excerpt": "获批价格表按实际 PSI 收取制冷剂费，并单独列出检漏费。症状本身不能证明缺雪种或泄漏。",
+      "metaTitle": "空调制冷剂费率 — R22、R32 与 R410A",
+      "metaDesc": "查看 R22、R32 与 R410A 的每 PSI 费率、单独检漏费，以及为何应先检查诊断。",
+      "content": "## 按实际 PSI 收费\n\n获批价格表列出 R22 每 PSI RM 2.50，R32 与 R410A 每 PSI RM 3.00。检漏费为每次 RM 120，并与制冷剂费用分开列明。\n\n制冷剂按检漏后实际使用的 PSI 计费；价格表没有公布固定加注总价。请勿自行估算压力或在技术人员测量确认前假定所需数量。\n\n## 症状不等于制冷剂诊断\n\n制冷不足、结冰或设备持续运行可能有不同原因，不能单凭这些现象证明系统缺少制冷剂或存在泄漏。应先检查诊断，再决定是否需要补充制冷剂。\n\n如检查发现泄漏，价格表将检漏与漏点维修分别列出。批准工作前，请要求说明检查结果、建议维修项目、实测 PSI 与对应费用。\n\n更多价格与诊断类别请见[空调价格指南](/zh/services/aircon)。"
+    },
   },
   "aircon-installation-cost-malaysia": {
     ms: {
-      slug: "kos-pemasangan-aircond-malaysia",
-      title: "Kos Pemasangan Aircond di Malaysia 2026: Apa Yang Disertakan",
-      category: "Aircond",
-      excerpt: "Pemasangan unit dinding dari RM 259, kaset siling dari RM 377. Beginilah apa yang disertakan — dan mengapa unit aircond itu sendiri bukan sebahagian daripada harga.",
-      metaTitle: "Kos Pemasangan Aircond Malaysia 2026 — Apa Yang Disertakan",
- metaDesc: "Kos pemasangan aircond : unit dinding dari RM 259, kaset siling dari RM 377. Pemasangan sahaja — unit tidak termasuk. Paip tembaga 7 kaki disertakan.",
-      content: `Harga pemasangan yang anda lihat adalah untuk pemasangan sahaja — unit aircond tidak termasuk, dan anda membekalkan unit sendiri.
-
-## Harga Pemasangan
-
-| Jenis unit | HP | Harga |
-|---|---|---|
-| Unit Dinding | 1.0–1.5 HP | Dari RM 259 |
-| Unit Dinding | 2.0 HP | Dari RM 324 |
-| Unit Dinding | 2.5 HP | Dari RM 363 |
-| Unit Dinding | 3.0 HP | Dari RM 428 |
-| Unit Dinding | 4.0 HP | Dari RM 519 |
-| Unit Dinding | 5.0 HP | Dari RM 584 |
-| Kaset Siling | 1.0–1.5 HP | Dari RM 377 |
-| Unit Tingkap | 1.0–1.5 HP | Dari RM 259 |
-
-## Apa Yang Disertakan
-
-Setiap pemasangan termasuk paip tembaga 7 kaki, penebat, pendawaian elektrik, paip saliran, braket, pentauliahan pam vakum dan ujian penyejukan. Tembaga tambahan melebihi 7 kaki dikenakan caj setiap kaki.
-
-## Mengapa Unit Tidak Termasuk
-
-Kami memasang aircond yang anda miliki atau beli secara berasingan. Ini menjadikan harga telus — anda memilih jenama dan model, dan kami mengenakan kadar pemasangan yang jelas.
-
-Lihat pecahan penuh di [halaman servis aircond](/ms/services/aircon) kami.`
+      "slug": "kos-pemasangan-aircond-malaysia",
+      "title": "Kos Pemasangan Aircond: Jalur Kapasiti dan Skop Perlu Disahkan",
+      "category": "Aircond",
+      "excerpt": "Kadar tetap diterbitkan untuk unit dinding dan kaset dalam jalur kapasiti yang disenaraikan. Bekalan unit dan kuantiti bahan termasuk tidak dinyatakan.",
+      "metaTitle": "Kos Pemasangan Aircond — Kapasiti & Skop",
+      "metaDesc": "Semak jalur pemasangan unit dinding dan kaset yang diluluskan. Helaian tidak menyatakan bekalan unit atau kuantiti bahan termasuk; sahkan bertulis.",
+      "content": "## Kategori pemasangan yang diterbitkan\n\nHelaian harga meluluskan kadar tetap pemasangan untuk unit dinding hingga 3.0–3.5 HP dan kaset siling hingga 5.0–6.0 HP. Pemasangan unit tingkap tidak disenaraikan. Pilih baris yang sepadan dengan jenis unit dan kapasiti plat nama; jangan gunakan kadar untuk jenis atau jalur yang tidak diterbitkan.\n\n## Bekalan unit dan bahan perlu disahkan\n\nHelaian menyenaraikan kadar bahan secara berasingan, termasuk paip kuprum mengikut kapasiti serta bahan pemasangan lain. Namun, helaian tidak menyatakan sama ada unit aircond dibekalkan atau berapa kuantiti bahan standard yang termasuk dalam kadar pemasangan tetap.\n\nSebelum tempahan, minta sebut harga bertulis yang mengesahkan bekalan unit, skop pemasangan, jenis dan kuantiti bahan serta caj berasingan. Jika keadaan lokasi mempengaruhi skop, minta item dan harga khusus dinyatakan dan bukannya menggunakan andaian umum.\n\nLihat semua jalur kapasiti dan kadar bahan dalam [panduan harga Aircond](/ms/services/aircon)."
     },
     zh: {
-      slug: "aircon-installation-cost-malaysia",
-      title: "马来西亚空调安装费用 2026：包含哪些内容",
-      category: "空调",
-      excerpt: "挂壁机安装从 RM 259 起、天花卡式从 RM 377 起。以下是具体包含内容——以及为何空调主机本身不计入价格。",
-      metaTitle: "马来西亚空调安装费用 2026 — 包含哪些内容",
- metaDesc: "空调安装费用：挂壁机从 RM 259 起、天花卡式从 RM 377 起。仅含安装——不含主机。含 7 英尺铜管。",
-      content: `您看到的价格仅为安装费——空调主机不包含在内，主机由您自备。
-
-## 安装价格
-
-| 机型 | 匹数 | 价格 |
-|---|---|---|
-| 挂壁机 | 1.0–1.5 HP | 从 RM 259 起 |
-| 挂壁机 | 2.0 HP | 从 RM 324 起 |
-| 挂壁机 | 2.5 HP | 从 RM 363 起 |
-| 挂壁机 | 3.0 HP | 从 RM 428 起 |
-| 挂壁机 | 4.0 HP | 从 RM 519 起 |
-| 挂壁机 | 5.0 HP | 从 RM 584 起 |
-| 天花卡式 | 1.0–1.5 HP | 从 RM 377 起 |
-| 窗式机 | 1.0–1.5 HP | 从 RM 259 起 |
-
-## 包含哪些内容
-
-每次安装包含 7 英尺铜管、保温棉、电线、排水管、支架、真空泵调试与制冷运行测试。超过 7 英尺的铜管按每英尺另计。
-
-## 为什么不含主机
-
-我们安装您已拥有或另行购买的空调。这让价格透明——您选择品牌和型号，我们收取清晰的安装费。
-
-在[空调服务页面](/zh/services/aircon)查看完整明细。`
-    }
+      "slug": "aircon-installation-cost-malaysia",
+      "title": "空调安装费用：容量档与需确认的施工范围",
+      "category": "空调",
+      "excerpt": "获批价格表列出壁挂机与卡式机的固定安装费，但未说明主机供应或包含材料数量。",
+      "metaTitle": "空调安装费 — 容量与施工范围指南",
+      "metaDesc": "查看壁挂机与卡式机获批安装档。价格表未说明是否供应主机或包含材料数量，请书面确认。",
+      "content": "## 公开的安装类别\n\n获批价格表列出壁挂机至 3.0–3.5 HP、天花卡式机至 5.0–6.0 HP 的固定安装费。窗式机安装没有列入。请按设备类型与铭牌容量选择对应价格行，不要套用未列机型或容量的费率。\n\n## 主机与材料需另行确认\n\n价格表单独列出材料费率，包括按容量区分的铜管及其他安装材料。但价格表没有说明安装是否供应空调主机，也没有说明固定安装费包含多少标准材料。\n\n预约前请要求书面报价确认主机供应、安装范围、所需材料类型与数量及任何单独费用。如果现场条件影响施工，请要求列明具体项目及费用，不要采用未经确认的通用假设。\n\n请在[空调价格指南](/zh/services/aircon)查看所有容量档和材料费率。"
+    },
   },
   "how-often-to-service-aircon-malaysia": {
     ms: {

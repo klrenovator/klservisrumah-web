@@ -1435,53 +1435,53 @@
       },
       "aircon": {
         "0": {
-          "label": "Servis asas aircond dinding",
-          "publishedRate": "Dari RM 129",
-          "unit": "unit",
-          "range": "RM 99–RM 195 bergantung pada HP (1.0–3.5 HP)",
-          "note": "Harga minimum; kos akhir bergantung pada HP unit, keadaan dan akses, disahkan selepas pemeriksaan."
+          "label": "Servis biasa aircond",
+          "publishedRate": "Unit dinding dari RM 120",
+          "unit": "setiap unit / lawatan",
+          "range": "Dinding RM 120–170; kaset RM 160–340; berdiri lantai RM 350",
+          "note": "Kadar tetap mengikut jenis unit dan jalur HP yang diterbitkan; tiada kadar unit tingkap."
         },
         "1": {
-          "label": "Cuci kimia bertekanan",
-          "publishedRate": "Dari RM 156",
-          "unit": "unit",
-          "range": "RM 120–RM 260 bergantung pada HP dan jenis unit",
-          "note": "Unit dinding, tingkap dan kaset siling dinilai ikut HP; jenama kimia premium disebut berasingan."
+          "label": "Cucian kimia",
+          "publishedRate": "Unit dinding dari RM 160",
+          "unit": "setiap unit / lawatan",
+          "range": "Dinding RM 160–250; kaset RM 190–370; berdiri lantai RM 400",
+          "note": "Kadar tetap diterbitkan berasingan mengikut jenis unit dan kapasiti."
         },
         "2": {
-          "label": "Baik pulih kimia penuh (overhaul)",
-          "publishedRate": "Dari RM 286",
-          "unit": "unit",
-          "range": "RM 220–RM 650 bergantung pada HP dan jenis unit",
-          "note": "Overhaul buka cuci penuh; penyelesaian muktamad untuk kebocoran air kronik."
+          "label": "Overhaul kimia",
+          "publishedRate": "Unit dinding dari RM 640",
+          "unit": "setiap unit / lawatan",
+          "range": "Dinding RM 640–890; kaset RM 780–1,300",
+          "note": "Harga overhaul ialah pakej gabungan yang diterbitkan; jangan tambah semula komponen pembongkaran, cucian kimia dan pemasangan."
         },
         "3": {
-          "label": "Tambah gas (R22 / R410A / R32)",
-          "publishedRate": "RM 2.50–3.00 / PSI",
-          "unit": "PSI",
-          "range": "RM 2.50–RM 3.00 setiap PSI bergantung pada jenis penyejuk",
-          "note": "Dikenakan mengikut PSI sebenar selepas pemeriksaan di tapak; semakan kebocoran disertakan."
+          "label": "Top-up bahan pendingin dan pengesanan kebocoran",
+          "publishedRate": "R22 dari RM 2.50 / PSI; R32 dan R410A dari RM 3.00 / PSI",
+          "unit": "setiap PSI; pengesanan kebocoran setiap kerja",
+          "range": "Pengesanan kebocoran: RM 120 / kerja, disenaraikan berasingan",
+          "note": "Caj mengikut PSI sebenar selepas pemeriksaan kebocoran. Gejala penyejukan lemah sahaja tidak membuktikan kebocoran atau keperluan bahan pendingin."
         },
         "4": {
-          "label": "Pemasangan aircond dinding baharu",
-          "publishedRate": "Dari RM 259",
-          "unit": "unit",
-          "range": "RM 199–RM 584 bergantung pada HP",
-          "note": "Pemasangan sahaja — unit tidak termasuk. Termasuk paip kuprum 7 kaki, penebat, pendawaian dan ujian."
+          "label": "Pemasangan baharu",
+          "publishedRate": "Unit dinding dari RM 360; kaset dari RM 390",
+          "unit": "setiap unit / lawatan",
+          "range": "Kadar tetap mengikut jenis unit dan jalur HP yang diterbitkan",
+          "note": "Senarai harga tidak menyatakan pembekalan unit atau kuantiti bahan standard yang termasuk. Sahkan bahan, kuantiti, skop dan caj secara bertulis."
         },
         "5": {
-          "label": "Diagnosis pembaikan & alat ganti",
-          "publishedRate": "Dari RM 114",
-          "unit": "tugas",
-          "range": "RM 88–RM 1,040 bergantung pada bahagian rosak",
-          "note": "Yuran diagnosis dimaafkan jika dibaiki pada lawatan sama; alat ganti ada jaminan 3 bulan."
+          "label": "Diagnosis dan alat ganti pembaikan yang disenaraikan",
+          "publishedRate": "Diagnosis RM 120–180 / kerja",
+          "unit": "setiap kerja; alat ganti disenaraikan berasingan",
+          "range": "Diagnosis berkadar tetap mengikut jenis; alat ganti mempunyai harga item/julat tersendiri",
+          "note": "Sahkan jenis diagnosis dan harga alat ganti sebelum pembaikan. Jangan membuat kesimpulan punca berdasarkan gejala sahaja."
         },
         "6": {
-          "label": "Buka pasang & pindah lokasi",
-          "publishedRate": "Dari RM 117",
-          "unit": "tugas",
-          "range": "RM 90–RM 455 bergantung pada skop dan lokasi",
-          "note": "Buka sahaja, pasang semula berdekatan, atau pindah ke lokasi lain; dinilai ikut HP dan jarak."
+          "label": "Pembongkaran, pasang semula dan pindahan",
+          "publishedRate": "Pembongkaran dari RM 120; pindahan dari RM 530",
+          "unit": "setiap unit / lawatan",
+          "range": "Jumlah mengikut jenis unit dan HP; pindahan dinding RM 530–690, kaset RM 640–1,050",
+          "note": "Pasang semula di alamat sama menggunakan kadar pembongkaran ditambah pemasangan baharu; jumlah pindahan merangkumi komponen pengangkutan yang diterbitkan."
         }
       }
     },

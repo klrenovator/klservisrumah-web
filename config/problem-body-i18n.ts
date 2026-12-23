@@ -21,6 +21,7 @@ export type LocalizedProblemBody = {
 };
 
 const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
+
   "peeling-paint-malaysia": {
     symptom: "Cat mengelupas, berbuih atau menjadi kapur kerana kelembapan, primer lemah atau lapisan lama tidak melekat dengan baik pada dinding.",
     causes: ["Kelembapan terperangkap di belakang dinding", "Tiada sealer atau primer digunakan sebelum mengecat", "Cat lama yang berkapur tidak disandarkan dengan betul", "Retak halus membenarkan air hujan meresap"],
@@ -45,6 +46,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Tampalan pengelupasan setempat — kikis, sealer, dan dua lapisan — bermula sekitar RM150. Satu bilik penuh dengan persediaan yang betul (kikis, sandar, sealer, primer, dan dua topcoat) biasanya dinilai dari RM650 setiap bilik, dan harga bergerak dengan keadaan dinding, ketinggian siling, dan sama ada pembaikan kelembapan disertakan. Kami periksa dinding untuk kelembapan sebelum menilai, kerana mengecat di atas kebocoran aktif hanya memindahkan masalah ke musim depan. Kerja membawa jaminan standard."
   },
+
   "faded-exterior-paint-malaysia": {
     symptom: "Dinding luaran kelihatan berkapur, berbintik-bintik atau pudar selepas terdedah kepada UV dan kitaran hujan lebat.",
     causes: ["Cat luaran gred rendah", "Tiada sealer tahan cuaca", "Pendedahan UV pada dinding menghadap barat", "Kulat dan kotoran terkumpul akibat hujan tropika"],
@@ -69,6 +71,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pengecatan luaran seluruh rumah mencecah RM1,800–RM8,000+ bergantung kepada saiz rumah, tingkat dan sama ada perancah atau boom lift diperlukan; kerja termasuk pembersihan tekanan tinggi, rawatan retak, sealer tahan alkali, dan dua lapisan topcoat tahan cuaca. Elevasi menghadap barat atau yang berkapur teruk mungkin memerlukan persediaan tambahan, yang kami nilai selepas pemeriksaan. Kami menggunakan sistem tahan cuaca yang berjenama dan cat diaplikasikan pada tingkap kelembapan dan pengeringan yang betul; mutu kerja dan filem cat dilindungi di bawah jaminan standard."
   },
+
   "damp-walls-paint-bubbling": {
     symptom: "Cat berbuih, ada kesan perang atau garam putih kerana air bergerak melalui dinding atau papak.",
     causes: ["Rembesan bilik mandi atau balkoni", "Lembap naik dari masonry berpori", "Retak luaran membenarkan air hujan masuk", "Paip bocor di dalam dinding"],
@@ -93,6 +96,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Lawatan pengesanan kebocoran profesional dengan pemetaan kelembapan bermula pada RM300 dan boleh mencecah RM800 untuk kes tersembunyi atau berbilang punca yang kompleks dengan pemeriksaan akustik atau terma. Penutupan satu punca (grout, retak atau garis silikon) bersama pembaikan plaster dan pengecatan dinding terjejas mencecah RM600–RM1,500, manakala pembaikan punca kebocoran penuh yang melibatkan membran bilik mandi atau balkoni berada pada RM1,500–RM2,500+. Kami sahkan punca sebelum menilai kerana mengecat di atas kebocoran aktif hanya memindahkan masalah ke musim depan. Kerja dilindungi jaminan standard."
   },
+
   "ceiling-mold-stains": {
     symptom: "Papan siling menunjukkan acuan gelap, cincin kuning-perang atau kawasan kendur lembut selepas terdedah kepada air.",
     causes: ["Kebocoran bilik mandi tingkat atas", "Kebocoran saliran penghawa dingin", "Rembesan bumbung atau balkoni", "Pengudaraan buruk dan kondensasi"],
@@ -117,6 +121,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pembersihan dan pengecatan anti-acuan tompok yang kering dan teguh bermula sekitar RM180–RM450 setiap tampalan. Penggantian papan lembut atau rosak acuan dengan plaster tahan lembap mencecah RM600–RM1,200+ bergantung kepada saiz, ketinggian dan sama ada punca kebocoran (paip, saliran penghawa dingin, bumbung) disertakan dalam kerja yang sama. Kami sentiasa kenal pasti dan hentikan punca terlebih dahulu — mengecat siling di atas kebocoran aktif akan membuatkan tompok kembali dalam satu musim hujan. Kerja dilindungi jaminan standard."
   },
+
   "burst-pipe-emergency": {
     symptom: "Air menyembur, membanjiri atau terkumpul dengan cepat dari paip, injap atau kawasan dinding.",
     causes: ["Sambungan paip lama atau berkarat", "Tekanan air tinggi yang mendadak", "Fitting buruk atau pelekat gagal", "Gerudi tidak sengaja ke paip tersembunyi"],
@@ -141,6 +146,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pemanggilan kecemasan dan pembaikan paip yang kelihatan bermula sekitar RM180–RM400. Paip pecah tersorok yang memerlukan akses dinding terhad dan render semula mencecah RM500–RM800+, dan semakin lama air mengalir sebelum kami tiba, semakin banyak yang kerja termasuk (pengeringan, pembaikan plaster, kerja siling di bawah). Kami sahkan skop dan harga tetap selepas pemeriksaan pertama, utamakan penutupan dan pengawakan air dahulu, dan kerja paip itu sendiri dilindungi jaminan standard."
   },
+
   "low-water-pressure-kl": {
     symptom: "Tekanan air rendah di bilik mandi, dapur atau seluruh rumah menyebabkan aliran lemah.",
     causes: ["Paip tersumbat dengan mineral atau karat", "Tekanan bekalan rendah dari pihak berkuasa", "Injap utama separa tertutup", "Kebocoran tersembunyi di dalam dinding"],
@@ -151,6 +157,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       a: "Tidak semestinya. Ia boleh disebabkan oleh paip tersumbat, tekanan bekalan rendah atau injap separa tertutup."
     }
   },
+
   "blocked-drain-toilet": {
     symptom: "Tandas tersumbat, air naik perlahan atau tidak mengalir sama sekali.",
     causes: ["Tisu atau barang asing tersumbat", "Paip tersumbat dengan gris atau sisa", "Masalah pada longkang utama", "Paip bengkok atau rosak"],
@@ -175,6 +182,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Penyahsumbatan saliran bermula dari RM380 untuk satu lekapan. Sumbatan lebih dalam, penanggalan tandas atau kerja saliran utama boleh mencecah RM700 dan ke atas. Kami sahkan kedalaman sumbatan dan kaedah sebelum mula, dan mutu kerja dilindungi jaminan standard."
   },
+
   "water-heater-not-working": {
     symptom: "Pemanas air tidak panas, bocor atau tidak berfungsi sama sekali.",
     causes: ["Elemen pemanas rosak", "Termostat gagal", "Sedimen terkumpul di tangki", "Sambungan elektrik longgar"],
@@ -185,6 +193,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       a: "Pemanas air storan biasanya bertahan 8–12 tahun. Pemanas serta-merta boleh bertahan lebih lama jika diselenggara dengan baik."
     }
   },
+
   "sagging-plaster-ceiling": {
     symptom: "Papan siling plaster kendur, retak atau jatuh di beberapa kawasan.",
     causes: ["Kebocoran air dari tingkat atas", "Papan plaster rosak akibat kelembapan", "Struktur sokongan lemah", "Pemasangan asal tidak betul"],
@@ -209,6 +218,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pengukuhan kawasan kendur kecil yang kering dan skim semula bermula sekitar RM180. Penggantian papan rosak air dengan bingkai logam RM600–RM1,500+ bergantung keluasan dan sama ada kerja elektrik atau cat disertakan. Kami periksa bingkai sebelum sebut harga — siling kendur dinilai mengikut struktur, bukan bilangan papan."
   },
+
   "ceiling-leak-after-rain": {
     symptom: "Kesan air muncul di siling selepas hujan lebat.",
     causes: ["Genting beralih atau rosak", "Flashing bumbung retak", "Longkang tersumbat", "Kebocoran dari balkoni atau bumbung rata"],
@@ -233,6 +243,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Penjejakan dan penyegelan satu titik masuk luaran bermula sekitar RM250. Kegagalan membran balkoni atau bumbung rata lebih mahal — RM1,500–RM3,500+ bergantung keluasan dan sama ada jubin diangkat. Kami sentiasa cari dan hentikan punca sebelum sebut harga kerja siling, supaya kesan tidak kembali."
   },
+
   "cracked-ceiling-joints": {
     symptom: "Sambungan siling plaster retak atau terbuka, terutamanya di sudut dan tepi.",
     causes: ["Pergerakan struktur rumah", "Papan plaster tidak dipasang dengan betul", "Kelembapan menyebabkan pengembangan", "Usia rumah yang sudah tua"],
@@ -257,6 +268,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pita semula satu sambungan retak dengan skim, primer dan cat bermula sekitar RM180. Berbilang sambungan atau skim semula seluruh siling RM500–RM900+; jika pergerakan papan ditemui, pengukuhan bingkai dinilai berasingan. Kami semak sama ada retak masih bergerak sebelum sebut harga supaya pembaikan tahan."
   },
+
   "condensation-ceiling-mold": {
     symptom: "Acuan hitam muncul di siling akibat kondensasi, terutamanya di bilik mandi atau dapur.",
     causes: ["Pengudaraan buruk", "Kelembapan tinggi dari memasak atau mandi", "Siling sejuk berbanding udara", "Tiada kipas ekzos"],
@@ -281,6 +293,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pembersihan dan cat semula anti-kulat ialah hujung rendah (dari RM180). Jika papan lembut atau kulat terbenam, penggantian papan naik ke RM1,000. Kami sahkan sama ada punca kelembapan atau kebocoran sebelum sebut harga.",
   },
+
   "bathroom-leak-upper-floor": {
     symptom: "Kebocoran dari bilik mandi tingkat atas menyebabkan kesan air di siling atau dinding bawah.",
     causes: ["Grout atau sealant gagal", "Membran kalis air rosak", "Paip tersembunyi bocor", "Longkang lantai tersumbat"],
@@ -305,6 +318,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Penggantian gasket trap atau paip bermula sekitar RM250–RM500. Harga suntikan PU pada retak slab yang diterbitkan ialah RM380 setiap titik suntikan; jumlah bergantung pada bilangan titik yang dikenal pasti semasa diagnosis. Rawatan permukaan setempat tanpa hacking untuk rembesan garis grout dianggarkan RM800–RM2,000; skop kalis air penuh bilik mandi tanpa hacking bermula pada RM1,000. Hacking penuh dan penggantian membran — jalan terakhir untuk membran yang gagal sepenuhnya — mencecah RM4,500–RM9,000 bergantung pada saiz bilik mandi dan jubin. Kami mendiagnosis punca kebocoran dahulu dan menilai kaedah yang sepadan; kerja penutupan kebocoran membawa jaminan standard, dan pembaikan siling dinilai berasingan jika diperlukan."
   },
+
   "roof-leak-rainy-season": {
     symptom: "Kebocoran bumbung berlaku atau bertambah teruk semasa musim hujan.",
     causes: ["Genting rosak atau beralih", "Flashing dan ridge bocor", "Longkang tersumbat", "Bumbung rata atau genting asbestos rosak"],
@@ -329,6 +343,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Satu jubin retak atau pembaikan flashing dengan akses ialah hujung rendah (dari RM250). Pembedahan semula rabung, penggantian bahagian jubin atau salutan semula kawasan bumbung rata naik ke RM1,500–RM5,000+ bergantung jenis bumbung dan kesukaran akses. Kami sebut harga selepas pemeriksaan bumbung yang selamat dan terangkan pembaikan sebelum apa-apa kerja."
   },
+
   "wall-dampness-rising": {
     symptom: "Dinding lembap dari bawah naik ke atas, biasanya di rumah lama atau kawasan tanah rendah.",
     causes: ["Tiada kalis air tanah (DPC)", "Tanah lembap berhampiran dinding", "Paip bocor di bawah tanah", "Saliran buruk di sekitar rumah"],
@@ -353,6 +368,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Diagnosis dan rawatan satu dinding bermula sekitar RM300–RM800. Jika plaster yang terkandungan garam perlu dibuang dan di-render semula dengan halangan kawalan lembap, kerja ini mencecah RM1,000–RM3,000+ bergantung kepada panjang dinding dan akses. Kami sentiasa sahkan sama ada kelembapan berasal dari tanah atau paip sebelum membuat sebut harga, kerana kebocoran paip yang dicat akan muncul semula di bawah plaster baharu. Kerja dilindungi jaminan standard."
   },
+
   "swimming-pool-leak-balcony": {
     symptom: "Kebocoran dari kolam renang atau balkoni menyebabkan air menitis ke unit bawah.",
     causes: ["Membran kalis air gagal", "Retak di konkrit atau jubin", "Longkang tersumbat", "Sambungan antara balkoni dan dinding bocor"],
@@ -377,6 +393,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Salutan tanpa pecah jubin atau pembaikan suntikan retak untuk balkoni kecil bermula sekitar RM850. Penggantian membran penuh dengan penanggalkan jubin ialah punca angka RM12,000+ untuk dek besar dan sekeliling kolam. Kami petakan lembapan papak dahulu supaya pembaikan menyasar laluan sebenar, bukan hanya kesan."
   },
+
   "loose-door-hinge": {
     symptom: "Engsel pintu longgar, pintu tidak sejajar atau berdecit.",
     causes: ["Skru longgar atau hilang", "Lubang skru rosak", "Pintu berat atau terlalu kerap digunakan", "Engsel usang"],
@@ -401,6 +418,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pengetatan dengan skru lebih kuat atau penambahan dowel pada bingkai yang tercabut ialah hujung murah (dari RM90). Penggantian set engsel penuh dengan pelarasan lebih mahal; pintu yang lebih berat mungkin memerlukan engsel lebih kuat, sehingga RM350 dan ke atas. Kami sahkan sebelum mula."
   },
+
   "tv-fell-off-wall": {
     symptom: "TV jatuh dari dinding kerana pemasangan tidak kukuh.",
     causes: ["Anchor tidak sesuai untuk jenis dinding", "Skru tidak mencukupi atau terlalu pendek", "Dinding gypsum tanpa sokongan", "TV terlalu berat untuk bracket"],
@@ -425,6 +443,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pasang semula standard dengan lencana betul untuk konkrit, bata atau gipsum diperkukuh bermula sekitar RM280; gantungan gerak penuh atau berat dengan pengukuhan stud pada dinding pembahagi mencecah RM300–RM450+. Kami kenal pasti jenis dinding, pilih lencana yang betul, uji berat pemasangan, dan mendatarkannya sebelum serahan. Penyorakan kabel dinilai berasingan jika jenis dinding membenarkannya. Masa kerja tipikal 45–90 minit."
   },
+
   "stuck-window-lock": {
     symptom: "Kunci tingkap tersangkut, sukar dibuka atau ditutup.",
     causes: ["Kotoran dan habuk terkumpul", "Minyak kering atau karat", "Bahagian mekanikal rosak", "Tingkap bengkok atau tidak sejajar"],
@@ -449,6 +468,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pembersihan, pelinciran dan pelarasan semula ialah hujung murah (dari RM80). Penggantian pemegang atau cangkuk kunci dengan bahagian sepadan biasanya RM150–RM300 bergantung jenis tingkap; track bengkok atau perkakasan casement lebih mahal. Kami semak ketersediaan bahagian sebelum sebut harga."
   },
+
   "ikea-furniture-assembly-help": {
     symptom: "Perabot IKEA sukar dipasang atau tidak stabil selepas dipasang.",
     causes: ["Arahan tidak jelas", "Bahagian rosak atau hilang", "Tidak cukup alat atau pengalaman", "Ruang sempit untuk pemasangan"],
@@ -473,6 +493,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pemasangan dinilai mengikut saiz dan kerumitan: rak atau meja kecil dari RM100, almari 3 pintu biasanya RM200–RM400, dan unit besar atau banyak dengan sauh dinding RM400–RM600+. Buka semula, pindah atau pembetulan unit yang salah dipasang menambah masa. Kami sebut harga dari foto dan senarai item."
   },
+
   "rccb-tripping-kl": {
     symptom: "RCCB (Residual Current Circuit Breaker) kerap trip tanpa sebab yang jelas.",
     causes: ["Kebocoran arus ke tanah", "Peranti rosak atau usang", "Wayar rosak atau sentuhan longgar", "Beban berlebihan pada litar"],
@@ -497,6 +518,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Lawatan diagnosis dengan ujian pemasingan litar demi litar bermula sekitar RM180–RM350 dan biasanya mengambil masa 30–60 minit. Penggantian satu RCCB rosak mencecah RM250–RM450 termasuk alat; penyambungan semula wayar rosak atau penggantian alat yang bocor menaikkan harga kerja, dan peningkatan kotak DB penuh dengan pengagihan muatan yang lebih baik berada pada RM600–RM850+. Semua kerja dilakukan oleh juruelektrik berdaftar ST, dan pembaikan dilindungi jaminan mutu kerja standard."
   },
+
   "flickering-lights-kl": {
     symptom: "Lampu berkelip-kelip atau redup secara tiba-tiba.",
     causes: ["Sambungan wayar longgar", "Mentol atau LED rosak", "Voltan tidak stabil", "Beban berlebihan pada litar"],
@@ -507,6 +529,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       a: "Boleh jadi. Lampu berkelip boleh disebabkan oleh sambungan longgar, mentol rosak atau masalah voltan."
     }
   },
+
   "water-heater-not-heating": {
     symptom: "Pemanas air tidak memanaskan air walaupun suis dihidupkan.",
     causes: ["Elemen pemanas rosak", "Termostat gagal", "Tiada bekalan elektrik", "Sedimen tebal di tangki"],
@@ -531,6 +554,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Penggantian elemen ialah hujung rendah (dari RM150). Termostat gagal atau penggantian unit penuh naik ke RM680. Kami sebut harga alat ganti dan upah sebelum mula, dan sentiasa asingkan air dan kuasa dahulu.",
   },
+
   "ceiling-fan-wobbling": {
     symptom: "Kipas siling bergetar atau bergoyang semasa berputar.",
     causes: ["Bilah tidak seimbang", "Skr u pemasangan longgar", "Motor rosak", "Pemasangan tidak rata"],
@@ -555,6 +579,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pengimbangan bilah dan pengetatan kurungan ialah hujung rendah (dari RM90). Motor haus atau cangkuk diperkukuh yang tiada lebih mahal, sehingga RM380 atau ganti kipas. Kami sahkan di tapak.",
   },
+
   "hollow-tiles-floor": {
     symptom: "Jubin lantai berbunyi kosong apabila diketuk, menunjukkan tidak melekat dengan baik.",
     causes: ["Pemasangan jubin tidak betul", "Lantai tidak rata", "Mortar tidak mencukupi", "Jubin besar tanpa sokongan"],
@@ -565,6 +590,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       a: "Ya. Kami boleh mengganti hanya jubin yang longgar dan meratakan lantai di kawasan tersebut."
     }
   },
+
   "spc-flooring-peeling-edges": {
     symptom: "Tepi lantai SPC mengelupas atau terangkat.",
     causes: ["Pemasangan tidak betul", "Kelembapan tinggi", "Pengembangan haba", "Kualiti lantai rendah"],
@@ -589,6 +615,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pasang semula beberapa papan ialah hujung rendah (dari RM120). Jika subfloor perlu dikeringkan, diratakan atau diberi lapisan kalis lembapan, kerja naik ke RM950. Kami periksa subfloor dahulu supaya pembaikan benar-benar tahan.",
   },
+
   "clogged-gutter-leaking": {
     symptom: "Longkang bumbung tersumbat menyebabkan air melimpah dan meresap ke dinding.",
     causes: ["Daun dan kotoran terkumpul", "Longkang bengkok atau rosak", "Tiada penutup longkang", "Hujan lebat melebihi kapasiti"],
@@ -613,6 +640,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pembersihan dan pelarasan kecil ialah hujung rendah (dari RM280). Mengganti bahagian melendut, membaiki faschia atau menambah pengadang naik ke RM1,200. Kami sebut harga selepas pemeriksaan aras bumbung.",
   },
+
   "kitchen-cabinet-door-misaligned": {
     symptom: "Pintu kabinet dapur tidak sejajar, sukar ditutup atau terbuka sendiri.",
     causes: ["Engsel longgar atau rosak", "Kabinet tidak rata", "Pintu bengkok", "Skru longgar"],
@@ -637,6 +665,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pelarasan engsel dan ganti damper ialah hujung murah (dari RM90). Mengukuhkan kabinet yang beralih atau mengganti banyak engsel lebih mahal. Kami sebut harga selepas memeriksa sama ada pelarasan atau pergerakan bingkai.",
   },
+
   "flickering-downlights": {
     symptom: "Downlight berkelip-kelip atau tidak menyala dengan stabil.",
     causes: ["Driver LED rosak", "Sambungan longgar", "Mentol atau LED tidak serasi", "Voltan tidak stabil"],
@@ -647,6 +676,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       a: "Ya. Dalam kebanyakan kes kami hanya perlu mengganti driver atau LED yang rosak."
     }
   },
+
   "plaster-ceiling-cracking-joints": {
     symptom: "Sambungan siling plaster retak di sepanjang garis sambungan.",
     causes: ["Pergerakan struktur", "Papan plaster tidak dipasang dengan betul", "Kelembapan menyebabkan pengembangan", "Usia rumah"],
@@ -657,6 +687,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       a: "Biasanya tidak serius jika hanya kosmetik. Walau bagaimanapun, jika retak lebar atau berulang, ia mungkin menunjukkan pergerakan struktur."
     }
   },
+
   "peeling-skim-coat": {
     symptom: "Lapisan skim coat mengelupas atau retak.",
     causes: ["Permukaan tidak bersih sebelum skim", "Kelembapan tinggi", "Campuran skim tidak betul", "Lapisan terlalu tebal"],
@@ -681,6 +712,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Kikis dan skim semula kawasan kecil ialah hujung rendah (dari RM120). Skim semula seluruh dinding dan hiasan semula lebih mahal. Kami sahkan kawasan gagal dan substrat sebelum sebut harga.",
   },
+
   "epoxy-floor-yellowing": {
     symptom: "Lantai epoxy bertukar warna menjadi kuning atau pudar.",
     causes: ["Pendedahan UV", "Pembersihan dengan bahan kimia keras", "Kualiti epoxy rendah", "Usia lantai"],
@@ -705,6 +737,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Salut semula dengan topcoat PU stabil UV biasanya di separuh bawah julat RM280–RM1,800 untuk kawasan kecil; pasir penuh dan salut semula lantai besar lebih mahal. Kami sahkan jenis resin dan keluasan sebelum sebut harga.",
   },
+
   "wardrobe-door-not-closing": {
     symptom: "Pintu almari tidak tertutup dengan betul atau terbuka sendiri.",
     causes: ["Engsel tidak sejajar", "Pintu bengkok", "Magnet atau latch rosak", "Almari tidak rata"],
@@ -729,6 +762,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pelarasan dan penjajaran engsel ialah hujung murah (dari RM120). Pintu kayu meleding atau kerja meratakan bingkai lebih mahal. Kami sebut harga selepas memeriksa sama ada kerja pelarasan atau kabinet itu sendiri telah beralih.",
   },
+
   "door-scraping-floor": {
     symptom: "Pintu mengikis lantai semasa dibuka atau ditutup.",
     causes: ["Engsel longgar atau rosak", "Lantai tidak rata", "Pintu bengkok", "Engsel tidak sesuai"],
@@ -753,6 +787,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pemangkasan dan pelarasan engsel ialah hujung murah (dari kira-kira RM80). Pintu lebih berat, pelarasan rangka atau kerja pada pintu yang lebih berat lebih mahal. Kami sebut harga selepas memeriksa sama ada pintu perlu diketam atau sekadar kerja engsel dan strike plate.",
   },
+
   "sliding-window-stuck": {
     symptom: "Tingkap gelangsar tersangkut atau sukar digerakkan.",
     causes: ["Rel kotor atau rosak", "Roda rosak", "Tingkap tidak sejajar", "Serpihan tersangkut di rel"],
@@ -777,6 +812,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Kebanyakan call-out ialah kerja roller atau landasan ringkas (RM90–RM420), tetapi jika bingkai sudah tidak segi atau kaca perlu ditanggalkan untuk sampai ke roller, harga akan naik. Kami sahkan angka tepat selepas melihat tingkap dan jenis roller.",
   },
+
   "shower-screen-leaking": {
     symptom: "Skrin pancuran mandi bocor di bahagian bawah atau sisi.",
     causes: ["Sealant gagal", "Kaca retak atau bengkok", "Rel tidak rata", "Longkang tersumbat"],
@@ -801,6 +837,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Ganti seal bawah dan silikon ialah pembaikan biasa di hujung rendah julat RM180–RM750. Jika kecerunan dulang salah, kami mungkin perlu ratakan semula cermin atau tambah jalur ambang, yang menambah kos. Kami sahkan selepas mengukur cermin dan memeriksa kecerunan.",
   },
+
   "cctv-not-recording": {
     symptom: "Kamera CCTV tidak merakam atau rakaman tidak disimpan.",
     causes: ["Kad SD penuh atau rosak", "Sambungan internet lemah", "Perisian perlu dikemas kini", "Kamera rosak"],
@@ -825,6 +862,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Kos bergantung pada punca kerosakan, model peralatan, alat ganti dan keadaan tapak. Pemeriksaan dan sebut harga bertulis dibuat sebelum alat ganti diganti. Pemulihan rakaman tidak dijamin dan memerlukan sebut harga berasingan jika tersedia.",
   },
+
   "autogate-not-closing": {
     symptom: "Pagar automatik tidak tertutup atau terbuka sendiri.",
     causes: ["Sensor rosak", "Motor lemah", "Sambungan wayar longgar", "Kekotoran di rel"],
@@ -849,6 +887,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pembaikan suis had atau sensor ialah hujung rendah (dari RM250). Kapasitor atau papan kawalan rosak menolak ke RM1,200. Kami diagnosis di tapak dan sahkan harga alat ganti sebelum mengganti apa-apa.",
   },
+
   "rusting-window-grille": {
     symptom: "Pagar tingkap berkarat dan cat mengelupas.",
     causes: ["Pendedahan hujan dan kelembapan", "Cat asal tidak tahan cuaca", "Karat dari dalam besi", "Tiada rawatan anti-karat"],
@@ -874,6 +913,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     costDetail: "Kikisan setempat, rust converter dan cat semula satu pagar tingkap bermula sekitar RM150. Sandblasting penuh, primer semula dan cat semula semua pagar rumah naik ke RM680 dan ke atas; powder coating atau penggantian bahagian yang berkarat teruk lebih mahal. Kami sebut harga selepas memeriksa kedalaman karat."
   },
   // ── Extra problem pages (from problem-data-extra.ts) ──────────────────
+
   "yellowing-white-walls": {
     symptom: "Dinding putih bertukar krim, kuning atau kotor selepas 12–36 bulan walaupun tidak disentuh.",
     causes: ["Cat emulsi murah dengan kestabilan UV yang rendah", "Asap rokok atau deposit gris dapur", "Pendedahan matahari pada dinding menghadap barat", "Sealer kuning meresap melalui lapisan atas"],
@@ -898,6 +938,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Satu bilik — bersihkan, sekat tompok, dan dua lapisan akrilik putih premium — mencecah RM650–RM900 bergantung kepada luas dinding dan ketinggian. Pengecatan semula seluruh rumah untuk memulihkan putih berada pada RM2,000–RM3,500+ untuk 3 bilik tidur tipikal, dan harga naik di mana sealer perlu diganti atau dinding memerlukan pembersihan persediaan penuh. Kami padankan sistem cat kepada punca (UV, gris, atau rembesan sealer), bukan hanya warna, dan kerja membawa jaminan standard."
   },
+
   "paint-cracking-hairline-walls": {
     symptom: "Retak halus seperti labah-labah muncul pada dinding yang dicat, sering di sekitar bingkai tingkap, pintu atau persimpangan siling-dinding.",
     causes: ["Penetapan bangunan biasa (teruk dalam 2–5 tahun pertama)", "Skim-coat terlalu tebal atau terlalu cepat", "Pergerakan suhu dan kelembapan", "Pengecutan plaster di bawah"],
@@ -922,6 +963,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Satu retak kosmetik diisi, ditap, di-skim, dan dicat semula bermula sekitar RM150–RM300. Lintasan tahap bilik — semua retak halus diisi dan di-mesh, di-skim, di-primer, dan dicat semula — mencecah RM500–RM1,200 bergantung kepada luas dinding dan gred cat. Berbilang bilik dan lintasan retak seluruh rumah dinilai setiap bilik dengan diskaun. Di mana retak lebar, diagonal, atau progresif, kami menyuruh penilaian jurutera struktur sebelum sebarang isian, dan kerja membawa jaminan standard."
   },
+
   "leaking-bathroom": {
     symptom: "Lantai di bawah bilik mandi tingkat atas basah atau lembap, atau dinding bersebelahan menunjukkan kesan perang dan cat berbuih.",
     causes: ["Membran kalis air lantai bilik mandi retak", "Silikon gagal di sekitar skrin mandi atau tab mandi", "Paip tersembunyi bocor di dalam dinding", "Grout jubin rosak membenarkan air masuk ke papak"],
@@ -946,6 +988,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Penyilikon semula skrin shower atau tab mencecah RM180–RM350. Kadar diterbitkan untuk PU grouting slab dari bawah — tanpa hacking jubin — ialah RM380 setiap titik suntikan; jumlah bergantung pada bilangan titik yang dikenal pasti selepas diagnosis. Di mana membran gagal sepenuhnya, hacking jubin penuh dan penggantian membran ialah kerja RM4,500–RM9,000 untuk bilik mandi standard. Kami mendiagnosis punca dahulu — ujian tekanan untuk paip, ujian ketukan untuk slab — dan menilai kaedah yang sepadan dengan kegagalan sebenar. Kebocoran aktif mendapat penghantaran sama hari, dan kerja membawa jaminan standard."
   },
+
   "low-water-pressure": {
     symptom: "Aliran shower lemah, paip menitis, atau pemanas air sukar berfungsi kerana tekanan air masuk terlalu rendah.",
     causes: ["Penapis inlet tersumbat pada pemanas air atau kepala shower", "Paip galvanis berkarat mengecilkan diameter aliran", "Pam penggalak atau tangki tekanan gagal", "Masalah bekalan utama SYABAS (jarang tetapi mungkin)"],
@@ -970,6 +1013,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Diagnosis dengan ujian aliran di utama dan di setiap perkakas bermula sekitar RM150–RM200. Pembetulan penapis dan injap hujung yang murah. Penggantian laluan paip berkarat dengan PPR atau PEX dinilai mengikut panjang dan akses, dan bekalan-pasang pam booster mencecah RM900–RM2,200 bergantung kepada gred pam. Kami menemui penyempitan dahulu dan menilai pembaikan terkecil yang memulihkan aliran — supaya penapis RM50 tidak dijual sebagai pam. Kerja membawa jaminan standard."
   },
+
   "clogged-drain": {
     symptom: "Air mengalir perlahan, bertakung di singki atau tab mandi, atau naik semula apabila menggunakan beberapa paip serentak.",
     causes: ["Pembinaan gris dapur di P-trap dan paip mendatar", "Pengkumpulan rambut di perangkap longkang bilik mandi", "Objek asing (tisu basah, produk sanitasi) dalam paip tandas", "Paip rosak atau tenggelam menyebabkan sampah terkumpul"],
@@ -994,6 +1038,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Snaking atau rodding mekanikal satu lekapan bermula sekitar RM380–RM500. Di mana garisan dapur teruk berskor dengan gris, jetting air tekanan tinggi larian penuh mencecah RM380–RM700. Pemeriksaan kamera ditambah di mana penyumbatan berulang, supaya halangan sebenar dilihat dan dinilai dengan betul. Kami bersihkan garisan secara mekanikal dahulu — bahan kimia kaustik kuat merosakkan sendi PVC lama dan membuatkan kerja susulan tidak selamat — dan kerja membawa jaminan standard."
   },
+
   "toilet-not-flushing": {
     symptom: "Tandas flush lemah, tidak mengosongkan mangkuk dalam satu tekan, atau air terus mengalir selepas flush.",
     causes: ["Injap flapper atau mekanisme flush haus", "Rim jet tersumbat di tepi mangkuk", "Sumbatan separa di S-trap atau paip sisa", "Injap isi rosak (pemasangan apung)"],
@@ -1018,6 +1063,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Penggantian flaper atau valve isian termasuk bahagian mencecah RM150–RM350. Buang kapur rim jets dan servis tangki siram berada dalam julat yang sama. Di mana S-trap atau garisan buangan ialah masalah, snaking atau penggantian trap menambah kepada kerja. Penggantian suite penuh — menanggalkan unit lama, bekalan dan pasang suite dual-flush, dan pembuangan — mencecah RM550–RM1,800 bergantung kepada gred suite. Kami kenal pasti bahagian yang gagal dahulu dan menilai pembaikan terkecil yang benar-benar berfungsi, dan kerja membawa jaminan standard."
   },
+
   "sagging-ceiling": {
     symptom: "Papan siling nampak kendur, bergelombang atau terasa lembut apabila ditekan.",
     causes: ["Kebocoran air berpanjangan dari atas", "Kelembapan melemahkan papan plaster", "Framing kayu rosak atau reput", "Papan dipasang tidak betul (jarak joist terlalu jauh)"],
@@ -1028,6 +1074,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       a: "Siling yang sangat lembap dan berat boleh runtuh jika dibiarkan. Jika papan terasa lembut atau air menitis, hubungi tukang segera."
     }
   },
+
   "ceiling-cornice-crack": {
     symptom: "Retak muncul di antara siling dan dinding, di sepanjang cornice atau L-box.",
     causes: ["Penetapan bangunan menyebabkan pergerakan sendi", "Compound sendi kering dan mengecut", "Pemasangan cornice tidak betul", "Perubahan suhu dan kelembapan bermusim"],
@@ -1052,6 +1099,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pembaikan retak kornis setiap bilik (kikis, isi fleksibel, mesh di mana perlu, skim, primer, dan cat semula sepadan) mencecah RM200–RM380 untuk bilik tidur dan RM450–RM900 untuk bilik tamu atau garis siling lebih panjang. Berbilang bilik dinilai dengan diskaun setiap bilik. Di mana kornis itu sendiri terasing atau rosak air, kami baiki atau ganti seksyen kornis dahulu, yang dinilai selepas pemeriksaan. Semua kerja diselesaikan dengan filem cat sepadan dan dilindungi jaminan standard."
   },
+
   "balcony-leak-condo": {
     symptom: "Air menitis ke unit di bawah dari balkoni, atau dinding dalaman berhampiran balkoni menunjukkan kesan air.",
     causes: ["Membran kalis air balkoni gagal", "Retak pada screed balkoni", "Pintu gelangsar balkoni bocor di ambang", "Saliran balkoni tersumbat"],
@@ -1076,6 +1124,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "PU grouting slab dari bawah — dengan kebenaran pemilik di bawah, tanpa hacking jubin anda — diterbitkan pada RM380 setiap titik suntikan; jumlah bergantung pada bilangan titik yang dikenal pasti di sepanjang garisan kebocoran. Membran semula sebahagian zon yang gagal mencecah RM2,500–RM4,500. Untuk balkoni kondominium standard, hacking jubin penuh, membran baharu dan pemasangan semula jubin biasanya RM1,200–RM4,000. Teres yang lebih besar atau akses dan keadaan substrat yang sukar boleh mencecah RM4,500–RM6,500+, biasanya 3–5 hari bekerja. Kami lakukan ujian air bertakung dahulu supaya kaedah sepadan dengan laluan kebocoran sebenar, dan kalis air membawa jaminan bertulis standard."
   },
+
   "concrete-slab-crack-leak": {
     symptom: "Retak pada papak konkrit menyebabkan air hujan atau air guna masuk ke tingkat bawah.",
     causes: ["Konkrit retak kerana pergerakan struktur", "Waterproofing atas papak telah luput", "Tiada membran kalis air yang mencukupi", "Beban berat di atas papak"],
@@ -1100,6 +1149,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Kadar diterbitkan untuk suntikan PU pada retak papak ialah RM380 setiap titik suntikan. Jumlah bergantung pada bilangan titik di sepanjang retak yang dikesan dan akses; sapuan semula membran di permukaan atas ialah skop serta sebut harga berasingan. Kerja dilakukan dari bawah tanpa akses bumbung, biasanya mengambil masa 2–4 jam dan membawa jaminan bertulis sehingga 5 tahun. Kami jejak laluan titisan dan sahkan titik suntikan sebelum memberi sebut harga."
   },
+
   "curtain-track-falling": {
     symptom: "Rel tirai longgar dari siling atau dinding, bracket jatuh, atau tirai terjatuh.",
     causes: ["Skrup ditarik keluar dari drywall", "Bracket dipasang hanya pada plasterboard tanpa anchor", "Beban tirai terlalu berat untuk bracket", "Plaster siling rapuh atau rosak"],
@@ -1124,6 +1174,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pasang semula landasan standard pada satu tingkap — menampal lubang yang tertarik, mencari joist atau gerudi titik lencana berat berkelas baharu, dan menggantung semula dengan lencana betul — mencecah RM120–RM250. Siling konkrit dan papan gipsum rosak yang memerlukan tampalan dan primer berada pada RM250–RM380+ setiap tingkap. Di mana tirai benar-benar berat (blackout, berlapis, atau landasan pelbagai panel panjang), kami tambah bracket antara dalam harga yang sama. Setiap pemasangan diuji muatan sebelum serahan dan dilindungi jaminan standard."
   },
+
   "door-hinge-sagging": {
     symptom: "Pintu tergantung rendah, menggeser lantai, atau engsel nampak longgar atau berkarat.",
     causes: ["Skrup engsel longgar dari penggunaan", "Kayu pintu mengembang kerana kelembapan", "Engsel tidak selari selepas pemasangan", "Bingkai pintu bergerak"],
@@ -1134,6 +1185,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       a: "Mengkencangkan skrup dan meminyak engsel boleh dilakukan sendiri. Untuk pelarasan bingkai atau shim, lebih baik hubungi handyman."
     }
   },
+
   "old-condo-full-refurbishment": {
     symptom: "Kondominium lama (15+ tahun) memerlukan pengubahsuaian penuh — lantai, dinding, paip, elektrik dan perabot semuanya telah usang.",
     causes: ["Bahan asal sudah mencapai had jangka hayat", "Reka bentuk lama tidak sesuai dengan gaya hidup semasa", "Paip dan pendawaian elektrik lama tidak selamat", "Jubin, cat dan perabot sudah rosak teruk"],
@@ -1158,6 +1210,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pembaharuan penuh kondominium 3 bilik tidur mencecah RM22,000–RM180,000+ bergantung kepada saiz unit, gred bahan, dan skop. Jadual biasanya 6–10 minggu: hacking plus kalis air, jubin plus paip plus elektrik, dapur plus kerja kayu, kemudian cat plus serahan. Selepas lawatan tapak, kami mengeluarkan sebut harga beritem dengan setiap baris skop dinilai berasingan, supaya anda meluluskan baris mana yang diteruskan. Deposit JMB, permit, jam kerja, perlindungan lif, dan pembuangan puing diuruskan sebagai standard, dan setiap fasa membawa jaminan standard."
   },
+
   "power-tripping-frequently": {
     symptom: "Elektrik terputus kerap, MCCB/RCCB trip setiap kali menggunakan peralatan tertentu.",
     causes: ["Litar berlebihan (terlalu banyak peralatan pada satu litar)", "Kebocoran arus ke tanah (earth leakage)", "Pendawaian lama atau longgar", "Peralatan rosak menyebabkan litar pintas"],
@@ -1182,6 +1235,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Diagnosis litar demi litar bermula sekitar RM180–RM350. Penggantian pemecut atau RCD yang gagal berada di tengah julat, dan peningkatan kotak DB penuh — pemecut baharu, RCD, pelabelan kemas, dan pengagihan muatan yang lebih baik — mencecah RM850–RM1,800 untuk rumah tipikal, dilakukan oleh juruelektrik berlesen ST dalam satu hari tanpa wayar semula. Di mana alat khusus ialah kerosakan, tripping berhenti apabila ia dibaiki atau diganti. Kerja membawa jaminan standard."
   },
+
   "water-heater-cold": {
     symptom: "Pemanas air tidak memanaskan air — air keluar sejuk walaupun sudah menunggu beberapa minit.",
     causes: ["Elemen pemanas rosak atau terbakar", "Termostat gagal atau tidak dikalibrasi", "MCB pemanas air trip", "Pendawaian longgar atau terbakar"],
@@ -1192,6 +1246,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       a: "Pemanas air penyimpanan biasa tahan 5–8 tahun di Malaysia. Pemanas serta-merta (tankless) tahan 8–12 tahun dengan penyelenggaraan biasa."
     }
   },
+
   "loose-hollow-tiles": {
     symptom: "Jubin lantai berbunyi berongga apabila diketuk, longgar atau mula terangkat di tepi.",
     causes: ["Perekat jubin tidak melekat dengan baik semasa pemasangan", "Kelembapan di bawah jubin melemahkan pelekat", "Papakan tidak rata menyebabkan ruang kosong", "Beban berat atau hentakan pada jubin"],
@@ -1216,6 +1271,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Satu jubin longgar yang diletakkan semula dengan thin-set betul dan grout padan mencecah RM150–RM280. Beban beberapa jubin dinilai mengikut bilangan dan biasanya bermula sekitar RM350. Di mana ujian ketukan menunjukkan keseluruhan kawasan kosong, kerja beralih ke screed semula dan letak semula mengikut meter persegi, iaitu di mana julat RM2,000–RM2,800+ terpakai. Kami petakan zon kosong sebelum menilai supaya harga meliputi tompok sebenar, dan jubin yang dikatil semula membawa jaminan standard."
   },
+
   "cracked-tile-grout": {
     symptom: "Grout di antara jubin retak, hancur atau hilang, meninggalkan celah terbuka.",
     causes: ["Pergerakan struktur atau penetapan bangunan", "Grout berkualiti rendah atau pemasangan buruk", "Kelembapan dan kelembapan melemahkan grout", "Pembersihan dengan bahan kimia keras"],
@@ -1240,6 +1296,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Regrouting bilik mandi standard (kawasan shower, lantai dan zon dinding basah) mencecah RM650–RM1,400 termasuk pembuangan grout, pembersihan, grout epoksi, dan penutupan. Dapur dan bilik kawasan kering lebih rendah, bermula sekitar RM250–RM500, manakala kawasan lantai besar dinilai mengikut meter persegi. Grout epoksi lebih mahal di awal berbanding grout simen tetapi bertahan 15+ tahun berbanding 5–8, jadi di bilik basah ia biasanya membayar dirinya dalam satu kitaran regrouting. Semua kerja diselesaikan dengan sealer hidrofobik dan dilindungi jaminan standard."
   },
+
   "plaster-ceiling-hairline-crack": {
     symptom: "Retak halus di permukaan siling plaster, sering di sekitar lampu atau di tengah siling.",
     causes: ["Penetapan bangunan biasa dalam 2–5 tahun pertama", "Compound sendi tidak mencukupi atau kering", "Pemasangan pita sendi yang tidak betul", "Pergerakan haba dan kelembapan"],
@@ -1250,6 +1307,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       a: "Retak halus pada plaster biasanya kosmetik dan tidak berbahaya. Ia berlaku secara semula jadi akibat pergerakan bangunan. Retak lebar (5mm+) perlu diperiksa."
     }
   },
+
   "uneven-wall-surface-skim": {
     symptom: "Dinding nampak bergelombang, tidak rata apabila cahaya jatuh merentasi permukaan, atau terasa tidak licin.",
     causes: ["Plaster asal tidak rata", "Skim-coat lama telah pudar atau rosak", "Pembaikan tampal yang tidak dicampur dengan baik", "Penyusutan tidak sekata pada lapisan plaster"],
@@ -1274,6 +1332,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Skim coat dinilai setiap kaki persegi — kira-kira RM5–RM12 bergantung keadaan dinding, akses dan sama ada lapisan kedua diperlukan. Bilik tidur utama biasa RM400–RM1,200. Pembaikan tampal lebih murah tetapi meninggalkan tompok kelihatan; skim penuh memberi kemasan flat premium."
   },
+
   "vinyl-flooring-lifting-edges": {
     symptom: "Tepi vinyl flooring terangkat, melengkung atau tidak lagi melekat pada lantai.",
     causes: ["Pelekat gagal kerana kelembapan atau haba", "Subfloor tidak rata sebelum pemasangan", "Kelembapan naik dari papak konkrit", "Pemasangan tanpa expansion gap yang mencukupi"],
@@ -1298,6 +1357,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pembaikan setempat — mengangkat, mengeringkan dan mengunci semula beberapa pinggan — bermula sekitar RM250 dan biasanya siap dalam 2–4 jam. Pengangkatan tepi yang meluas sepanjang dinding, atau pinggan yang perlu diganti selepas basuh air, mencecah RM800 hingga RM1,800+ bergantung kepada bilangan pinggan dan sama ada substrat perlu dikeringkan atau dipampal. Kami sahkan punca (haba atau air) sebelum mula, dan mutu kerja penguncian dilindungi jaminan standard."
   },
+
   "cracked-roof-tiles": {
     symptom: "Jubin bumbung retak, pecah atau hilang, membenarkan air hujan masuk ke siling atau dinding.",
     causes: ["Bahan bumbung telah mencapai had jangka hayat", "Hentaman objek (dahan pokok, batu)", "Pergerakan struktur bumbung", "Penambahan beban (pasang panel solar, dll)"],
@@ -1322,6 +1382,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pemeriksaan bumbung penuh (drone plus tinjauan tanah plus laporan bertulis) mencecah RM250–RM450. Pembaikan setempat — menggantikan beberapa jubin retak atau tersasar dengan stok padan warna dan menampal retak halus — bermula sekitar RM380–RM900. Pengisian semula tudung bumbung yang longgar dengan mortar polimer segar dan menggantikan seksyen bumbung pendek berada dalam julat RM900–RM1,800. Bumbung semula penuh hanya disyorkan apabila 30%+ jubin atau alas terjejas. Bekalan dan padanan jubin disahkan sebelum kerja bermula, dan pembaikan membawa jaminan standard."
   },
+
   "cabinet-door-sagging": {
     symptom: "Pintu kabinet tergantung rendah, tidak selari atau engsel longgar menyebabkan pintu tidak ditutup rapat.",
     causes: ["Skrup engsel longgar dari penggunaan biasa", "Pintu kabinet terlalu berat untuk engsel asal", "Kelembapan menyebabkan pintu mengembang", "Pemasangan asal tidak betul"],
@@ -1346,6 +1407,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Penyelarasan satu pintu dan pengketatan engsel bermula sekitar RM150. Penggantian engsel haus dengan setara penutupan lembut mencecah RM30–RM60 setiap pintu dipasang, dan penukaran engsel dapur 8–10 pintu penuh mendarat pada RM350–RM620. Di mana badan kabinet itu sendiri terkelupas atau lembut, kami isi dan gerudi semula titik pemasangan atau pasang skru lebih panjang, dinilai selepas pemeriksaan. Semua kerja termasuk ujian penyelarasan pintu di seluruh barisan sebelum serahan, dan dilindungi jaminan standard."
   },
+
   "wardrobe-door-jamming": {
     symptom: "Pintu almari tersangkut, bergerak dengan susah atau keluar dari rel.",
     causes: ["Rel kotor atau berkarat", "Roda nylon haus atau pecah", "Pintu mengembang kerana kelembapan", "Bingkai almari tidak tegak"],
@@ -1370,6 +1432,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pembersihan track dan pelarasan semula bermula sekitar RM180. Penggantian roda RM250–RM450 setiap pintu; gantung semula pintu berengsel dengan engsel baharu lebih kurang sama. Jika panel telah bengkak atau pecah, penggantian mungkin lebih mahal daripada pembaikan — kami periksa keadaan pintu sebelum sebut harga."
   },
+
   "downlight-flickering": {
     symptom: "Downlight berkelip-kelip, menyala dan padam, atau tidak menyala dengan terang.",
     causes: ["Driver LED rosak atau tidak serasi", "Sambungan wayar longgar di terminal", "Dimmer tidak serasi dengan lampu LED", "Lampu LED hampir habis jangka hayat"],
@@ -1394,6 +1457,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Penggantian driver atau fitting yang gagal kira-kira RM80–RM320 setiap lampu bergantung jenama dan jenis trim. Perlindungan lonjakan seluruh rumah atau pendawaian semula simpang siling menambah jumlah; kerja juruelektrik berlesen ST disertakan dalam setiap sebut harga. Kami padankan gaya fitting sedia ada jika boleh."
   },
+
   "shower-screen-water-leak": {
     symptom: "Air bocor dari bawah atau tepi skrin mandi (shower screen), membasahkan lantai bilik mandi.",
     causes: ["Silikon di tepi skrin telah gagal", "Kaca retak atau bengkok", "Rel tidak rata", "Longkang lantai tersumbat"],
@@ -1404,6 +1468,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       a: "Ya. Dalam kebanyakan kes, hanya perlu tukar silikon dan laraskan rel. Penggantian penuh hanya diperlukan jika kaca rosak."
     }
   },
+
   "cctv-not-recording-storage-full": {
     symptom: "Kamera CCTV tidak menunjukkan siaran langsung, tersangkut pada imej statik, atau DVR/NVR tidak memainkan rakaman.",
     causes: ["Hard disk penuh atau gagal", "Bekalan kuasa gagal ke DVR/NVR", "Kabel rangkaian terputus", "Isu firmware kamera IP"],
@@ -1428,6 +1493,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Kos bergantung pada punca kerosakan, model peralatan, alat ganti dan keadaan tapak. Pemeriksaan dan sebut harga bertulis dibuat sebelum alat ganti diganti. Pemulihan rakaman tidak dijamin dan memerlukan sebut harga berasingan jika tersedia."
   },
+
   "autogate-remote-not-working": {
     symptom: "Remot pagar automatik tidak lagi membuka pagar, atau hanya berfungsi secara sekejap-sekejap dari jarak sangat dekat.",
     causes: ["Bateri remot lemah", "Antena penerima berkarat", "Kod remot tidak sepadan selepas reset motor", "Papan kawalan motor gagal"],
@@ -1452,6 +1518,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pemeriksaan bateri dan pasangan asas termasuk dalam yuran kunjungan; remote standard dengan pemrograman RM120–RM250 dan remote kod bergolek RM250–RM380. Pembersihan atau penggantian antena penerima berada di sederhana julat, dan penggantian papan kawalan penuh menuju ke RM550+. Kawalan gerbang Wi-Fi melalui telefon pintar, jika diingini, dipasang pada RM350–RM650. Semua pembaikan diuji hujung-ke-hujung — buka, tutup dan auto-reverse — sebelum kami meninggalkan rumah."
   },
+
   "loose-metal-gate-hinges": {
     symptom: "Pagar logam anda tergantung rendah, menyeret lantai, atau engsel nampak longgar atau berkarat.",
     causes: ["Kimpalan engsel asal gagal", "Karat menghakis pin engsel", "Berat pagar melebihi spesifikasi asal", "Pergerakan tiang konkrit"],
@@ -1476,6 +1543,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Penyambungan semula weld satu belah engsel dengan penggerudian, penggantian engsel berat berkelas, dan primer serta dua lapisan enamel bermula sekitar RM250–RM450 setiap belah. Kedua-dua belah, ditambah sokongan tengah untuk gerbang lebar atau tidak biasanya berat, mencecah RM800–RM1,200+. Jika tiang konkrit itu sendiri telah bergerak, itu kerja pengukuhan berasingan yang dinilai selepas pemeriksaan. Kami menyiapkan kebanyakan pembaikan engsel di tapak dalam 2–4 jam dengan welder portable, dan kerja weld membawa jaminan anti-karat 12–24 bulan."
   },
+
   "stuck-sliding-window": {
     symptom: "Tingkap slaid aluminium tidak boleh digeser, memerlukan daya berlebihan, atau keluar dari rel apabila digerakkan.",
     causes: ["Habuk dan kotoran di dalam rel", "Roda roller haus atau pecah", "Karat bingkai dari kelembapan pantai", "Berat kaca memesongkan bingkai"],
@@ -1486,217 +1554,218 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
       a: "Pembersihan dan pelinciran rel boleh dibuat sendiri. Penggantian roller biasanya memerlukan mengangkat sash tingkap — lebih baik dilakukan secara profesional."
     }
   },
+
   "aircon-not-cold": {
-    symptom: "Aircond berjalan tetapi menghembus udara panas atau hanya sedikit sejuk, jadi bilik tidak pernah mencapai suhu yang ditetapkan.",
-    causes: ["Gas bahan pendingin rendah atau bocor", "Gegelung evaporator tersumbat habuk", "Penapis udara kotor menyekat aliran", "Pemampat atau sensor suhu rosak"],
-    solutions: ["Bersihkan penapis udara dan gegelung evaporator", "Jalankan pemeriksaan kebocoran dan top-up bahan pendingin ke PSI yang betul", "Ganti sensor suhu atau termistor yang rosak", "Baiki atau ganti pemampat jika ia telah gagal"],
+    symptom: "Gejala yang berkaitan dengan penghawa dingin memerlukan pemeriksaan untuk menentukan punca.",
+    causes: ["Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca."],
+    solutions: ["Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu."],
     whenToCall: ["Unit berjalan sepanjang hari tanpa menyejuk", "Gas baru di-top-up tetapi udara masih panas", "Ada bunyi desisan atau fros terbentuk pada paip"],
     localFaq: {
       q: "Kenapa aircond saya panas walaupun tetapan sejuk?",
-      a: "Selalunya gas kurang, gegelung kotor, atau pemampat mula gagal — semuanya boleh didiagnosis dalam satu lawatan servis."
+      a: "Gejala sahaja tidak mengesahkan punca atau bahagian yang rosak. Pemeriksaan diperlukan sebelum sebarang kerja dicadangkan; minta diagnosis, kadar diluluskan dan skop bertulis."
     },
-    overview: "Penghawa dingin yang berjalan sepanjang hari tetapi tidak pernah menyejukkan bilik mempunyai salah satu daripada empat punca, dan urutan pemeriksaan tetap kerana yang murah ialah yang biasa. Pertama: penapis dan koil. Dalam iklim panas berdebu, unit yang diabaikan membeben dengan bulu dan acuan dalam beberapa minggu, aliran udara lapar, dan unit bekerja lebih kuat untuk penyejukan kurang. Kedua: refrigerant. Kebocoran perlahan menurunkan cas gas sehingga sistem tidak dapat lagi menarik haba keluar dari bilik — dan top-up tanpa mencari kebocoran hanya membeli minggu. Ketiga: sensor suhu, yang boleh membaca bilik sebagai lebih sejuk daripada sebenarnya dan mematikan kompresor. Keempat: kompresor itu sendiri, hujung yang mahal, yang gagal selepas bertahun-tahun kerja keras atau peristiwa voltan. Diagnosis mengambil 30–60 minit di tapak, dan corak kerosakan — udara hangat berbanding tiada udara berbanding ais pada paip — memberitahu juruteknik banyak.",
+    overview: "Gejala ini boleh mempunyai beberapa punca dan tidak mengesahkan komponen yang rosak. Pemeriksaan diperlukan sebelum diagnosis atau pembaikan dicadangkan. Minta juruteknik menerangkan penemuan dan pilihan kerja; sahkan skop serta caj secara bertulis sebelum kerja dimulakan.",
     diyChecks: [
-      "Bersihkan penapis dan jalankan unit selama sehari — jika ia menyejukkan jauh lebih baik, aliran udara ialah punca",
-      "Rasa dua paip kopar di unit luaran: kedua-dua sepatutnya hangat-sejukkan dalam mod penyejukan; satu sejuk dan satu hangat dengan ais menunjuk ke gas rendah",
-      "Periksa tetapan berbanding bilik: unit yang melawan bilik 35 °C pada 16 °C tidak akan menang — itu bukan kerosakan",
-      "Catat sebarang frost pada paip atau nota berdesis — kedua-duanya menunjuk ke sisi refrigerant dan harus diperiksa sebelum musim depan",
+      "Catat bila gejala berlaku, keadaan operasi dan sebarang kod atau bunyi untuk dikongsi dengan juruteknik.",
+      "Semak tetapan dan bersihkan penapis mengikut panduan pengeluar jika boleh dilakukan dengan selamat.",
+      "Jangan buka unit atau komponen elektrik. Jika breaker trip atau terhidu bau hangit, hentikan penggunaan dan dapatkan bantuan profesional.",
+      "Pemerhatian seperti ais, bunyi atau titisan air ialah maklumat untuk pemeriksaan, bukan diagnosis.",
     ],
     prevention: [
-      "Bersihkan penapis setiap 2–4 minggu dalam penggunaan berat — ia penyejukan termurah yang anda akan beli",
-      "Servis unit setiap 3–6 bulan supaya koil kekal bersih dan cas gas kekal diperiksa",
-      "Jika gas top-up membetulkannya, simpan resit dan bacaan PSI — jika ia hangat semula dalam musim, kebocoran tidak ditemui",
-      "Letak unit pada litar khusus; lonjakan voltan pembunuh kompresor utama",
+      "Ikut panduan penyelenggaraan pengeluar untuk model unit anda.",
+      "Pastikan laluan masuk dan keluar udara tidak terhalang.",
+      "Simpan rekod servis, diagnosis, bahan pendingin yang digunakan dan bacaan berkaitan.",
+      "Sebelum kerja dilakukan, minta cadangan, skop dan semua caj disahkan secara bertulis.",
     ],
-    costDetail: "Servis asas bermula dari RM129 dan membaiki kes udara hangat di mana koil dan penapis ialah punca. Pemeriksaan kebocoran plus gas top-up bermula dari RM2.50 setiap PSI, dengan kebocoran itu sendiri dibaiki dahulu. Sensor suhu yang rosak ialah bahagian kecil di tengah julat, dan pembaikan atau penggantian kompresor bermula dari RM1,040 — dinilai hanya selepas peringkat murah selesai. Kami mendiagnosis di tapak dalam 30–60 minit dan terangkan setiap penemuan, dan kerja membawa jaminan standard."
+    costDetail: "Gejala sahaja tidak mengenal pasti punca. Selepas pemeriksaan, juruteknik menerangkan diagnosis, kadar yang berkenaan daripada senarai harga Aircond diluluskan, alat ganti jika diperlukan dan skop kerja. Sahkan semua caj dan skop secara bertulis sebelum kerja dimulakan."
   },
   "aircon-water-leaking": {
-    symptom: "Air menitis dari unit dalaman atau mengalir ke dinding, biasanya daripada saliran tersumbat atau unit senget.",
-    causes: ["Paip saliran tersumbat atau kotor", "Penapis udara tersumbat menyebabkan ais terbentuk lalu mencair", "Pam saliran gagal (unit kaset)", "Unit senget atau pemasangan kurang baik"],
-    solutions: ["Bersihkan dan bilas paip saliran", "Bersihkan penapis dan gegelung untuk menghentikan ais", "Ganti pam saliran yang gagal", "Aras semula unit dalaman dan periksa pemasangan"],
+    symptom: "Gejala yang berkaitan dengan penghawa dingin memerlukan pemeriksaan untuk menentukan punca.",
+    causes: ["Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca."],
+    solutions: ["Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu."],
     whenToCall: ["Air menitis ke perabot atau lantai", "Dinding menunjukkan kesan air di bawah unit", "Air bocor walaupun selepas diservis"],
     localFaq: {
       q: "Berbahayakah kebocoran air aircond?",
-      a: "Ia boleh merosakkan dinding dan lantai serta menggalakkan kulat — sebaiknya dibaiki segera."
+      a: "Gejala sahaja tidak mengesahkan punca atau bahagian yang rosak. Pemeriksaan diperlukan sebelum sebarang kerja dicadangkan; minta diagnosis, kadar diluluskan dan skop bertulis."
     },
-    overview: "Air menitik dari unit dalam bilik ialah penghawa dingin yang memberitahu anda salirannya gagal — dan dalam unit Malaysia, punca bertimbun dalam urutan tetap. Pertama dan paling biasa: paip saliran tersumbat. Filem acuan dan debu menyumbat garisan saliran kecil, dulang terisi, dan air mencari laluan rintangan terkecil, iaitu biasanya melepasi tepi unit dan ke dinding atau karpet. Kedua: penapis atau koil kotor yang melaparkan koil daripada udara, membuatkan ia beku, dan ais kemudian cair dan overflow. Ketiga dan jarang: pam saliran yang gagal pada unit kaset, atau unit yang dipasang dengan paras yang salah, jadi dulang condong ke arah dinding. Setiap punca mempunyai pembetulan berbeza, itulah mengapa diagnosis — memeriksa saliran, penapis, koil, dan paras unit — datang dahulu.",
+    overview: "Gejala ini boleh mempunyai beberapa punca dan tidak mengesahkan komponen yang rosak. Pemeriksaan diperlukan sebelum diagnosis atau pembaikan dicadangkan. Minta juruteknik menerangkan penemuan dan pilihan kerja; sahkan skop serta caj secara bertulis sebelum kerja dimulakan.",
     diyChecks: [
-      "Jejak titisan: arus dari sisi keluaran saliran unit menunjuk ke saliran; titisan dari tepi bawah menunjuk ke dulang yang overflow",
-      "Keluarkan penapis: jika ia tersumbat, bersihkan — koil yang lapar beku dan air cairannya overflow",
-      "Periksa paip saliran di hujung luaran: angkat dan tiup melalui — tiada aliran udara bermakna garisan tersumbat",
-      "Lihat paras unit: unit yang condong ke arah dinding akan selalu bocor ke arah itu",
+      "Catat bila gejala berlaku, keadaan operasi dan sebarang kod atau bunyi untuk dikongsi dengan juruteknik.",
+      "Semak tetapan dan bersihkan penapis mengikut panduan pengeluar jika boleh dilakukan dengan selamat.",
+      "Jangan buka unit atau komponen elektrik. Jika breaker trip atau terhidu bau hangit, hentikan penggunaan dan dapatkan bantuan profesional.",
+      "Pemerhatian seperti ais, bunyi atau titisan air ialah maklumat untuk pemeriksaan, bukan diagnosis.",
     ],
     prevention: [
-      "Bersihkan penapis setiap 2–4 minggu dalam penggunaan berat — ia melindungi kedua-dua aliran udara dan saliran",
-      "Servis unit setiap 3–6 bulan dan periksa garisan saliran setiap kali",
-      "Selepas basuhan kimia, jalankan unit selama sepuluh minit dan sahkan saliran mengalir",
-      "Jika unit dipasang semula atau dipindahkan, biarkan paras disemak semula — beberapa milimeter salah arah ialah kebocoran kekal",
+      "Ikut panduan penyelenggaraan pengeluar untuk model unit anda.",
+      "Pastikan laluan masuk dan keluar udara tidak terhalang.",
+      "Simpan rekod servis, diagnosis, bahan pendingin yang digunakan dan bacaan berkaitan.",
+      "Sebelum kerja dilakukan, minta cadangan, skop dan semua caj disahkan secara bertulis.",
     ],
-    costDetail: "Servis dengan pembersihan saliran bermula dari RM129 dan menyelesaikan kebanyakan kes titisan. Basuhan kimia yang juga membersihkan koil dan dulang bermula dari RM156. Pam saliran yang gagal (unit kaset) atau kerja penyelarasan paras semula dinilai selepas peringkat pembersihan, dan berada menuju ke RM455. Kami sahkan air benar-benar mengalir ke luar sebelum kami meninggalkan, dan kerja membawa jaminan standard."
+    costDetail: "Gejala sahaja tidak mengenal pasti punca. Selepas pemeriksaan, juruteknik menerangkan diagnosis, kadar yang berkenaan daripada senarai harga Aircond diluluskan, alat ganti jika diperlukan dan skop kerja. Sahkan semua caj dan skop secara bertulis sebelum kerja dimulakan."
   },
   "aircon-making-noise": {
-    symptom: "Unit dalaman atau luaran mengeluarkan bunyi bergetar, berdengung, berdesing atau mengisar semasa beroperasi.",
-    causes: ["Panel, skru atau braket longgar", "Serpihan atau ais pada kipas blower", "Galas motor kipas haus", "Pemampat atau kontaktor gagal"],
-    solutions: ["Ketatkan panel dan pelekap yang longgar", "Bersihkan serpihan dari kipas dan gegelung", "Ganti motor kipas yang haus", "Ganti kontaktor atau pemampat yang gagal"],
+    symptom: "Gejala yang berkaitan dengan penghawa dingin memerlukan pemeriksaan untuk menentukan punca.",
+    causes: ["Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca."],
+    solutions: ["Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu."],
     whenToCall: ["Bunyi semakin kuat dari masa ke semasa", "Ada bunyi mengisar atau bunyi logam", "Unit luaran bergetar berlebihan"],
     localFaq: {
       q: "Bolehkah bunyi bising merosakkan unit?",
-      a: "Ya — motor yang mengisar atau pemampat yang gagal akan menjadi lebih teruk dan lebih mahal untuk dibaiki jika dibiarkan."
+      a: "Gejala sahaja tidak mengesahkan punca atau bahagian yang rosak. Pemeriksaan diperlukan sebelum sebarang kerja dicadangkan; minta diagnosis, kadar diluluskan dan skop bertulis."
     },
-    overview: "Bunyi dari penghawa dingin ialah unit yang menerangkan kerosakannya sendiri — dan di kebanyakan rumah Malaysia, beberapa bulan pertama bunyi baharu ialah diagnosis percuma. Gemeretak hampir selalu longgar: panel, skru, bracket, atau serpihan yang terperangkap dalam blower. Menderu atau berhum menunjuk ke sisi elektrik — kontaktor yang tersangkut, kapasitor yang terikat, atau lilitan motor yang mula rosak. Bergerai ialah satu yang perlu diurus serius: ia bearing motor fan yang haus, atau logam-ke-logam dalam kompresor, dan kedua-duanya semakin buruk dan mahal semakin lama ia berjalan. Corak (bila bermula, unit mana, sama ada berubah dengan kelajuan kipas) mempersempit carian ke bahagian dalam kebanyakan kes.",
+    overview: "Gejala ini boleh mempunyai beberapa punca dan tidak mengesahkan komponen yang rosak. Pemeriksaan diperlukan sebelum diagnosis atau pembaikan dicadangkan. Minta juruteknik menerangkan penemuan dan pilihan kerja; sahkan skop serta caj secara bertulis sebelum kerja dimulakan.",
     diyChecks: [
-      "Tingkatkan dan turunkan kelajuan kipas: bunyi yang berubah dengan kelajuan kipas ialah mekanikal (blower, fan, koil); bunyi yang malar ialah elektrik",
-      "Dengan unit mati, periksa panel dalam bilik untuk longgar kelihatan dan ketuk perlahan — gemeretak yang direproduksi ialah panel atau skru longgar",
-      "Lihat unit luaran: sebarang goyang kelihatan, bilah fan yang retak, atau serpihan terbalut di sekeliling fan",
-      "Catat bila bunyi bermula — selepas ribut (bahagian longgar), selepas servis (sesuatu dibiarkan longgar), atau beransur-ansur (bahagian haus)",
+      "Catat bila gejala berlaku, keadaan operasi dan sebarang kod atau bunyi untuk dikongsi dengan juruteknik.",
+      "Semak tetapan dan bersihkan penapis mengikut panduan pengeluar jika boleh dilakukan dengan selamat.",
+      "Jangan buka unit atau komponen elektrik. Jika breaker trip atau terhidu bau hangit, hentikan penggunaan dan dapatkan bantuan profesional.",
+      "Pemerhatian seperti ais, bunyi atau titisan air ialah maklumat untuk pemeriksaan, bukan diagnosis.",
     ],
     prevention: [
-      "Servis unit setiap 3–6 bulan dalam penggunaan berat — blower dan koil bersih tidak gemeretak",
-      "Kekalkan kawasan fan unit luaran bebas daripada daun, plastik, dan sulur",
-      "Jangan susun kotak atau sandarkan barangan pada unit luaran; getaran melonggarkan bracket",
-      "Selepas sebarang servis, jalankan unit selama sepuluh minit dan dengar — menangkap bunyi baharu awal ialah percuma",
+      "Ikut panduan penyelenggaraan pengeluar untuk model unit anda.",
+      "Pastikan laluan masuk dan keluar udara tidak terhalang.",
+      "Simpan rekod servis, diagnosis, bahan pendingin yang digunakan dan bacaan berkaitan.",
+      "Sebelum kerja dilakukan, minta cadangan, skop dan semua caj disahkan secara bertulis.",
     ],
-    costDetail: "Pengketatan panel dan bracket longgar, pembersihan serpihan dari blower, dan servis asas bermula dari RM195 untuk kebanyakan kes gemeretak. Penggantian motor fan haus bermula dari RM390, dan kontaktor atau kompresor yang gagal dinilai selepas ujian — hujung kompresor julat berada di atas RM1,000. Kami kenal pasti punca bunyi dengan telinga dan dengan menjalankan unit pada setiap kelajuan kipas, terangkan bahagian dan harga sebelum kerja, dan pembaikan membawa jaminan standard."
+    costDetail: "Gejala sahaja tidak mengenal pasti punca. Selepas pemeriksaan, juruteknik menerangkan diagnosis, kadar yang berkenaan daripada senarai harga Aircond diluluskan, alat ganti jika diperlukan dan skop kerja. Sahkan semua caj dan skop secara bertulis sebelum kerja dimulakan."
   },
   "aircon-bad-smell": {
-    symptom: "Aircond menghembus bau apak, berkulat atau masam ke dalam bilik, terutamanya apabila mula dihidupkan.",
-    causes: ["Kulat dan bakteria pada gegelung evaporator", "Air bertakung dalam dulang saliran", "Roda blower kotor", "Habuk dan serpihan terperangkap dalam penapis"],
-    solutions: ["Bersihkan dan sanitasi gegelung dan blower", "Bilas dulang dan paip saliran", "Sapukan rawatan anti-mikrob", "Cucian kimia atau overhaul untuk pembersihan mendalam"],
+    symptom: "Gejala yang berkaitan dengan penghawa dingin memerlukan pemeriksaan untuk menentukan punca.",
+    causes: ["Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca."],
+    solutions: ["Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu."],
     whenToCall: ["Bau berterusan selepas membersihkan penapis", "Kulat kelihatan pada bolong", "Bau mencetuskan alahan atau gangguan pernafasan"],
     localFaq: {
       q: "Bagaimana untuk elak bau aircond berulang?",
-      a: "Servis setiap 3–6 bulan, pastikan penapis bersih, dan jalankan mod kipas beberapa minit sebelum menutup unit."
+      a: "Gejala sahaja tidak mengesahkan punca atau bahagian yang rosak. Pemeriksaan diperlukan sebelum sebarang kerja dicadangkan; minta diagnosis, kadar diluluskan dan skop bertulis."
     },
-    overview: "Bau busuk atau beracuan dari penghawa dingin ialah unit yang meniup kandungan dalaman sendiri ke dalam bilik anda — dan dalam iklim tropika, dalaman itu ialah ladang acuan yang sempurna. Udara hangat lembap bertemu koil penyejat yang lembap, dulang saliran mengekang air tergenang, dan roda blower mengumpul filem debu: dalam beberapa minggu tanpa perhatian, koloni telah tertubuh, dan setiap kali unit bermula ia memompa bau (dan spora) merentasi bilik. Ia tidak bahaya dalam erti kata segera, tetapi bagi sesiapa yang alahan atau asma, ia masalah kualiti udara yang sebenar, dan bau itu ialah isyarat bahawa unit telah melepasi selang servisnya. Pembersihan penapis asas membantu sedikit; pembetulan sebenar ialah basuhan kimia koil dan blower, saliran dibersihkan, dan rawatan anti-mikrob.",
+    overview: "Gejala ini boleh mempunyai beberapa punca dan tidak mengesahkan komponen yang rosak. Pemeriksaan diperlukan sebelum diagnosis atau pembaikan dicadangkan. Minta juruteknik menerangkan penemuan dan pilihan kerja; sahkan skop serta caj secara bertulis sebelum kerja dimulakan.",
     diyChecks: [
-      "Bersihkan atau ganti penapis dan jalankan unit selama sehari — jika bau jauh lebih lemah, penapis ialah penyumbang utama",
-      "Cium di mana louvre: bau yang paling kuat pada permulaan pertama dan pudar menunjuk ke koil dan blower, bukan penapis",
-      "Lihat ke dalam unit melepasi penapis untuk acuan kelihatan pada koil atau filem gelap pada roda blower",
-      "Periksa saliran: air naik semula atau titisan berbau dari keluaran saliran bermakna dulang tergenang",
+      "Catat bila gejala berlaku, keadaan operasi dan sebarang kod atau bunyi untuk dikongsi dengan juruteknik.",
+      "Semak tetapan dan bersihkan penapis mengikut panduan pengeluar jika boleh dilakukan dengan selamat.",
+      "Jangan buka unit atau komponen elektrik. Jika breaker trip atau terhidu bau hangit, hentikan penggunaan dan dapatkan bantuan profesional.",
+      "Pemerhatian seperti ais, bunyi atau titisan air ialah maklumat untuk pemeriksaan, bukan diagnosis.",
     ],
     prevention: [
-      "Servis unit setiap 3–6 bulan dalam penggunaan berterusan — bau ialah alarm selang servis, bukan keadaan normal",
-      "Jalankan mod kipas sahaja selama 5–10 minit sebelum mematikan, supaya koil kering dan acuan tidak dapat berbiak",
-      "Kekalkan penapis bersih; penapis tersumbat mengekang kelembapan terhadap koil",
-      "Biarkan panel hadapan terbuka selama sejam selepas penggunaan berat untuk mengudarkan dalaman",
+      "Ikut panduan penyelenggaraan pengeluar untuk model unit anda.",
+      "Pastikan laluan masuk dan keluar udara tidak terhalang.",
+      "Simpan rekod servis, diagnosis, bahan pendingin yang digunakan dan bacaan berkaitan.",
+      "Sebelum kerja dilakukan, minta cadangan, skop dan semua caj disahkan secara bertulis.",
     ],
-    costDetail: "Servis asas bermula dari RM129 dan membuang bau di mana penapis dan pengumpulan koil ringan ialah punca. Basuhan kimia bermula dari RM156, dan overhall kimia penuh — koil, blower, saliran dibersihkan, dan rawatan anti-mikrob — menuju ke RM455, iaitu julat di mana bau datang dari koloni yang telah tertubuh. Kami kenal pasti punca (koil, blower, atau saliran) semasa servis, dan rawatan membawa jaminan standard. Bau patut hilang pada akhir lawatan; jika ia kembali dalam selang servis, beritahu kami — punca tidak dirawat sepenuhnya."
+    costDetail: "Gejala sahaja tidak mengenal pasti punca. Selepas pemeriksaan, juruteknik menerangkan diagnosis, kadar yang berkenaan daripada senarai harga Aircond diluluskan, alat ganti jika diperlukan dan skop kerja. Sahkan semua caj dan skop secara bertulis sebelum kerja dimulakan."
   },
   "aircon-weak-airflow": {
-    symptom: "Aircond menyejuk tetapi aliran udara lemah, jadi bilik kekal panas walaupun kelajuan kipas maksimum.",
-    causes: ["Penapis udara tersumbat", "Gegelung evaporator kotor atau berais", "Motor blower dalaman gagal", "Dukt tersumbat atau bersaiz kecil"],
-    solutions: ["Bersihkan atau ganti penapis udara", "Basuh gegelung evaporator untuk memulihkan aliran", "Ganti motor blower yang lemah", "Periksa dan bersihkan dukt atau bolong"],
+    symptom: "Gejala yang berkaitan dengan penghawa dingin memerlukan pemeriksaan untuk menentukan punca.",
+    causes: ["Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca."],
+    solutions: ["Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu."],
     whenToCall: ["Aliran menurun walaupun pada kelajuan kipas maksimum", "Unit bising sambil berhembus lemah", "Sesetengah bilik tidak mencapai suhu"],
     localFaq: {
       q: "Berapa kerap penapis perlu dibersihkan?",
-      a: "Setiap 2–4 minggu untuk penggunaan berat, kerana penapis tersumbat menyekat aliran udara."
+      a: "Gejala sahaja tidak mengesahkan punca atau bahagian yang rosak. Pemeriksaan diperlukan sebelum sebarang kerja dicadangkan; minta diagnosis, kadar diluluskan dan skop bertulis."
     },
-    overview: "Penghawa dingin yang menyejukkan tetapi hampir tidak menghembus mempunyai masalah aliran udara, dan dalam kebanyakan besar unit Malaysia, punca ialah salah satu daripada tiga perkara dalam urutan kebarangkalian tetap: penapis udara tersumbat, koil penyejat yang kotor atau separah beku, atau motor blower yang mula rosak. Penapis ialah suspek pertama kerana dalam iklim panas, berdebu, dan lembap, penapis yang diabaikan membebi dengan bulu dan acuan dalam beberapa minggu dan melaparkan koil daripada udara. Koil kotor yang kedua: sirip tersumbat, udara tidak boleh lulus, dan unit bekerja lebih kuat untuk kurang. Motor blower yang terakhir — bearing haus, impeler perlahan, dan aliran udara turun dalam cara yang pembersihan tidak boleh betulkan. Berita baiknya: dua daripada tiga ialah kerja servis rutin, bukan pembaikan.",
+    overview: "Gejala ini boleh mempunyai beberapa punca dan tidak mengesahkan komponen yang rosak. Pemeriksaan diperlukan sebelum diagnosis atau pembaikan dicadangkan. Minta juruteknik menerangkan penemuan dan pilihan kerja; sahkan skop serta caj secara bertulis sebelum kerja dimulakan.",
     diyChecks: [
-      "Buka panel hadapan dan keluarkan penapis — jika ia gelap dengan debu dan acuan, bersihkan atau gantinya dan jalankan unit selama sehari sebelum menghubungi sesiapa",
-      "Periksa aliran udara di louvre: lemah pada semua kelajuan kipas menunjuk ke koil atau motor; lemah hanya pada kelajuan rendah menunjuk ke fan",
-      "Lihat evaporator (panel bersirip di bawah penapis) untuk debu kelihatan atau mana-mana frost",
-      "Catat bunyi: nota mengaduh atau bergerai di bawah aliran udara menunjuk ke bearing motor blower",
+      "Catat bila gejala berlaku, keadaan operasi dan sebarang kod atau bunyi untuk dikongsi dengan juruteknik.",
+      "Semak tetapan dan bersihkan penapis mengikut panduan pengeluar jika boleh dilakukan dengan selamat.",
+      "Jangan buka unit atau komponen elektrik. Jika breaker trip atau terhidu bau hangit, hentikan penggunaan dan dapatkan bantuan profesional.",
+      "Pemerhatian seperti ais, bunyi atau titisan air ialah maklumat untuk pemeriksaan, bukan diagnosis.",
     ],
     prevention: [
-      "Bersihkan penapis setiap 2–4 minggu dalam penggunaan berat — kerja 10 minit yang melindungi koil",
-      "Servis unit setiap 3–6 bulan supaya koil dan blower kekal bersih",
-      "Kekalkan laluan pulangan bilik bersih — tirai atau perabot yang menyekat louvre mengurangkan aliran udara",
-      "Jalankan mod kipas sahaja selama beberapa minit selepas menyejukkan untuk mengeringkan koil dan menghalang acuan",
+      "Ikut panduan penyelenggaraan pengeluar untuk model unit anda.",
+      "Pastikan laluan masuk dan keluar udara tidak terhalang.",
+      "Simpan rekod servis, diagnosis, bahan pendingin yang digunakan dan bacaan berkaitan.",
+      "Sebelum kerja dilakukan, minta cadangan, skop dan semua caj disahkan secara bertulis.",
     ],
-    costDetail: "Servis asas — pembersihan penapis, basuhan koil, pemeriksaan blower — bermula dari RM129 dan membaiki kebanyakan kes aliran lemah. Basuhan kimia atau overhall ialah langkah ke atas apabila servis asas tidak memulihkan aliran. Penggantian motor blower yang gagal bermula dari RM455, dan hanya dinilai selepas peringkat pembersihan selesai dan aliran masih lemah. Kami ukur aliran udara sebelum dan selepas supaya anda dapat melihat perbezaan, dan kerja membawa jaminan standard."
+    costDetail: "Gejala sahaja tidak mengenal pasti punca. Selepas pemeriksaan, juruteknik menerangkan diagnosis, kadar yang berkenaan daripada senarai harga Aircond diluluskan, alat ganti jika diperlukan dan skop kerja. Sahkan semua caj dan skop secara bertulis sebelum kerja dimulakan."
   },
   "aircon-not-turning-on": {
-    symptom: "Aircond tidak bertindak balas kepada remote atau butang kuasa, atau ia menutup sendiri sejurus selepas dihidupkan.",
-    causes: ["Breaker terputus atau fius terbakar", "Remote atau papan penerima rosak", "Kapasitor atau kontaktor gagal", "Papan kawalan PCB rosak"],
-    solutions: ["Periksa breaker dan bekalan kuasa", "Uji dan ganti remote atau penerima", "Ganti kapasitor atau kontaktor yang gagal", "Baiki atau ganti papan kawalan PCB"],
+    symptom: "Gejala yang berkaitan dengan penghawa dingin memerlukan pemeriksaan untuk menentukan punca.",
+    causes: ["Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca."],
+    solutions: ["Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu."],
     whenToCall: ["Unit mati sepenuhnya", "Ia menutup sendiri berulang kali", "Ada bau hangus atau breaker trip"],
     localFaq: {
       q: "Adakah lonjakan kuasa boleh merosakkan aircond?",
-      a: "Ya — lonjakan sering merosakkan papan PCB atau kapasitor, jadi pelindung lonjakan disyorkan."
+      a: "Gejala sahaja tidak mengesahkan punca atau bahagian yang rosak. Pemeriksaan diperlukan sebelum sebarang kerja dicadangkan; minta diagnosis, kadar diluluskan dan skop bertulis."
     },
-    overview: "Penghawa dingin yang tidak mahu bermula mengkecilkan kepada salah satu daripada empat perkara, dan urutan pemeriksaan tetap kerana setiap langkah lebih murah daripada yang terakhir. Pertama: kuasa. Pemecut tripping atau fius putus di DB ialah yang paling biasa dan pembetulan yang percuma. Kedua: remote atau penerima. Remote mati, bateri tamat, atau papan penerima yang gagal membuatkan unit yang sihat kelihatan mati. Ketiga: kapasitor atau kontaktor — bahagian yang paling kerap gagal dalam unit Malaysia, biasanya selepas lonjakan kuasa atau musim hujan lembap yang panjang. Keempat: PCB utama, hujung yang mahal, sering dibunuh oleh lonjakan. Corak membantu: unit yang benar-benar mati menunjuk ke kuasa atau penerima; satu yang bermula dan kemudian matikan sendiri menunjuk ke kapasitor, termal kompresor, atau papan.",
+    overview: "Gejala ini boleh mempunyai beberapa punca dan tidak mengesahkan komponen yang rosak. Pemeriksaan diperlukan sebelum diagnosis atau pembaikan dicadangkan. Minta juruteknik menerangkan penemuan dan pilihan kerja; sahkan skop serta caj secara bertulis sebelum kerja dimulakan.",
     diyChecks: [
-      "Periksa DB dahulu: adakah pemecut penghawa dingin naik, dan adakah soket ada kuasa (uji dengan lampu)?",
-      "Pasang bateri baharu dan cuba remote pada jarak dekat; juga cuba butang fizikal pada unit dalam bilik",
-      "Dengari unit luaran: sebarang hum, klik, atau cubaan bermula apabila anda menekan remote memberitahu anda di mana kerosakan",
-      "Cium bau terbakar di dekat unit dan DB — bau terbakar bermakna berhenti dan jangan reset apa-apa",
+      "Catat bila gejala berlaku, keadaan operasi dan sebarang kod atau bunyi untuk dikongsi dengan juruteknik.",
+      "Semak tetapan dan bersihkan penapis mengikut panduan pengeluar jika boleh dilakukan dengan selamat.",
+      "Jangan buka unit atau komponen elektrik. Jika breaker trip atau terhidu bau hangit, hentikan penggunaan dan dapatkan bantuan profesional.",
+      "Pemerhatian seperti ais, bunyi atau titisan air ialah maklumat untuk pemeriksaan, bukan diagnosis.",
     ],
     prevention: [
-      "Letak penghawa dingin pada litar khusus dengan pemecut bersaiz betul",
-      "Guna pelindung lonjakan pada soket khusus di mana wayar membenarkan",
-      "Servis unit setiap tahun — unit bersih dan kering mengendalikan penurunan voltan dengan lebih baik",
-      "Matikan unit di DB semasa ribut jika anda akan pergi selama beberapa hari",
+      "Ikut panduan penyelenggaraan pengeluar untuk model unit anda.",
+      "Pastikan laluan masuk dan keluar udara tidak terhalang.",
+      "Simpan rekod servis, diagnosis, bahan pendingin yang digunakan dan bacaan berkaitan.",
+      "Sebelum kerja dilakukan, minta cadangan, skop dan semua caj disahkan secara bertulis.",
     ],
-    costDetail: "Lawatan diagnosis bermula dari RM114 dan dikecualikan apabila kami membaiki unit dalam lawatan yang sama. Pembetulan sisi kuasa (pemecut, soket, fius) hujung yang murah. Penggantian kapasitor atau kontaktor bermula dari RM195, dan pembaikan atau penggantian PCB utama bermula dari RM455 — PCB hujung yang mahal dan hanya dinilai selepas ujian mengesahkannya. Kami kenal pasti kerosakan dengan menjalankan unit melalui jujukan kuasa-penerima-kapasitor-papan, terangkan setiap penemuan, dan pembaikan membawa jaminan standard."
+    costDetail: "Gejala sahaja tidak mengenal pasti punca. Selepas pemeriksaan, juruteknik menerangkan diagnosis, kadar yang berkenaan daripada senarai harga Aircond diluluskan, alat ganti jika diperlukan dan skop kerja. Sahkan semua caj dan skop secara bertulis sebelum kerja dimulakan."
   },
   "aircon-tripping-mcb": {
-    symptom: "Aircond menyebabkan MCB atau RCCB trip setiap kali ia dihidupkan, memutuskan bekalan ke bilik.",
-    causes: ["Pemampat gagal menarik arus berlebihan", "Kapasitor atau pendawaian terpintas", "Breaker bersaiz kecil atau litar dikongsi", "Kelembapan masuk ke dalam unit luaran"],
-    solutions: ["Uji tarikan arus pemampat", "Ganti kapasitor yang terpintas", "Pasang breaker khas bersaiz betul", "Keringkan dan kedap sambungan elektrik luaran"],
+    symptom: "Gejala yang berkaitan dengan penghawa dingin memerlukan pemeriksaan untuk menentukan punca.",
+    causes: ["Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca."],
+    solutions: ["Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu."],
     whenToCall: ["Breaker trip setiap kali aircond dihidupkan", "Perkakas lain pada litar sama terjejas", "Ada bau hangus berhampiran unit"],
     localFaq: {
       q: "Selamatkah terus reset breaker?",
-      a: "Tidak — trip berulang bermakna ada kerosakan elektrik sebenar dan berisiko memanaskan pendawaian."
+      a: "Gejala sahaja tidak mengesahkan punca atau bahagian yang rosak. Pemeriksaan diperlukan sebelum sebarang kerja dicadangkan; minta diagnosis, kadar diluluskan dan skop bertulis."
     },
-    overview: "Penghawa dingin yang tripping MCB atau RCCB sebaik sahaja ia bermula sedang memberitahu anda satu perkara: tarikan arus pada permulaan lebih tinggi daripada yang litar boleh bawa. Dalam unit sihat, lonjakan itu singkat dan pemecut menyerapnya; dalam unit yang rosak, ia berlaku setiap kitaran. Suspek biasa, mengikut urutan: lilitan kompresor yang pendek dan menarik ampere jauh lebih banyak, kapasitor yang gagal dan membenarkan arus bocor, pemecut bersaiz kecil atau litar yang dikongsi dengan alat lain muatan tinggi, atau — dalam unit luaran lama — kelembapan ke dalam sambungan elektrik. Ini salah satu beberapa kerosakan penghawa dingin yang harus diurus sebagai kecemasan, kerana pemecut yang tripping mengikut permintaan ialah risiko api dalam wayar, bukan sekadar gangguan dengan AC.",
+    overview: "Gejala ini boleh mempunyai beberapa punca dan tidak mengesahkan komponen yang rosak. Pemeriksaan diperlukan sebelum diagnosis atau pembaikan dicadangkan. Minta juruteknik menerangkan penemuan dan pilihan kerja; sahkan skop serta caj secara bertulis sebelum kerja dimulakan.",
     diyChecks: [
-      "Reset pemecut dan pantau corak ampere: jika ia tripping dalam beberapa saat selepas kompresor bermula, berhenti — jangan reset lagi sehingga diperiksa",
-      "Periksa apa lagi pada litar yang sama: pemanas air, ketuhar, atau seterika yang berkongsi garisan dengan penghawa dingin boleh trippingnya pada permulaan",
-      "Cium plastik terbakar di sekeliling unit luaran — kompresor atau kontaktor panas berbau sebelum ia gagal kelihatan",
-      "Periksa sambungan wayar unit luaran untuk air bertakung atau terminal berkarat selepas hujan",
+      "Catat bila gejala berlaku, keadaan operasi dan sebarang kod atau bunyi untuk dikongsi dengan juruteknik.",
+      "Semak tetapan dan bersihkan penapis mengikut panduan pengeluar jika boleh dilakukan dengan selamat.",
+      "Jangan buka unit atau komponen elektrik. Jika breaker trip atau terhidu bau hangit, hentikan penggunaan dan dapatkan bantuan profesional.",
+      "Pemerhatian seperti ais, bunyi atau titisan air ialah maklumat untuk pemeriksaan, bukan diagnosis.",
     ],
     prevention: [
-      "Berikan penghawa dingin litar khusus dengan pemecut bersaiz betul — perkongsian punca kebanyakan tripping permulaan",
-      "Kekalkan sambungan elektrik unit luaran kering dan disegel, terutama di balkoni terdedah",
-      "Servis unit setiap tahun; koil kotor membuatkan kompresor bekerja lebih kuat dan menarik arus lebih banyak",
-      "Jangan sesekali pautkan pemecut dengan yang berpenilaian lebih tinggi untuk \"membetulkan\" tripping — itu membuang perlindungan, bukan kerosakan",
+      "Ikut panduan penyelenggaraan pengeluar untuk model unit anda.",
+      "Pastikan laluan masuk dan keluar udara tidak terhalang.",
+      "Simpan rekod servis, diagnosis, bahan pendingin yang digunakan dan bacaan berkaitan.",
+      "Sebelum kerja dilakukan, minta cadangan, skop dan semua caj disahkan secara bertulis.",
     ],
-    costDetail: "Penggantian kapasitor bermula dari RM195. Pembaikan wayar atau kontaktor berada di tengah julat, dan penggantian kompresor bermula dari RM1,040 — kompresor hujung yang mahal, dan ia hanya dinilai selepas ujian tarikan arus mengesahkannya. Kami menyelaraskan dengan juruelektrik apabila kerosakan pada sisi litar (saiz pemecut, muatan dikongsi), dan pembaikan membawa jaminan standard. Unit yang tripping tidak selamat untuk terus direset; lawatan diagnosis ialah langkah pertama."
+    costDetail: "Gejala sahaja tidak mengenal pasti punca. Selepas pemeriksaan, juruteknik menerangkan diagnosis, kadar yang berkenaan daripada senarai harga Aircond diluluskan, alat ganti jika diperlukan dan skop kerja. Sahkan semua caj dan skop secara bertulis sebelum kerja dimulakan."
   },
   "ice-forming-on-aircon": {
-    symptom: "Fros atau ais terbentuk pada gegelung evaporator atau paip tembaga, dan unit berhenti menyejuk dengan betul.",
-    causes: ["Gas bahan pendingin rendah", "Penapis kotor atau gegelung tersumbat", "Kipas blower berjalan terlalu perlahan", "Termostat atau sensor rosak"],
-    solutions: ["Nyahbekukan unit dan bersihkan gegelung", "Top-up bahan pendingin selepas pemeriksaan kebocoran", "Ganti motor blower yang gagal", "Ganti sensor suhu yang rosak"],
+    symptom: "Gejala yang berkaitan dengan penghawa dingin memerlukan pemeriksaan untuk menentukan punca.",
+    causes: ["Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca."],
+    solutions: ["Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu."],
     whenToCall: ["Ais kelihatan pada paip atau gegelung", "Unit mencair dan membeku semula berulang kali", "Air menitis semasa ais mencair"],
     localFaq: {
       q: "Perlukah saya matikan unit yang beku?",
-      a: "Ya — tukar ke mod kipas atau matikan untuk nyahbeku, kemudian tempah servis untuk mencari punca."
+      a: "Gejala sahaja tidak mengesahkan punca atau bahagian yang rosak. Pemeriksaan diperlukan sebelum sebarang kerja dicadangkan; minta diagnosis, kadar diluluskan dan skop bertulis."
     },
-    overview: "Ais pada koil atau paip kopar ialah penghawa dingin yang memberitahu anda koil berjalan lebih sejuk daripada sepatutnya — dan dalam iklim Malaysia itu tidak pernah normal, kerana unit sepatutnya membuang haba, bukan membekukan kelembapan bilik pada plat tin. Rantaian biasanya salah satu daripada: gas pendingin rendah (kebocoran perlahan telah menurunkan cas gas), koil atau penapis tersumbat yang melaparkan koil daripada udara, fan blower berpusing terlalu perlahan, atau sensor suhu membaca salah. Setiap satu menarik suhu koil ke bawah sehingga kelembapan di udara bilik berkondens dan beku di atasnya. Unit kemudian berhenti menyejukkan, menitik apabila ais cair, dan beku semula apabila anda menghidupkannya semula — gelung yang akan senyap mencederakan kompresor jika ia berjalan selama berbulan-bulan.",
+    overview: "Gejala ini boleh mempunyai beberapa punca dan tidak mengesahkan komponen yang rosak. Pemeriksaan diperlukan sebelum diagnosis atau pembaikan dicadangkan. Minta juruteknik menerangkan penemuan dan pilihan kerja; sahkan skop serta caj secara bertulis sebelum kerja dimulakan.",
     diyChecks: [
-      "Matikan unit atau ke mod kipas sahaja dan biarkan ia cair sepenuhnya — ais cair dalam 30–60 minit dan air yang menitik ialah jumlah yang telah beku",
-      "Keluarkan penapis: jika ia tersumbat dengan debu, bersihkan — koil yang lapar ialah punca ais paling biasa",
-      "Periksa saliran: jika air mundur ke dalam dulang, saliran tersumbat dan dulang overflow",
-      "Catat di mana ais terbentuk: pada seksyen pertama paip berhampiran unit menunjuk ke gas rendah; di seluruh koil menunjuk ke aliran udara",
+      "Catat bila gejala berlaku, keadaan operasi dan sebarang kod atau bunyi untuk dikongsi dengan juruteknik.",
+      "Semak tetapan dan bersihkan penapis mengikut panduan pengeluar jika boleh dilakukan dengan selamat.",
+      "Jangan buka unit atau komponen elektrik. Jika breaker trip atau terhidu bau hangit, hentikan penggunaan dan dapatkan bantuan profesional.",
+      "Pemerhatian seperti ais, bunyi atau titisan air ialah maklumat untuk pemeriksaan, bukan diagnosis.",
     ],
     prevention: [
-      "Bersihkan penapis setiap 2–4 minggu — koil yang lapar beku, bukan hanya menyejuk kurang",
-      "Servis unit setiap 3–6 bulan dan periksa saliran setiap kali",
-      "Selepas gas top-up, pantau unit selama seminggu: jika ia beku semula, kebocoran tidak ditemui",
-      "Jangan jalankan unit pada tetapan sangat rendah pada hari kelembapan maksimum — koil bekerja paling keras ketika itu",
+      "Ikut panduan penyelenggaraan pengeluar untuk model unit anda.",
+      "Pastikan laluan masuk dan keluar udara tidak terhalang.",
+      "Simpan rekod servis, diagnosis, bahan pendingin yang digunakan dan bacaan berkaitan.",
+      "Sebelum kerja dilakukan, minta cadangan, skop dan semua caj disahkan secara bertulis.",
     ],
-    costDetail: "Pembersihan dan pemeriksaan bermula dari RM129 dan menyelesaikan ais di mana punca ialah penapis atau koil kotor. Basuhan kimia bermula dari RM156 untuk pengumpulan yang lebih berat. Di mana cas gas rendah, pemeriksaan kebocoran plus top-up bermula dari RM2.50 setiap PSI, dan kebocoran itu sendiri dibaiki dahulu — top-up tanpa mencari kebocoran hanya membeli masa. Motor blower atau sensor suhu yang gagal dinilai selepas pembersihan dan pemeriksaan gas. Kerja membawa jaminan standard."
+    costDetail: "Gejala sahaja tidak mengenal pasti punca. Selepas pemeriksaan, juruteknik menerangkan diagnosis, kadar yang berkenaan daripada senarai harga Aircond diluluskan, alat ganti jika diperlukan dan skop kerja. Sahkan semua caj dan skop secara bertulis sebelum kerja dimulakan."
   },
   "aircon-remote-display-issue": {
-    symptom: "Remote control tidak bertindak balas, atau paparan unit menunjukkan kod ralat, berkelip atau menjadi kosong.",
-    causes: ["Bateri remote lemah atau berkarat", "Sensor remote atau papan penerima rosak", "Pendawaian paparan longgar", "Papan PCB utama rosak"],
-    solutions: ["Ganti bateri remote", "Uji dan ganti remote atau penerima", "Pasang semula penyambung paparan", "Baiki atau ganti papan kawalan PCB"],
+    symptom: "Gejala yang berkaitan dengan penghawa dingin memerlukan pemeriksaan untuk menentukan punca.",
+    causes: ["Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca.", "Kemungkinan kawasan untuk diperiksa termasuk aliran udara atau penapis, saliran atau keadaan gegelung, tetapan atau kawalan, dan komponen elektrik atau mekanikal. Pemeriksaan diperlukan untuk menentukan punca."],
+    solutions: ["Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu.", "Selepas pemeriksaan mengesahkan keperluan, kerja mungkin melibatkan pemeriksaan atau pembersihan, pembetulan tetapan atau saliran, atau pembaikan komponen. Sahkan cadangan dan skop bertulis dahulu."],
     whenToCall: ["Remote hanya berfungsi pada jarak sangat dekat", "Paparan menunjukkan kod ralat", "Paparan berkelip atau kekal kosong"],
-    overview: "Remote penghawa dingin yang mati atau paparan yang kosong, berkelip, atau menunjukkan kod ralat hampir selalu kerosakan kecil dengan harga kecil — tetapi pembedaan itu penting, kerana \"masalah remote\" dan \"masalah papan\" ialah kerja yang sangat berbeza. Bahagian remote: bateri tamat atau berkarat, sensor inframerah haus, atau remote yang memang telah uzur. Bahagian unit: penyambung ribbon paparan longgar di bawah panel hadapan, papan penerima yang gagal, atau PCB utama yang rosak dan menghantar kod ralat semasa ia matikan. Kod ralat ialah unit memberitahu anda apa yang salah — setiap jenama mempunyai bukunya sendiri, dan membaca satu yang salah boleh menghantar juruteknik ke laluan bahagian yang salah. Mula dengan perkara murah, dan biarkan juruteknik membaca kod sebelum sesiapa menggantikan papan.",
+    overview: "Gejala ini boleh mempunyai beberapa punca dan tidak mengesahkan komponen yang rosak. Pemeriksaan diperlukan sebelum diagnosis atau pembaikan dicadangkan. Minta juruteknik menerangkan penemuan dan pilihan kerja; sahkan skop serta caj secara bertulis sebelum kerja dimulakan.",
     diyChecks: [
-      "Pasang dua bateri baharu dan uji pada 1–2 meter dengan pandangan jelas — kebanyakan remote \"mati\" hanya bateri",
-      "Cuba butang on/off fizikal pada unit dalam bilik sendiri: jika ia berfungsi, remote atau penerima ialah suspek",
-      "Tulis sebarang kod ralat pada paparan dengan tepat (E5, H4, dll.) dengan jenama dan nombor model — itu separuh diagnosis",
-      "Periksa panel hadapan untuk longgar kelihatan atau retak halus di sepanjang kawasan paparan sebelum sesiapa membukanya",
+      "Catat bila gejala berlaku, keadaan operasi dan sebarang kod atau bunyi untuk dikongsi dengan juruteknik.",
+      "Semak tetapan dan bersihkan penapis mengikut panduan pengeluar jika boleh dilakukan dengan selamat.",
+      "Jangan buka unit atau komponen elektrik. Jika breaker trip atau terhidu bau hangit, hentikan penggunaan dan dapatkan bantuan profesional.",
+      "Pemerhatian seperti ais, bunyi atau titisan air ialah maklumat untuk pemeriksaan, bukan diagnosis.",
     ],
     prevention: [
-      "Ganti bateri remote sekali setahun — kelembapan tropika memakaisan kenalan secara senyap",
-      "Jauhkan remote dari matahari terus dan haba dapur; sensor IR pudar dalam UV",
-      "Apabila kod muncul, matikan unit bukannya kitarannya berulang kali — beberapa kod set semula, yang lain memburuk",
-      "Simpan nombor model dan foto label PCB di tempat yang mudah dicari",
+      "Ikut panduan penyelenggaraan pengeluar untuk model unit anda.",
+      "Pastikan laluan masuk dan keluar udara tidak terhalang.",
+      "Simpan rekod servis, diagnosis, bahan pendingin yang digunakan dan bacaan berkaitan.",
+      "Sebelum kerja dilakukan, minta cadangan, skop dan semua caj disahkan secara bertulis.",
     ],
-    costDetail: "Lawatan diagnosis bermula dari RM114 dan dikecualikan apabila kami membaiki unit dalam lawatan yang sama. Remote gantikan — universal atau padan jenama dan diprogram ke unit anda — hujung yang murah julat. Kerja papan penerima atau penyambung paparan berada di tengah, dan pembaikan atau penggantian PCB utama bermula dari RM455. Kami baca kod ralat dahulu, terangkan apa yang ia tunjuk, dan kemudian sahaja nilai bahagian — supaya anda tidak membayar papan baharu apabila penyambung yang dipasang semula ialah kerosakan."
+    costDetail: "Gejala sahaja tidak mengenal pasti punca. Selepas pemeriksaan, juruteknik menerangkan diagnosis, kadar yang berkenaan daripada senarai harga Aircond diluluskan, alat ganti jika diperlukan dan skop kerja. Sahkan semua caj dan skop secara bertulis sebelum kerja dimulakan."
   },
   "popping-tiles-buckling": {
     symptom: "Jubin lantai tiba-tiba terangkat, meleding membentuk huruf V terbalik, atau meletup dengan bunyi retakan kuat akibat pengembangan haba, kelembapan terperangkap, atau lepaan simen lekang.",
@@ -1736,6 +1805,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Tampalan setempat — beberapa jubin melonjak dengan screed yang gagal dihacking keluar dan letak semula — bermula sekitar RM350–RM600. Satu bilik penuh di mana ujian ketukan menunjukkan zon kosong besar mencecah RM1,200–RM2,800+ bergantung kepada kawasan, saiz jubin, dan sama ada jubin padan tersedia. Kami petakan zon kosong sebelum menilai, cari jubin padan di mana reka bentuk telah dihentikan, dan jubin yang diletakkan semula membawa jaminan standard."
   },
+
   "damaged-gypsum-partition-wall": {
     symptom: "Dinding sekatan gipsum atau pemisah pejabat berlubang akibat hentaman, bucu kemek, rangka besi melendut, atau papan gipsum menjadi lembut akibat kelembapan.",
     causes: [
@@ -1774,6 +1844,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pembaikan tampalan kecil — lubang pemegang pintu atau lesung pemegang, disokong dan di-skim ke tidak kelihatan — bermula sekitar RM180–RM300. Penggantian papan lebih besar dengan pengukuhan stud dan pengecatan semula mencecah RM450–RM1,200 bergantung kepada saiz, ketinggian, dan skop cat. Di mana kerosakan dari kelembapan, punca (paip, seal, atau lantai) dibetulkan dalam kerja yang sama, dan ia dinilai selepas pemeriksaan. Kami padankan cat sedia ada di mana mungkin, dan kerja membawa jaminan standard."
   },
+
   "old-bathroom-plumbing-tiles": {
     symptom: "Bilik mandi berusia 15–25 tahun mengalami air berkarat, kebocoran paip tersembunyi, jubin lusuh dan licin, karat kapur degil, bau longkang, dan kalis air yang gagal.",
     causes: [
@@ -1812,6 +1883,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Kerja bertarget — menggantikan paip bekalan berkarat dan perkakas yang gagal — bermula sekitar RM800–RM2,000. Overhaul bilik mandi kelas pertengahan — hacking, laluan semula paip, membran tiga lapisan, ujian banjir 72 jam, jubin dan perkakas — biasanya RM12,000–RM20,000 untuk bilik mandi standard. Kemasan premium atau perubahan susun atur boleh menaikkan jumlah kepada RM25,000–RM50,000+, dengan tempoh kerja sekitar 7–12 hari bekerja. Kami ujian tekanan garisan sebelum dan selepas, mendokumentasikan ujian banjir, dan kalis air membawa jaminan bertulis standard."
   },
+
   "old-kitchen-cabinet-plumbing-damage": {
     symptom: "Bahagian bawah kabinet sinki kembang, mereput atau diserang anai-anai akibat titisan paip sinki yang berterusan, sementara susun atur dan soket elektrik usang mengehadkan penggunaan dapur.",
     causes: [
@@ -1850,6 +1922,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Pembaikan kebocoran paip dengan pengukuhan asas bermula sekitar RM450–RM900. Penggantian penuh asas sinki dengan badan aluminium kalis air dan paip semula mencecah RM1,200–RM2,800 bergantung kepada saiz kabinet dan skop paip. Penambahbaikan dapur lebih luas — susunan baharu, kaunter kuarsa atau granite, litar elektrik khusus — dinilai bilik demi bilik selepas lawatan tapak, dan setiap fasa membawa jaminan standard."
   },
+
   "uneven-floor-subfloor-leveling": {
     symptom: "Papak konkrit asal atau lantai selepas dipecahkan bergelombang, berlubang, atau mempunyai perbezaan ketinggian melebihi 3mm sehingga menyebabkan jubin, SPC atau vinil berketuk dan melantun.",
     causes: [
@@ -1888,6 +1961,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "Penaras tampalan kecil — mengisi tempat rendah dan menggerinda tempat tinggi dengan campuran simen — bermula dari RM3.50–RM5.50 setiap kaki persegi. Self-leveling underlayment penuh di seluruh bilik mencecah RM6.50–RM12.00 setiap kaki persegi bergantung kepada ketebalan dan gred sebatian. Kami sahkan keflat dengan pembaris sebelum lantai diturunkan — jaminan lantai baharu hanya sekuat asas yang ia duduk — dan kerja membawa jaminan standard."
   },
+
   "wall-cracks-settlement-masonry": {
     symptom: "Retak pepenjuru bertingkat muncul pada dinding bata, celah menegak terbentuk di sambungan bahagian tambahan rumah, atau bingkai pintu dan tingkap menunjukkan retak ricih.",
     causes: [
@@ -1929,6 +2003,7 @@ const PROBLEM_BODY_MS: Record<string, LocalizedProblemBody> = {
 };
 
 const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
+
   "peeling-paint-malaysia": {
     symptom: "油漆剥落、起泡或粉化，因为潮湿、底漆薄弱或旧涂层与墙面粘结不良。",
     causes: ["墙后潮湿积聚", "涂漆前未使用封底剂或底漆", "旧粉化油漆未正确打磨", "细微裂缝让雨水渗入"],
@@ -1953,6 +2028,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "局部剥落修补（刮除、底涂、两遍面漆）约 RM150 起。整房含完整基层处理（刮、磨、底涂、封闭、两遍面漆）通常 RM650/房起，价格随墙体状况、层高及是否含防水处理浮动。报价前我们检测墙面水分——在活跃渗漏上重刷只是把问题顺延到下季。工艺享标准保修。"
   },
+
   "faded-exterior-paint-malaysia": {
     symptom: "外墙在紫外线和暴雨循环后显得粉化、斑驳或褪色。",
     causes: ["低档外墙漆", "未使用耐候封底剂", "西向墙面紫外线暴露", "热带雨水导致霉菌和污垢堆积"],
@@ -1977,6 +2053,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "整栋外墙重刷约 RM1,800–RM8,000+，视房屋面积、层数及是否需要脚手架或高空作业车；含高压清洗、裂缝处理、抗碱底涂与两遍耐候面漆。朝西或重度粉化的立面可能需额外基层处理，现场勘察后报价。我们使用品牌耐候漆体系，并在合适湿度与干燥窗口施工；工艺与漆膜享标准保修。"
   },
+
   "damp-walls-paint-bubbling": {
     symptom: "油漆起泡、出现棕色污渍或白色盐渍，因为水分正在穿过墙壁或楼板。",
     causes: ["浴室或阳台渗漏", "多孔砖石上升潮湿", "外墙裂缝让雨水进入", "墙内管道漏水"],
@@ -2001,6 +2078,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "专业漏水检测（含湿度测绘）从 RM300 起；复杂的暗漏或多处漏水若需声学或热成像检查，可达 RM800。封堵单一水源（美缝、裂缝或硅酮胶）并修补抹灰、重刷受影响墙面约 RM600–RM1,500；涉及浴室或阳台防水膜的完整堵漏约 RM1,500–RM2,500+。报价前我们先确认水源——在活跃渗漏上刷漆只会把问题拖到下个雨季。工艺享标准保修。"
   },
+
   "ceiling-mold-stains": {
     symptom: "天花板板材在接触水分后出现深色霉菌、黄褐色环或软性下垂区域。",
     causes: ["楼上浴室漏水", "空调排水管漏水", "屋顶或阳台渗漏", "通风不良和冷凝"],
@@ -2025,6 +2103,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "干燥坚实污渍的清洁与防霉重涂约 RM180–RM450/处起。更换软化或霉损板材并改用防潮石膏板，视尺寸、高度及是否同次处理渗漏源（管道、空调排水、屋顶），约 RM600–RM1,200+。我们一定先定位并切断水源——在活跃渗漏上方重刷天花板，污渍一个雨季就会回来。工艺享标准保修。"
   },
+
   "burst-pipe-emergency": {
     symptom: "水从管道、阀门或墙壁区域喷射、淹没或快速积聚。",
     causes: ["旧管道或接头腐蚀", "水压突然升高", "配件不良或粘合剂失效", "意外钻到隐藏管道"],
@@ -2049,6 +2128,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "紧急上门与明管维修约 RM180–RM400 起。需局部开墙与重抹灰的暗管爆裂约 RM500–RM800+；水在到场前流得越久，工程包含的越多（烘干、抹灰修复、楼下天花处理）。首次勘察后我们确认范围与固定价格，优先止水控水；管道工艺本身享标准保修。"
   },
+
   "low-water-pressure-kl": {
     symptom: "浴室、厨房或整个房屋水压低，导致水流微弱。",
     causes: ["管道被矿物质或铁锈堵塞", "当局供水压力低", "主阀门半开", "墙内隐藏漏水"],
@@ -2059,6 +2139,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       a: "不一定。可能由管道堵塞、供水压力低或阀门半开引起。"
     }
   },
+
   "blocked-drain-toilet": {
     symptom: "马桶堵塞，水流缓慢或完全不排水。",
     causes: ["纸巾或异物堵塞", "管道被油脂或残渣堵塞", "主排水管问题", "管道弯曲或损坏"],
@@ -2083,6 +2164,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "单个洁具排水疏通从 RM380 起。更深堵塞、拆马桶或主管疏通可达 RM700 以上。开工前我们会先确认堵塞深度和施工方式；人工享受标准保修。"
   },
+
   "water-heater-not-working": {
     symptom: "热水器不加热、漏水或完全不工作。",
     causes: ["加热元件损坏", "温控器失效", "水箱内积聚沉积物", "电气连接松动"],
@@ -2093,6 +2175,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       a: "储水式热水器通常可使用 8–12 年。即热式热水器如果保养得当，使用寿命更长。"
     }
   },
+
   "sagging-plaster-ceiling": {
     symptom: "石膏天花板板材下垂、开裂或部分脱落。",
     causes: ["楼上漏水", "石膏板因潮湿损坏", "支撑结构薄弱", "原始安装不当"],
@@ -2117,6 +2200,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "小面积干性下垂的加固和重新批灰约 RM180 起。更换受潮板材并改用金属龙骨约 RM600–RM1,500+，视面积及是否包含电工和油漆而定。我们会先检查龙骨再报价——下垂天花板按结构计价，而不是按板材数量。"
   },
+
   "ceiling-leak-after-rain": {
     symptom: "雨后天花板出现水渍。",
     causes: ["瓦片移位或损坏", "屋顶泛水板开裂", "排水沟堵塞", "平屋顶或阳台渗漏"],
@@ -2141,6 +2225,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "定位并封堵单一外部进水点约 RM250 起。阳台或平屋顶防水层失效更贵——RM1,500–RM3,500+，视面积和是否掀砖而定。我们总是先找到并止住水源，再报天花板修复价，确保水渍不再复发。"
   },
+
   "cracked-ceiling-joints": {
     symptom: "石膏天花板接缝处开裂或张开，尤其在角落和边缘。",
     causes: ["房屋结构移动", "石膏板安装不当", "潮湿导致膨胀", "房屋年久失修"],
@@ -2165,6 +2250,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "单条接缝重贴（含批灰、底漆和面漆）约 RM180 起。多条接缝或全屋顶面批灰 RM500–RM900+；若发现板材位移，龙骨加固单独计价。我们会先判断裂缝是否仍在扩展，确保修复持久。"
   },
+
   "condensation-ceiling-mold": {
     symptom: "浴室或厨房天花板因冷凝出现黑色霉菌。",
     causes: ["通风不良", "烹饪或洗澡产生高湿度", "天花板温度低于空气", "没有排气扇"],
@@ -2189,6 +2275,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "清洁和防霉重涂是较低方案（RM180 起）。若板材变软或霉已深入，更换板材会升至 RM1,000。我们会先确认是湿气还是漏水。",
   },
+
   "bathroom-leak-upper-floor": {
     symptom: "楼上浴室漏水导致楼下天花板或墙壁出现水渍。",
     causes: ["grout 或密封胶失效", "防水膜损坏", "隐藏管道漏水", "地漏堵塞"],
@@ -2213,6 +2300,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "存水弯或管道密封件更换约 RM250–RM500 起。楼板裂缝 PU 注浆的已公布价格为每个注浆点 RM380；总价按诊断确认的点位数量计算。适用于瓷砖缝渗水的局部免砸砖表面处理估价为 RM800–RM2,000；整间浴室免砸砖防水起价 RM1,000。防水膜彻底失效时，全面砸砖重做防水约 RM4,500–RM9,000，视浴室面积与瓷砖而定。我们先诊断漏水源，再按匹配方案报价；堵漏工程享标准保修，如需修复天花则另行报价。"
   },
+
   "roof-leak-rainy-season": {
     symptom: "雨季屋顶漏水加剧或出现新漏水点。",
     causes: ["瓦片损坏或移位", "屋顶泛水板和脊瓦漏水", "排水沟堵塞", "平屋顶或石棉瓦损坏"],
@@ -2237,6 +2325,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "单块瓦片或泛水板修补（含架设）约 RM250 起。重新铺设屋脊、更换部分瓦片或重做平屋顶防水层，费用升至 RM1,500–RM5,000+，视屋顶类型和攀爬难度而定。我们会先安全检查屋顶再报价，并事先说明维修方案。"
   },
+
   "wall-dampness-rising": {
     symptom: "墙壁从下方向上潮湿，通常出现在老房子或低洼地区。",
     causes: ["无防潮层 (DPC)", "墙壁附近土壤潮湿", "地下管道漏水", "房屋周围排水不良"],
@@ -2261,6 +2350,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "单面墙的诊断与治疗约 RM300–RM800 起。若需铲除含盐抹灰并以防潮屏障重新抹灰，视墙长与施工条件约 RM1,000–RM3,000+。报价前我们一定会确认水源来自土壤还是管道——管道渗漏若被新抹灰覆盖，只会原样再现。工艺享标准保修。"
   },
+
   "swimming-pool-leak-balcony": {
     symptom: "游泳池或阳台漏水导致水滴到下方单位。",
     causes: ["防水膜失效", "混凝土或瓷砖开裂", "排水沟堵塞", "阳台与墙壁接缝漏水"],
@@ -2285,6 +2375,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "小阳台免敲砖涂层或裂缝注浆约 RM850 起。大面积平台和泳池周边掀砖重做防水层，费用可达 RM12,000+。我们会先对楼板做湿度定位，让修复针对真实渗水路径，而不只是处理水渍。"
   },
+
   "loose-door-hinge": {
     symptom: "门铰链松动，门不对齐或发出吱吱声。",
     causes: ["螺丝松动或丢失", "螺丝孔损坏", "门较重或使用频繁", "铰链老化"],
@@ -2309,6 +2400,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "用加长螺丝重新固定或向滑丝的孔位打入木塞，费用约 RM90 起。整套更换铰链并重新对准较贵；重型门或较重的门需要更坚固的铰链，费用可达 RM350 以上。开工前我们会先确认方案。"
   },
+
   "tv-fell-off-wall": {
     symptom: "电视从墙上掉落，因为安装不牢固。",
     causes: ["锚栓不适合墙壁类型", "螺丝不足或太短", "石膏墙无支撑", "电视太重，支架不匹配"],
@@ -2333,6 +2425,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "混凝土、砖墙或加固石膏墙的标准重装（正确锚栓）约 RM280 起；隔墙龙骨加固的全活动或重型支架约 RM300–RM450+。我们会确认墙体类型、选配正确锚固、做承重测试并调平后交付。允许走暗线的墙体另报价线缆隐蔽。常规施工 45–90 分钟。"
   },
+
   "stuck-window-lock": {
     symptom: "窗户锁卡住，难以打开或关闭。",
     causes: ["污垢和灰尘堆积", "油干涸或生锈", "机械部件损坏", "窗户弯曲或不对齐"],
@@ -2357,6 +2450,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "清洁、润滑和重新对准约 RM80 起。更换把手或锁扣（含配件）通常 RM150–RM300，视窗型而定；轨道弯曲或平开窗五金更贵。我们会先确认配件货源再报价。"
   },
+
   "ikea-furniture-assembly-help": {
     symptom: "IKEA 家具难以组装或组装后不稳定。",
     causes: ["说明书不清晰", "零件损坏或丢失", "缺乏工具或经验", "组装空间狭小"],
@@ -2381,6 +2475,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "组装按大小和复杂程度计价：小书架或书桌约 RM100 起，三门衣柜通常 RM200–RM400，大型或多件家具加上墙固定为 RM400–RM600+。拆装、搬运或修正装错的家具需另计时间。凭照片和物品清单即可报价。"
   },
+
   "rccb-tripping-kl": {
     symptom: "RCCB（漏电保护器）无明显原因频繁跳闸。",
     causes: ["电流泄漏到地", "设备损坏或老化", "电线损坏或接触不良", "电路过载"],
@@ -2405,6 +2500,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "上门诊断含逐回路隔离测试，约 RM180–RM350 起，通常 30–60 分钟。更换单只故障 RCCB 约 RM250–RM450（含件）；重接故障线路或更换漏电电器价格上浮，整体配电箱升级与负荷重新分配约 RM600–RM850+。全部由 ST 注册电工施工，维修享标准工艺保修。"
   },
+
   "flickering-lights-kl": {
     symptom: "灯光闪烁或突然变暗。",
     causes: ["电线连接松动", "灯泡或 LED 损坏", "电压不稳定", "电路过载"],
@@ -2415,6 +2511,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       a: "可能。灯光闪烁可能由连接松动、灯泡损坏或电压问题引起。"
     }
   },
+
   "water-heater-not-heating": {
     symptom: "热水器即使开关已打开也不加热水。",
     causes: ["加热元件损坏", "温控器失效", "无电源供应", "水箱内沉积物过厚"],
@@ -2439,6 +2536,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "更换加热管是较低方案（RM150 起）。温控器故障或整机更换会升至 RM680。开工前我们会报零件和人工费，并先断水断电。",
   },
+
   "ceiling-fan-wobbling": {
     symptom: "吊扇旋转时振动或摇晃。",
     causes: ["扇叶不平衡", "安装螺丝松动", "电机损坏", "安装不平"],
@@ -2463,6 +2561,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "扇叶配平和拧紧支架是较低方案（RM90 起）。电机磨损或缺少加固吊钩费用更高，可达 RM380 或更换整机。我们会现场确认。",
   },
+
   "hollow-tiles-floor": {
     symptom: "敲击地板瓷砖时发出空响，表示粘贴不牢固。",
     causes: ["瓷砖安装不当", "地板不平", "砂浆不足", "大尺寸瓷砖无支撑"],
@@ -2473,6 +2572,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       a: "可以。我们可以只更换松动的瓷砖，并在该区域找平地板。"
     }
   },
+
   "spc-flooring-peeling-edges": {
     symptom: "SPC 地板边缘剥落或翘起。",
     causes: ["安装不当", "湿度过高", "热膨胀", "地板质量低"],
@@ -2497,6 +2597,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "重新铺设几块地板是较低方案（RM120 起）。若基层需烘干、找平或加防潮层，费用会升至约 RM950。我们会先检查基层，确保修复持久。",
   },
+
   "clogged-gutter-leaking": {
     symptom: "屋顶排水沟堵塞导致水溢出并渗入墙壁。",
     causes: ["树叶和污垢堆积", "排水沟弯曲或损坏", "无排水沟盖", "暴雨超过排水能力"],
@@ -2521,6 +2622,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "清理和轻微校正天沟是较低方案（RM280 起）。更换下垂段、维修檐板或加装防叶网会升至 RM1,200。我们会先做屋顶高度检查再报价。",
   },
+
   "kitchen-cabinet-door-misaligned": {
     symptom: "厨房橱柜门不对齐，难以关闭或自行打开。",
     causes: ["铰链松动或损坏", "橱柜不平", "门扇弯曲", "螺丝松动"],
@@ -2545,6 +2647,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "铰链调整和更换阻尼器是较便宜的方案（RM90 起）。加固移位的柜体或更换多个铰链费用更高。我们会检查后确认是调整问题还是柜体移位。",
   },
+
   "flickering-downlights": {
     symptom: "筒灯闪烁或亮度不稳定。",
     causes: ["LED 驱动器损坏", "连接松动", "灯泡或 LED 不兼容", "电压不稳定"],
@@ -2555,6 +2658,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       a: "可以。在大多数情况下，我们只需更换损坏的驱动器或 LED。"
     }
   },
+
   "plaster-ceiling-cracking-joints": {
     symptom: "石膏天花板接缝处沿接缝线开裂。",
     causes: ["结构移动", "石膏板安装不当", "潮湿导致膨胀", "房屋年久失修"],
@@ -2565,6 +2669,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       a: "如果只是外观问题，通常不严重。但如果裂缝较宽或反复出现，可能表示结构移动。"
     }
   },
+
   "peeling-skim-coat": {
     symptom: "批灰层剥落或开裂。",
     causes: ["批灰前表面未清洁", "湿度过高", "批灰混合比例不当", "涂层太厚"],
@@ -2589,6 +2694,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "铲除并重新批灰小面积是较低方案（RM120 起）。整墙重新批灰和重新装饰费用更高。我们会先确认失效面积和基层情况再报价。",
   },
+
   "epoxy-floor-yellowing": {
     symptom: "环氧地坪变黄或褪色。",
     causes: ["紫外线暴露", "使用强力化学清洁剂", "环氧质量低", "地坪老化"],
@@ -2613,6 +2719,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "小面积重新罩耐紫外线 PU 面漆通常处于 RM280–RM1,800 区间的下半段；大面积整体打磨重涂费用更高。我们会先确认树脂类型和面积再报价。",
   },
+
   "wardrobe-door-not-closing": {
     symptom: "衣柜门无法正确关闭或自行打开。",
     causes: ["铰链不对齐", "门扇弯曲", "磁铁或插销损坏", "衣柜不平"],
@@ -2637,6 +2744,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "铰链调整和对位是较便宜的方案（RM120 起）。实木门变形或框架重新调平费用更高。我们会检查后确认是调整问题还是柜体已移动。",
   },
+
   "door-scraping-floor": {
     symptom: "门在开关时刮到地板。",
     causes: ["铰链松动或损坏", "地板不平", "门扇弯曲", "铰链不合适"],
@@ -2661,6 +2769,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "刨门和调整铰链是较便宜的方案（约 RM80 起）。较重的门、门框校正或较重门扇维修费用更高。我们会检查后确认是刨门还是仅调整铰链与锁扣板。",
   },
+
   "sliding-window-stuck": {
     symptom: "推拉窗卡住或难以移动。",
     causes: ["轨道脏污或损坏", "滑轮损坏", "窗户不对齐", "轨道内有碎屑卡住"],
@@ -2685,6 +2794,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "多数上门是简单的滑轮或轨道维修（RM90–RM420），但若窗框已变形，或需拆下玻璃才能更换滑轮，价格会上调。我们会在查看窗户和滑轮型号后确认具体价格。",
   },
+
   "shower-screen-leaking": {
     symptom: "淋浴屏风底部或侧面漏水。",
     causes: ["密封胶失效", "玻璃开裂或弯曲", "轨道不平", "地漏堵塞"],
@@ -2709,6 +2819,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "更换底部挡水条和重新打硅胶是常见维修，位于 RM180–RM750 区间的低端。若托盘坡度不对，可能需要重新调平淋浴屏或加装门槛条，费用会增加。我们会在测量后确认。",
   },
+
   "cctv-not-recording": {
     symptom: "CCTV 摄像头不录像或录像未保存。",
     causes: ["SD 卡已满或损坏", "互联网连接弱", "软件需要更新", "摄像头损坏"],
@@ -2733,6 +2844,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "费用取决于故障、设备型号、零件与现场条件。更换前会先检查并提供书面报价。录像恢复无法保证，如可进行须另行报价。",
   },
+
   "autogate-not-closing": {
     symptom: "自动门无法关闭或自行打开。",
     causes: ["传感器损坏", "电机无力", "电线连接松动", "轨道内有污垢"],
@@ -2757,6 +2869,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "限位开关或传感器维修是较低方案（RM250 起）。电容或控制板故障会升至 RM1,200。我们现场诊断，并在更换前确认零件价格。",
   },
+
   "rusting-window-grille": {
     symptom: "窗户铁栅生锈且油漆剥落。",
     causes: ["暴露在雨水和潮湿中", "原厂油漆不耐候", "铁内部生锈", "未进行防锈处理"],
@@ -2782,6 +2895,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     costDetail: "局部打磨、涂防锈剂并重刷一扇窗铁栅约 RM150 起。整屋铁栅喷砂、重新打底和刷漆则升至 RM680 以上；粉末喷涂或更换锈蚀严重的部分更贵。我们会先检查锈蚀深度再报价。"
   },
   // ── Extra problem pages (from problem-data-extra.ts) ──────────────────
+
   "yellowing-white-walls": {
     symptom: "白色墙面在 12–36 个月后变为奶油色、黄色或脏污，即使未触碰。",
     causes: ["使用紫外线稳定性差的廉价乳胶漆", "香烟烟雾或厨房油烟沉积", "西向墙面阳光照射", "底漆发黄渗透面漆"],
@@ -2806,6 +2920,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "单房（清洁、封固、两遍优质白漆）约 RM650–RM900，视墙面积与高度。整屋重刷恢复白色，标准三房约 RM2,000–RM3,500+；需要换底涂或墙面深度清洁时价格上浮。我们按原因（UV、油烟、底涂渗色）匹配漆料体系而不只是颜色，工程享标准保修。"
   },
+
   "paint-cracking-hairline-walls": {
     symptom: "漆面出现细密的蛛网状裂缝，通常在窗框、门框或天花板与墙壁交接处。",
     causes: ["建筑正常沉降（前 2–5 年最严重）", "腻子层涂太厚或太快", "温度和湿度变化", "底层灰浆收缩"],
@@ -2830,6 +2945,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "单条外观裂缝（填补、贴带、批平、重刷）约 RM150–RM300 起。整房处理——所有发丝缝填缝贴带、批平、底漆、重刷——约 RM500–RM1,200，视墙面积与漆料档次。多房及全屋裂缝处理按每间折扣计价。裂缝宽、斜向或进展时，我们建议先做结构工程师评估再填补；工艺享标准保修。"
   },
+
   "leaking-bathroom": {
     symptom: "楼上浴室下方地板潮湿或渗水，或浴室旁墙面出现棕色水渍和漆面起泡。",
     causes: ["浴室地面防水膜开裂", "淋浴屏风或浴缸周围硅胶老化", "墙内暗管漏水", "瓷砖缝隙破损导致水渗入楼板"],
@@ -2854,6 +2970,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "淋浴房或浴缸重新打胶 RM180–RM350。楼板下方免砸砖 PU 注浆的已公布价格为每个注浆点 RM380；总价按诊断确认的点位数量计算。防水膜彻底失效时，标准浴室全面砸砖并更换防水膜约 RM4,500–RM9,000。我们先诊断水源——管道做压力测试、楼板做敲击检测——再按实际失效方式报价。雪隆活跃渗漏当天派工，工艺享标准保修。"
   },
+
   "low-water-pressure": {
     symptom: "花洒出水弱、水龙头流水细、热水器因进水压力不足难以启动。",
     causes: ["热水器或花洒入口滤网堵塞", "镀锌管内部锈蚀缩小流通直径", "增压泵或压力罐故障", "供水主管问题（罕见但可能）"],
@@ -2878,6 +2995,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "含总表与洁具逐点流量测试的诊断约 RM150–RM200 起。滤网与阀门处理最便宜。锈蚀管段更换为 PPR/PEX 按长度与施工条件报价；增压泵供货安装约 RM900–RM2,200，视泵档次。我们先找到收窄点，再按能恢复水压的最小方案报价——不会把 50 令吉的滤网卖成泵。工艺享标准保修。"
   },
+
   "clogged-drain": {
     symptom: "排水缓慢、水槽或淋浴盆积水、使用多个水龙头时水倒灌。",
     causes: ["厨房油脂在 P 形弯管和水平管道中积聚", "浴室排水口毛发堆积", "异物（湿巾、卫生用品）进入马桶管道", "管道破损或下沉导致杂物积聚"],
@@ -2902,6 +3020,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "单个洁具机械疏通约 RM380–RM500。厨房管线重度油脂结垢时，全线高压水射流约 RM380–RM700。堵塞反复出现时加内窥镜检查，看清真实阻塞物再准确报价。我们先机械疏通——强碱化学剂会损伤老 PVC 接头并让后续作业不安全——工艺享标准保修。"
   },
+
   "toilet-not-flushing": {
     symptom: "马桶冲水无力、一次冲不干净、或冲水后持续流水。",
     causes: ["挡板阀或冲水机构磨损", "马桶边缘喷水孔堵塞", "S 形弯管或排污管部分堵塞", "进水阀（浮球组件）故障"],
@@ -2926,6 +3045,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "更换翻板阀或进水阀（含件）RM150–RM350。虹吸孔除垢与水箱保养同价段。问题在 S 弯或排污管时，疏通或换弯另加费用。整套换新（拆旧、双冲座便器供货安装、清运）视座便器档次 RM550–RM1,800。我们先定位故障件，再按能真正解决问题的最小方案报价，工艺享标准保修。"
   },
+
   "sagging-ceiling": {
     symptom: "天花板面板看起来下垂、波浪形或按压时感觉柔软。",
     causes: ["长期漏水从上方渗入", "湿气削弱石膏板", "木框架腐烂或损坏", "安装不正确（龙骨间距过大）"],
@@ -2936,6 +3056,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       a: "非常潮湿和沉重的天花板可能塌落。如果面板感觉柔软或水在滴落，请立即联系工人。"
     }
   },
+
   "ceiling-cornice-crack": {
     symptom: "天花板和墙壁之间、沿着装饰线或 L 型槽出现裂缝。",
     causes: ["建筑沉降导致接缝移动", "接缝腻子干燥收缩", "装饰线安装不当", "季节性温湿度变化"],
@@ -2960,6 +3081,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "每间房石膏线裂缝修复（剔空、柔性填补、必要处网格、批平、底漆、同色重涂）卧室约 RM200–RM380，客厅或长顶线约 RM450–RM900。多间房按每间折扣计价。若石膏线本体脱开或水损，先修换该段石膏线，现场勘察后报价。所有工艺以同色漆膜收尾，享标准保修。"
   },
+
   "balcony-leak-condo": {
     symptom: "水从阳台滴到楼下单元，或室内阳台附近的墙面出现水渍。",
     causes: ["阳台防水膜失效", "阳台水泥砂浆开裂", "阳台推拉门门槛处漏水", "阳台排水口堵塞"],
@@ -2984,6 +3106,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "从楼下对楼板做 PU 注浆需先取得楼下业主同意，不砸楼上瓷砖；已公布价格为每个注浆点 RM380，总价按漏水裂缝所需点位数确定。失效区域局部重做防水约 RM2,500–RM4,500。标准公寓阳台全面砸砖、重做防水膜并重铺瓷砖通常 RM1,200–RM4,000；较大的露台或施工通道、基层处理复杂时可达 RM4,500–RM6,500+，通常需 3–5 个工作日。我们先做蓄水试验让方案匹配真实渗漏路径，防水享标准书面保修。"
   },
+
   "concrete-slab-crack-leak": {
     symptom: "混凝土楼板裂缝导致雨水或使用水渗入楼下。",
     causes: ["结构移动导致混凝土开裂", "楼板上方防水层已过期", "防水膜不足", "楼板上方负载过重"],
@@ -3008,6 +3131,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "楼板裂缝 PU 注浆的已公布价格为每个注浆点 RM380。总价按沿已定位裂缝所需的注浆点数量及施工通道确定；上方表面另做防水膜须单独确认范围和报价。施工从楼下进行，无需上屋顶，通常需 2–4 小时，书面保修最长 5 年。报价前先追踪滴水路径并确认注浆点。"
   },
+
   "curtain-track-falling": {
     symptom: "窗帘轨道从天花板或墙壁松动、支架脱落、或窗帘掉落。",
     causes: ["螺丝从干墙中被拉出", "支架仅安装在石膏板上未使用锚栓", "窗帘重量超过支架承重", "天花板灰泥脆弱或受损"],
@@ -3032,6 +3156,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "单窗标准轨道重装——补拉脱孔洞、找龙骨或新打重型锚点、正确锚固后重新挂装——RM120–RM250。混凝土天花与需修补底漆的破损石膏板约 RM250–RM380+/窗。窗帘确实很重（遮光、衬里或多幅长轨道）时，同价加中间墙托。每个安装交付前做承重测试，享标准保修。"
   },
+
   "door-hinge-sagging": {
     symptom: "门下垂、刮地板、铰链明显松动或生锈。",
     causes: ["铰链螺丝因使用松动", "木门因湿气膨胀", "安装后铰链不对齐", "门框移位"],
@@ -3042,6 +3167,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       a: "拧紧螺丝和润滑铰链可以自己做。框架调整或加垫片最好请杂工。"
     }
   },
+
   "old-condo-full-refurbishment": {
     symptom: "老旧公寓（15 年以上）需要全面翻新——地板、墙壁、管道、电线和家具全部老化。",
     causes: ["原始材料已达到使用寿命", "旧设计不适合当前生活方式", "老旧管道和电线不安全", "瓷砖、油漆和家具严重损坏"],
@@ -3066,6 +3192,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "雪隆地区三房公寓整体翻新约 RM22,000–RM180,000+，视单元面积、材料档次与范围。工期通常 6–10 周：拆除加防水、铺砖加水电、橱柜加木作、最后油漆与交付。勘察后我们出具逐项报价，每行单独定价，你决定哪些行执行。JMB 押金、许可、施工时段、电梯保护与垃圾清运为标准服务，各阶段享标准保修。"
   },
+
   "power-tripping-frequently": {
     symptom: "电力频繁跳闸，使用某些设备时 MCCB/RCCB 总是跳闸。",
     causes: ["电路过载（一个电路上设备太多）", "漏电（接地泄漏）", "老旧或松动的电线", "损坏设备导致短路"],
@@ -3090,6 +3217,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "逐回路诊断约 RM180–RM350 起。更换失效断路器或 RCD 处于价格中段；整体配电箱升级——新断路器、RCD、规范标注、负荷重新分配——典型住宅 RM850–RM1,800，ST 注册电工一天内完成、无需全屋重布线。若故障在特定电器，修好或换掉后跳闸即止。工艺享标准保修。"
   },
+
   "water-heater-cold": {
     symptom: "热水器不加热——等了几分钟水仍然是冷的。",
     causes: ["加热元件损坏或烧毁", "恒温器故障或未校准", "热水器 MCB 跳闸", "电线松动或烧焦"],
@@ -3100,6 +3228,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       a: "普通储水式热水器在马来西亚可用 5–8 年。即热式热水器定期维护可用 8–12 年。"
     }
   },
+
   "loose-hollow-tiles": {
     symptom: "地砖敲击时发出空心声、松动或边缘开始翘起。",
     causes: ["安装时瓷砖胶粘合不良", "瓷砖下方湿气削弱粘合剂", "基层不平导致空隙", "重压或撞击瓷砖"],
@@ -3124,6 +3253,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "单块松砖重铺（正确薄贴+同色美缝）RM150–RM280。多块片区按数量计价，通常 RM350 起。若敲击显示整片空鼓，工程转为按平方米重新找平重铺，适用 RM2,000–RM2,800+ 区间。报价前我们先把空鼓区画全，让价格覆盖真实范围；重铺工艺享标准保修。"
   },
+
   "cracked-tile-grout": {
     symptom: "瓷砖之间的勾缝开裂、粉碎或消失，留下开放缝隙。",
     causes: ["建筑结构移动或沉降", "劣质勾缝剂或施工不良", "湿气和潮气削弱勾缝", "用强化学清洁剂清洗"],
@@ -3148,6 +3278,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "标准浴室（淋浴区、地面、湿区墙面）重做美缝约 RM650–1,400，含旧缝清除、清洁、环氧美缝与密封。厨房与干区房间更低，约 RM250–RM500 起，大面积地面按平方米报价。环氧美缝前期比水泥基贵，但寿命 15 年以上对 5–8 年，湿区里通常一个重做周期就回本。所有工艺均以疏水密封剂收尾，享标准保修。"
   },
+
   "plaster-ceiling-hairline-crack": {
     symptom: "石膏天花板表面出现细裂缝，通常在灯具周围或天花板中央。",
     causes: ["建筑正常沉降（前 2–5 年）", "接缝腻子不足或干燥", "接缝带安装不当", "热胀冷缩和湿度变化"],
@@ -3158,6 +3289,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       a: "石膏细裂缝通常是美容性的，不危险。这是建筑移动的自然结果。宽裂缝（5毫米以上）需要检查。"
     }
   },
+
   "uneven-wall-surface-skim": {
     symptom: "墙面看起来不平、光线照射时表面不均匀、或摸起来不光滑。",
     causes: ["原始灰泥不平", "旧腻子层已退化或损坏", "补丁修补混合不好", "灰泥层不均匀收缩"],
@@ -3182,6 +3314,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "批腻子按平方英尺计价——约 RM5–RM12，视墙面状况、施工条件及是否需要第二遍而定。一间主卧通常 RM400–RM1,200。局部修补更便宜但会留下可见色差；全墙批灰才能呈现平整的哑光质感。"
   },
+
   "vinyl-flooring-lifting-edges": {
     symptom: "乙烯基地板边缘翘起、卷曲或不再粘附地面。",
     causes: ["湿气或热量导致粘合剂失效", "安装前基层不平", "混凝土楼板上返湿气", "安装时未留足够伸缩缝"],
@@ -3206,6 +3339,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "局部维修——掀起、烘干并重新锁合几块地板——约 RM250 起，通常 2–4 小时完成。沿整面墙的大面积边缘翘起、或因泡水必须更换地板，视地板数量及基层是否需要烘干或修补，约 RM800 至 RM1,800+。开工前我们会先确认原因（热胀或渗水），重新锁合工艺享标准保修。"
   },
+
   "cracked-roof-tiles": {
     symptom: "屋顶瓦片开裂、破碎或缺失，导致雨水渗入天花板或墙壁。",
     causes: ["屋顶材料已达使用寿命", "物体撞击（树枝、石头）", "屋顶结构移动", "增加负载（安装太阳能板等）"],
@@ -3230,6 +3364,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "完整屋面勘察（无人机+地面+书面报告）约 RM250–RM450。局部维修——更换少量开裂或位移瓦（同色匹配）并密封细裂——约 RM380–RM900 起。用新聚合物砂浆重新坐脊瓦、更换短段屋脊约 RM900–RM1,800。只有 30% 以上瓦片或防水垫层受损时才建议整体翻瓦。瓦材供应与配色开工前确认，维修享标准保修。"
   },
+
   "cabinet-door-sagging": {
     symptom: "柜门下垂、不对齐或铰链松动导致门无法紧密关闭。",
     causes: ["正常使用导致铰链螺丝松动", "柜门太重超出原始铰链承重", "湿气导致门膨胀", "原始安装不正确"],
@@ -3254,6 +3389,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "单门校准与合页紧固约 RM150 起。换装缓冲合页约 RM30–RM60/门（含工），整排 8–10 门全换约 RM350–RM620。若柜体安装点已滑丝或发软，需补洞重钻或换长螺丝，现场勘察后报价。所有工艺交付前整排门做对齐测试，享标准保修。"
   },
+
   "wardrobe-door-jamming": {
     symptom: "衣柜门卡住、移动困难或脱轨。",
     causes: ["轨道脏或生锈", "尼龙轮磨损或破裂", "门因湿气膨胀", "衣柜框架不直"],
@@ -3278,6 +3414,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "轨道清洁和重新调整约 RM180 起。更换滑轮每扇门 RM250–RM450；平开门换铰链重挂费用相近。如果板材已膨胀或开裂，更换可能比维修更划算——我们先检查门的状态再报价。"
   },
+
   "downlight-flickering": {
     symptom: "筒灯闪烁、反复亮灭或亮度不足。",
     causes: ["LED 驱动器损坏或不兼容", "接线端子松动", "调光器与 LED 灯不兼容", "LED 灯接近使用寿命"],
@@ -3302,6 +3439,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "更换损坏的驱动器或灯具约 RM80–RM320/盏，视品牌和面板类型而定。全屋防浪涌或重接天花板接线会增加总价；每次报价均含 ST 注册电工人工。我们尽量匹配现有灯具款式。"
   },
+
   "shower-screen-water-leak": {
     symptom: "水从淋浴屏风底部或侧面泄漏，弄湿浴室地板。",
     causes: ["屏风边缘硅胶失效", "玻璃破裂或弯曲", "轨道不平", "地漏堵塞"],
@@ -3312,6 +3450,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       a: "可以。大多数情况下只需更换硅胶并调整轨道。只有玻璃损坏才需要全部更换。"
     }
   },
+
   "cctv-not-recording-storage-full": {
     symptom: "CCTV 摄像头无实时画面、卡在静态图像、或 DVR/NVR 无法回放录像。",
     causes: ["硬盘已满或故障", "DVR/NVR 电源故障", "网线断开", "IP 摄像头固件问题"],
@@ -3336,6 +3475,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "费用取决于故障、设备型号、零件与现场条件。更换前会先检查并提供书面报价。录像恢复无法保证，如可进行须另行报价。"
   },
+
   "autogate-remote-not-working": {
     symptom: "自动门遥控器不再开门、或只能在非常短的距离内间歇性工作。",
     causes: ["遥控器电池弱", "接收天线腐蚀", "电机重置后遥控码不匹配", "电机控制板故障"],
@@ -3360,6 +3500,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "电池与基础配对检测含在上门费内；标准遥控含编程 RM120–RM250，滚动码遥控 RM250–RM380。接收天线清洁或更换处于价格中段，整块控制板更换约 RM550+。如需 Wi-Fi 手机门控，安装费 RM350–RM650。所有维修离场前都会完整测试——开、关、自动反转——确认无误。"
   },
+
   "loose-metal-gate-hinges": {
     symptom: "金属门下垂、拖地、或铰链明显松动或腐蚀。",
     causes: ["原始铰链焊接失效", "锈蚀腐蚀铰链销", "门重量超出原始规格", "混凝土柱移动"],
@@ -3384,6 +3525,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "单侧合页重焊（打磨、更换重型合页、底漆加两遍面漆）约 RM250–RM450/侧起。双侧加宽门或超重门的跨中加固约 RM800–RM1,200+。若混凝土立柱本身已位移，需另行勘察报价加固。多数合页维修用便携焊机现场 2–4 小时完成，焊缝工艺享 12–24 个月防锈保修。"
   },
+
   "stuck-sliding-window": {
     symptom: "铝制推拉窗无法滑动、需要过大力量、或移动时脱轨。",
     causes: ["轨道内有灰尘和污垢", "滚轮磨损或破裂", "沿海湿气导致框架腐蚀", "玻璃重量使框架变形"],
@@ -3394,201 +3536,202 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
       a: "轨道清洁和润滑可以自己操作。更换滚轮通常需要抬起窗扇——最好请专业人士。"
     }
   },
+
   "aircon-not-cold": {
-    symptom: "空调在运行，但吹出的是暖风或只有微弱凉风，房间始终达不到设定温度。",
-    causes: ["雪种不足或泄漏", "蒸发器被灰尘堵塞", "滤网太脏阻挡气流", "压缩机或温度传感器故障"],
-    solutions: ["清洁滤网和蒸发器", "检漏并按正确 PSI 补充雪种", "更换故障的温度传感器或热敏电阻", "压缩机损坏则维修或更换"],
+    symptom: "空调出现异常时，需要检查后才能确定原因。",
+    causes: ["可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。"],
+    solutions: ["检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。"],
     whenToCall: ["机器开一整天都不凉", "刚加过雪种却还是吹暖风", "管道有嘶嘶声或结霜"],
     localFaq: {
       q: "为什么空调设了冷气还是吹热风？",
-      a: "通常是雪种不足、蒸发器脏或压缩机开始失效——一次上门保养就能诊断。"
+      a: "仅凭症状无法确认原因或损坏部件。提出任何工作建议前都需要检查；请索取诊断、获批费率及书面范围。"
     },
-    overview: "空调整天空转却吹不凉房间，原因只有四种，且检查顺序固定——便宜的先，也最常见的先。第一：滤网与线圈。炎热多尘的气候里，疏于保养的机器几周内就积满棉絮霉菌，风道缺氧，机器越干越累。第二：冷媒。慢漏把冷媒量降下去，系统再也抽不出房间的热量——不查漏只加氟，只是买几周时间。第三：温度传感器读错，把房间读得比实际冷，直接关掉压缩机。第四：压缩机本身，最贵的一端，多年高负荷或电压事故后失效。现场诊断 30–60 分钟，故障模式（吹热风、无风、铜管结霜）能告诉技师很多。",
+    overview: "此症状可能有多种原因，不能单独证明某个部件损坏。提出诊断或维修建议前需要检查。请技术人员说明检查结果和处理选项，并在施工前以书面确认范围和费用。",
     diyChecks: [
-      "洗滤网后运行一天——明显变凉说明风道是主因",
-      "摸室外机两根铜管：制冷模式下都应偏温；一冷一温还带霜指向冷媒不足",
-      "对比设定与室温：35 度的房间设 16 度，机器永远赢不了——那不是故障",
-      "记录铜管结霜或嘶嘶声——都指向冷媒侧，应在下个旺季前检查",
+      "记录症状出现的时间、运行情况以及任何代码或声音，供技术人员参考。",
+      "如能安全操作，请按制造商指引检查设置并清洁滤网。",
+      "不要拆开设备或电气部件。若断路器跳闸或闻到焦味，请停止使用并寻求专业协助。",
+      "结冰、噪音或滴水等现象只能作为检查线索，并非诊断结论。",
     ],
     prevention: [
-      "高负荷使用下每 2–4 周洗滤网——这是你买过最便宜的制冷",
-      "每 3–6 个月保养，保持线圈干净、冷媒量受检",
-      "加氟后留好单据与 PSI 读数——一季内复暖说明漏点没找到",
-      "空调配独立回路；电压浪涌是压缩机头号杀手",
+      "遵循设备制造商针对该型号的维护指引。",
+      "保持进风口和出风口通畅。",
+      "保存维修、诊断、冷媒用量及相关读数记录。",
+      "施工前请以书面确认建议、工作范围与所有费用。",
     ],
-    costDetail: "基础保养 RM129 起，解决线圈与滤网导致的暖风案例。检漏加氟按 RM2.50/PSI 起，且先修好漏点。温度传感器故障是价格中段的小配件；压缩机维修或更换 RM1,040 起，且必须在便宜的阶段都做完后才报价。现场 30–60 分钟诊断并逐项说明，工艺享标准保修。"
+    costDetail: "仅凭症状无法确认原因。检查后，技术人员会说明诊断、获批空调价格表中的适用费率、所需零件及工作范围。施工前请以书面确认所有费用与范围。"
   },
   "aircon-water-leaking": {
-    symptom: "室内机滴水或水沿墙流下，通常是排水管堵塞或机器倾斜所致。",
-    causes: ["排水管堵塞或脏污", "滤网堵塞导致结冰融化", "排水泵故障（卡式机）", "机器倾斜或安装不当"],
-    solutions: ["疏通冲洗排水管", "清洁滤网和蒸发器以停止结冰", "更换故障排水泵", "重新调平室内机并检查安装"],
+    symptom: "空调出现异常时，需要检查后才能确定原因。",
+    causes: ["可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。"],
+    solutions: ["检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。"],
     whenToCall: ["水滴到家具或地板上", "机器下方墙面出现水渍", "刚保养完仍漏水"],
-    overview: "室内机滴水，是空调在告诉你排水系统失效了——马来西亚机器的原因按固定顺序叠加。第一也最常见：排水管堵了。霉菌与灰尘在细排水管里结膜堵死，接水盘满溢，水就找最省力的路径——通常是越过机身边缘，落到墙面或地毯上。第二：滤网或线圈脏到让线圈缺氧结霜，冰融化后漫出。第三更少见：天花机排水泵损坏，或安装时装歪了机身、水盘朝墙倾斜。每个原因修法不同，所以诊断——查排水、查滤网、查线圈、查水平——必须先行。",
+    overview: "此症状可能有多种原因，不能单独证明某个部件损坏。提出诊断或维修建议前需要检查。请技术人员说明检查结果和处理选项，并在施工前以书面确认范围和费用。",
     diyChecks: [
-      "追水滴：从机器排水口一侧流成线，指向排水问题；从底边渗出，指向水盘溢水",
-      "抽滤网：堵了就洗——缺氧的线圈会结霜，融水就会漫出",
-      "查室外端排水管：提起吹通——不通就是堵了",
-      "看机身水平：朝墙倾斜的机器永远会朝墙那一侧漏",
+      "记录症状出现的时间、运行情况以及任何代码或声音，供技术人员参考。",
+      "如能安全操作，请按制造商指引检查设置并清洁滤网。",
+      "不要拆开设备或电气部件。若断路器跳闸或闻到焦味，请停止使用并寻求专业协助。",
+      "结冰、噪音或滴水等现象只能作为检查线索，并非诊断结论。",
     ],
     prevention: [
-      "高负荷使用下每 2–4 周洗滤网——同时保护风道与排水",
-      "每 3–6 个月保养一次，每次都查排水管",
-      "化学清洗后运行 10 分钟，确认排水顺畅",
-      "机器移位或重装后复查水平——几毫米的歪就是永久漏点",
+      "遵循设备制造商针对该型号的维护指引。",
+      "保持进风口和出风口通畅。",
+      "保存维修、诊断、冷媒用量及相关读数记录。",
+      "施工前请以书面确认建议、工作范围与所有费用。",
     ],
-    costDetail: "含疏通排水的保养 RM129 起，解决大多数滴水案例。连带清洗线圈与接水盘的化学清洗 RM156 起。排水泵损坏（天花机）或重新调水平在清洁阶段后报价，约 RM455 档。我们离场前确认水真正排到室外，工艺享标准保修。"
+    costDetail: "仅凭症状无法确认原因。检查后，技术人员会说明诊断、获批空调价格表中的适用费率、所需零件及工作范围。施工前请以书面确认所有费用与范围。"
   },
   "aircon-making-noise": {
-    symptom: "室内机或室外机在运行时发出咔嗒、嗡嗡、嘶嘶或摩擦声。",
-    causes: ["面板、螺丝或支架松动", "风轮上有异物或结冰", "风扇电机轴承磨损", "压缩机或接触器故障"],
-    solutions: ["拧紧松动的面板和支架", "清理风扇和蒸发器上的异物", "更换磨损的风扇电机", "更换故障的接触器或压缩机"],
+    symptom: "空调出现异常时，需要检查后才能确定原因。",
+    causes: ["可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。"],
+    solutions: ["检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。"],
     whenToCall: ["噪音越来越大", "出现摩擦或金属声", "室外机震动过大"],
     localFaq: {
       q: "噪音会损坏机器吗？",
-      a: "会——摩擦的电机或故障的压缩机拖延不修会越来越严重，维修也更贵。"
+      a: "仅凭症状无法确认原因或损坏部件。提出任何工作建议前都需要检查；请索取诊断、获批费率及书面范围。"
     },
-    overview: "空调的噪音就是机器在自述故障——而且新噪音出现后的头几个月等于免费诊断。 咔嗒异响几乎总是松动：面板、螺丝、支架，或异物卡进风轮。嗡嗡声指向电气侧——接触器粘连、电容带病工作、或电机绕组开始损坏。 金属磨擦声必须认真对待：那是风机电机轴承磨损，或压缩机内部金属摩擦，两者拖得越久越坏、越贵。规律（何时开始、哪台机器、是否随风速变化）多数情况下能直接把范围缩到一个配件。",
+    overview: "此症状可能有多种原因，不能单独证明某个部件损坏。提出诊断或维修建议前需要检查。请技术人员说明检查结果和处理选项，并在施工前以书面确认范围和费用。",
     diyChecks: [
-      "调高再调低风速：随风速变化的噪音是机械问题（风轮、风扇、线圈）；恒定噪音是电气问题",
-      "关机后检查室内机面板有无松动，轻敲面板——能复现的响声就是松动的面板或螺丝",
-      "看室外机：有无明显晃动、扇叶缺损、或杂物缠绕风扇",
-      "记录噪音何时出现——风暴后（部件松了）、保养后（东西没装好）、或逐渐变大（部件磨损）",
+      "记录症状出现的时间、运行情况以及任何代码或声音，供技术人员参考。",
+      "如能安全操作，请按制造商指引检查设置并清洁滤网。",
+      "不要拆开设备或电气部件。若断路器跳闸或闻到焦味，请停止使用并寻求专业协助。",
+      "结冰、噪音或滴水等现象只能作为检查线索，并非诊断结论。",
     ],
     prevention: [
-      "高负荷使用下每 3–6 个月保养一次——干净的风轮和线圈不会响",
-      "室外机风扇区保持无落叶、塑料、藤蔓",
-      "不要在室外机上堆箱子或靠放物品——振动会松脱支架",
-      "每次保养后运行 10 分钟听一听——早抓新噪音是免费的",
+      "遵循设备制造商针对该型号的维护指引。",
+      "保持进风口和出风口通畅。",
+      "保存维修、诊断、冷媒用量及相关读数记录。",
+      "施工前请以书面确认建议、工作范围与所有费用。",
     ],
-    costDetail: "紧固松动的面板支架、清理风轮杂物与基础保养，多数异响案例 RM195 起。风机电机更换 RM390 起；接触器或压缩机故障需检测后报价——压缩机端在 RM1,000 以上。我们通过听诊加各档风速运行定位声源，先说明配件与价格再施工，维修享标准保修。"
+    costDetail: "仅凭症状无法确认原因。检查后，技术人员会说明诊断、获批空调价格表中的适用费率、所需零件及工作范围。施工前请以书面确认所有费用与范围。"
   },
   "aircon-bad-smell": {
-    symptom: "空调向房间吹出霉味、发酸味，尤其在刚开机时最明显。",
-    causes: ["蒸发器上滋生霉菌和细菌", "接水盘积水", "风轮脏污", "滤网内积灰"],
-    solutions: ["清洗并消毒蒸发器和风轮", "冲洗接水盘和排水管", "做抗菌处理", "化学清洗或大修进行深度清洁"],
+    symptom: "空调出现异常时，需要检查后才能确定原因。",
+    causes: ["可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。"],
+    solutions: ["检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。"],
     whenToCall: ["清洁滤网后仍有异味", "出风口可见霉斑", "异味引发过敏或呼吸不适"],
     localFaq: {
       q: "如何防止空调异味复发？",
-      a: "每 3–6 个月保养一次、保持滤网清洁，并在关机前先开送风模式吹几分钟。"
+      a: "仅凭症状无法确认原因或损坏部件。提出任何工作建议前都需要检查；请索取诊断、获批费率及书面范围。"
     },
-    overview: "空调吹出霉味，是机器在把自己的\"内部环境\"吹进你的房间——而热带气候里的空调内部正是一座完美的霉菌农场。温热潮湿的空气遇上潮湿的蒸发器，接水盘里静水不流，风轮上积着一层灰膜：几周不注意，菌落就成型了，每次开机它就把气味（和孢子）铺满整个房间。它不算即刻危险，但对过敏或哮喘人群是实打实的空气质量问题，而气味正是保养周期超标的警报。基础滤网清洗只能帮一点小忙，真正的修法是化学清洗线圈与风轮、冲洗排水管、加抗菌处理。",
+    overview: "此症状可能有多种原因，不能单独证明某个部件损坏。提出诊断或维修建议前需要检查。请技术人员说明检查结果和处理选项，并在施工前以书面确认范围和费用。",
     diyChecks: [
-      "清洗或更换滤网后运行一天——气味明显变淡，说明滤网是主要贡献者",
-      "在出风口处闻：开机头几分钟最重、之后变淡，指向线圈与风轮而非滤网",
-      "滤网后面往里看：线圈有无可见霉斑、风轮有无深色积膜",
-      "查排水：接水盘返水或排水口滴出带味的水，说明水盘在积水",
+      "记录症状出现的时间、运行情况以及任何代码或声音，供技术人员参考。",
+      "如能安全操作，请按制造商指引检查设置并清洁滤网。",
+      "不要拆开设备或电气部件。若断路器跳闸或闻到焦味，请停止使用并寻求专业协助。",
+      "结冰、噪音或滴水等现象只能作为检查线索，并非诊断结论。",
     ],
     prevention: [
-      "连续使用下每 3–6 个月保养——霉味是保养超期警报，不是正常状态",
-      "关机前纯送风 5–10 分钟，让线圈干燥、霉菌无处落脚",
-      "保持滤网清洁；堵死的滤网会把湿气压在涂层上",
-      "高强度使用后面板开一小时，让内部通风",
+      "遵循设备制造商针对该型号的维护指引。",
+      "保持进风口和出风口通畅。",
+      "保存维修、诊断、冷媒用量及相关读数记录。",
+      "施工前请以书面确认建议、工作范围与所有费用。",
     ],
-    costDetail: "基础保养 RM129 起，滤网与轻度线圈积垢导致的气味一次解决。化学清洗 RM156 起；完整精保——线圈、风轮、排水管冲洗加抗菌处理——约 RM455，气味来自成熟菌落时适用该档。保养中我们定位气味源（线圈、风轮或排水），处理工艺享标准保修。气味应在当次上门后消失；若保养期内复现，告诉我们——说明源头没处理干净。"
+    costDetail: "仅凭症状无法确认原因。检查后，技术人员会说明诊断、获批空调价格表中的适用费率、所需零件及工作范围。施工前请以书面确认所有费用与范围。"
   },
   "aircon-weak-airflow": {
-    symptom: "空调制冷正常但风量很弱，即使开到最高风速房间也凉不下来。",
-    causes: ["滤网堵塞", "蒸发器脏污或结冰", "室内风轮电机老化", "风道堵塞或规格偏小"],
-    solutions: ["清洁或更换滤网", "清洗蒸发器以恢复风量", "更换老化的风轮电机", "检查并疏通风道或出风口"],
+    symptom: "空调出现异常时，需要检查后才能确定原因。",
+    causes: ["可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。"],
+    solutions: ["检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。"],
     whenToCall: ["最高风速下风量仍小", "机器出风无力还伴有噪音", "个别房间始终不凉"],
     localFaq: {
       q: "滤网多久清洗一次？",
-      a: "频繁使用建议每 2–4 周一次，堵塞的滤网会阻挡气流。"
+      a: "仅凭症状无法确认原因或损坏部件。提出任何工作建议前都需要检查；请索取诊断、获批费率及书面范围。"
     },
-    overview: "能制冷但风很弱的空调是风道问题，马来西亚机器里九成原因按概率排序只有三种：滤网堵塞、蒸发器脏或局部结霜、风机电机老化。滤网是第一嫌疑——炎热多尘潮湿的气候下， 疏于清洗的滤网几周内就布满棉絮与霉菌，让线圈缺氧。脏线圈第二：翅片堵死，风过不去，机器越干越累。风机电机最后——轴承磨损、叶轮变慢，风量下降靠清洁救不回来。好消息：前两种是例行保养就能解决的事，不是维修。",
+    overview: "此症状可能有多种原因，不能单独证明某个部件损坏。提出诊断或维修建议前需要检查。请技术人员说明检查结果和处理选项，并在施工前以书面确认范围和费用。",
     diyChecks: [
-      "打开前面板抽出滤网——又黑又霉就清洗或更换，先自己运行一天再决定叫不叫人",
-      "看出风口风量：所有风速都弱指向线圈或电机；只有低档弱指向风扇",
-      "查看滤网下的蒸发器翅片有无积灰毡或结霜",
-      "听风道声音：嗡鸣或摩擦声指向风机电机轴承",
+      "记录症状出现的时间、运行情况以及任何代码或声音，供技术人员参考。",
+      "如能安全操作，请按制造商指引检查设置并清洁滤网。",
+      "不要拆开设备或电气部件。若断路器跳闸或闻到焦味，请停止使用并寻求专业协助。",
+      "结冰、噪音或滴水等现象只能作为检查线索，并非诊断结论。",
     ],
     prevention: [
-      "高负荷使用下每 2–4 周清洗滤网——10 分钟的活保护线圈",
-      "每 3–6 个月保养一次，保持线圈与风轮干净",
-      "保持回风路径畅通——窗帘或家具挡住出风口都会减风",
-      "制冷后运行几分钟纯送风，让线圈干燥、抑制霉菌",
+      "遵循设备制造商针对该型号的维护指引。",
+      "保持进风口和出风口通畅。",
+      "保存维修、诊断、冷媒用量及相关读数记录。",
+      "施工前请以书面确认建议、工作范围与所有费用。",
     ],
-    costDetail: "基础保养（滤网清洗、线圈水洗、风轮检查）RM129 起，解决大多数弱风案例。基础保养不恢复风量时升级为化学清洗或精保。风机电机更换 RM455 起，且必须在清洁后风量仍弱时才报价。我们前后测量风量让你看到差异，工艺享标准保修。"
+    costDetail: "仅凭症状无法确认原因。检查后，技术人员会说明诊断、获批空调价格表中的适用费率、所需零件及工作范围。施工前请以书面确认所有费用与范围。"
   },
   "aircon-not-turning-on": {
-    symptom: "空调对遥控器或电源键无反应，或开机后不久自动关机。",
-    causes: ["断路器跳闸或保险丝烧断", "遥控器或接收板故障", "电容或接触器失效", "PCB 控制板故障"],
-    solutions: ["检查断路器和电源", "检测并更换遥控器或接收器", "更换失效的电容或接触器", "维修或更换 PCB 控制板"],
+    symptom: "空调出现异常时，需要检查后才能确定原因。",
+    causes: ["可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。"],
+    solutions: ["检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。"],
     whenToCall: ["机器完全无反应", "反复自动关机", "有焦味或断路器跳闸"],
-    overview: "空调不启动，范围可以缩到四种情况，且检查顺序是固定的——每一步都比下一步便宜。第一：供电。配电箱里断路器跳闸或保险丝熔断最常见，也最便宜。第二：遥控或接收板。遥控没电、电池没电或接收板故障，会让健康机器看起来像死了。第三：电容或接触器——马来西亚机器里最常坏的部件，通常毁于电压浪涌或漫长潮湿雨季。第四：主 PCB，最贵的一端，多半被浪涌打死。规律能帮你判断：整机彻底没反应指向供电或接收板；能启动然后自动关机指向电容、压缩机热保护或主板。",
+    overview: "此症状可能有多种原因，不能单独证明某个部件损坏。提出诊断或维修建议前需要检查。请技术人员说明检查结果和处理选项，并在施工前以书面确认范围和费用。",
     diyChecks: [
-      "先看配电箱：空调断路器是否合上？插座有没有电（用台灯试）？",
-      "换电池后近距离试遥控，再按室内机实体键",
-      "听室外机：按遥控时有嗡声、咔哒或启动尝试，能帮你定位故障端",
-      "闻机器与配电箱附近有无焦味——有焦味就停下，什么都不要推",
+      "记录症状出现的时间、运行情况以及任何代码或声音，供技术人员参考。",
+      "如能安全操作，请按制造商指引检查设置并清洁滤网。",
+      "不要拆开设备或电气部件。若断路器跳闸或闻到焦味，请停止使用并寻求专业协助。",
+      "结冰、噪音或滴水等现象只能作为检查线索，并非诊断结论。",
     ],
     prevention: [
-      "空调配独立回路与容量匹配的断路器",
-      "线路允许时，专用插座加浪涌保护",
-      "每年保养一次——干净干燥的机器更能扛电压波动",
-      "连续几天不在家时，风暴季可在配电箱关机",
+      "遵循设备制造商针对该型号的维护指引。",
+      "保持进风口和出风口通畅。",
+      "保存维修、诊断、冷媒用量及相关读数记录。",
+      "施工前请以书面确认建议、工作范围与所有费用。",
     ],
-    costDetail: "上门诊断 RM114 起，同次维修免收。供电侧处理（断路器、插座、保险丝）最便宜。电容或接触器更换 RM195 起；主 PCB 维修或更换 RM455 起——PCB 是昂贵端，检测确认后才报价。我们按\"供电-接收板-电容-主板\"顺序定位故障，逐项说明，维修享标准保修。"
+    costDetail: "仅凭症状无法确认原因。检查后，技术人员会说明诊断、获批空调价格表中的适用费率、所需零件及工作范围。施工前请以书面确认所有费用与范围。"
   },
   "aircon-tripping-mcb": {
-    symptom: "空调一启动就导致漏电开关或断路器跳闸，切断房间电源。",
-    causes: ["压缩机故障导致电流过大", "电容或线路短路", "断路器规格偏小或回路共享", "室外机受潮进水"],
-    solutions: ["检测压缩机电流", "更换短路的电容", "安装规格正确的专用断路器", "干燥并密封室外电气连接"],
+    symptom: "空调出现异常时，需要检查后才能确定原因。",
+    causes: ["可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。"],
+    solutions: ["检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。"],
     whenToCall: ["每次开机都跳闸", "同一回路上的其他电器也受影响", "机器附近有焦味"],
-    overview: "空调一启动就跳 MCB 或 RCCB，只说明一件事：启动电流超过了线路的承载能力。健康机器的启动浪涌很短暂，断路器能吸收；故障机器则每次循环都跳。常见原因按概率排序：压缩机电机短路导致电流远超正常、电容失效漏电、断路器容量不足或该回路与其他大功率电器共用，或老机器室外机电气接线进水。这是少数应当作紧急处理的空调故障——按需跳闸的断路器是线路火灾风险，不只是空调的麻烦。",
+    overview: "此症状可能有多种原因，不能单独证明某个部件损坏。提出诊断或维修建议前需要检查。请技术人员说明检查结果和处理选项，并在施工前以书面确认范围和费用。",
     diyChecks: [
-      "推闸后观察电流规律：压缩机启动后几秒内跳闸就立刻停止——检查前不要再推",
-      "看同一回路还有谁：热水器、烤箱、熨斗与空调共线，启动时就会跳",
-      "闻室外机有无塑料焦味——发热的压缩机或接触器在明显故障前会先有味道",
-      "雨后检查室外机接线盒有无积水和端子锈蚀",
+      "记录症状出现的时间、运行情况以及任何代码或声音，供技术人员参考。",
+      "如能安全操作，请按制造商指引检查设置并清洁滤网。",
+      "不要拆开设备或电气部件。若断路器跳闸或闻到焦味，请停止使用并寻求专业协助。",
+      "结冰、噪音或滴水等现象只能作为检查线索，并非诊断结论。",
     ],
     prevention: [
-      "空调配独立回路和容量匹配的断路器——共线是多数启动跳闸的根源",
-      "室外机接线保持干燥密封，露天阳台尤其注意",
-      "每年保养一次；脏线圈让压缩机更吃力、电流更大",
-      "绝不用更大容量的断路器\"绕过\"跳闸——那移除的是保护而不是故障",
+      "遵循设备制造商针对该型号的维护指引。",
+      "保持进风口和出风口通畅。",
+      "保存维修、诊断、冷媒用量及相关读数记录。",
+      "施工前请以书面确认建议、工作范围与所有费用。",
     ],
-    costDetail: "更换电容 RM195 起。线路或接触器维修处于价格中段，压缩机更换 RM1,040 起——压缩机是昂贵端，且必须经电流测试确认后才报价。故障在电路侧（断路器容量、共用负荷）时我们协调电工处理。维修享标准保修。跳闸机器不应反复推闸，上门诊断是第一步。"
+    costDetail: "仅凭症状无法确认原因。检查后，技术人员会说明诊断、获批空调价格表中的适用费率、所需零件及工作范围。施工前请以书面确认所有费用与范围。"
   },
   "ice-forming-on-aircon": {
-    symptom: "蒸发器或铜管上结霜结冰，机器制冷效果变差。",
-    causes: ["雪种不足", "滤网脏或蒸发器堵塞", "风轮转速过慢", "温控或传感器故障"],
-    solutions: ["化霜并清洁蒸发器", "检漏后补充雪种", "更换故障风轮电机", "更换故障温度传感器"],
+    symptom: "空调出现异常时，需要检查后才能确定原因。",
+    causes: ["可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。"],
+    solutions: ["检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。"],
     whenToCall: ["管道或蒸发器可见结冰", "机器反复化霜又结冰", "化霜时往下滴水"],
-    overview: "线圈或铜管结冰，是空调在告诉你线圈运行温度过低——在马来西亚这从不正常，因为机器本该在散热，而不是把房间湿气冻成霜板。链条通常是四种之一：制冷剂不足（慢漏把冷媒量降下去了）、滤网或线圈堵塞让线圈缺氧、风机电机转速过低，或温度传感器读错。任何一种都会把线圈温度拉低到房间内空气的水汽在其上凝结成冰。然后机器停止制冷，冰化时滴水，再开机再冻——这个循环若持续几周，会悄悄损伤压缩机。",
+    overview: "此症状可能有多种原因，不能单独证明某个部件损坏。提出诊断或维修建议前需要检查。请技术人员说明检查结果和处理选项，并在施工前以书面确认范围和费用。",
     diyChecks: [
-      "关机或切纯送风，让它完全化冰——冰 30–60 分钟化完，滴出的水量就是冻住的量",
-      "抽滤网：积满灰尘就清洗——线圈缺氧是最常见的结冰原因",
-      "检查排水：水倒灌进接水盘说明排水管堵了、盘在溢水",
-      "看冰结在哪里：靠近机器的第一段铜管上结指向冷媒不足；整片线圈结指向风道",
+      "记录症状出现的时间、运行情况以及任何代码或声音，供技术人员参考。",
+      "如能安全操作，请按制造商指引检查设置并清洁滤网。",
+      "不要拆开设备或电气部件。若断路器跳闸或闻到焦味，请停止使用并寻求专业协助。",
+      "结冰、噪音或滴水等现象只能作为检查线索，并非诊断结论。",
     ],
     prevention: [
-      "每 2–4 周清洗滤网——缺氧的线圈会结冰，不只是制冷不足",
-      "每 3–6 个月保养一次，每次都查排水管",
-      "加氟后观察一周：若再冻，说明漏点没找到",
-      "高湿天别把设定温度压得极低——那时线圈负荷最重",
+      "遵循设备制造商针对该型号的维护指引。",
+      "保持进风口和出风口通畅。",
+      "保存维修、诊断、冷媒用量及相关读数记录。",
+      "施工前请以书面确认建议、工作范围与所有费用。",
     ],
-    costDetail: "清洗检查 RM129 起，滤网或线圈脏导致的结冰一次解决。重度积垢化学清洗 RM156 起。冷媒不足时，检漏加氟按 RM2.50/PSI 起，且必须先修好漏点——不查漏只加氟只是买时间。风机电机或温度传感器故障在清洁与检氟后报价。工艺享标准保修。"
+    costDetail: "仅凭症状无法确认原因。检查后，技术人员会说明诊断、获批空调价格表中的适用费率、所需零件及工作范围。施工前请以书面确认所有费用与范围。"
   },
   "aircon-remote-display-issue": {
-    symptom: "遥控器无反应，或机器显示屏出现故障代码、闪烁或黑屏。",
-    causes: ["遥控器电池没电或腐蚀", "遥控传感器或接收板故障", "显示屏接线松动", "主板 PCB 故障"],
-    solutions: ["更换遥控器电池", "检测并更换遥控器或接收器", "重新插紧显示屏连接线", "维修或更换 PCB 控制板"],
+    symptom: "空调出现异常时，需要检查后才能确定原因。",
+    causes: ["可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。", "可能需要检查的方面包括气流或滤网、排水或蒸发器状况、设置或控制，以及电气或机械部件。需检查后才能确定原因。"],
+    solutions: ["检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。", "检查确认需要后，处理方式可能包括检查或清洁、处理设置或排水，或维修部件。请先确认书面建议与工作范围。"],
     whenToCall: ["遥控器只有凑很近才有反应", "显示屏出现故障代码", "显示屏闪烁或一直黑屏"],
-    overview: "空调遥控失灵或显示屏空白、闪烁、报故障码，几乎都是小故障小价格——但分清类型很重要，因为\"遥控问题\"和\"主板问题\"是完全不同的工程。遥控一侧：电池没电或触点氧化、红外发射器老化、遥控器本身寿命到头。主机一侧：前壳下显示排线松动、接收板故障，或主 PCB 正在损坏并连续报码。故障码就是机器在告诉你哪里坏了——每个品牌有自己的码表，读错码会让技师走上错误的配件路径。先查便宜的，任何换板之前先让技师读码。",
+    overview: "此症状可能有多种原因，不能单独证明某个部件损坏。提出诊断或维修建议前需要检查。请技术人员说明检查结果和处理选项，并在施工前以书面确认范围和费用。",
     diyChecks: [
-      "换两节新电池，在 1–2 米无障碍距离测试——大多数\"死\"遥控只是电池问题",
-      "直接按室内机机身上的实体开关：若有效，嫌疑在遥控或接收板",
-      "准确记录显示屏故障码（E5、H4 等）加品牌型号——这已是一半诊断",
-      "查看前面板有无松动或显示区域附近的细裂，再决定是否拆机",
+      "记录症状出现的时间、运行情况以及任何代码或声音，供技术人员参考。",
+      "如能安全操作，请按制造商指引检查设置并清洁滤网。",
+      "不要拆开设备或电气部件。若断路器跳闸或闻到焦味，请停止使用并寻求专业协助。",
+      "结冰、噪音或滴水等现象只能作为检查线索，并非诊断结论。",
     ],
     prevention: [
-      "每年更换一次遥控电池——热带湿度会悄悄氧化触点",
-      "遥控器远离阳光直射与厨房高温；红外元件怕 UV",
-      "出现故障码时直接关机，不要反复开关机——有些码可复位，有些会升级",
-      "把型号与 PCB 铭牌照片存在随手可查的地方",
+      "遵循设备制造商针对该型号的维护指引。",
+      "保持进风口和出风口通畅。",
+      "保存维修、诊断、冷媒用量及相关读数记录。",
+      "施工前请以书面确认建议、工作范围与所有费用。",
     ],
-    costDetail: "上门诊断 RM114 起，同次维修即免收。更换遥控（通用或品牌匹配并编程）是价格最低一档。接收板或显示排线处理居中，主 PCB 维修或更换 RM455 起。我们先读故障码、解释指向，再报价配件——避免排线虚接这种小问题被当成换板来收费。"
+    costDetail: "仅凭症状无法确认原因。检查后，技术人员会说明诊断、获批空调价格表中的适用费率、所需零件及工作范围。施工前请以书面确认所有费用与范围。"
   },
   "popping-tiles-buckling": {
     symptom: "地砖突然凸起拱起呈倒 V 字形，或伴随巨大碎裂爆响破裂弹出，主要由热胀冷缩、水泥砂浆空鼓脱层或潮气膨胀引起。",
@@ -3628,6 +3771,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "局部修补——几块弹起砖凿除失效找平层后重铺——约 RM350–RM600 起。整房空鼓区较大时约 RM1,200–RM2,800+，视面积、砖规格及能否匹配到同色砖。报价前画全空鼓区，停产砖型负责寻配，重铺工艺享标准保修。"
   },
+
   "damaged-gypsum-partition-wall": {
     symptom: "石膏板隔断墙或办公室轻钢龙骨隔墙出现撞击穿孔、凹陷破损、龙骨松动变形或底部受潮软化粉化。",
     causes: [
@@ -3666,6 +3810,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "小面积修补——门把手孔或阳角磕碰，衬背批平到看不出——约 RM180–RM300 起。较大面积换板加龙骨加固与重刷约 RM450–RM1,200，视尺寸、高度与油漆范围。损伤源于水分时，水源（管道、密封或地面）同次处理，现场勘察后报价。尽量匹配现有漆色，工艺享标准保修。"
   },
+
   "old-bathroom-plumbing-tiles": {
     symptom: "房龄 15–25 年的老旧浴室面临暗管锈蚀漏水、水压偏小发黄、瓷砖磨损渗色、水垢顽固难除、地漏返味及防水层老化失效等综合问题。",
     causes: [
@@ -3704,6 +3849,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "针对性工程——更换锈蚀给水管与失效洁具——约 RM800–RM2,000 起。中档浴室整体翻新——砸砖、改管、三层防水膜、72 小时闭水试验、铺砖、洁具——约 RM12,000–RM20,000，通常 7–12 个工作日。高档材料或改动布局可升至 RM25,000–RM50,000+。前后做管道压力测试、闭水试验留档，防水享标准书面保修。"
   },
+
   "old-kitchen-cabinet-plumbing-damage": {
     symptom: "厨房水槽下方橱柜底板受潮发胀、木板腐烂发霉甚至滋生白蚁，伴随老旧电路不足和动线不合理影响日常烹饪。",
     causes: [
@@ -3742,6 +3888,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "管道堵漏加柜底加固约 RM450–RM900 起。整体换水槽柜体（防水铝柜+重新布管）约 RM1,200–RM2,800，视柜体尺寸与管道范围。更大的厨房改造——新布局、石英石或花岗岩台面、专用电路——勘察后按区域报价，各阶段享标准保修。"
   },
+
   "uneven-floor-subfloor-leveling": {
     symptom: "原有混凝土地面或敲砖后基层凹凸不平、起砂波浪或高低落差超过 3 毫米，导致新铺贴的 SPC 石塑地板或地砖踩踏晃动、异响空鼓。",
     causes: [
@@ -3780,6 +3927,7 @@ const PROBLEM_BODY_ZH: Record<string, LocalizedProblemBody> = {
     ],
     costDetail: "局部修补找平——水泥基砂浆填低磨高——RM3.50–RM5.50/平方英尺起。整房自流平找平 RM6.50–RM12.00/平方英尺，视厚度与材料等级。铺板前我们用靠尺复验平整度——新地板的保修只和它坐着的基层一样好——工艺享标准保修。"
   },
+
   "wall-cracks-settlement-masonry": {
     symptom: "砖墙表面出现斜向阶梯状裂缝，厨房或车库扩建部分与主屋接缝处出现贯通纵向裂隙，或门窗框角部出现斜向剪切开裂。",
     causes: [

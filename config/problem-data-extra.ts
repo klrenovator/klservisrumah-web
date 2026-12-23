@@ -1316,19 +1316,19 @@ export const extraProblemPages: ProblemDetail[] = [
     serviceSlug: "aircon",
     title: "Aircon Not Cold (Warm Air Blowing)",
     symptom: "The aircon runs but blows warm or only slightly cool air, so the room never reaches the set temperature.",
-    costRange: "RM 129–RM 455 depending on the cause",
+    costRange: "Diagnosis and remedy are confirmed after assessment; see the approved Aircon rate card.",
     urgency: "Medium",
     causes: [
-      "Refrigerant gas low or leaking",
-      "Evaporator coil blocked with dust",
-      "Dirty air filter restricting airflow",
-      "Faulty compressor or temperature sensor"
+      "Possible area to check: Refrigerant gas low or leaking",
+      "Possible area to check: Evaporator coil blocked with dust",
+      "Possible area to check: Dirty air filter restricting airflow",
+      "Possible area to check: Faulty compressor or temperature sensor"
     ],
     solutions: [
-      "Clean the air filter and evaporator coil",
-      "Run a leak check and top up refrigerant to the correct PSI",
-      "Replace a faulty temperature sensor or thermistor",
-      "Repair or replace the compressor if it has failed"
+      "Only if confirmed: Clean the air filter and evaporator coil",
+      "Only if confirmed: Run a leak check and top up refrigerant to the correct PSI",
+      "Only if confirmed: Replace a faulty temperature sensor or thermistor",
+      "Only if confirmed: Repair or replace the compressor if it has failed"
     ],
     whenToCall: [
       "The unit runs all day without cooling",
@@ -1336,44 +1336,43 @@ export const extraProblemPages: ProblemDetail[] = [
       "There is hissing or frost forming on the pipes"
     ],
     faqs: [
-      { q: "Why is my aircon blowing warm air?", a: "The most common causes are low refrigerant, a blocked coil or filter, or a failing compressor. A technician can diagnose it on site within 30–60 minutes." },
-      { q: "Is topping up gas always the fix?", a: "Not always. If there is a leak, topping up alone is temporary — the leak must be found and sealed first." },
-      { q: "How much does fixing a not-cold aircon cost?", a: "Basic servicing starts from RM 129, gas top-up from RM 2.50 per PSI, and compressor repair from RM 1,040. The final price depends on the actual cause." },
-      { q: "Can I keep using a warm aircon?", a: "It is better to stop and get it checked. Running a unit that is low on gas or has a blocked coil wastes electricity and can damage the compressor." }
+      { q: "Why is my aircon blowing warm air?", a: "Several causes are possible, including airflow, drainage or component issues. The symptom alone does not confirm a refrigerant leak; an inspection and diagnosis are needed." },
+      { q: "Is topping up gas always the fix?", a: "No. Cooling symptoms do not establish that refrigerant is needed. Diagnose the unit and check for leaks first; any refrigerant recommendation should be based on those findings." },
+      { q: "How much does fixing a not-cold aircon cost?", a: "The symptom does not identify the cause. A technician diagnoses first, then confirms the applicable approved service, diagnosis or parts rate and written scope." },
+      { q: "Can I keep using a warm aircon?", a: "If cooling remains weak, arrange an inspection. The symptom alone does not establish a refrigerant issue or predict damage." }
     ],
-    overview: "An aircon that runs all day but never cools the room has one of four causes, and the order of checking is fixed because the cheap ones are the common ones. First: the filter and the coil. In a hot, dusty climate a neglected unit loads up with lint and mould within weeks, the airflow starves, and the unit works harder for less cooling. Second: the refrigerant. A slow leak drops the gas charge until the system can no longer pull heat out of the room — and topping up without finding the leak just buys weeks. Third: the temperature sensor, which can read the room as colder than it is and shut the compressor off. Fourth: the compressor itself, the expensive end, which fails after years of hard work or a voltage event. The diagnosis takes 30–60 minutes on site, and the pattern of the fault — warm air versus no air versus ice on the pipes — tells a technician a lot.",
+    overview: "Warm air can have several causes. A technician may check airflow, filters, settings, drainage, electrical controls and the refrigerant circuit. The symptom alone does not identify a failed part or establish that refrigerant is needed. Measurements and inspection findings should guide any recommendation; confirm the work and applicable approved rate in writing before proceeding.",
     diyChecks: [
-      "Clean the filter and run the unit for a day — if it cools noticeably better, the airflow was the cause",
-      "Feel the two copper pipes at the outdoor unit: both should be warm-ish in cooling mode; one cold and one warm with ice points at low gas",
-      "Check the set point against the room: a unit fighting a 35 °C room at 16 °C will never win — that is not a fault",
-      "Note any frost on the pipes or a hissing note — both point at the refrigerant side and should be checked before the next season",
+      'Note when and how the symptom occurs, including any displayed code or unusual sound, and share observations with the technician.',
+      'Check basic user settings and clean the filter only as directed by the equipment maker and when safe to do so.',
+      'Do not open the unit or electrical components. If a breaker trips or there is a burning smell, stop using the unit and seek qualified help.',
+      'Visible ice, water, noise or weak airflow are observations for assessment; they do not identify the fault.',
     ],
     prevention: [
-      "Clean the filter every 2–4 weeks in heavy use — it is the cheapest cooling you will ever buy",
-      "Service the unit every 3–6 months so the coil stays clean and the gas charge stays checked",
-      "If a gas top-up fixes it, keep the receipt and the PSI reading — if it warms up again in a season, the leak was not found",
-      "Put the unit on a dedicated circuit; voltage surges are a leading compressor killer",
+      'Follow the equipment maker’s maintenance guidance for the specific model.',
+      'Keep air inlets and outlets clear of obstructions.',
+      'Keep service and diagnostic records, including any refrigerant quantity and readings if applicable.',
+      'Before work begins, request the proposed work, scope and all charges in writing.',
     ],
-    costDetail: "A basic service starts from RM129 and fixes the warm-air cases where the coil and filter are the cause. A leak check plus gas top-up runs from RM2.50 per PSI, with the leak itself repaired first. A faulty temperature sensor is a small part in the middle of the range, and a compressor repair or replacement starts from RM1,040 — quoted only after the cheaper stages are done. We diagnose on site in 30–60 minutes and explain each finding, and the work carries the standard warranty."
-  },
-  {
+    costDetail: "The symptom alone does not confirm its cause. We inspect and diagnose first, then quote the matching service, diagnosis or parts row from the approved rate card. Refrigerant is recommended only after leak checking and is charged by the PSI actually used; leak detection and diagnosis have separate published charges. Confirm the work scope and any charges in writing before proceeding."
+  },  {
     slug: "aircon-water-leaking",
     serviceSlug: "aircon",
     title: "Aircon Water Leaking (Indoor Unit Dripping)",
     symptom: "Water drips from the indoor unit or runs down the wall, usually from a blocked drain or a tilted unit.",
-    costRange: "RM 129–RM 455 depending on the cause",
+    costRange: "Diagnosis and remedy are confirmed after assessment; see the approved Aircon rate card.",
     urgency: "Medium",
     causes: [
-      "Blocked or dirty drain pipe",
-      "Clogged air filter causing ice to form and melt",
-      "Drain pump failure (cassette units)",
-      "Unit tilted the wrong way or poorly installed"
+      "Possible area to check: Blocked or dirty drain pipe",
+      "Possible area to check: Clogged air filter causing ice to form and melt",
+      "Possible area to check: Drain pump failure (cassette units)",
+      "Possible area to check: Unit tilted the wrong way or poorly installed"
     ],
     solutions: [
-      "Clear and flush the drain pipe",
-      "Clean the filter and coil to stop icing",
-      "Replace a failed drain pump",
-      "Re-level the indoor unit and check the installation"
+      "Only if confirmed: Clear and flush the drain pipe",
+      "Only if confirmed: Clean the filter and coil to stop icing",
+      "Only if confirmed: Replace a failed drain pump",
+      "Only if confirmed: Re-level the indoor unit and check the installation"
     ],
     whenToCall: [
       "Water is dripping onto furniture or flooring",
@@ -1381,44 +1380,43 @@ export const extraProblemPages: ProblemDetail[] = [
       "Water leaks even right after servicing"
     ],
     faqs: [
-      { q: "Why does water drip from my aircon?", a: "It is usually a blocked drain pipe or a dirty filter causing ice that melts and overflows the tray. A chemical wash or overhaul clears it." },
+      { q: "Why does water drip from my aircon?", a: "Possible causes include drainage, coil condition, a pump or installation factors. The drip alone does not identify the cause; inspection is needed before choosing work." },
       { q: "Is aircon water leakage dangerous?", a: "It can damage walls, flooring and furniture, and promote mould. It should be fixed before the damage spreads." },
-      { q: "Will a chemical wash stop the leak?", a: "Often yes, if the cause is a dirty coil and blocked drain. If the drain pump or installation is faulty, that needs a separate repair." },
-      { q: "How fast can you fix a leaking aircon?", a: "Most leak causes are fixed in a single visit. Severe blockages or a failed drain pump may need a follow-up part replacement." }
+      { q: "Will a chemical wash stop the leak?", a: "Only if inspection confirms cleaning is appropriate. A wash may not address a pump, installation or other issue; confirm scope after diagnosis." },
+      { q: "How fast can you fix a leaking aircon?", a: "Timing depends on the confirmed cause, access and any parts required." }
     ],
-    overview: "Water dripping from the indoor unit is the aircon telling you its drainage has failed — and in a Malaysian unit the causes stack in a fixed order. First and most often: the drain pipe is blocked. A film of mould and dust plugs the small drain line, the tray fills, and the water looks for the path of least resistance, which is usually over the edge of the unit and onto the wall or the carpet. Second: a dirty filter or coil that starves the coil of air, making it freeze, and the ice then melts and overflows. Third and rarer: a failed drain pump on a cassette unit, or a unit that was levelled the wrong way at installation, so the tray tilts toward the wall. Each cause has a different fix, which is why the diagnosis — checking the drain, the filter, the coil, and the unit's level — comes first.",
+    overview: "Water from an indoor unit can involve drainage, coil icing, a pump, installation conditions or other issues. The visible drip does not identify the cause. Inspect the unit and drainage path before recommending cleaning, adjustment or parts, and confirm the proposed work and approved charges in writing.",
     diyChecks: [
-      "Trace the drip: a stream from the drain outlet side of the unit points at the drain; a weep from the bottom edge points at an overflowing tray",
-      "Take out the filter: if it is clogged, clean it — a starved coil ices and the melt-water overflows",
-      "Check the drain pipe at the outdoor end: lift it up and blow through it — no airflow means the line is blocked",
-      "Look at the unit's level: a unit tilted toward the wall will always leak that way",
+      'Note when and how the symptom occurs, including any displayed code or unusual sound, and share observations with the technician.',
+      'Check basic user settings and clean the filter only as directed by the equipment maker and when safe to do so.',
+      'Do not open the unit or electrical components. If a breaker trips or there is a burning smell, stop using the unit and seek qualified help.',
+      'Visible ice, water, noise or weak airflow are observations for assessment; they do not identify the fault.',
     ],
     prevention: [
-      "Clean the filter every 2–4 weeks in heavy use — it protects both the airflow and the drainage",
-      "Service the unit every 3–6 months and check the drain line each time",
-      "After a chemical wash, run the unit for ten minutes and confirm the drain is flowing",
-      "If the unit was re-mounted or moved, have the level re-checked — a few millimetres the wrong way is a permanent leak",
+      'Follow the equipment maker’s maintenance guidance for the specific model.',
+      'Keep air inlets and outlets clear of obstructions.',
+      'Keep service and diagnostic records, including any refrigerant quantity and readings if applicable.',
+      'Before work begins, request the proposed work, scope and all charges in writing.',
     ],
-    costDetail: "A service with a drain clearing starts from RM129 and resolves the majority of drip cases. A chemical wash that also clears the coil and tray runs from RM156. A failed drain pump (cassette units) or a re-leveling job is quoted after the cleaning stage, and sits toward RM455. We confirm the water is actually draining outdoors before we leave, and the work carries the standard warranty."
-  },
-  {
+    costDetail: "The symptom alone does not confirm its cause. We inspect and diagnose first, then quote the matching service, diagnosis or parts row from the approved rate card. Refrigerant is recommended only after leak checking and is charged by the PSI actually used; leak detection and diagnosis have separate published charges. Confirm the work scope and any charges in writing before proceeding."
+  },  {
     slug: "aircon-making-noise",
     serviceSlug: "aircon",
     title: "Aircon Making Noise (Rattling, Buzzing, Grinding)",
     symptom: "The indoor or outdoor unit makes rattling, buzzing, humming or grinding noises during operation.",
-    costRange: "RM 195–RM 455 depending on the faulty part",
+    costRange: "Diagnosis and remedy are confirmed after assessment; see the approved Aircon rate card.",
     urgency: "Medium",
     causes: [
-      "Loose panels, screws or brackets",
-      "Debris or ice on the blower fan",
-      "Worn fan motor bearings",
-      "Failing compressor or contactor"
+      "Possible area to check: Loose panels, screws or brackets",
+      "Possible area to check: Debris or ice on the blower fan",
+      "Possible area to check: Worn fan motor bearings",
+      "Possible area to check: Failing compressor or contactor"
     ],
     solutions: [
-      "Tighten loose panels and mounts",
-      "Clean debris from the fan and coil",
-      "Replace a worn fan motor",
-      "Replace a failing contactor or compressor"
+      "Only if confirmed: Tighten loose panels and mounts",
+      "Only if confirmed: Clean debris from the fan and coil",
+      "Only if confirmed: Replace a worn fan motor",
+      "Only if confirmed: Replace a failing contactor or compressor"
     ],
     whenToCall: [
       "The noise is getting louder over time",
@@ -1426,44 +1424,43 @@ export const extraProblemPages: ProblemDetail[] = [
       "The outdoor unit vibrates excessively"
     ],
     faqs: [
-      { q: "Is a noisy aircon dangerous?", a: "It is not immediately dangerous, but a grinding fan motor or failing compressor will get worse and cost more to fix if ignored." },
-      { q: "What does a grinding noise mean?", a: "Grinding usually points to worn fan motor bearings or debris caught in the blower. It should be checked before the motor seizes." },
-      { q: "How much to fix a noisy aircon?", a: "Tightening and cleaning starts from RM 129. Fan motor replacement starts from RM 390, and a compressor from RM 1,040." },
+      { q: "Is a noisy aircon dangerous?", a: "Noise alone does not confirm a failed component. If it changes suddenly or comes with a burning smell or electrical trip, stop using the unit and arrange an inspection." },
+      { q: "What does a grinding noise mean?", a: "Grinding can have several causes. The sound alone does not confirm which part is affected; have the unit inspected before repair." },
+      { q: "How much to fix a noisy aircon?", a: "The symptom does not identify the cause. A technician diagnoses first, then confirms the applicable approved service, diagnosis or parts rate and written scope." },
       { q: "Can a service quiet a noisy unit?", a: "Yes, if the noise is from dirt or loose parts. A chemical wash or basic service often resolves rattling and vibration." }
     ],
-    overview: "Noise from an aircon is the unit describing its own fault — and in most Malaysian homes the first few months of a new noise are a free diagnosis. Rattling is almost always loose: a panel, a screw, a bracket, or a piece of debris caught in the blower. Buzzing or humming points to the electrical side — a contactor sticking, a capacitor straining, or a motor winding starting to go. Grinding is the one to take seriously: it is a fan motor bearing wearing down, or metal-on-metal in the compressor, and both get worse and more expensive the longer they run. The pattern (when it starts, which unit, whether it changes with the fan speed) narrows the search to a part in most cases.",
+    overview: "Aircon noise can have mechanical, electrical or installation-related causes. Sound and timing may help guide checks but do not confirm a failed part. Have the unit inspected before choosing a repair, and confirm the proposed work and approved charges in writing.",
     diyChecks: [
-      "Switch the fan speed up and down: noise that changes with fan speed is mechanical (blower, fan, coil); noise that is constant is electrical",
-      "With the unit off, check the indoor panel for visible looseness and gently tap it — a rattle that reproduces is a loose panel or screw",
-      "Look at the outdoor unit: any visible wobble, a fan blade that looks chipped, or debris wrapped around the fan",
-      "Note when the noise started — after a storm (loose part), after a service (something left loose), or gradually (wearing part)",
+      'Note when and how the symptom occurs, including any displayed code or unusual sound, and share observations with the technician.',
+      'Check basic user settings and clean the filter only as directed by the equipment maker and when safe to do so.',
+      'Do not open the unit or electrical components. If a breaker trips or there is a burning smell, stop using the unit and seek qualified help.',
+      'Visible ice, water, noise or weak airflow are observations for assessment; they do not identify the fault.',
     ],
     prevention: [
-      "Service the unit every 3–6 months in heavy use — a clean blower and coil do not rattle",
-      "Keep the outdoor unit's fan area clear of leaves, plastic, and vines",
-      "Do not stack boxes or lean items against the outdoor unit; vibration loosens brackets",
-      "After any service, run the unit for ten minutes and listen — catching a new noise early is free",
+      'Follow the equipment maker’s maintenance guidance for the specific model.',
+      'Keep air inlets and outlets clear of obstructions.',
+      'Keep service and diagnostic records, including any refrigerant quantity and readings if applicable.',
+      'Before work begins, request the proposed work, scope and all charges in writing.',
     ],
-    costDetail: "Tightening loose panels and brackets, cleaning debris from the blower, and a basic service starts from RM195 for most rattling cases. A worn fan motor replacement starts from RM390, and a failing contactor or compressor is quoted after testing — the compressor end of the range sits above RM1,000. We identify the noise source by ear and by running the unit at each fan speed, explain the part and the price before work, and the repair carries the standard warranty."
-  },
-  {
+    costDetail: "The symptom alone does not confirm its cause. We inspect and diagnose first, then quote the matching service, diagnosis or parts row from the approved rate card. Refrigerant is recommended only after leak checking and is charged by the PSI actually used; leak detection and diagnosis have separate published charges. Confirm the work scope and any charges in writing before proceeding."
+  },  {
     slug: "aircon-bad-smell",
     serviceSlug: "aircon",
     title: "Aircon Bad Smell (Mouldy or Musty Odour)",
     symptom: "The aircon blows a musty, mouldy or sour smell into the room, especially when it first starts.",
-    costRange: "RM 156–RM 455 depending on the treatment",
+    costRange: "Diagnosis and remedy are confirmed after assessment; see the approved Aircon rate card.",
     urgency: "Low",
     causes: [
-      "Mould and bacteria on the evaporator coil",
-      "Stagnant water in the drain tray",
-      "Dirty blower wheel",
-      "Dust and debris trapped in the filter"
+      "Possible area to check: Mould and bacteria on the evaporator coil",
+      "Possible area to check: Stagnant water in the drain tray",
+      "Possible area to check: Dirty blower wheel",
+      "Possible area to check: Dust and debris trapped in the filter"
     ],
     solutions: [
-      "Clean and sanitise the coil and blower",
-      "Flush the drain tray and pipe",
-      "Apply an anti-microbial treatment",
-      "Deep-clean with a chemical wash or overhaul"
+      "Only if confirmed: Clean and sanitise the coil and blower",
+      "Only if confirmed: Flush the drain tray and pipe",
+      "Only if confirmed: Apply an anti-microbial treatment",
+      "Only if confirmed: Deep-clean with a chemical wash or overhaul"
     ],
     whenToCall: [
       "The smell persists after cleaning the filter",
@@ -1471,44 +1468,43 @@ export const extraProblemPages: ProblemDetail[] = [
       "The smell triggers allergies or breathing irritation"
     ],
     faqs: [
-      { q: "Why does my aircon smell bad?", a: "Mould and bacteria grow on the damp coil and blower, then blow into the room. A chemical wash removes the source." },
-      { q: "Is the smell dangerous for my family?", a: "Mouldy air can irritate allergies and breathing. Cleaning the coil and drain removes the odour and improves air quality." },
-      { q: "Will a basic service remove the smell?", a: "Sometimes, but a pressure chemical wash or chemical overhaul is usually needed to fully sanitise the coil and blower." },
+      { q: "Why does my aircon smell bad?", a: "An unusual smell may come from the unit, drainage, surroundings or another source. The smell alone does not identify a contaminant or prove a chemical wash is required." },
+      { q: "Is the smell dangerous for my family?", a: "An unusual smell may be unpleasant, but its source and any health implications cannot be identified from the symptom alone. Arrange an inspection if it persists." },
+      { q: "Will a basic service remove the smell?", a: "Whether cleaning is appropriate depends on the inspection. Confirm the recommended service and written scope before proceeding." },
       { q: "How do I stop the smell coming back?", a: "Service the unit every 3–6 months, keep the filter clean, and run the fan-only mode for a few minutes before switching off." }
     ],
-    overview: "A musty or mouldy smell from the aircon is the unit blowing the contents of its own interior into your room — and in a tropical climate that interior is a perfect mould farm. Warm humid air meets the damp evaporator coil, the drain tray holds stagnant water, and the blower wheel collects a film of dust: in a few weeks of inattention the colony is established, and every time the unit starts it pumps the odour (and the spores) across the room. It is not dangerous in the immediate sense, but for anyone with allergies or asthma it is a genuine air-quality problem, and the smell is the signal that the unit has gone well past its service interval. A basic filter clean helps a little; the actual fix is a chemical wash of the coil and blower, a flush of the drain, and an anti-microbial treatment.",
+    overview: "An unusual smell may come from the unit, drainage, surroundings or another source. The smell alone does not identify a specific contaminant or prove that a chemical wash or overhaul is required. Inspect the unit, confirm the appropriate work and rate in writing before proceeding.",
     diyChecks: [
-      "Clean or replace the filter and run the unit for a day — if the smell is much weaker, the filter was the main contributor",
-      "Smell where the louvre is: an odour that is strongest at first startup and fades points at the coil and blower, not the filter",
-      "Look into the unit past the filter for visible mould on the coil or a dark film on the blower wheel",
-      "Check the drain: water backing up or a musty drip from the drain outlet means the tray is stagnant",
+      'Note when and how the symptom occurs, including any displayed code or unusual sound, and share observations with the technician.',
+      'Check basic user settings and clean the filter only as directed by the equipment maker and when safe to do so.',
+      'Do not open the unit or electrical components. If a breaker trips or there is a burning smell, stop using the unit and seek qualified help.',
+      'Visible ice, water, noise or weak airflow are observations for assessment; they do not identify the fault.',
     ],
     prevention: [
-      "Service the unit every 3–6 months in continuous use — the smell is a service-interval alarm, not a normal state",
-      "Run the fan-only mode for 5–10 minutes before switching off, so the coil dries and mould cannot settle",
-      "Keep the filter clean; a clogged filter holds the moisture against the coil",
-      "Leave the front panel open for an hour after heavy use to air out the interior",
+      'Follow the equipment maker’s maintenance guidance for the specific model.',
+      'Keep air inlets and outlets clear of obstructions.',
+      'Keep service and diagnostic records, including any refrigerant quantity and readings if applicable.',
+      'Before work begins, request the proposed work, scope and all charges in writing.',
     ],
-    costDetail: "A basic service starts from RM129 and removes the odour where the filter and light coil buildup are the cause. A chemical wash starts from RM156, and a full chemical overhaul — coil, blower, drain flush, and anti-microbial treatment — runs toward RM455, which is the band where the smell comes from an established colony. We identify the source (coil, blower, or drain) during the service, and the treatment carries the standard warranty. The smell should be gone by the end of the visit; if it returns within a service interval, tell us — the cause was not fully treated."
-  },
-  {
+    costDetail: "The symptom alone does not confirm its cause. We inspect and diagnose first, then quote the matching service, diagnosis or parts row from the approved rate card. Refrigerant is recommended only after leak checking and is charged by the PSI actually used; leak detection and diagnosis have separate published charges. Confirm the work scope and any charges in writing before proceeding."
+  },  {
     slug: "aircon-weak-airflow",
     serviceSlug: "aircon",
     title: "Aircon Weak Airflow (Not Blowing Strong Enough)",
     symptom: "The aircon cools but the airflow is weak, so the room stays warm even at the highest fan speed.",
-    costRange: "RM 129–RM 455 depending on the cause",
+    costRange: "Diagnosis and remedy are confirmed after assessment; see the approved Aircon rate card.",
     urgency: "Medium",
     causes: [
-      "Clogged air filter",
-      "Dirty or iced evaporator coil",
-      "Failing indoor blower motor",
-      "Blocked or undersized ducting"
+      "Possible area to check: Clogged air filter",
+      "Possible area to check: Dirty or iced evaporator coil",
+      "Possible area to check: Failing indoor blower motor",
+      "Possible area to check: Blocked or undersized ducting"
     ],
     solutions: [
-      "Clean or replace the air filter",
-      "Wash the evaporator coil to restore airflow",
-      "Replace a weak blower motor",
-      "Check and clear the ducting or vents"
+      "Only if confirmed: Clean or replace the air filter",
+      "Only if confirmed: Wash the evaporator coil to restore airflow",
+      "Only if confirmed: Replace a weak blower motor",
+      "Only if confirmed: Check and clear the ducting or vents"
     ],
     whenToCall: [
       "Airflow drops even at maximum fan speed",
@@ -1516,44 +1512,43 @@ export const extraProblemPages: ProblemDetail[] = [
       "Some rooms never reach temperature"
     ],
     faqs: [
-      { q: "Why is my aircon airflow so weak?", a: "A clogged filter or dirty coil is the most common cause, followed by a weakening blower motor. Cleaning usually restores it." },
+      { q: "Why is my aircon airflow so weak?", a: "Weak airflow can involve the filter, coil, fan, settings or an obstruction. The symptom alone does not identify the cause; inspect the unit before recommending work." },
       { q: "How often should I clean the filter?", a: "Every 2–4 weeks for heavy use. A clogged filter starves the coil of air and forces the unit to work harder." },
-      { q: "Does weak airflow mean I need a new aircon?", a: "Not usually. Most cases are fixed with cleaning or a blower motor replacement. Only very old units may not be worth repairing." },
-      { q: "How much to fix weak airflow?", a: "Basic servicing starts from RM 129. If the blower motor needs replacing, it starts from RM 455." }
+      { q: "Does weak airflow mean I need a new aircon?", a: "Not necessarily. The symptom alone does not determine whether cleaning, repair or replacement is appropriate; request a diagnosis and written scope." },
+      { q: "How much to fix weak airflow?", a: "The symptom does not identify the cause. A technician diagnoses first, then confirms the applicable approved service, diagnosis or parts rate and written scope." }
     ],
-    overview: "An aircon that cools but barely blows has an airflow problem, and in the overwhelming majority of Malaysian units the cause is one of three things in a fixed order of likelihood: a clogged air filter, a dirty or partially iced evaporator coil, or a blower motor that is winding down. The filter is the first suspect because in a hot, dusty, humid climate a neglected filter loads up with lint and mould in weeks and starves the coil of air. A dirty coil is second: the fins clog, the air cannot pass, and the unit works harder for less. The blower motor is the last — bearings wear, the impeller slows, and the airflow drops in a way no cleaning fixes. The good news: two of the three are routine service jobs, not repairs.",
+    overview: "Weak airflow can have several causes, including filter or coil condition, fan operation, settings or obstructions. The symptom alone does not identify a failed part or determine whether cleaning or replacement is needed. Inspect the unit before recommending work and confirm its scope and approved charges in writing.",
     diyChecks: [
-      "Open the front panel and take out the filter — if it is dark with dust and mould, clean or replace it and run the unit for a day before calling anyone",
-      "Check the airflow at the louvre: weak at all fan speeds points to the coil or motor; weak only at low speed points to the fan",
-      "Look at the evaporator (the finned panel under the filter) for visible dust mats or any frost",
-      "Note the noise: a whining or grinding note under the airflow points at the blower motor bearings",
+      'Note when and how the symptom occurs, including any displayed code or unusual sound, and share observations with the technician.',
+      'Check basic user settings and clean the filter only as directed by the equipment maker and when safe to do so.',
+      'Do not open the unit or electrical components. If a breaker trips or there is a burning smell, stop using the unit and seek qualified help.',
+      'Visible ice, water, noise or weak airflow are observations for assessment; they do not identify the fault.',
     ],
     prevention: [
-      "Clean the filter every 2–4 weeks in heavy use — it is a 10-minute job that protects the coil",
-      "Service the unit every 3–6 months so the coil and blower stay clean",
-      "Keep the room's return path clear — curtains or furniture blocking the louvre cut the airflow",
-      "Run fan-only mode for a few minutes after cooling to dry the coil and discourage mould",
+      'Follow the equipment maker’s maintenance guidance for the specific model.',
+      'Keep air inlets and outlets clear of obstructions.',
+      'Keep service and diagnostic records, including any refrigerant quantity and readings if applicable.',
+      'Before work begins, request the proposed work, scope and all charges in writing.',
     ],
-    costDetail: "A basic service — filter clean, coil wash, blower check — starts from RM129 and fixes the majority of weak-airflow cases. A chemical wash or overhaul is the step up when a basic service does not restore the flow. A failing blower motor replacement starts from RM455, and is only quoted after the cleaning stage is done and the flow is still weak. We measure the airflow before and after so you can see the difference, and the work carries the standard warranty."
-  },
-  {
+    costDetail: "The symptom alone does not confirm its cause. We inspect and diagnose first, then quote the matching service, diagnosis or parts row from the approved rate card. Refrigerant is recommended only after leak checking and is charged by the PSI actually used; leak detection and diagnosis have separate published charges. Confirm the work scope and any charges in writing before proceeding."
+  },  {
     slug: "aircon-not-turning-on",
     serviceSlug: "aircon",
     title: "Aircon Not Turning On",
     symptom: "The aircon does not respond to the remote or the power button, or it switches off by itself shortly after starting.",
-    costRange: "RM 114–RM 455 depending on the fault",
+    costRange: "Diagnosis and remedy are confirmed after assessment; see the approved Aircon rate card.",
     urgency: "High",
     causes: [
-      "Tripped breaker or blown fuse",
-      "Faulty remote or receiver board",
-      "Failed capacitor or contactor",
-      "Faulty PCB control board"
+      "Possible area to check: Tripped breaker or blown fuse",
+      "Possible area to check: Faulty remote or receiver board",
+      "Possible area to check: Failed capacitor or contactor",
+      "Possible area to check: Faulty PCB control board"
     ],
     solutions: [
-      "Check the breaker and power supply",
-      "Test and replace the remote or receiver",
-      "Replace a failed capacitor or contactor",
-      "Repair or replace the PCB control board"
+      "Only if confirmed: Check the breaker and power supply",
+      "Only if confirmed: Test and replace the remote or receiver",
+      "Only if confirmed: Replace a failed capacitor or contactor",
+      "Only if confirmed: Repair or replace the PCB control board"
     ],
     whenToCall: [
       "The unit is completely dead",
@@ -1561,44 +1556,43 @@ export const extraProblemPages: ProblemDetail[] = [
       "There is a burning smell or tripping breaker"
     ],
     faqs: [
-      { q: "Why won't my aircon turn on?", a: "It could be a tripped breaker, a dead remote, a failed capacitor or a faulty PCB. A diagnostic visit from RM 114 pinpoints it." },
-      { q: "Is the diagnostic fee refundable?", a: "The diagnostic fee is waived if we repair the unit during the same visit." },
-      { q: "Can a power surge kill an aircon?", a: "Yes. Surges often damage the PCB control board or capacitor. A surge protector on the dedicated circuit helps prevent it." },
-      { q: "How much to fix an aircon that won't turn on?", a: "Capacitor replacement starts from RM 195 and PCB repair from RM 455. The final price depends on the part that failed." }
+      { q: "Why won't my aircon turn on?", a: "Possible causes include the power supply, remote, capacitor or control board. The unit needs diagnosis before the repair scope and applicable published diagnostic fee can be confirmed." },
+      { q: "How is diagnosis charged?", a: "The approved rate card lists fixed fees by diagnostic type, from RM 120 to RM 180 per job. Any repair or part is priced separately and confirmed before work." },
+      { q: "Can a power surge affect an aircon?", a: "A surge may affect electrical equipment, but it does not identify a damaged part. Have the unit and circuit inspected before confirming any repair." },
+      { q: "How much to fix an aircon that won't turn on?", a: "The symptom does not identify the cause. A technician diagnoses first, then confirms the applicable approved service, diagnosis or parts rate and written scope." }
     ],
-    overview: "An aircon that will not turn on narrows down to one of four things, and the order of checking is fixed because each step is cheaper than the last. First: power. A tripped breaker or a blown fuse at the DB is the most common and the free fix. Second: the remote or the receiver. A dead remote, flat batteries, or a failing receiver board makes a perfectly healthy unit look dead. Third: the capacitor or contactor — the parts that fail most often in Malaysian units, usually after a power surge or a long monsoon season of humidity. Fourth: the main PCB, the expensive end, often killed by surges. The pattern helps: a unit that is completely dead points at power or receiver; one that starts and then shuts itself off points at the capacitor, the compressor thermal, or the board.",
+    overview: "A unit that will not start may involve the power supply, settings, remote, wiring or unit components. The symptom alone does not identify the fault. Avoid opening electrical components; have the unit checked and confirm the diagnosis, proposed work and applicable approved charges in writing.",
     diyChecks: [
-      "Check the DB first: is the aircon's breaker up, and does the socket have power (test with a lamp)?",
-      "Fit fresh batteries and try the remote at close range; also try the physical button on the indoor unit",
-      "Listen for the outdoor unit: any hum, click, or attempt to start when you press the remote tells you where the fault is",
-      "Smell for burning near the unit and the DB — a burnt smell means stop and do not reset anything",
+      'Note when and how the symptom occurs, including any displayed code or unusual sound, and share observations with the technician.',
+      'Check basic user settings and clean the filter only as directed by the equipment maker and when safe to do so.',
+      'Do not open the unit or electrical components. If a breaker trips or there is a burning smell, stop using the unit and seek qualified help.',
+      'Visible ice, water, noise or weak airflow are observations for assessment; they do not identify the fault.',
     ],
     prevention: [
-      "Put the aircon on a dedicated circuit with a correctly sized breaker",
-      "Use a surge protector on the dedicated socket where the wiring allows",
-      "Service the unit yearly — a clean, dry unit handles voltage dips better",
-      "Switch the unit off at the DB during storms if you will be away for days",
+      'Follow the equipment maker’s maintenance guidance for the specific model.',
+      'Keep air inlets and outlets clear of obstructions.',
+      'Keep service and diagnostic records, including any refrigerant quantity and readings if applicable.',
+      'Before work begins, request the proposed work, scope and all charges in writing.',
     ],
-    costDetail: "The diagnostic visit starts from RM114 and is waived when we repair the unit in the same visit. Power-side fixes (breaker, socket, fuse) are the inexpensive end. Capacitor or contactor replacement starts from RM195, and main PCB repair or replacement starts from RM455 — the PCB is the expensive end and is only quoted after testing confirms it. We identify the fault by running the unit through the power-receiver-capacitor-board sequence, explain each finding, and the repair carries the standard warranty."
-  },
-  {
+    costDetail: "The symptom alone does not confirm its cause. We inspect and diagnose first, then quote the matching service, diagnosis or parts row from the approved rate card. Refrigerant is recommended only after leak checking and is charged by the PSI actually used; leak detection and diagnosis have separate published charges. Confirm the work scope and any charges in writing before proceeding."
+  },  {
     slug: "aircon-tripping-mcb",
     serviceSlug: "aircon",
     title: "Aircon Tripping MCB / Circuit Breaker",
     symptom: "The aircon trips the MCB or RCCB circuit breaker whenever it starts, cutting power to the room.",
-    costRange: "RM 195–RM 1,040 depending on the fault",
+    costRange: "Diagnosis and remedy are confirmed after assessment; see the approved Aircon rate card.",
     urgency: "High",
     causes: [
-      "Failing compressor drawing excess current",
-      "Shorted capacitor or wiring",
-      "Undersized breaker or shared circuit",
-      "Moisture ingress into the outdoor unit"
+      "Possible area to check: Failing compressor drawing excess current",
+      "Possible area to check: Shorted capacitor or wiring",
+      "Possible area to check: Undersized breaker or shared circuit",
+      "Possible area to check: Moisture ingress into the outdoor unit"
     ],
     solutions: [
-      "Test the compressor current draw",
-      "Replace a shorted capacitor",
-      "Install a correctly sized dedicated breaker",
-      "Dry and seal the outdoor electrical connections"
+      "Only if confirmed: Test the compressor current draw",
+      "Only if confirmed: Replace a shorted capacitor",
+      "Only if confirmed: Install a correctly sized dedicated breaker",
+      "Only if confirmed: Dry and seal the outdoor electrical connections"
     ],
     whenToCall: [
       "The breaker trips every time the aircon starts",
@@ -1606,44 +1600,43 @@ export const extraProblemPages: ProblemDetail[] = [
       "There is a burning smell near the unit"
     ],
     faqs: [
-      { q: "Why does my aircon trip the breaker?", a: "Usually a failing compressor, a shorted capacitor, or an undersized circuit. It should be checked by a technician to avoid a fire risk." },
-      { q: "Is it safe to keep resetting the breaker?", a: "No. Repeated tripping means a real electrical fault. Keep resetting it and you risk overheating the wiring." },
+      { q: "Why does my aircon trip the breaker?", a: "A trip can involve the unit or circuit and should be treated cautiously. The trip alone does not identify a failed component; do not repeatedly reset the breaker." },
+      { q: "Is it safe to keep resetting the breaker?", a: "No. If it trips repeatedly, stop resetting it or bypassing its protection and arrange a qualified inspection of the unit and circuit." },
       { q: "Do I need an electrician or an aircon tech?", a: "An aircon technician diagnoses the unit side while an electrician checks the circuit. We coordinate both when needed." },
-      { q: "How much to fix a tripping aircon?", a: "A capacitor replacement starts from RM 195, while a compressor replacement starts from RM 1,040." }
+      { q: "How much to fix a tripping aircon?", a: "The symptom does not identify the cause. A technician diagnoses first, then confirms the applicable approved service, diagnosis or parts rate and written scope." }
     ],
-    overview: "An aircon that trips the MCB or RCCB the moment it starts is telling you one thing: the current draw at startup is higher than the circuit can carry. In a healthy unit that surge is brief and the breaker absorbs it; in a failing one it happens every cycle. The usual culprits, in order: a compressor winding that is shorting and drawing far more amps, a capacitor that has failed and is letting current leak, an undersized breaker or a circuit shared with other high-load appliances, or — in older outdoor units — moisture into the electrical connections. This is one of the few aircon faults that should be treated as urgent, because a breaker that trips on demand is a fire risk in the wiring, not just an inconvenience with the AC.",
+    overview: "A breaker that trips can indicate an electrical or circuit issue and should be treated cautiously. Do not repeatedly reset it or bypass protection. The trip alone does not identify a failed component; have a qualified technician inspect the unit and circuit before confirming any work.",
     diyChecks: [
-      "Reset the breaker and watch the amperage pattern: if it trips within a few seconds of the compressor starting, stop — do not reset again until inspected",
-      "Check what else is on the same circuit: a water heater, oven, or iron sharing the line with the aircon can trip it at startup",
-      "Smell around the outdoor unit for burning plastic — a hot compressor or contactor smells before it visibly fails",
-      "Check the outdoor unit's wiring junction for any water pooling or corroded terminals after rain",
+      'Note when and how the symptom occurs, including any displayed code or unusual sound, and share observations with the technician.',
+      'Check basic user settings and clean the filter only as directed by the equipment maker and when safe to do so.',
+      'Do not open the unit or electrical components. If a breaker trips or there is a burning smell, stop using the unit and seek qualified help.',
+      'Visible ice, water, noise or weak airflow are observations for assessment; they do not identify the fault.',
     ],
     prevention: [
-      "Give the aircon its own dedicated circuit with a correctly sized breaker — sharing is the root of most startup trips",
-      "Keep the outdoor unit's electrical junction dry and sealed, especially on exposed balconies",
-      "Service the unit yearly; a dirty coil makes the compressor work harder and draw more current",
-      "Never bypass the breaker with a higher-rated one to \"fix\" the tripping — that removes the protection, not the fault",
+      'Follow the equipment maker’s maintenance guidance for the specific model.',
+      'Keep air inlets and outlets clear of obstructions.',
+      'Keep service and diagnostic records, including any refrigerant quantity and readings if applicable.',
+      'Before work begins, request the proposed work, scope and all charges in writing.',
     ],
-    costDetail: "Capacitor replacement starts from RM195. Wiring or contactor repair sits in the middle of the range, and a compressor replacement starts from RM1,040 — the compressor is the expensive end, and it is only quoted after a current-draw test confirms it. We coordinate with an electrician when the fault is on the circuit side (breaker sizing, shared loads), and the repair carries the standard warranty. A tripping unit is not safe to keep resetting; the diagnostic visit is the first step."
-  },
-  {
+    costDetail: "The symptom alone does not confirm its cause. We inspect and diagnose first, then quote the matching service, diagnosis or parts row from the approved rate card. Refrigerant is recommended only after leak checking and is charged by the PSI actually used; leak detection and diagnosis have separate published charges. Confirm the work scope and any charges in writing before proceeding."
+  },  {
     slug: "ice-forming-on-aircon",
     serviceSlug: "aircon",
     title: "Ice Forming on Aircon (Frozen Coil or Pipes)",
     symptom: "Frost or ice builds up on the evaporator coil or the copper pipes, and the unit stops cooling properly.",
-    costRange: "RM 129–RM 455 depending on the cause",
+    costRange: "Diagnosis and remedy are confirmed after assessment; see the approved Aircon rate card.",
     urgency: "Medium",
     causes: [
-      "Low refrigerant gas",
-      "Dirty filter or blocked coil",
-      "Blower fan running too slowly",
-      "Thermostat or sensor fault"
+      "Possible area to check: Low refrigerant gas",
+      "Possible area to check: Dirty filter or blocked coil",
+      "Possible area to check: Blower fan running too slowly",
+      "Possible area to check: Thermostat or sensor fault"
     ],
     solutions: [
-      "Defrost the unit and clean the coil",
-      "Top up refrigerant after a leak check",
-      "Replace a failing blower motor",
-      "Replace a faulty temperature sensor"
+      "Only if confirmed: Defrost the unit and clean the coil",
+      "Only if confirmed: Top up refrigerant after a leak check",
+      "Only if confirmed: Replace a failing blower motor",
+      "Only if confirmed: Replace a faulty temperature sensor"
     ],
     whenToCall: [
       "Ice is visible on the pipes or coil",
@@ -1651,44 +1644,43 @@ export const extraProblemPages: ProblemDetail[] = [
       "Water drips as the ice melts"
     ],
     faqs: [
-      { q: "Why is there ice on my aircon?", a: "Ice forms when the coil gets too cold — usually from low gas, a blocked coil, or poor airflow over the coil." },
+      { q: "Why is there ice on my aircon?", a: "Ice can have several possible causes, including airflow, drainage or system issues. The visible ice alone does not identify the fault or confirm a refrigerant leak; arrange an inspection." },
       { q: "Should I turn the unit off if it's frozen?", a: "Yes. Switch to fan-only or off to let it defrost, then book a service to find and fix the cause." },
-      { q: "Does ice damage the aircon?", a: "Over time ice can damage the coil and compressor. It also means the unit is not cooling efficiently." },
-      { q: "How much to fix a frozen aircon?", a: "Cleaning starts from RM 129, and gas top-up from RM 2.50 per PSI. A full chemical wash starts from RM 156." }
+      { q: "Does ice damage the aircon?", a: "Ice can affect operation, but its presence alone does not confirm the cause or extent of any damage. Turn the unit off or use fan-only to let it defrost safely, then arrange an inspection." },
+      { q: "How much to fix a frozen aircon?", a: "The symptom does not identify the cause. A technician diagnoses first, then confirms the applicable approved service, diagnosis or parts rate and written scope." }
     ],
-    overview: "Ice on the coil or the copper pipes is the aircon telling you the coil is running colder than it should — and in a Malaysian climate that is never normal, because the unit is supposed to be removing heat, not freezing the room's humidity onto a tin plate. The chain is usually one of: low refrigerant (a slow leak has dropped the gas charge), a blocked coil or filter that starves the coil of air, a blower fan turning too slowly, or a temperature sensor reading wrong. Each one pulls the coil temperature down until the moisture in the room's air condenses and freezes on it. The unit then stops cooling, drips as the ice melts, and re-freezes when you switch it back on — a loop that will quietly damage the compressor if it runs for weeks.",
+    overview: "Ice on a coil or pipe can have more than one cause, including airflow or system conditions. Ice alone does not confirm low refrigerant or a leak. Turn the unit off or use fan-only to let it defrost safely, and arrange an inspection before any repair recommendation.",
     diyChecks: [
-      "Switch the unit off or to fan-only and let it defrost fully — the ice melts in 30–60 minutes and the water that drips is the amount that was frozen",
-      "Take out the filter: if it is clogged with dust, clean it — a starved coil is the most common ice cause",
-      "Check the drain: if water is backing up into the tray, the drain is blocked and the tray is overflowing",
-      "Note where the ice forms: on the first section of pipe near the unit points to low gas; across the whole coil points to airflow",
+      'Note when and how the symptom occurs, including any displayed code or unusual sound, and share observations with the technician.',
+      'Check basic user settings and clean the filter only as directed by the equipment maker and when safe to do so.',
+      'Do not open the unit or electrical components. If a breaker trips or there is a burning smell, stop using the unit and seek qualified help.',
+      'Visible ice, water, noise or weak airflow are observations for assessment; they do not identify the fault.',
     ],
     prevention: [
-      "Clean the filter every 2–4 weeks — a starved coil freezes, not just under-cools",
-      "Service the unit every 3–6 months and check the drain line each time",
-      "After a gas top-up, watch the unit for a week: if it re-freezes, the leak was not found",
-      "Do not run the unit at very low set points on maximum humidity days — the coil works hardest then",
+      'Follow the equipment maker’s maintenance guidance for the specific model.',
+      'Keep air inlets and outlets clear of obstructions.',
+      'Keep service and diagnostic records, including any refrigerant quantity and readings if applicable.',
+      'Before work begins, request the proposed work, scope and all charges in writing.',
     ],
-    costDetail: "A clean and check starts from RM129 and resolves the ice where the cause is a dirty filter or coil. A chemical wash starts from RM156 for heavier buildup. Where the gas charge is low, a leak check plus top-up runs from RM2.50 per PSI, and the leak itself is repaired first — a top-up without finding the leak just buys time. A failing blower motor or temperature sensor is quoted after the cleaning and gas check. The work carries the standard warranty."
-  },
-  {
+    costDetail: "The symptom alone does not confirm its cause. We inspect and diagnose first, then quote the matching service, diagnosis or parts row from the approved rate card. Refrigerant is recommended only after leak checking and is charged by the PSI actually used; leak detection and diagnosis have separate published charges. Confirm the work scope and any charges in writing before proceeding."
+  },  {
     slug: "aircon-remote-display-issue",
     serviceSlug: "aircon",
     title: "Aircon Remote or Display Not Working",
     symptom: "The remote control does not respond, or the unit's display shows error codes, flickers or goes blank.",
-    costRange: "RM 114–RM 455 depending on the fault",
+    costRange: "Diagnosis and remedy are confirmed after assessment; see the approved Aircon rate card.",
     urgency: "Low",
     causes: [
-      "Flat or corroded remote batteries",
-      "Faulty remote sensor or receiver board",
-      "Loose display wiring or connector",
-      "Faulty main PCB"
+      "Possible area to check: Flat or corroded remote batteries",
+      "Possible area to check: Faulty remote sensor or receiver board",
+      "Possible area to check: Loose display wiring or connector",
+      "Possible area to check: Faulty main PCB"
     ],
     solutions: [
-      "Replace the remote batteries",
-      "Test and replace the remote or receiver",
-      "Reseat the display connector",
-      "Repair or replace the PCB control board"
+      "Only if confirmed: Replace the remote batteries",
+      "Only if confirmed: Test and replace the remote or receiver",
+      "Only if confirmed: Reseat the display connector",
+      "Only if confirmed: Repair or replace the PCB control board"
     ],
     whenToCall: [
       "The remote works only at very close range",
@@ -1696,25 +1688,25 @@ export const extraProblemPages: ProblemDetail[] = [
       "The display flickers or stays blank"
     ],
     faqs: [
-      { q: "Why is my aircon remote not working?", a: "Start with fresh batteries. If it still fails, the remote's infrared sensor or the unit's receiver board is likely faulty." },
-      { q: "What do aircon error codes mean?", a: "Each brand has its own codes, but most point to sensor, gas, or PCB faults. A technician can read and resolve them." },
+      { q: "Why is my aircon remote not working?", a: "Start with fresh batteries and check the settings. If it still fails, the remote or unit may need inspection; the symptom alone does not confirm the cause." },
+      { q: "What do aircon error codes mean?", a: "An error code is a clue, not a confirmed diagnosis. Note the brand, model and code, then have the unit checked before confirming a repair." },
       { q: "Can you replace just the remote?", a: "Yes. Universal or brand-matched remotes are available, and we can program them to your unit." },
-      { q: "How much to fix a remote or display issue?", a: "Diagnosis starts from RM 114, a replacement remote is inexpensive, and PCB repair starts from RM 455." }
+      { q: "How much to fix a remote or display issue?", a: "The symptom does not identify the cause. A technician diagnoses first, then confirms the applicable approved service, diagnosis or parts rate and written scope." }
     ],
-    overview: "A dead aircon remote or a blank, flickering, or error-coding display is almost always a small fault with a small price — but the distinction matters, because a \"remote problem\" and a \"board problem\" are very different jobs. The remote side: flat or corroded batteries, a worn infrared sensor, or a remote that simply aged out. The unit side: a loose display ribbon connector under the front panel, a failing receiver board, or a main PCB that is dying and throwing error codes as it goes. Error codes are the unit telling you what is wrong — each brand has its own book, and reading one wrong can send a technician down the wrong part path. Start with the cheap stuff, and get a technician to read the code before anyone replaces a board.",
+    overview: "A remote or display issue can involve batteries, settings, the remote, receiver, wiring or unit electronics. An error code is a clue, not a confirmed diagnosis. Note the model and code, then have the relevant equipment checked before replacing parts; confirm scope and approved charges in writing.",
     diyChecks: [
-      "Fit two fresh batteries and test at 1–2 metres with the line of sight clear — most \"dead\" remotes are just batteries",
-      "Try the physical on/off button on the indoor unit itself: if it works, the remote or receiver is the suspect",
-      "Write down any error code on the display exactly (E5, H4, etc.) with the brand and model number — that is half the diagnosis",
-      "Check the front panel for any visible looseness or a faint crack along the display area before anyone pries it open",
+      'Note when and how the symptom occurs, including any displayed code or unusual sound, and share observations with the technician.',
+      'Check basic user settings and clean the filter only as directed by the equipment maker and when safe to do so.',
+      'Do not open the unit or electrical components. If a breaker trips or there is a burning smell, stop using the unit and seek qualified help.',
+      'Visible ice, water, noise or weak airflow are observations for assessment; they do not identify the fault.',
     ],
     prevention: [
-      "Replace remote batteries once a year — tropical humidity corrodes contacts quietly",
-      "Keep the remote away from direct sun and kitchen heat; IR sensors fade in UV",
-      "When a code appears, switch the unit off rather than cycling it repeatedly — some codes reset, others escalate",
-      "Keep the model number and a photo of the PCB label somewhere you can find it fast",
+      'Follow the equipment maker’s maintenance guidance for the specific model.',
+      'Keep air inlets and outlets clear of obstructions.',
+      'Keep service and diagnostic records, including any refrigerant quantity and readings if applicable.',
+      'Before work begins, request the proposed work, scope and all charges in writing.',
     ],
-    costDetail: "A diagnostic visit starts from RM114 and is waived when we repair the unit in the same visit. A replacement remote — universal or brand-matched and programmed to your unit — is the inexpensive end of the range. Receiver board or display-connector work sits in the middle, and main PCB repair or replacement starts from RM455. We read the error code first, explain what it points to, and only then quote the part — so you are not paying for a new board when a re-seated connector was the fault."
+    costDetail: "The symptom alone does not confirm its cause. We inspect and diagnose first, then quote the matching service, diagnosis or parts row from the approved rate card. Refrigerant is recommended only after leak checking and is charged by the PSI actually used; leak detection and diagnosis have separate published charges. Confirm the work scope and any charges in writing before proceeding."
   },
   // ── RENOVATION & CONNECTED-TRADE DIAGNOSTIC extras ─────────────────────
   {

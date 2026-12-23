@@ -72,14 +72,15 @@ export function EstimateResultPanel({
 
   const whatsappMessage = useMemo(() => {
     const chosen = result.addOns.filter((addOn) => selectedAddOns.includes(addOn.id));
-    if (result.quoteOnly) {
+    if (result.quoteOnly || result.hidePrice) {
       return [
         t("estimator.whatsapp.greeting", { tool: toolName }),
         "",
         t("estimator.whatsapp.myAnswers"),
         ...summaryLines.map((line) => `• ${line}`),
+        ...result.breakdown.map((item) => `• ${item.label}: ${item.value}${item.note ? ` (${item.note})` : ""}`),
         "",
-        result.quoteOnlyReason ?? "Please review these measurements and provide a quotation.",
+        result.quoteOnlyReason ?? result.assumptions?.join(" ") ?? "Please review these measurements and provide an assessment.",
         t("estimator.whatsapp.closing")
       ].join("\\n");
     }
@@ -109,8 +110,8 @@ export function EstimateResultPanel({
   }, [grandTotal, result, selectedAddOns, summaryLines, t, toolName]);
 
   const whatsappHref = `https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(whatsappMessage)}`;
-  const siteVisitMessage = result.quoteOnly
-    ? `${t("estimator.whatsapp.siteVisitGreeting")}\n\n${summaryLines.map((line) => `• ${line}`).join("\n")}\n\n${result.quoteOnlyReason ?? "Please review these measurements and provide a quotation."}`
+  const siteVisitMessage = result.quoteOnly || result.hidePrice
+    ? `${t("estimator.whatsapp.siteVisitGreeting")}\n\n${summaryLines.map((line) => `• ${line}`).join("\n")}\n${result.breakdown.map((item) => `• ${item.label}: ${item.value}`).join("\n")}\n\n${result.quoteOnlyReason ?? result.assumptions?.join(" ") ?? "Please review these measurements and provide an assessment."}`
     : `${t("estimator.whatsapp.siteVisitGreeting")}\n\n${summaryLines.map((line) => `• ${line}`).join("\n")}\n\n${t(
         "estimator.whatsapp.siteVisitLine",
         { price: formatMYR(result.price), low: formatMYR(result.low), high: formatMYR(result.high), service: result.recommendedService }
@@ -127,11 +128,12 @@ export function EstimateResultPanel({
 
   // Build detailed estimate message for customer
   const customerEstimateMessage = useMemo(() => {
-    if (result.quoteOnly) {
+    if (result.quoteOnly || result.hidePrice) {
       return [
-        `Glass replacement quote request`,
+        `${result.hidePrice ? "Aircon sizing assessment request" : "Quote request"}`,
         ...summaryLines.map((line) => `• ${line}`),
-        result.quoteOnlyReason ?? "Please review these measurements and provide a quotation."
+        ...result.breakdown.map((item) => `• ${item.label}: ${item.value}${item.note ? ` (${item.note})` : ""}`),
+        result.quoteOnlyReason ?? result.assumptions?.join(" ") ?? "Please review these measurements and provide an assessment."
       ].join("\\n");
     }
     const chosen = result.addOns.filter((addOn) => selectedAddOns.includes(addOn.id));
@@ -155,9 +157,11 @@ export function EstimateResultPanel({
       `━━━━━━━━━━━━━━━━━━━━`,
       `💵 *PRICE BREAKDOWN*`,
       `━━━━━━━━━━━━━━━━━━━━`,
-      `   Labour: ${formatMYR(result.labour)}`,
-      `   Materials: ${formatMYR(result.materials)}`,
-      `   ─────────────`,
+      ...(result.showCostSplit === false ? [] : [
+        `   Labour: ${formatMYR(result.labour)}`,
+        `   Materials: ${formatMYR(result.materials)}`,
+        `   ─────────────`,
+      ]),
       `   Base Estimate: ${formatMYR(result.price)}`,
       `   Range: ${formatMYR(result.low)} – ${formatMYR(result.high)}`,
     ];
@@ -176,7 +180,7 @@ export function EstimateResultPanel({
     lines.push(`━━━━━━━━━━━━━━━━━━━━`);
     lines.push(`✨ *TOTAL ESTIMATED COST: ${formatMYR(grandTotal)}*`);
     lines.push(`📊 *Range: ${formatMYR(grandLow)} – ${formatMYR(grandHigh)}*`);
-    lines.push(`💡 *Note: Incl. labour & materials*`);
+    if (result.showCostSplit !== false) lines.push(`💡 *Note: Incl. labour & materials*`);
     lines.push(`━━━━━━━━━━━━━━━━━━━━`);
     lines.push(``);
     lines.push(`📝 *What's Included:*`);
@@ -214,7 +218,7 @@ export function EstimateResultPanel({
     });
   };
 
-  if (result.quoteOnly) {
+  if (result.quoteOnly || result.hidePrice) {
     return (
       <section className="rounded-3xl border border-sky-100 bg-white p-6 shadow-[0_20px_60px_-25px_rgba(2,31,68,0.28)] sm:p-8">
         <span className="inline-flex items-center gap-2 rounded-full bg-sky-50 px-3 py-1.5 text-[11px] font-black uppercase tracking-widest text-[#075985]">
@@ -222,12 +226,13 @@ export function EstimateResultPanel({
         </span>
         <h3 className="mt-4 text-2xl font-black text-[#075985]">{result.recommendedService}</h3>
         <p className="mt-3 rounded-2xl border border-orange-200 bg-orange-50 p-4 text-sm font-bold leading-relaxed text-orange-900">
-          {result.quoteOnlyReason}
+          {result.quoteOnlyReason ?? result.assumptions?.join(" ") ?? "Please request an assessment."}
         </p>
         <div className="mt-5 rounded-2xl bg-slate-50 p-4">
           <h4 className="text-sm font-black text-[#075985]">{t("estimator.whatsapp.myAnswers")}</h4>
           <ul className="mt-2 space-y-1 text-sm font-semibold text-slate-700">
             {summaryLines.map((line) => <li key={line}>• {line}</li>)}
+            {result.breakdown.map((item) => <li key={item.label}>• {item.label}: {item.value}{item.note ? ` (${item.note})` : ""}</li>)}
           </ul>
         </div>
         <div className="mt-5 flex flex-col gap-3 sm:flex-row">
@@ -265,16 +270,18 @@ export function EstimateResultPanel({
               {formatMYR(grandTotal)}
             </p>
             {/* Price clarity: the total is explicitly labelled as inclusive of labour + materials. */}
-            <p className="mt-2 text-xs font-black uppercase tracking-widest text-sky-200/90">
+            {result.showCostSplit !== false && <p className="mt-2 text-xs font-black uppercase tracking-widest text-sky-200/90">
               {t("estimator.result.totalInclusive")}
-            </p>
+            </p>}
             <p className="mt-3 text-sm font-bold text-sky-50">
               {t("estimator.result.rangeLabel", { low: formatMYR(grandLow), high: formatMYR(grandHigh) })}
             </p>
 
             <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
-              <Metric icon={<Hammer className="h-4 w-4" />} label={t("estimator.result.metricLabour")} value={formatMYR(result.labour)} />
-              <Metric icon={<Package className="h-4 w-4" />} label={t("estimator.result.metricMaterials")} value={formatMYR(result.materials)} />
+              {result.showCostSplit !== false && <>
+                <Metric icon={<Hammer className="h-4 w-4" />} label={t("estimator.result.metricLabour")} value={formatMYR(result.labour)} />
+                <Metric icon={<Package className="h-4 w-4" />} label={t("estimator.result.metricMaterials")} value={formatMYR(result.materials)} />
+              </>}
               <Metric icon={<Clock className="h-4 w-4" />} label={t("estimator.result.metricTime")} value={result.duration} />
               <Metric icon={<BadgeCheck className="h-4 w-4" />} label={t("estimator.result.metricPackage")} value={result.packageName} />
             </div>

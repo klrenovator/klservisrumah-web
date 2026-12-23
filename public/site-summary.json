@@ -190,8 +190,8 @@
     {
       "slug": "aircon",
       "title": "Aircon Service, Repair & Installation",
-      "startPrice": "RM 129",
-      "warranty": "1-Month Workmanship Warranty (3-Month Parts Warranty)",
+      "startPrice": "From RM 120",
+      "warranty": "Warranty terms stated in the accepted written quotation",
       "path": "/services/aircon"
     },
     {
@@ -547,7 +547,7 @@
     },
     {
       "slug": "aircon-installation-cost",
-      "heading": "Aircon Installation Cost Calculator for",
+      "heading": "Aircon Installation Cost Calculator",
       "urls": {
         "en": "/tools/aircon-installation-cost",
         "ms": "/ms/alatan/kalkulator-kos-pemasangan-aircond",

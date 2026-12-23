@@ -394,9 +394,7 @@ export function ServiceDetailContent({ service, scopeSummary }: ServiceDetailCon
       </section>
 
       {/* Section 10 — Related Problems (internal linking to symptom/diagnostic pages) */}
-      {/* Audit P4-17 — aircon is the flagship price-led service (RM 129) but
-          its symptom pages received only 1–2 inbound each. Surface 6 of the 9
-          aircon problems (vs 4 for other services) + the aircon cost tools. */}
+      {/* Surface Aircon's symptom pages and related cost tools alongside the approved rate catalog. */}
       <RelatedProblems
         serviceSlug={service.slug}
         maxItems={service.slug === "aircon" ? 6 : 4}

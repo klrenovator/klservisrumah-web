@@ -364,16 +364,16 @@ All prices are the published starting prices shown on the live service pages. Fi
 
 ### Aircon Service, Repair & Installation
 - Page: https://www.klservisrumah.my/services/aircon
-- Starting price: RM 129
-- Warranty: 1-Month Workmanship Warranty (3-Month Parts Warranty)
-- Basic Servicing — From RM 129
-- Chemical Wash — From RM 156
-- Chemical Overhaul — From RM 286
+- Starting price: From RM 120
+- Warranty: Warranty terms stated in the accepted written quotation
+- Basic Servicing — From RM 120
+- Chemical Wash — From RM 160
+- Chemical Overhaul — From RM 640
 - Gas Top-Up — RM 2.50–3.00 / PSI
-- Installation — From RM 259
-- Repair — From RM 114
-- Ceiling Cassette — From RM 195
-- Dismantling & Relocation — From RM 117
+- Repair — From RM 120
+- Installation — From RM 360
+- Ceiling Cassette — From RM 160
+- Dismantling and Relocation — From RM 120
 - Cost guide: https://www.klservisrumah.my/services/aircon/cost
 
 ### Kitchen Renovation
@@ -569,10 +569,10 @@ Symptom-first pages that identify a likely cause, the fix and the expected cost.
 - Auto Gate Installation Guide for Malaysian Homes — https://www.klservisrumah.my/blog/auto-gate-installation-guide-malaysia
 - Condo Repaint vs Landed Terrace House Repaint: What's Different? — https://www.klservisrumah.my/blog/when-to-repaint-condo-vs-repaint-terrace-house
 - How to Hire an Honest Home Contractor in Malaysia (Red Flag Guide) — https://www.klservisrumah.my/blog/how-to-hire-honest-contractor-malaysia
-- Aircon Service Price 2026: Full Price Guide — https://www.klservisrumah.my/blog/aircon-service-price-malaysia-2026
-- Chemical Wash vs Chemical Overhaul: Which Aircon Service Do You Need? — https://www.klservisrumah.my/blog/chemical-wash-vs-chemical-overhaul-aircon
-- Aircon Gas Top-Up Guide: R22, R410A & R32 Prices in Malaysia — https://www.klservisrumah.my/blog/aircon-gas-topup-guide-malaysia
-- Aircon Installation Cost in Malaysia 2026: What's Included — https://www.klservisrumah.my/blog/aircon-installation-cost-malaysia
+- Aircon Service Prices: How to Read the Published Rate Card — https://www.klservisrumah.my/blog/aircon-service-price-malaysia-2026
+- Chemical Wash vs Chemical Overhaul: Compare the Published Aircon Scope — https://www.klservisrumah.my/blog/chemical-wash-vs-chemical-overhaul-aircon
+- Aircon Refrigerant Charges: R22, R32, R410A and Leak Detection — https://www.klservisrumah.my/blog/aircon-gas-topup-guide-malaysia
+- Aircon Installation Cost: Capacity Bands and Scope to Confirm — https://www.klservisrumah.my/blog/aircon-installation-cost-malaysia
 - How Often Should You Service Your Aircon in Malaysia? — https://www.klservisrumah.my/blog/how-often-to-service-aircon-malaysia
 - Plaster Ceiling Design & Build in Kuala Lumpur & Selangor — https://www.klservisrumah.my/blog/plaster-ceiling-design-build-kl
 - Flat Plaster Ceiling Installation in KL & Selangor — https://www.klservisrumah.my/blog/flat-plaster-ceiling-kl
@@ -797,7 +797,7 @@ Trilingual, single-page estimators priced from the published rate list.
 - Room Renovation Estimator — EN https://www.klservisrumah.my/tools/room-renovation-estimator · BM https://www.klservisrumah.my/ms/alatan/renovasi-bilik · 中文 https://www.klservisrumah.my/zh/gongju/房间装修估价
 - Kitchen Renovation Estimator — EN https://www.klservisrumah.my/tools/kitchen-renovation-estimator · BM https://www.klservisrumah.my/ms/alatan/renovasi-dapur · 中文 https://www.klservisrumah.my/zh/gongju/厨房装修估价
 - Bathroom Renovation Estimator — EN https://www.klservisrumah.my/tools/bathroom-renovation-estimator · BM https://www.klservisrumah.my/ms/alatan/renovasi-bilik-air · 中文 https://www.klservisrumah.my/zh/gongju/浴室装修估价
-- Aircon Installation Cost Calculator for — EN https://www.klservisrumah.my/tools/aircon-installation-cost · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kos-pemasangan-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调安装费用计算器
+- Aircon Installation Cost Calculator — EN https://www.klservisrumah.my/tools/aircon-installation-cost · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kos-pemasangan-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调安装费用计算器
 - Aircon Gas Top-Up Cost Calculator for — EN https://www.klservisrumah.my/tools/aircon-gas-topup-cost · BM https://www.klservisrumah.my/ms/alatan/kalkulator-kos-topup-gas-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调加雪种费用计算器
 - Aircon Size Calculator — What HP Do You Need? — EN https://www.klservisrumah.my/tools/aircon-size-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-saiz-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调匹数计算器
 - Aircon BTU Calculator for Malaysian Rooms — EN https://www.klservisrumah.my/tools/aircon-btu-calculator · BM https://www.klservisrumah.my/ms/alatan/kalkulator-btu-aircond · 中文 https://www.klservisrumah.my/zh/gongju/空调BTU计算器
