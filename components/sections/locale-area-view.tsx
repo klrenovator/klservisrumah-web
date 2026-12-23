@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { MapPin, Landmark, Shield, MessageSquare } from "lucide-react";
 import { useLang } from "@/context/lang-context";
 import { useTranslations } from "@/hooks/use-translations";
@@ -9,6 +10,9 @@ import { getWhatsAppLink } from "@/lib/whatsapp";
 import { siteConfig } from "@/config/site";
 import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { ServicesGrid } from "@/components/sections/services-grid";
+import { locationDirectoryPath, locationHubPath } from "@/lib/location-localized-routes";
+import { locationIntentPath } from "@/lib/location-intent-paths";
+import { getAreaParent } from "@/lib/location-hierarchy";
 
 /**
  * LocaleAreaView — client wrapper for `/areas/[slug]`.
@@ -19,23 +23,27 @@ import { ServicesGrid } from "@/components/sections/services-grid";
 export function LocaleAreaView({
   slug,
   landmarks,
-  bundle
+  bundle,
+  localizedLinks = false
 }: {
   slug: string;
   landmarks: string[];
   bundle: LocaleMap<AreaBundleEntry>;
+  localizedLinks?: boolean;
 }) {
   const { lang } = useLang();
   const t = useTranslations();
   const area = bundle[lang] ?? bundle.en;
+  const parent = getAreaParent(slug, lang);
   const waLink = getWhatsAppLink({ location: area.name, lang });
 
   return (
     <>
       <Breadcrumbs
         items={[
-          { label: t("location.coverageAreas"), href: "/areas" },
-          { label: area.name, href: `/areas/${slug}` }
+          { label: t("location.coverageAreas"), href: locationDirectoryPath(lang) },
+          ...(parent ? [{ label: parent.name, href: locationHubPath(parent.slug, lang) }] : []),
+          { label: area.name, href: locationHubPath(slug, lang) }
         ]}
       />
 
@@ -79,8 +87,26 @@ export function LocaleAreaView({
                 <ServicesGrid
                   heading={t("location.servicesInArea", { area: area.name })}
                   lede={t("location.servicesInAreaLede", { area: area.name })}
+                  localizedLinks={localizedLinks}
                 />
               </div>
+
+              <section className="rounded-3xl border border-slate-100 bg-slate-50 p-6">
+                <h2 className="text-lg font-extrabold text-[#075985]">
+                  {lang === "ms" ? "Servis aircond dan CCTV khusus" : lang === "zh" ? "空调与CCTV专项服务" : "Dedicated aircon and CCTV services"}
+                </h2>
+                <div className="mt-4 grid gap-3 sm:grid-cols-3">
+                  {([
+                    ["aircon-installation", lang === "ms" ? "Pemasangan aircond" : lang === "zh" ? "空调安装" : "Aircon Installation"],
+                    ["cctv-installation", lang === "ms" ? "Pemasangan CCTV" : lang === "zh" ? "CCTV安装" : "CCTV Installation"],
+                    ["aircon-servicing", lang === "ms" ? "Servis aircond berkala" : lang === "zh" ? "空调保养" : "Aircon Servicing"],
+                  ] as const).map(([intent, label]) => (
+                    <Link key={intent} href={locationIntentPath("areas", slug, intent, lang)} className="rounded-2xl border border-slate-200 bg-white p-4 text-sm font-extrabold text-[#075985] hover:border-sky-300 hover:text-sky-700">
+                      {label}
+                    </Link>
+                  ))}
+                </div>
+              </section>
             </div>
 
             <div className="lg:col-span-5 w-full lg:sticky lg:top-28">

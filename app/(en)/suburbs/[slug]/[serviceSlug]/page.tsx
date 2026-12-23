@@ -7,6 +7,7 @@ import { SUBURB_ORIGINAL_SLUGS } from "@/config/suburb-twin-slugs.generated";
 import { getFAQSchema, getLocalBusinessServiceSchema } from "@/lib/seo";
 import { buildServiceBundle, buildServiceLinks, buildSuburbBundle, buildSuburbServicePairBundle } from "@/lib/location-bundles";
 import { LocaleSuburbServiceView } from "@/components/sections/locale-suburb-service-view";
+import { LOCATION_LOCALE_SERVICE_SLUGS, locationLanguageUrls } from "@/lib/location-localized-routes";
 
 // Every valid param is enumerated in `generateStaticParams()`, so anything
 // else must 404 rather than be rendered on demand and cached as a 200
@@ -49,6 +50,9 @@ export async function generateMetadata(props: { params: Promise<{ slug: string; 
     title: `Local ${suburb.name} ${service.title}`,
     description: `Book ${service.title.toLowerCase()} in ${suburb.name}. View local service scope and upfront pricing, then request a clear quote on WhatsApp.`,
     path: `/suburbs/${suburb.slug}/${service.slug}`,
+    ...(LOCATION_LOCALE_SERVICE_SLUGS.includes(service.slug as (typeof LOCATION_LOCALE_SERVICE_SLUGS)[number])
+      ? { languageUrls: locationLanguageUrls("suburbs", suburb.slug, service.slug) }
+      : {}),
     image: service.heroImage,
   });
 }

@@ -15,9 +15,9 @@ const LANG_OPTIONS: { code: SupportedLang; short: string; full: string }[] = [
  * Trilingual language switcher — klrenovator.com-style segmented pill
  * (EN | BM | 中) with the active locale highlighted.
  *
- * Language switching is purely client-side via React context + localStorage.
- * URLs remain the same (no locale prefix) to ensure all routes resolve correctly.
- * Locale-specific canonical URLs are handled via hreflang meta tags for SEO.
+ * Most of the site keeps client-side language switching at the same URL.
+ * Routes with fully translated, indexable siblings (including service hubs and
+ * the approved Aircon/CCTV location pages) navigate to their real locale URL.
  */
 export function LanguageSwitcher() {
   const { lang, setLang } = useLang();
@@ -36,6 +36,22 @@ export function LanguageSwitcher() {
       "/faq": { en: "/faq", ms: "/ms/soalan-lazim", zh: "/zh/chang-jian-wen-ti" },
       "/services": { en: "/services", ms: "/ms/services", zh: "/zh/services" },
     };
+    // Location directories, area hubs and all approved Aircon/CCTV location
+    // intent pages have real server-rendered locale siblings. Other location-
+    // service paths remain client-switched until translated routes exist.
+    if (base === "/areas") {
+      return { en: "/areas", ms: "/ms/areas", zh: "/zh/areas" }[nextLang];
+    }
+    const areaHubMatch = base.match(/^\/areas\/([a-z0-9-]+)$/);
+    if (areaHubMatch) {
+      const slug = areaHubMatch[1];
+      return { en: `/areas/${slug}`, ms: `/ms/areas/${slug}`, zh: `/zh/areas/${slug}` }[nextLang];
+    }
+    const locationServiceMatch = base.match(/^\/(areas|suburbs)\/([a-z0-9-]+)\/(aircon|cctv|aircon-installation|cctv-installation|aircon-servicing)$/);
+    if (locationServiceMatch) {
+      const [, kind, place, service] = locationServiceMatch;
+      return { en: `/${kind}/${place}/${service}`, ms: `/ms/${kind}/${place}/${service}`, zh: `/zh/${kind}/${place}/${service}` }[nextLang];
+    }
     // Service detail pages (the H3 pilot) also have real localized twins.
     // Sub-service / cost / emergency paths have none yet, so they keep the
     // client-side switch at the same URL (no hub match → null).

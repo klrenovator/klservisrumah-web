@@ -6,6 +6,7 @@ import { getFAQSchema, getAreaPlaceSchema, getAreaServiceSchema } from "@/lib/se
 import { buildAreaBundle } from "@/lib/location-bundles";
 import { LocaleAreaView } from "@/components/sections/locale-area-view";
 import { CoverageMap } from "@/components/sections/coverage-map";
+import { locationLanguageUrls } from "@/lib/location-localized-routes";
 
 // Every valid param is enumerated in `generateStaticParams()`, so anything
 // else must 404 rather than be rendered on demand and cached as a 200
@@ -27,6 +28,7 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
     title: area.metaTitle,
     description: area.metaDesc,
     path: `/areas/${area.slug}`,
+    languageUrls: locationLanguageUrls("areas", area.slug),
     keywords: [
       `home services ${area.name}`,
       `painter ${area.name}`,

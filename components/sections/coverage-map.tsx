@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { MapPin, MessageSquare } from "lucide-react";
 import { useTranslations } from "@/hooks/use-translations";
+import { useLang } from "@/context/lang-context";
 import { getWhatsAppLink } from "@/lib/whatsapp";
 
 /**
@@ -113,6 +114,7 @@ export function CoverageMap({
   highlightSlug?: string;
 }) {
   const t = useTranslations();
+  const { lang } = useLang();
   const highlighted = areas.find((a) => a.slug === highlightSlug);
 
   return (
@@ -256,7 +258,7 @@ export function CoverageMap({
                 <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
               </Link>
               <a
-                href={getWhatsAppLink({ location: "KL & Selangor" })}
+                href={getWhatsAppLink({ location: "KL & Selangor", lang })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-extrabold text-[#075985] transition hover:border-[#25D366]"

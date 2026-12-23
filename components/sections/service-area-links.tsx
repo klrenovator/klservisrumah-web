@@ -4,6 +4,8 @@ import React from "react";
 import Link from "next/link";
 import { MapPin, ArrowRight } from "lucide-react";
 import { useTranslations } from "@/hooks/use-translations";
+import { useLang } from "@/context/lang-context";
+import { localizeExistingLocationHref } from "@/lib/location-localized-routes";
 
 type ServiceAreaLinksProps = {
   serviceSlug: string;
@@ -34,6 +36,7 @@ const TOP_AREAS = TOP_AREAS_MAP.default;
 
 export function ServiceAreaLinks({ serviceSlug, maxItems = 8 }: ServiceAreaLinksProps) {
   const t = useTranslations();
+  const { lang } = useLang();
 
   const areas = TOP_AREAS.slice(0, maxItems);
 
@@ -56,7 +59,7 @@ export function ServiceAreaLinks({ serviceSlug, maxItems = 8 }: ServiceAreaLinks
           {areas.map((area) => (
             <Link
               key={area.slug}
-              href={`/areas/${area.slug}/${serviceSlug}`}
+              href={localizeExistingLocationHref(`/areas/${area.slug}/${serviceSlug}`, lang)}
               className="bg-white rounded-xl p-4 border border-slate-200 hover:border-emerald-300 hover:shadow-md transition-all duration-300 group flex items-center gap-2.5"
             >
               <MapPin className="w-4 h-4 text-emerald-500 shrink-0" />
@@ -70,7 +73,7 @@ export function ServiceAreaLinks({ serviceSlug, maxItems = 8 }: ServiceAreaLinks
 
         <div className="mt-8 text-center">
           <Link
-            href={`/areas`}
+            href={localizeExistingLocationHref("/areas", lang)}
             className="inline-flex items-center gap-2 text-sm font-bold text-[#0EA5E9] hover:text-[#075985] transition-colors"
           >
             {t("internalLinks.viewAllAreas")} <ArrowRight className="w-4 h-4" />

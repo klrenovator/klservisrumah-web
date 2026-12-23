@@ -26,7 +26,6 @@ import { formatMYR, ESTIMATE_DISCLAIMER } from "@/lib/estimator/format";
 import { toolsContent, type ToolContent } from "@/config/tools-data";
 import { chromeMsDict } from "@/lib/estimator/i18n/chrome-ms";
 import { chromeZhDict } from "@/lib/estimator/i18n/chrome-zh";
-import { AIRCON_PRICE_ROWS } from "@/config/aircon-pricing";
 
 export type ToolLocale = "ms" | "zh";
 export type SiteLocale = "en" | ToolLocale;
@@ -4494,14 +4493,6 @@ export const toolsIndexCopy: Record<SiteLocale, ToolsIndexCopy> = {
 // than the retired generic market-rate assumptions. Rates themselves are
 // inherited by index from toolsContent, so localized copy never carries a
 // second numeric price source.
-const airconL10nScopes = {
-  install: ["Wall-mounted 1.0–1.5 HP", "Wall-mounted 2.0–2.5 HP", "Wall-mounted 3.0–3.5 HP", "Ceiling cassette 1.0–1.5 HP", "Ceiling cassette 2.0–2.5 HP", "Ceiling cassette 3.0–3.5 HP", "Ceiling cassette 4.0–4.5 HP", "Ceiling cassette 5.0–6.0 HP"],
-  gas: ["R22 per PSI", "R32 per PSI", "R410A per PSI", "Refrigerant leak detection"],
-  size: ["Wall-mounted 1.0–1.5 HP servicing", "Wall-mounted 2.0–2.5 HP servicing", "Wall-mounted 3.0–3.5 HP servicing"],
-  diagnostic: AIRCON_PRICE_ROWS.filter((row) => row.service === "diagnosis").map((row) => row.serviceLabel),
-  energy: ["Illustrative electricity calculation"],
-} as const;
-
 function setAirconLocale(
   locale: ToolLocale,
   slug: string,
@@ -4529,7 +4520,6 @@ for (const locale of ["ms", "zh"] as const) {
   const diagnosticScopes = ms
     ? ["Pengesanan kebocoran bahan pendingin", "Penyelesaian masalah asas", "Diagnosis elektrik lanjutan", "Diagnosis sistem inverter", "Diagnosis kebocoran air", "Diagnosis tiada penyejukan", "Diagnosis kerosakan PCB"]
     : ["雪种检漏", "基本故障排查", "高级电气诊断", "变频系统诊断", "漏水诊断", "不制冷诊断", "PCB故障诊断"];
-  const energyScope = ms ? ["Anggaran penggunaan elektrik sahaja"] : ["仅为用电估算"];
 
   setAirconLocale(locale, "aircon-installation-cost", {
     name: ms ? "Kalkulator Kos Pemasangan Aircond" : "空调安装费用计算器",

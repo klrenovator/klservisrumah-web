@@ -19,6 +19,8 @@ import { slugify, toIsoDate, DEFAULT_CONTENT_DATE } from "@/lib/utils";
 import { hasSpecialtyLocaleContent } from "@/config/specialty-locale-content";
 import { isEmergencyService } from "@/config/emergency-services";
 import { CCTV_PAGE_IDS } from "@/config/cctv-catalog";
+import { LOCATION_LOCALE_SERVICE_SLUGS, locationLanguageUrls } from "@/lib/location-localized-routes";
+import { LOCATION_INTENT_SLUGS, locationIntentLanguageUrls } from "@/lib/location-intent-routes";
 
 const baseUrl = "https://www.klservisrumah.my";
 
@@ -110,7 +112,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
       languages: { en: "/pricing", ms: "/ms/harga", zh: "/zh/pricing" },
     },
-    { path: "/areas", priority: 0.8 },
+    { path: "/areas", priority: 0.8, languages: { en: "/areas", ms: "/ms/areas", zh: "/zh/areas" } },
     { path: "/blog", priority: 0.7 },
     { path: "/faq", priority: 0.7 },
     { path: "/contact", priority: 0.8 },
@@ -237,10 +239,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // are now 301-redirected to `/areas/<area>/<svc>` — see
   // `lib/bp1-consolidation.ts`. Listing them here would ask Google to crawl a
   // thousand pages that answer with a redirect.
-  const areaRoutes: Entry[] = areaPages.flatMap((area) => [
-    { path: `/areas/${area.slug}`, priority: 0.85 },
-    ...Object.keys(servicesData).map((serviceSlug) => ({ path: `/areas/${area.slug}/${serviceSlug}`, priority: 0.9 }))
-  ]);
+  const localeAreaDirectoryRoutes: Entry[] = [
+    { path: "/ms/areas", priority: 0.76, languages: { en: "/areas", ms: "/ms/areas", zh: "/zh/areas" } },
+    { path: "/zh/areas", priority: 0.76, languages: { en: "/areas", ms: "/ms/areas", zh: "/zh/areas" } },
+  ];
+  const areaRoutes: Entry[] = areaPages.flatMap((area) => {
+    const hubLanguages = locationLanguageUrls("areas", area.slug);
+    const serviceEntries = Object.keys(servicesData).flatMap((serviceSlug) => {
+      const base = `/areas/${area.slug}/${serviceSlug}`;
+      if (!LOCATION_LOCALE_SERVICE_SLUGS.includes(serviceSlug as (typeof LOCATION_LOCALE_SERVICE_SLUGS)[number])) {
+        return [{ path: base, priority: 0.9 }];
+      }
+      const languages = locationLanguageUrls("areas", area.slug, serviceSlug);
+      return [
+        { path: languages.en, priority: 0.9, languages },
+        { path: languages.ms, priority: 0.86, languages },
+        { path: languages.zh, priority: 0.86, languages },
+      ];
+    });
+    return [
+      { path: `/areas/${area.slug}`, priority: 0.85, languages: hubLanguages },
+      { path: hubLanguages.ms, priority: 0.8, languages: hubLanguages },
+      { path: hubLanguages.zh, priority: 0.8, languages: hubLanguages },
+      ...serviceEntries,
+    ];
+  });
   // Only list suburbs that do NOT have an `/areas` twin. The 37 overlapping
   // suburbs 301 to `/areas/<slug>/<service>` (BP-1 phase 1 — they are no longer
   // generated at all), and a sitemap should never advertise a URL that answers
@@ -249,7 +272,36 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // never disagree.
   const suburbRoutes: Entry[] = suburbPages
     .filter((suburb) => !hasAreaTwin(suburb.slug))
-    .flatMap((suburb) => Object.keys(servicesData).map((serviceSlug) => ({ path: `/suburbs/${suburb.slug}/${serviceSlug}`, priority: 0.85 })));
+    .flatMap((suburb) => Object.keys(servicesData).flatMap((serviceSlug) => {
+      const base = `/suburbs/${suburb.slug}/${serviceSlug}`;
+      if (!LOCATION_LOCALE_SERVICE_SLUGS.includes(serviceSlug as (typeof LOCATION_LOCALE_SERVICE_SLUGS)[number])) {
+        return [{ path: base, priority: 0.85 }];
+      }
+      const languages = locationLanguageUrls("suburbs", suburb.slug, serviceSlug);
+      return [
+        { path: languages.en, priority: 0.85, languages },
+        { path: languages.ms, priority: 0.81, languages },
+        { path: languages.zh, priority: 0.81, languages },
+      ];
+    }));
+  const locationIntentAreaRoutes: Entry[] = areaPages.flatMap((area) => LOCATION_INTENT_SLUGS.flatMap((intentSlug) => {
+    const languages = locationIntentLanguageUrls("areas", area.slug, intentSlug);
+    return [
+      { path: languages.en, priority: 0.89, languages },
+      { path: languages.ms, priority: 0.85, languages },
+      { path: languages.zh, priority: 0.85, languages },
+    ];
+  }));
+  const locationIntentSuburbRoutes: Entry[] = suburbPages
+    .filter((suburb) => !hasAreaTwin(suburb.slug))
+    .flatMap((suburb) => LOCATION_INTENT_SLUGS.flatMap((intentSlug) => {
+      const languages = locationIntentLanguageUrls("suburbs", suburb.slug, intentSlug);
+      return [
+        { path: languages.en, priority: 0.85, languages },
+        { path: languages.ms, priority: 0.81, languages },
+        { path: languages.zh, priority: 0.81, languages },
+      ];
+    }));
   const problemRoutes: Entry[] = indexableProblemPages().flatMap((problem) => {
     const languages = problemLocaleUrls(problem.slug);
     return [
@@ -322,8 +374,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...staticRoutes,
     ...serviceRoutes,
     ...clusterRoutes,
+    ...localeAreaDirectoryRoutes,
     ...areaRoutes,
     ...suburbRoutes,
+    ...locationIntentAreaRoutes,
+    ...locationIntentSuburbRoutes,
     ...problemRoutes,
     ...blogRoutes,
     ...localeBlogRoutes,

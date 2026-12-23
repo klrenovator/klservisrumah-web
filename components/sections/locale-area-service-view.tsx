@@ -16,6 +16,8 @@ import { getWhatsAppLink } from "@/lib/whatsapp";
 import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { InternalLinkGrid } from "@/components/internal-link-grid";
 import { LocationPairContent } from "@/components/sections/location-pair-content";
+import { localizeExistingLocationHref, locationDirectoryPath, locationHubPath, locationServicePath } from "@/lib/location-localized-routes";
+import { getAreaParent } from "@/lib/location-hierarchy";
 
 /**
  * LocaleAreaServiceView — client wrapper for `/areas/[slug]/[serviceSlug]`.
@@ -45,6 +47,7 @@ export function LocaleAreaServiceView({
   const { lang } = useLang();
   const t = useTranslations();
   const area = areaBundle[lang] ?? areaBundle.en;
+  const parent = getAreaParent(areaSlug, lang);
   const service = serviceBundle[lang] ?? serviceBundle.en;
   const pairCopy = pairBundle[lang] ?? pairBundle.en;
 
@@ -95,9 +98,10 @@ export function LocaleAreaServiceView({
     <>
       <Breadcrumbs
         items={[
-          { label: t("location.coverageAreas"), href: "/areas" },
-          { label: area.name, href: `/areas/${areaSlug}` },
-          { label: service.title, href: `/areas/${areaSlug}/${serviceSlug}` }
+          { label: t("location.coverageAreas"), href: locationDirectoryPath(lang) },
+          ...(parent ? [{ label: parent.name, href: locationHubPath(parent.slug, lang) }] : []),
+          { label: area.name, href: locationHubPath(areaSlug, lang) },
+          { label: service.title, href: locationServicePath("areas", areaSlug, serviceSlug, lang) }
         ]}
       />
 
@@ -123,6 +127,13 @@ export function LocaleAreaServiceView({
                 })}
               </p>
               <p className="mt-4 text-base font-semibold leading-relaxed text-[#475569]">{service.description}</p>
+              <p className="mt-4 rounded-xl border border-sky-100 bg-sky-50 p-4 text-sm font-semibold leading-relaxed text-slate-700">
+                {lang === "ms"
+                  ? "Kongsi alamat tepat dan butiran akses bangunan supaya pasukan kami boleh menyelaras dispatch dan anggaran ketibaan."
+                  : lang === "zh"
+                    ? "请提供准确地址和楼宇进出信息，方便团队安排派工与到达时间。"
+                    : "Share your exact address and building-access details so our team can coordinate dispatch and arrival timing."}
+              </p>
 
               {/*
                 BP-1 phase 1: this link used to point at
@@ -185,7 +196,7 @@ export function LocaleAreaServiceView({
               title={t("location.moreAreaPages", { area: area.name })}
               links={relatedLinks.map((link) => ({
                 title: `${link.titles[lang] ?? link.titles.en} — ${area.name}`,
-                href: link.href,
+                href: localizeExistingLocationHref(link.href, lang),
                 desc: link.descs[lang] ?? link.descs.en
               }))}
             />

@@ -1,0 +1,61 @@
+import React from "react";
+import { notFound } from "next/navigation";
+import { areaPages } from "@/config/area-data";
+import { servicesData } from "@/config/services-data";
+import { getFAQSchema, getLocalBusinessServiceSchema } from "@/lib/seo";
+import { buildAreaBundle, buildAreaServicePairBundle, buildServiceBundle, buildServiceLinks } from "@/lib/location-bundles";
+import { getLocalizedArea } from "@/lib/location-i18n";
+import { getLocalizedService } from "@/lib/service-i18n";
+import { LocaleAreaServiceView } from "@/components/sections/locale-area-service-view";
+import { LOCATION_LOCALE_SERVICE_SLUGS, locationLanguageUrls, locationServicePath, localizedLocationServiceFaqs, localizedLocationServiceMetadata, localizedStartingPrice } from "@/lib/location-localized-routes";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return areaPages.flatMap((area) => LOCATION_LOCALE_SERVICE_SLUGS.map((serviceSlug) => ({ slug: area.slug, serviceSlug })));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string; serviceSlug: string }> }) {
+  const { slug, serviceSlug } = await params;
+  const area = areaPages.find((item) => item.slug === slug);
+  const service = servicesData[serviceSlug];
+  if (!area || !service) return {};
+  const locale = "ms" as const;
+  const path = locationServicePath("areas", area.slug, service.slug, locale);
+  return localizedLocationServiceMetadata({
+    placeName: getLocalizedArea(area, locale).name,
+    service,
+    locale,
+    path,
+    languageUrls: locationLanguageUrls("areas", area.slug, service.slug),
+  });
+}
+
+export default async function MalayAreaServicePage({ params }: { params: Promise<{ slug: string; serviceSlug: string }> }) {
+  const { slug, serviceSlug } = await params;
+  const area = areaPages.find((item) => item.slug === slug);
+  const service = servicesData[serviceSlug];
+  if (!area || !service || !LOCATION_LOCALE_SERVICE_SLUGS.includes(serviceSlug as (typeof LOCATION_LOCALE_SERVICE_SLUGS)[number])) notFound();
+
+  const localizedArea = getLocalizedArea(area, "ms");
+  const localizedService = getLocalizedService(service, "ms");
+  const path = locationServicePath("areas", area.slug, service.slug, "ms");
+  const faqs = localizedLocationServiceFaqs(localizedArea.name, service, "ms");
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getFAQSchema(faqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getLocalBusinessServiceSchema(localizedArea, localizedService, path)) }} />
+      <LocaleAreaServiceView
+        areaSlug={area.slug}
+        serviceSlug={service.slug}
+        startPrice={localizedStartingPrice(service)}
+        landmarks={area.landmarks}
+        areaBundle={buildAreaBundle(area)}
+        serviceBundle={buildServiceBundle(service)}
+        pairBundle={buildAreaServicePairBundle(area, service)}
+        relatedLinks={buildServiceLinks(Object.values(servicesData).filter((item) => item.slug !== service.slug), (item) => `/areas/${area.slug}/${item.slug}`)}
+      />
+    </>
+  );
+}
