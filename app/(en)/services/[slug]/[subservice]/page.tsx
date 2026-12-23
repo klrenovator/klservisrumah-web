@@ -53,6 +53,7 @@ export async function generateMetadata(props: { params: Promise<{ slug: string; 
       description: cluster.intro,
       path: `/services/${service.slug}/${cluster.slug}`,
       image: service.heroImage,
+      languageUrls: cluster.i18n?.ms && cluster.i18n?.zh ? localeSpecialtyPaths(service.slug, cluster.slug) : undefined,
       keywords: [cluster.title, `${cluster.title} KL`, service.title]
     });
   }

@@ -55,6 +55,29 @@ const faq = (topic: string) => [
   { q: `Will the price be confirmed before work starts?`, a: `Yes. We confirm honest upfront pricing before work begins and only proceed after approval.` }
 ];
 
+const AIRCON_INSTALLATION_CLUSTER_I18N: Record<string, NonNullable<GenericContentPage["i18n"]>> = {
+  "1hp-aircon-installation-kl": {
+    ms: { title: "Pemasangan Aircond 1 HP", intro: "Panduan memilih jalur pemasangan unit dinding berdasarkan kapasiti pada plat nama dan mengesahkan bekalan unit, bahan serta skop kerja secara bertulis.", category: "Panduan Perkhidmatan" },
+    zh: { title: "1 HP 空调安装", intro: "根据设备铭牌容量选择壁挂机安装费率，并以书面确认设备供应、材料和施工范围。", category: "服务指南" },
+  },
+  "1-5hp-aircon-installation-kl": {
+    ms: { title: "Pemasangan Aircond 1.5 HP", intro: "Semak bahawa kapasiti 1.5 HP pada plat nama sepadan dengan jalur dinding 1.0–1.5 HP yang diterbitkan. Sahkan bahan dan skop pemasangan secara bertulis.", category: "Panduan Perkhidmatan" },
+    zh: { title: "1.5 HP 空调安装", intro: "确认铭牌上的 1.5 HP 对应公开的壁挂机 1.0–1.5 HP 档，并书面确认材料和安装范围。", category: "服务指南" },
+  },
+  "2hp-aircon-installation-kl": {
+    ms: { title: "Pemasangan Aircond 2 HP", intro: "Padankan unit dinding 2 HP dengan jalur pemasangan 2.0–2.5 HP dalam senarai harga. Minta pengesahan bertulis bagi bekalan unit, bahan dan skop kerja.", category: "Panduan Perkhidmatan" },
+    zh: { title: "2 HP 空调安装", intro: "将 2 HP 壁挂机对应到价格表中的 2.0–2.5 HP 安装档，并书面确认设备供应、材料和施工范围。", category: "服务指南" },
+  },
+  "ceiling-cassette-installation-kl": {
+    ms: { title: "Pemasangan Aircond Kaset Siling", intro: "Semak lima jalur kapasiti kaset yang diterbitkan dan padankan dengan plat nama unit. Bekalan unit serta kuantiti bahan standard tidak dinyatakan; sahkan skop bertulis.", category: "Panduan Perkhidmatan" },
+    zh: { title: "天花板卡式空调安装", intro: "核对价格表列出的五个卡式机容量档，并匹配设备铭牌。设备是否供应及标准材料数量未注明，请书面确认施工范围。", category: "服务指南" },
+  },
+  "commercial-aircon-installation-kl": {
+    ms: { title: "Pemasangan Aircond Komersial di KL", intro: "Panduan memadankan jalur pemasangan unit dinding dan kaset yang disenaraikan untuk premis komersial. Sistem yang tiada kadar tetap memerlukan penilaian dan sebut harga bertulis.", category: "Panduan Perkhidmatan" },
+    zh: { title: "吉隆坡商用空调安装", intro: "为商业项目匹配价格表中列出的壁挂机与卡式机安装档。未列系统须经现场评估并取得书面报价。", category: "服务指南" },
+  },
+};
+
 export const clusterPages: GenericContentPage[] = [
   ["painting", "interior-painting-kl", "Interior Painting in KL", "A complete hub for interior wall painting, preparation, primer, washable paint, colour selection, and room-by-room scheduling.", ["Wall inspection and crack patching", "Low-odor washable paint choices", "Furniture masking and cleanup", "Room sequencing for occupied homes"]],
   ["painting", "exterior-painting-kl", "Exterior Painting in KL", "A practical guide to exterior coating systems that survive Klang Valley UV exposure, rain, algae, and hairline masonry cracks.", ["Pressure washing", "Anti-alkali sealer", "Weatherproof topcoats", "High-wall safety planning"]],
@@ -75,7 +98,7 @@ export const clusterPages: GenericContentPage[] = [
   ["aircon", "2hp-aircon-installation-kl", "2 HP Aircon Installation", "Guidance for matching a 2 HP wall-mounted unit to the published 2.0–2.5 HP installation band and confirming materials and scope.", ["2.0–2.5 HP published band", "Check the unit nameplate", "Materials listed separately", "Confirm scope in writing"]],
   ["aircon", "ceiling-cassette-installation-kl", "Ceiling Cassette Installation", "A guide to checking published ceiling-cassette capacity bands and confirming equipment supply, materials and installation scope.", ["Five published cassette bands", "Capacity-based fixed rates", "No unit-supply assumption", "Written scope confirmation"]],
   ["aircon", "commercial-aircon-installation-kl", "Commercial Aircon Installation in KL", "A guide to matching listed wall-mounted and cassette installation bands for commercial jobs and confirming unlisted system scopes through written quotation.", ["Published wall and cassette bands", "Capacity-based installation rates", "Unlisted systems need a quote", "Confirm site scope in writing"]]
-].map(([serviceSlug, slug, title, intro, bullets]) => ({ slug: slug as string, title: title as string, category: "Service Cluster", intro: intro as string, bullets: bullets as string[], faqs: faq(title as string), faqTopic: title as string, relatedServiceSlug: serviceSlug as keyof typeof servicesData }));
+].map(([serviceSlug, slug, title, intro, bullets]) => ({ slug: slug as string, title: title as string, category: "Service Cluster", intro: intro as string, bullets: bullets as string[], faqs: faq(title as string), faqTopic: title as string, relatedServiceSlug: serviceSlug as keyof typeof servicesData, ...(AIRCON_INSTALLATION_CLUSTER_I18N[slug as string] ? { i18n: AIRCON_INSTALLATION_CLUSTER_I18N[slug as string] } : {}) }));
 
 export const guidePages: GenericContentPage[] = [
   ["how-to-choose-house-painter-kl", "How to Choose a House Painter in KL", "Painting"],

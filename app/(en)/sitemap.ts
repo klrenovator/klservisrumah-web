@@ -216,7 +216,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ];
   });
 
-  const clusterRoutes: Entry[] = clusterPages.map((page) => ({ path: `/services/${page.relatedServiceSlug}/${page.slug}`, priority: 0.82 }));
+  const clusterRoutes: Entry[] = clusterPages.flatMap((page) => {
+    const languages = page.i18n?.ms && page.i18n?.zh
+      ? {
+          en: `/services/${page.relatedServiceSlug}/${page.slug}`,
+          ms: `/ms/services/${page.relatedServiceSlug}/${page.slug}`,
+          zh: `/zh/services/${page.relatedServiceSlug}/${page.slug}`,
+        }
+      : undefined;
+    return [
+      { path: `/services/${page.relatedServiceSlug}/${page.slug}`, priority: 0.82, languages },
+      ...(languages ? [
+        { path: languages.ms, priority: 0.78, languages },
+        { path: languages.zh, priority: 0.78, languages },
+      ] : []),
+    ];
+  });
   // BP-1 phase 1: `/areas/<area>/<svc>/near-me` is gone. Those 1,073 URLs were
   // literal duplicates of their own parent (only the word "near" differed) and
   // are now 301-redirected to `/areas/<area>/<svc>` — see
