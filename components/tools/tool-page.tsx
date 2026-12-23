@@ -165,6 +165,18 @@ export function ToolPage({
         </div>
       </section>
 
+      {/* ── Estimator: keep the interactive tool directly under the title/intro. ── */}
+      <section id="estimator" className="scroll-mt-20 bg-white py-6 sm:py-8">
+        <div className="container-default">
+          <div className="mx-auto max-w-3xl">
+            <div className="mb-5 rounded-2xl border border-sky-100 bg-sky-50/60 p-4 text-sm font-bold leading-relaxed text-[#075985]">
+              {shell.onePageNote}
+            </div>
+            {wizard}
+          </div>
+        </div>
+      </section>
+
       {/* ── Direct answer (AEO / GEO citable block) ──────────────────── */}
       <section className="bg-gradient-to-b from-slate-50 to-white py-10 sm:py-12">
         <div className="container-default">
@@ -184,18 +196,6 @@ export function ToolPage({
                 </li>
               ))}
             </ul>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Estimator ────────────────────────────────────────────────── */}
-      <section id="estimator" className="scroll-mt-20 bg-white py-6 sm:py-10">
-        <div className="container-default">
-          <div className="mx-auto max-w-3xl">
-            <div className="mb-5 rounded-2xl border border-sky-100 bg-sky-50/60 p-4 text-sm font-bold leading-relaxed text-[#075985]">
-              {shell.onePageNote}
-            </div>
-            {wizard}
           </div>
         </div>
       </section>
