@@ -2407,9 +2407,6 @@ const requiredAirconPrice = (service: Parameters<typeof getAirconStartingPrice>[
   return row;
 };
 const wallServiceRows = AIRCON_PRICE_ROWS.filter((row) => row.service === "servicing" && row.unit === "wall");
-const wallInstallRows = AIRCON_PRICE_ROWS.filter((row) => row.service === "installation" && row.unit === "wall");
-const cassetteInstallRows = AIRCON_PRICE_ROWS.filter((row) => row.service === "installation" && row.unit === "cassette");
-const installRows = [...wallInstallRows, ...cassetteInstallRows];
 const refrigerantRows = AIRCON_PRICE_ROWS.filter((row) => row.service === "gas");
 const leakDetectionRow = AIRCON_PRICE_ROWS.find((row) => row.service === "diagnosis" && row.serviceLabel === "Refrigerant leak detection");
 const diagnosisRows = AIRCON_PRICE_ROWS.filter((row) => row.service === "diagnosis");
@@ -2419,30 +2416,43 @@ const rateTable = (rows: typeof AIRCON_PRICE_ROWS) => rows.map((row) => ({
   note: `${row.chargeUnit}${row.priceKind === "from" ? "; actual scope/quantity confirmed after assessment" : ""}`
 }));
 
+export const AIRCON_QUOTATION_ROWS = AIRCON_PRICE_ROWS.filter((row) =>
+  row.service === "installation" ||
+  (["servicing", "chemical-wash", "chemical-overhaul", "dismantling"].includes(row.service) && (row.capacity === "1.0–1.5 HP" || row.unit === "floor-standing"))
+);
+
 Object.assign(toolsContent["aircon-installation-cost"], {
-  heading: "Aircon Installation Cost Calculator",
-  metaDesc: "See approved aircon installation rates by equipment type and HP band. The published sheet does not specify included material quantities or unit supply; confirm the scope in writing.",
-  intro: "Select a supported wall-mounted or ceiling-cassette capacity band to view its approved fixed installation rate. Included materials and unit supply are not assumed.",
-  directAnswer: `Published installation rates start at ${airconPriceLabel(requiredAirconPrice("installation", "wall"))} for wall-mounted units and ${airconPriceLabel(requiredAirconPrice("installation", "cassette"))} for ceiling cassette, by listed HP band. The approved sheet does not specify equipment-supply or included-material quantities; confirm the exact scope and any separate material charges in writing.`,
+  name: "Aircon Quotation Estimator",
+  heading: "Aircon Quotation Estimator for Installation & Servicing",
+  metaTitle: "Aircon Quotation Estimator | Installation & Servicing",
+  metaDesc: "Estimate published aircon installation or servicing rates by unit type, HP and quantity. Add priced materials, see listed bulk discounts and request a written quotation.",
+  keywords: ["aircon installation quotation Malaysia", "aircon servicing price Malaysia", "aircon installation estimate KL", "aircon chemical cleaning cost"],
+  eyebrow: "Itemized estimate from published Aircon rates",
+  intro: "Configure installation or servicing for one or more aircon units. Review the published per-unit rates, applicable service discounts and separately priced extras before requesting a detailed written quotation.",
+  directQuestion: "How much might aircon installation or servicing cost?",
+  directAnswer: `Published installation rates start at ${airconPriceLabel(requiredAirconPrice("installation", "wall"))} for wall-mounted units and ${airconPriceLabel(requiredAirconPrice("installation", "cassette"))} for ceiling cassette. Normal servicing starts at ${airconPriceLabel(requiredAirconPrice("servicing", "wall"))} per wall unit, and chemical wash starts at ${airconPriceLabel(requiredAirconPrice("chemical-wash", "wall"))}. The estimator applies only listed rates and eligible bulk schedules. Unit supply and included installation-material quantities are not specified; confirm the complete scope in writing.`,
+  trilingualMs: "Penganggar sebut harga pemasangan dan servis Aircond dengan kadar diterbitkan, pilihan bahan tambahan dan diskaun pukal yang disenaraikan.",
+  trilingualZh: "空调安装与保养报价估算器：按已公布价格配置机型、数量及额外材料，并查看适用的批量优惠。",
   stats: [
-    { label: "Wall-mounted from", value: airconPriceLabel(requiredAirconPrice("installation", "wall")) },
-    { label: "Cassette from", value: airconPriceLabel(requiredAirconPrice("installation", "cassette")) },
-    { label: "Equipment supply", value: "Not specified" }
+    { label: "Wall installation from", value: airconPriceLabel(requiredAirconPrice("installation", "wall")) },
+    { label: "Wall servicing from", value: airconPriceLabel(requiredAirconPrice("servicing", "wall")) },
+    { label: "Wall chemical wash from", value: airconPriceLabel(requiredAirconPrice("chemical-wash", "wall")) }
   ],
   howTo: [
-    { title: "Choose a published unit band", desc: "Choose a wall-mounted band up to 3.0–3.5 HP or one of the five cassette bands. Window units are not offered." },
-    { title: "Review the listed base rate", desc: "The calculator shows only the approved fixed installation rate for the selected type and capacity." },
-    { title: "Confirm the written scope", desc: "Included equipment and material quantities are not specified in the sheet; confirm them and any separate charges before booking." }
+    { title: "Choose installation or servicing", desc: "Select new/replacement installation, normal servicing, chemical wash or chemical overhaul. Repair symptoms do not add repair charges." },
+    { title: "Configure every unit", desc: "Add separate unit groups by wall, cassette or floor-standing type, HP band and quantity. Brand, inverter and property type are collected without unsupported price changes." },
+    { title: "Review itemized rates and request a quote", desc: "Published unit rates, eligible bulk reductions, dismantling and selected additional materials are listed separately. Add contact details to ask for a written quotation; no appointment is confirmed." }
   ],
-  priceTable: rateTable(installRows),
-  priceTableNote: "The sheet publishes fixed installation rates by capacity and lists extra materials separately, but does not specify whether unit supply or any standard material quantity is included. Confirm the exact work scope and charges in writing; no allowance has been assumed.",
+  priceTable: rateTable(AIRCON_QUOTATION_ROWS),
+  priceTableNote: "Rates come from the approved Aircon price list. Bulk rates apply only to the listed wall/cassette normal-servicing and chemical-wash tiers. Installation material prices are separate; included material quantities and equipment supply are not specified. The estimator does not invent these allowances or split combined rates into labour and equipment.",
   faqs: [
-    { q: "Is the aircon unit included?", a: "The approved sheet does not state whether equipment supply is included. Confirm this in the written quotation." },
-    { q: "Are material quantities included?", a: "The sheet lists material rates separately but does not state included quantities. Confirm the installation scope and any extra material charges in writing." },
-    { q: "Are window units installed?", a: "No. Window units are not offered and have no published installation price." },
-    { q: "Does the calculator add an access surcharge?", a: "No general access multiplier is listed in the approved price sheet; the tool does not invent one." }
+    { q: "Does the installation amount include the aircon unit?", a: "The approved rate card does not state whether equipment supply is included. The estimate shows the listed installation rate only; confirm equipment supply and full scope in writing." },
+    { q: "Are standard piping, wiring and drainage quantities included?", a: "The rate card lists prices for additional materials but does not state a standard included quantity. Only user-entered additional quantities are priced; confirm the base scope in the written quotation." },
+    { q: "Are repairs or gas top-ups included in a servicing estimate?", a: "No. Symptoms are recorded as enquiry information only. Diagnosis, refrigerant, parts and repair charges are not automatically added." },
+    { q: "Which bulk discounts are applied?", a: "Only listed wall-mounted and cassette tiers for normal servicing and chemical wash are applied. No installation or chemical-overhaul discount is assumed." },
+    { q: "Can I get a firm final price from the estimator?", a: "No. It is a transparent estimate from published rows. Equipment supply, installation materials, access, site conditions and any unpriced scope require written confirmation." }
   ],
-  covers: ["Wall-mounted units up to 3.5 HP", "Ceiling-cassette units from 1.0–1.5 to 5.0–6.0 HP", "Fixed installation rates by capacity", "Separate published material rates"],
+  covers: ["Wall-mounted and cassette installation bands", "Normal servicing, chemical wash and overhaul", "Multiple unit configurations and listed service discounts", "Separately listed dismantling and additional materials", "Written-quotation enquiry with no appointment confirmation"],
   relatedServices: [
     { label: "Aircon Service, Repair & Installation", href: "/services/aircon" },
     { label: "Aircon Installation", href: "/services/aircon/installation" },
@@ -2475,7 +2485,7 @@ Object.assign(toolsContent["aircon-gas-topup-cost"], {
   covers: ["R22, R32 and R410A rates per PSI", "RM 120 leak detection", "Actual measured PSI only", "Diagnosis-first guidance"],
   relatedServices: [
     { label: "Aircon Service, Repair & Installation", href: "/services/aircon" },
-    { label: "Aircon Gas Top-Up", href: "/services/aircon/gas-top-up-leak-detection" },
+    { label: "Aircon Gas Top-Up", href: "/services/aircon/gas-top-up" },
     { label: "Full Aircon Pricing Guide", href: "/services/aircon/cost" }
   ]
 });

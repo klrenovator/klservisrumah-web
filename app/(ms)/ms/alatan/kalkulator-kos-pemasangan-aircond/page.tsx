@@ -27,7 +27,7 @@ export default function Page() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getToolGraph(content)) }} />
       <Breadcrumbs homeLabel="Utama" ariaLabel="Laluan navigasi" items={[{ label: "Alat Percuma", href: "/ms/alatan" }, { label: content.name, href: "/ms/alatan/kalkulator-kos-pemasangan-aircond" }]} />
-      <ToolPage content={content} intro={content.intro} wizard={<Wizard />} locale="ms" localeUrls={toolLocaleUrls(content.slug)} />
+      <ToolPage content={content} intro={content.intro} wizard={<Wizard />} locale="ms" localeUrls={toolLocaleUrls(content.slug)} wideEstimator />
     </>
   );
 }

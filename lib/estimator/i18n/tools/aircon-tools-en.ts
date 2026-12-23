@@ -15,7 +15,7 @@ export const airconToolsEnDict: MessageDictionary = {
     }
   },
   "install": {
-    "meta": { "name": "Aircon Installation Cost Calculator" },
+    "meta": { "name": "Aircon Quotation Estimator" },
     "unit": {
       "wall1": "Wall-Mounted 1.0–1.5 HP",
       "wall2": "Wall-Mounted 2.0–2.5 HP",

@@ -27,7 +27,7 @@ export default function Page() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getToolGraph(content)) }} />
       <Breadcrumbs homeLabel="首页" ariaLabel="面包屑导航" items={[{ label: "免费工具", href: "/zh/gongju" }, { label: content.name, href: "/zh/gongju/空调安装费用计算器" }]} />
-      <ToolPage content={content} intro={content.intro} wizard={<Wizard />} locale="zh" localeUrls={toolLocaleUrls(content.slug)} />
+      <ToolPage content={content} intro={content.intro} wizard={<Wizard />} locale="zh" localeUrls={toolLocaleUrls(content.slug)} wideEstimator />
     </>
   );
 }

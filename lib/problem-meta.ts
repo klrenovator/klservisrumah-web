@@ -59,6 +59,31 @@ const COPY: Record<Locale, Copy> = {
   },
 };
 
+const AIRCON_SYMPTOM_SNIPPETS: Partial<Record<Locale, Record<string, string>>> = {
+  ms: {
+    "aircon-not-cold": "Aircond tidak sejuk memerlukan pemeriksaan punca.",
+    "aircon-water-leaking": "Kebocoran aircond perlu diperiksa untuk mengenal pasti punca.",
+    "aircon-making-noise": "Bunyi luar biasa aircond perlu diperiksa oleh juruteknik.",
+    "aircon-bad-smell": "Bau aircond yang berterusan memerlukan pemeriksaan unit.",
+    "aircon-weak-airflow": "Aliran udara aircond yang lemah perlu diperiksa.",
+    "aircon-not-turning-on": "Aircond gagal dihidupkan; punca perlu diperiksa.",
+    "aircon-tripping-mcb": "Aircond yang menyebabkan MCB trip perlu diperiksa dengan selamat.",
+    "ice-forming-on-aircon": "Ais pada unit aircond memerlukan pemeriksaan punca.",
+    "aircon-remote-display-issue": "Masalah alat kawalan atau paparan aircond perlu diperiksa."
+  },
+  zh: {
+    "aircon-not-cold": "空调不制冷，需要检查具体原因。",
+    "aircon-water-leaking": "空调漏水，需要检查排水和机组情况。",
+    "aircon-making-noise": "空调出现异响，需要检查声音来源。",
+    "aircon-bad-smell": "空调持续有异味，需要检查过滤网及机组。",
+    "aircon-weak-airflow": "空调风量偏弱，需要检查气流情况。",
+    "aircon-not-turning-on": "空调无法启动，需要检查供电和设备状态。",
+    "aircon-tripping-mcb": "空调运行导致跳闸，应先检查电气安全。",
+    "ice-forming-on-aircon": "空调结冰，需要检查气流及设备情况。",
+    "aircon-remote-display-issue": "空调遥控器或显示异常，需要检查控制系统。"
+  }
+};
+
 function lowerFirst(value: string): string {
   return value.charAt(0).toLowerCase() + value.slice(1);
 }
@@ -80,7 +105,8 @@ export function buildProblemDescription(problem: ProblemDetail, locale: Locale):
     return copy.lowerFirst ? lowerFirst(clean) : clean;
   };
 
-  const parts = [problem.symptom.trim()];
+  const symptom = AIRCON_SYMPTOM_SNIPPETS[locale]?.[problem.slug] ?? problem.symptom;
+  const parts = [symptom.trim()];
   const topCause = problem.causes?.[0];
   const topFix = problem.solutions?.[0];
 

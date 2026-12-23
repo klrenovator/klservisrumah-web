@@ -15,7 +15,7 @@ export const airconToolsMsDict: MessageDictionary = {
     }
   },
   "install": {
-    "meta": { "name": "Kalkulator Kos Pemasangan Aircond" },
+    "meta": { "name": "Penganggar Sebut Harga Aircond" },
     "unit": {
       "wall1": "Unit Dinding 1.0–1.5 HP",
       "wall2": "Unit Dinding 2.0–2.5 HP",

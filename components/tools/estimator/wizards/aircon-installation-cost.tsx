@@ -1,6 +1,3 @@
 "use client";
-import { airconInstallationCostSpec } from "@/lib/estimator/aircon-installation-cost";
-import { EstimatorForm } from "../estimator-form";
-export default function Wizard() {
-  return <EstimatorForm spec={airconInstallationCostSpec} />;
-}
+import { AirconQuotationEstimator } from "@/components/tools/aircon-quotation-estimator";
+export default function Wizard() { return <AirconQuotationEstimator locale="en" />; }
