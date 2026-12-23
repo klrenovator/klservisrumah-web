@@ -19,6 +19,7 @@ import {
   buildCostPageSiteFaqs
 } from "@/lib/cost-direct-answer";
 import { isEmergencyService } from "@/config/emergency-services";
+import { AirconPricingCatalog } from "@/components/sections/aircon-pricing-catalog";
 
 export type CostPageBodyProps = {
   /** Active locale — the URL's language on the server routes, the user's toggle on the client view. */
@@ -484,6 +485,8 @@ export function CostPageBody({
           )}
         </div>
       </section>
+
+      {slug === "aircon" && <AirconPricingCatalog all locale={locale} />}
 
       {/* Audit P4-15 — NAP contact strip at the end of the content block. */}
       <NapContactStrip service={service.title} />

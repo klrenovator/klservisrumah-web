@@ -2382,9 +2382,9 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
   "aircon": {
     "slug": "aircon",
     "title": "Aircon Service, Repair & Installation",
-    "startPrice": "RM 129",
+    "startPrice": "From RM 120",
     "icon": "snowflake",
-    "tagline": "Air-conditioner basic servicing, chemical wash, chemical overhaul, gas top-up, repair, new installation and dismantling for homes and offices. From RM 129.",
+    "tagline": "Air-conditioner servicing, chemical cleaning, diagnosis, repair, installation and relocation for homes and businesses across KL, Selangor and Putrajaya.",
     "subServices": [
       {
         "name": "Basic Servicing"
@@ -2399,23 +2399,23 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
         "name": "Gas Top-Up"
       },
       {
-        "name": "Installation"
+        "name": "Repair"
       },
       {
-        "name": "Repair"
+        "name": "Installation"
       },
       {
         "name": "Ceiling Cassette"
       },
       {
-        "name": "Dismantling & Relocation"
+        "name": "Dismantling and Relocation"
       }
     ],
-    "warranty": "1-Month Workmanship Warranty (3-Month Parts Warranty)",
+    "warranty": "Warranty terms stated in the accepted written quotation",
     "i18n": {
       "ms": {
-        "title": "Servis, Baiki & Pemasangan Aircond",
-        "tagline": "Servis asas, cucian kimia, overhaul kimia, top-up gas, pembaikan, pemasangan baharu dan pembongkaran penghawa dingin untuk rumah dan pejabat. Dari RM 129.",
+        "title": "Servis, Pembaikan & Pemasangan Aircond",
+        "tagline": "Servis, cucian kimia, diagnosis, pembaikan, pemasangan dan pindahan aircond untuk rumah dan premis di KL, Selangor dan Putrajaya.",
         "subServices": [
           {
             "name": "Servis Asas"
@@ -2430,26 +2430,26 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
             "name": "Top-Up Gas"
           },
           {
-            "name": "Pemasangan"
+            "name": "Pembaikan"
           },
           {
-            "name": "Pembaikan"
+            "name": "Pemasangan"
           },
           {
             "name": "Kaset Siling"
           },
           {
-            "name": "Pembongkaran & Pindahan"
+            "name": "Pembongkaran dan Pindahan"
           }
         ],
-        "warranty": "Jaminan Kerja 1 Bulan (Jaminan Alat Ganti 3 Bulan)"
+        "warranty": "Terma jaminan dinyatakan dalam sebut harga bertulis yang diterima"
       },
       "zh": {
         "title": "空调保养、维修与安装",
-        "tagline": "为的住宅和办公室提供空调基本保养、化学清洗、全面大修、加雪种、维修、新安装与拆除。从 RM 129 起。",
+        "tagline": "为吉隆坡、雪兰莪与布城的住宅及商用空间提供空调保养、清洗、检测、维修、安装与搬迁。",
         "subServices": [
           {
-            "name": "基本保养"
+            "name": "常规保养"
           },
           {
             "name": "化学清洗"
@@ -2461,19 +2461,19 @@ export const serviceSummaryBySlug: Record<string, ServiceSummary> = {
             "name": "加雪种"
           },
           {
-            "name": "安装"
+            "name": "维修"
           },
           {
-            "name": "维修"
+            "name": "安装"
           },
           {
             "name": "天花卡式机"
           },
           {
-            "name": "拆除与搬迁"
+            "name": "拆机与搬迁"
           }
         ],
-        "warranty": "1 个月工艺保修（3 个月配件保修）"
+        "warranty": "保修条款以已接受的书面报价为准"
       }
     }
   },

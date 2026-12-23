@@ -2,7 +2,7 @@ import type { MessageDictionary } from "../../../i18n";
 
 export const airconToolsMsDict: MessageDictionary = {
   "common": {
-    "duration": "Hari sama",
+    "duration": "Disahkan selepas penilaian tapak",
     "package": "Servis Aircond",
     "relatedService": "Servis Aircond",
     "relatedServiceDesc": "Lihat halaman servis aircond penuh",
@@ -18,28 +18,25 @@ export const airconToolsMsDict: MessageDictionary = {
     "meta": { "name": "Kalkulator Kos Pemasangan Aircond" },
     "unit": {
       "wall1": "Unit Dinding 1.0–1.5 HP",
-      "wall2": "Unit Dinding 2.0 HP",
-      "wall25": "Unit Dinding 2.5 HP",
-      "wall3": "Unit Dinding 3.0 HP",
-      "wall4": "Unit Dinding 4.0 HP",
-      "wall5": "Unit Dinding 5.0 HP",
-      "cassette": "Kaset Siling 1.0–1.5 HP",
-      "window": "Unit Tingkap 1.0–1.5 HP"
+      "wall2": "Unit Dinding 2.0–2.5 HP",
+      "wall25": "Unit Dinding 2.0–2.5 HP",
+      "wall3": "Unit Dinding 3.0–3.5 HP",
+      "cassette": "Kaset Siling 1.0–1.5 HP"
     },
     "steps": {
       "unit": { "title": "Unit apa yang anda pasang?", "subtitle": "Pilih jenis dan kuasa kuda" },
-      "extra": { "title": "Tembaga tambahan & akses", "subtitle": "Tembaga melebihi 7 kaki dikenakan caj setiap kaki" }
+      "extra": { "title": "Skop pemasangan", "subtitle": "Sahkan bekalan unit dan kuantiti bahan secara bertulis" }
     },
     "fields": {
       "unit": "Jenis unit",
-      "copper": "Paip tembaga tambahan",
+      "copper": "Bahan bercaj berasingan (jika diperlukan)",
       "access": "Akses"
     },
     "breakdown": {
       "base": "Asas pemasangan",
-      "baseNote": "Pemasangan sahaja — unit tidak termasuk",
+      "baseNote": "Bekalan unit dan kuantiti bahan termasuk tidak dinyatakan; sahkan secara bertulis",
       "copper": "Tembaga tambahan",
-      "copperNote": "setiap kaki melebihi 7 kaki",
+      "copperNote": "kadar bahan berasingan; skop dan kuantiti perlu disahkan",
       "copperNone": "Tiada tembaga tambahan"
     },
     "result": { "service": "Pemasangan Aircond" }
@@ -48,12 +45,12 @@ export const airconToolsMsDict: MessageDictionary = {
     "meta": { "name": "Kalkulator Kos Top-Up Gas Aircond" },
     "steps": {
       "gas": { "title": "Bahan pendingin apa?", "subtitle": "Semak plat nama pada unit luar" },
-      "amount": { "title": "Berapa banyak gas?", "subtitle": "PSI diperlukan dan pemeriksaan kebocoran" }
+      "amount": { "title": "Masukkan PSI yang diukur", "subtitle": "Gunakan bacaan tapak selepas pengesanan kebocoran; biarkan sifar sehingga disahkan" }
     },
     "fields": {
       "gas": "Jenis bahan pendingin",
       "psi": "PSI diperlukan",
-      "leak": "Sertakan pemeriksaan kebocoran struktur"
+      "leak": "Yuran pengesanan kebocoran"
     },
     "types": {
       "r22": "R22",
@@ -68,7 +65,7 @@ export const airconToolsMsDict: MessageDictionary = {
       "gas": "Top-up gas",
       "leak": "Pemeriksaan kebocoran",
       "leakNone": "Tidak disertakan",
-      "leakNote": "Dari RM 114, disertakan"
+      "leakNote": "RM 120 setiap kerja, dipaparkan berasingan daripada caj bahan pendingin"
     },
     "result": { "service": "Top-Up Gas Aircond" }
   },
@@ -92,8 +89,10 @@ export const airconToolsMsDict: MessageDictionary = {
     },
     "breakdown": {
       "area": "Keluasan bilik",
-      "btu": "Penyejukan disyorkan",
-      "hp": "≈ {hp} HP"
+      "btu": "Anggaran beban penyejukan",
+      "hp": "Jalur indikatif: {hp} — bukan pemilihan akhir",
+      "quote": "Melebihi jalur kapasiti unit dinding yang diterbitkan; penilaian tapak diperlukan.",
+      "method": "Ini pengiraan ilustrasi beban penyejukan daripada input anda, bukan pengiraan beban haba rasmi atau cadangan kapasiti unit. Binaan, tingkap, orientasi, pengudaraan, peralatan dalaman dan keadaan penggunaan boleh mengubah keperluan. Minta juruteknik menilai bilik sebelum memilih unit."
     },
     "result": { "service": "Aircond" }
   },
@@ -111,7 +110,7 @@ export const airconToolsMsDict: MessageDictionary = {
     "breakdown": {
       "area": "Keluasan lantai",
       "occupancy": "Penghuni",
-      "btu": "BTU diperlukan"
+      "btu": "Anggaran beban penyejukan"
     },
     "result": { "service": "Aircond" }
   },
@@ -122,12 +121,14 @@ export const airconToolsMsDict: MessageDictionary = {
     },
     "fields": {
       "hp": "Kuasa kuda",
-      "hours": "Jam sehari"
+      "inputKw": "Kuasa input pada label unit",
+      "hours": "Jam sehari",
+      "tariff": "Tarif elektrik"
     },
     "breakdown": {
       "usage": "Penggunaan harian",
       "monthly": "Anggaran kos bulanan",
-      "note": "pada RM 0.50/kWj — anggaran sahaja"
+      "note": "pada RM {tariff}/kWj — anggaran sahaja"
     },
     "result": { "service": "Aircond" }
   },
@@ -138,13 +139,15 @@ export const airconToolsMsDict: MessageDictionary = {
     },
     "fields": {
       "hp": "Kuasa kuda",
-      "hours": "Jam sehari"
+      "inputKw": "Kuasa input pada label unit",
+      "hours": "Jam sehari",
+      "tariff": "Tarif elektrik"
     },
     "breakdown": {
-      "saving": "Penjimatan inverter",
-      "pct": "≈ 35% berbanding bukan inverter",
+      "saving": "Andaian penjimatan inverter",
+      "pct": "Andaian ilustrasi 35% — bukan jaminan",
       "monthly": "Anggaran penjimatan bulanan",
-      "note": "pada RM 0.50/kWj — anggaran sahaja"
+      "note": "pada RM {tariff}/kWj — anggaran sahaja"
     },
     "result": { "service": "Aircond" }
   },
@@ -165,8 +168,9 @@ export const airconToolsMsDict: MessageDictionary = {
     },
     "breakdown": {
       "symptoms": "Gejala",
-      "service": "Servis disyorkan"
+      "service": "Servis disyorkan",
+      "inspection": "Diagnosis / pemeriksaan sebelum rawatan"
     },
-    "findings": { "detail": "Juruteknik akan mengesahkan diagnosis di tapak." }
+    "findings": { "detail": "Gejala tidak mengesahkan kebocoran bahan pendingin atau kerosakan tertentu. Periksa dan diagnosis dahulu; gas dicaj mengikut PSI yang diukur selepas pemeriksaan kebocoran." }
   }
 };

@@ -9,7 +9,7 @@ export type MarketRateItem = {
 };
 
 export const marketRateBaseline: MarketRateItem[] = [
-  {
+{
     serviceSlug: "painting",
     label: "Interior room painting",
     publishedRate: "From RM 650 / room",
@@ -18,7 +18,7 @@ export const marketRateBaseline: MarketRateItem[] = [
     validationNote: `Final quote depends on wall repair, ceiling height, paint grade, and protection scope.`,
     lastReviewed: "2026-07-25"
   },
-  {
+{
     serviceSlug: "painting",
     label: "Exterior house painting",
     publishedRate: "From RM 2,200",
@@ -27,7 +27,7 @@ export const marketRateBaseline: MarketRateItem[] = [
     validationNote: "Starts at small terrace or limited facade scope; full landed homes require measured quotation.",
     lastReviewed: "2026-07-25"
   },
-  {
+{
     serviceSlug: "plumbing",
     label: "Minor plumbing repair",
     publishedRate: "From RM 380",
@@ -36,7 +36,7 @@ export const marketRateBaseline: MarketRateItem[] = [
     validationNote: "Within the usual local range for tap, valve, sink, minor pipe, and troubleshooting tasks.",
     lastReviewed: "2026-07-25"
   },
-  {
+{
     serviceSlug: "plumbing",
     label: "Drain unclogging",
     publishedRate: "From RM 380",
@@ -45,7 +45,7 @@ export const marketRateBaseline: MarketRateItem[] = [
     validationNote: "The published drain-unclogging minimum is RM 380; higher bands reflect deeper blockages and jetting or main-line work.",
     lastReviewed: "2026-07-25"
   },
-  {
+{
     serviceSlug: "ceiling",
     label: "Plaster ceiling repair",
     publishedRate: "From RM 450",
@@ -54,7 +54,7 @@ export const marketRateBaseline: MarketRateItem[] = [
     validationNote: "Small patch repairs start at standard callout scope; larger replacement priced by measured area.",
     lastReviewed: "2026-07-25"
   },
-  {
+{
     serviceSlug: "ceiling",
     label: "Plaster ceiling installation",
     publishedRate: "From RM 14 / sq ft",
@@ -63,7 +63,7 @@ export const marketRateBaseline: MarketRateItem[] = [
     validationNote: "The listed starting rate is RM 14 / sq ft. ",
     lastReviewed: "2026-12-06"
   },
-  {
+{
     serviceSlug: "waterproofing",
     label: "PU injection grouting",
     publishedRate: "From RM 380 / point",
@@ -72,7 +72,7 @@ export const marketRateBaseline: MarketRateItem[] = [
     validationNote: "Final amount depends on the diagnosed scope and injection-point count.",
     lastReviewed: "2026-12-06"
   },
-  {
+{
     serviceSlug: "waterproofing",
     label: "Bathroom / wet-area waterproofing",
     publishedRate: "From RM 1,000",
@@ -81,7 +81,7 @@ export const marketRateBaseline: MarketRateItem[] = [
     validationNote: "Starting point is for limited treatment; full hacking and retile scope needs site quotation.",
     lastReviewed: "2026-07-25"
   },
-  {
+{
     serviceSlug: "handyman",
     label: "General handyman task",
     publishedRate: "From RM 280",
@@ -90,7 +90,7 @@ export const marketRateBaseline: MarketRateItem[] = [
     validationNote: "Fair entry point for small installation, curtain, shelf, or lock adjustment jobs.",
     lastReviewed: "2026-07-25"
   },
-  {
+{
     serviceSlug: "handyman",
     label: "TV wall mounting",
     publishedRate: "From RM 280",
@@ -98,70 +98,8 @@ export const marketRateBaseline: MarketRateItem[] = [
     pricingUnit: "task",
     validationNote: "The RM 280 handyman rate is the listed starting price; full-motion mounts and concealed wiring need scope confirmation.",
     lastReviewed: "2026-12-06"
-  },
-  {
-    serviceSlug: "aircon",
-    label: "Wall-mounted basic servicing",
-    publishedRate: "From RM 129",
-    marketRange: "RM 99–RM 195 depending on HP (1.0–3.5 HP)",
-    pricingUnit: "unit",
-    validationNote: "Minimum starting price; final cost depends on unit HP, condition and access, confirmed after inspection.",
-    lastReviewed: "2026-08-17"
-  },
-  {
-    serviceSlug: "aircon",
-    label: "Pressure chemical wash",
-    publishedRate: "From RM 156",
-    marketRange: "RM 120–RM 260 depending on HP and unit type",
-    pricingUnit: "unit",
-    validationNote: "Wall, window and ceiling cassette units priced by HP; premium chemical brands quoted separately.",
-    lastReviewed: "2026-08-17"
-  },
-  {
-    serviceSlug: "aircon",
-    label: "Chemical overhaul",
-    publishedRate: "From RM 286",
-    marketRange: "RM 220–RM 650 depending on HP and unit type",
-    pricingUnit: "unit",
-    validationNote: "Full dismantle-and-wash overhaul; the definitive fix for chronic water leaks.",
-    lastReviewed: "2026-08-17"
-  },
-  {
-    serviceSlug: "aircon",
-    label: "Gas top-up (R22 / R410A / R32)",
-    publishedRate: "RM 2.50–3.00 / PSI",
-    marketRange: "RM 2.50–RM 3.00 per PSI depending on refrigerant type",
-    pricingUnit: "PSI",
-    validationNote: "Charged on the actual PSI required after on-site inspection; leak check included.",
-    lastReviewed: "2026-08-17"
-  },
-  {
-    serviceSlug: "aircon",
-    label: "New wall-mounted installation",
-    publishedRate: "From RM 259",
-    marketRange: "RM 199–RM 584 depending on HP",
-    pricingUnit: "unit",
-    validationNote: "Installation only — the unit is not included. Includes 7 ft copper pipe, insulation, wiring and commissioning.",
-    lastReviewed: "2026-08-17"
-  },
-  {
-    serviceSlug: "aircon",
-    label: "Repair diagnosis & spare parts",
-    publishedRate: "From RM 114",
-    marketRange: "RM 88–RM 1,040 depending on the faulty part",
-    pricingUnit: "task",
-    validationNote: "Diagnostic fee waived if repaired the same visit; spare parts carry a 3-month warranty.",
-    lastReviewed: "2026-08-17"
-  },
-  {
-    serviceSlug: "aircon",
-    label: "Dismantling & relocation",
-    publishedRate: "From RM 117",
-    marketRange: "RM 90–RM 455 depending on scope and location",
-    pricingUnit: "task",
-    validationNote: "Dismantle only, nearby reinstall, or different-location relocation, priced by HP and distance.",
-    lastReviewed: "2026-08-17"
   }
+
 ];
 
 export function getMarketRatesForService(serviceSlug: MarketRateItem["serviceSlug"]) {

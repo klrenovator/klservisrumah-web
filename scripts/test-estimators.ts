@@ -292,14 +292,22 @@ function validate(spec: EstimatorSpec, answers: Answers, label: string): Estimat
     assert(result.labour === 0 && result.materials === 0, `${tag}: glass quote-only result must not expose priced labour or materials`);
     assert(Boolean(result.quoteOnlyReason?.trim()), `${tag}: glass quote-only result needs a clear explanation`);
   } else {
-    assert(Number.isFinite(result.price) && result.price > 0, `${tag}: price must be positive and finite (got ${result.price})`);
-    assert(result.low <= result.price, `${tag}: low (${result.low}) must not exceed price (${result.price})`);
-    assert(result.high >= result.price, `${tag}: high (${result.high}) must not be below price (${result.price})`);
-    assert(result.low > 0, `${tag}: low must be positive (got ${result.low})`);
-    assert(
-      result.labour + result.materials === result.price,
-      `${tag}: labour (${result.labour}) + materials (${result.materials}) must equal price (${result.price})`
-    );
+    if (result.hidePrice) {
+      assert(result.price === 0 && result.low === 0 && result.high === 0, `${tag}: hidden-price result must not expose monetary values`);
+    } else {
+      assert(Number.isFinite(result.price) && result.price > 0, `${tag}: price must be positive and finite (got ${result.price})`);
+      assert(result.low <= result.price, `${tag}: low (${result.low}) must not exceed price (${result.price})`);
+      assert(result.high >= result.price, `${tag}: high (${result.high}) must not be below price (${result.price})`);
+      assert(result.low > 0, `${tag}: low must be positive (got ${result.low})`);
+    }
+    if (result.showCostSplit !== false) {
+      assert(
+        result.labour + result.materials === result.price,
+        `${tag}: labour (${result.labour}) + materials (${result.materials}) must equal price (${result.price})`
+      );
+    } else {
+      assert(result.labour === 0 && result.materials === 0, `${tag}: undisclosed cost split must not invent labour/material allocations`);
+    }
   }
   assert(result.labour >= 0 && result.materials >= 0, `${tag}: labour and materials must be non-negative`);
   assert(Boolean(result.duration?.trim()), `${tag}: duration must be populated`);
@@ -1170,13 +1178,13 @@ const toolI18n: ToolI18n[] = [
     slug: "aircon-installation-cost",
     build: buildAirconInstallationCostSpec,
     dicts: { en: airconToolsEnDict, ms: airconToolsMsDict, zh: airconToolsZhDict },
-    samples: samplingSweep(estimatorSpecs["aircon-installation-cost"], { unit: ["wall-1-0", "wall-5-0", "cassette-1-0", "window-1-0"], extraCopper: [0, 30], access: ["easy", "difficult"] })
+    samples: samplingSweep(estimatorSpecs["aircon-installation-cost"], { unit: ["wall-1-0", "wall-2-0", "wall-3-0", "cassette-1-0", "cassette-5-0"] })
   },
   {
     slug: "aircon-gas-topup-cost",
     build: buildAirconGasTopupCostSpec,
     dicts: { en: airconToolsEnDict, ms: airconToolsMsDict, zh: airconToolsZhDict },
-    samples: samplingSweep(estimatorSpecs["aircon-gas-topup-cost"], { gas: ["r22", "r410a", "r32"], psi: [5, 100], leakCheck: [true, false] })
+    samples: samplingSweep(estimatorSpecs["aircon-gas-topup-cost"], { gas: ["r22", "r410a", "r32"], psi: [0, 5, 100] })
   },
   {
     slug: "aircon-size-calculator",
@@ -1194,13 +1202,13 @@ const toolI18n: ToolI18n[] = [
     slug: "aircon-electricity-cost",
     build: buildAirconElectricityCostSpec,
     dicts: { en: airconToolsEnDict, ms: airconToolsMsDict, zh: airconToolsZhDict },
-    samples: samplingSweep(estimatorSpecs["aircon-electricity-cost"], { hp: ["1-0", "1-5", "2-0", "2-5"], hours: [1, 24] })
+    samples: samplingSweep(estimatorSpecs["aircon-electricity-cost"], { inputKw: [0.8, 1.1, 2], hours: [1, 8, 24], tariff: [0.3, 0.5, 0.8] })
   },
   {
     slug: "aircon-savings-calculator",
     build: buildAirconSavingsCalculatorSpec,
     dicts: { en: airconToolsEnDict, ms: airconToolsMsDict, zh: airconToolsZhDict },
-    samples: samplingSweep(estimatorSpecs["aircon-savings-calculator"], { hp: ["1-0", "1-5", "2-0", "2-5"], hours: [1, 24] })
+    samples: samplingSweep(estimatorSpecs["aircon-savings-calculator"], { inputKw: [0.8, 1.1, 2], hours: [1, 8, 24], tariff: [0.3, 0.5, 0.8] })
   },
   {
     slug: "aircon-service-picker",

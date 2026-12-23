@@ -80,7 +80,9 @@ export function buildServiceCostPageData(slug: string): ServiceCostPageData {
     scopeBook: SERVICE_SCOPES[slug] ?? { startPrice: 0, scopes: [], quoteOnly: [] },
     startPrice: service.startPrice,
     estimatorHref:
-      buildEstimateLinks().find((link) => link.slug === slug)?.resolvedPath ?? `/estimate/${slug}`,
+      slug === "aircon"
+        ? "/tools/aircon-installation-cost"
+        : buildEstimateLinks().find((link) => link.slug === slug)?.resolvedPath ?? `/estimate/${slug}`,
     related: buildRelatedCostGuideEntries(slug)
   };
 }

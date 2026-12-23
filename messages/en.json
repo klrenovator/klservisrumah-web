@@ -1435,53 +1435,53 @@
       },
       "aircon": {
         "0": {
-          "label": "Wall-mounted basic servicing",
-          "publishedRate": "From RM 129",
-          "unit": "unit",
-          "range": "RM 99–RM 195 depending on HP (1.0–3.5 HP)",
-          "note": "Minimum starting price; final cost depends on unit HP, condition and access, confirmed after inspection."
+          "label": "Normal aircon servicing",
+          "publishedRate": "Wall-mounted from RM 120",
+          "unit": "per unit / visit",
+          "range": "Wall RM 120–170; cassette RM 160–340; floor standing RM 350",
+          "note": "Fixed rates vary by published equipment type and HP band; no window-unit rate is published."
         },
         "1": {
-          "label": "Pressure chemical wash",
-          "publishedRate": "From RM 156",
-          "unit": "unit",
-          "range": "RM 120–RM 260 depending on HP and unit type",
-          "note": "Wall, window and ceiling cassette units priced by HP; premium chemical brands quoted separately."
+          "label": "Chemical wash",
+          "publishedRate": "Wall-mounted from RM 160",
+          "unit": "per unit / visit",
+          "range": "Wall RM 160–250; cassette RM 190–370; floor standing RM 400",
+          "note": "Published fixed rates are separated by unit type and capacity band."
         },
         "2": {
           "label": "Chemical overhaul",
-          "publishedRate": "From RM 286",
-          "unit": "unit",
-          "range": "RM 220–RM 650 depending on HP and unit type",
-          "note": "Full dismantle-and-wash overhaul; the definitive fix for chronic water leaks."
+          "publishedRate": "Wall-mounted from RM 640",
+          "unit": "per unit / visit",
+          "range": "Wall RM 640–890; cassette RM 780–1,300",
+          "note": "The published overhaul rate is the combined package; do not add its dismantling, chemical-wash and installation components again."
         },
         "3": {
-          "label": "Gas top-up (R22 / R410A / R32)",
-          "publishedRate": "RM 2.50–3.00 / PSI",
-          "unit": "PSI",
-          "range": "RM 2.50–RM 3.00 per PSI depending on refrigerant type",
-          "note": "Charged on the actual PSI required after on-site inspection; leak check included."
+          "label": "Refrigerant top-up and leak detection",
+          "publishedRate": "R22 from RM 2.50 / PSI; R32 and R410A from RM 3.00 / PSI",
+          "unit": "per PSI; leak detection per job",
+          "range": "Leak detection: RM 120 / job, listed separately",
+          "note": "Charge by PSI actually used after leak checking. A cooling symptom alone does not establish a leak or a need for refrigerant."
         },
         "4": {
-          "label": "New wall-mounted installation",
-          "publishedRate": "From RM 259",
-          "unit": "unit",
-          "range": "RM 199–RM 584 depending on HP",
-          "note": "Installation only — the unit is not included. Includes 7 ft copper pipe, insulation, wiring and commissioning."
+          "label": "New installation",
+          "publishedRate": "Wall-mounted from RM 360; cassette from RM 390",
+          "unit": "per unit / visit",
+          "range": "Fixed rates by the published equipment and HP bands",
+          "note": "The sheet does not specify equipment supply or standard included material quantities. Confirm materials, quantities, scope and charges in writing."
         },
         "5": {
-          "label": "Repair diagnosis & spare parts",
-          "publishedRate": "From RM 114",
-          "unit": "task",
-          "range": "RM 88–RM 1,040 depending on the faulty part",
-          "note": "Diagnostic fee waived if repaired the same visit; spare parts carry a 3-month warranty."
+          "label": "Diagnosis and listed repair parts",
+          "publishedRate": "Diagnosis RM 120–180 / job",
+          "unit": "per job; parts separately listed",
+          "range": "Diagnosis is fixed by diagnostic type; repair parts have their own published item/range prices",
+          "note": "Confirm the diagnostic type and any part price before repair. Do not infer the cause from symptoms alone."
         },
         "6": {
-          "label": "Dismantling & relocation",
-          "publishedRate": "From RM 117",
-          "unit": "task",
-          "range": "RM 90–RM 455 depending on scope and location",
-          "note": "Dismantle only, nearby reinstall, or different-location relocation, priced by HP and distance."
+          "label": "Dismantling, reinstallation and relocation",
+          "publishedRate": "Dismantling from RM 120; relocation from RM 530",
+          "unit": "per unit / visit",
+          "range": "Published totals vary by equipment and HP; wall relocation RM 530–690, cassette RM 640–1,050",
+          "note": "Same-address reinstallation uses the dismantling plus new-installation rates; relocation totals include the published transport component."
         }
       }
     },

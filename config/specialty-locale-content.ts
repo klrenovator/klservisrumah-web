@@ -8762,434 +8762,866 @@ export const specialtyLocaleContent: Record<string, SpecialtyLocaleContent> = {
   /* ── AIRCON ──────────────────────────────────────────────────────────── */
   "aircon/basic-servicing": {
     ms: {
-      name: "Servis Asas Aircond",
-      tagline: "Pembersihan penapis dan gegelung, pemeriksaan saliran, tekanan gas dan ujian penyejukan untuk unit dinding dari RM 129.",
-      description:
-        "Servis asas aircond membersihkan penapis udara, gegelung evaporator dan dulang saliran, kemudian memeriksa tekanan gas dan menjalankan ujian penyejukan. Ia ialah penyelenggaraan rutin yang memastikan unit anda sejuk, cekap dan bebas daripada bau serta titisan air. Untuk unit dinding, servis asas bermula dari RM 129 untuk 1.0–1.5 HP, RM 156 untuk 2.0–2.5 HP, dan RM 195 untuk 3.0–3.5 HP. Ini adalah harga permulaan minimum; kos sebenar bergantung pada keadaan unit dan disahkan oleh pasukan teknikal kami selepas pemeriksaan.",
-      highlights: [
-        "Pembersihan penapis udara, gegelung dan dulang saliran",
-        "Pemeriksaan tekanan gas dan paras bahan pendingin",
-        "Ujian penyejukan dan pemeriksaan kebocoran air",
-        "Jaminan kerja 1 bulan untuk setiap lawatan servis",
+      "name": "Servis Asas Aircond",
+      "tagline": "Harga servis biasa aircond mengikut jenis unit dan jalur kapasiti yang disenaraikan dalam panduan harga rasmi.",
+      "description": "Servis biasa mempunyai kadar tetap mengikut jenis unit dan kapasiti yang diterbitkan dalam senarai harga. Halaman ini membantu anda memilih kategori yang betul, kemudian menyemak jadual penuh untuk unit dinding, kaset siling atau unit berdiri lantai yang disenaraikan. Harga pada helaian tidak menentukan semua butiran kerja atau bahan; skop khusus hendaklah dipersetujui secara bertulis sebelum kerja bermula.",
+      "highlights": [
+        "Kadar tetap mengikut jenis unit dan jalur HP yang diterbitkan",
+        "Jadual berasingan untuk unit dinding, kaset dan unit berdiri lantai yang disenaraikan",
+        "Sahkan model, kapasiti dan bilangan unit sebelum memilih kadar",
+        "Skop kerja dan sebarang bahan tambahan disahkan secara bertulis"
       ],
-      process: [
-        { step: "01", title: "Pemeriksaan Awal", desc: "Kami memeriksa keadaan unit, aliran udara dan prestasi penyejukan sebelum sebarang kerja dimulakan." },
-        { step: "02", title: "Pembersihan Penapis & Gegelung", desc: "Penapis udara dan gegelung evaporator dicuci dan dibersihkan daripada habuk serta kotoran terkumpul." },
-        { step: "03", title: "Semakan Saliran & Gas", desc: "Paip saliran diperiksa untuk memastikan tiada sumbatan, dan tekanan gas disahkan pada paras yang betul." },
-        { step: "04", title: "Ujian Penyejukan & Serahan", desc: "Kami menjalankan ujian penyejukan penuh dan menyerahkan unit dalam keadaan sejuk serta bersih." },
+      "process": [
+        {
+          "step": "01",
+          "title": "Kenal pasti unit",
+          "desc": "Semak jenis unit dan kapasiti pada plat nama supaya baris harga yang betul dapat dipilih."
+        },
+        {
+          "step": "02",
+          "title": "Semak jadual harga",
+          "desc": "Padankan jenis servis, jenis unit dan jalur kapasiti pada jadual yang diluluskan."
+        },
+        {
+          "step": "03",
+          "title": "Sahkan skop",
+          "desc": "Tanya apa yang dibuat dalam lawatan servis dan sama ada sebarang bahan atau kerja tambahan diperlukan."
+        },
+        {
+          "step": "04",
+          "title": "Setuju sebelum kerja",
+          "desc": "Sahkan jumlah, skop dan apa-apa caj berasingan secara bertulis sebelum juruteknik memulakan kerja."
+        }
       ],
-      faqs: [
-        { q: "Berapa kerap aircond perlu servis asas?", a: "Kami syorkan servis asas setiap 3–6 bulan untuk rumah yang menggunakan aircond setiap malam, supaya unit kekal sejuk dan cekap sepanjang tahun." },
-        { q: "Apakah perbezaan servis asas dan cucian kimia?", a: "Servis asas membersihkan penapis dan gegelung secara permukaan, manakala cucian kimia menggunakan larutan kimia untuk mencuci gegelung dan blower dengan lebih mendalam." },
-        { q: "Adakah servis asas menghilangkan bau aircond?", a: "Ia membantu untuk bau ringan, tetapi bau kulat yang kuat biasanya memerlukan cucian kimia tekanan untuk membersihkan gegelung dan blower sepenuhnya." },
-        { q: "Berapa lama servis asas mengambil masa?", a: "Sebuah unit dinding standard biasanya mengambil masa 30 hingga 45 minit, bergantung pada keadaan dan lokasi unit." },
+      "faqs": [
+        {
+          "q": "Bagaimanakah harga servis biasa ditentukan?",
+          "a": "Harga tetap mengikut jenis unit dan jalur kapasiti yang disenaraikan dalam panduan harga. Gunakan baris yang sepadan dengan unit sebenar."
+        },
+        {
+          "q": "Adakah kadar unit dinding digunakan untuk kaset?",
+          "a": "Tidak. Unit dinding dan kaset siling mempunyai jadual kapasiti berasingan. Semak kategori unit pada plat nama sebelum memilih harga."
+        },
+        {
+          "q": "Adakah unit berdiri lantai disenaraikan?",
+          "a": "Senarai harga menerbitkan servis biasa untuk unit berdiri lantai 3.0–5.0 HP. Kapasiti atau servis lain perlu disahkan melalui sebut harga bertulis."
+        },
+        {
+          "q": "Adakah bahan atau kerja tambahan termasuk?",
+          "a": "Helaian harga tidak menerangkan semua kuantiti bahan yang termasuk. Sahkan skop servis dan sebarang bahan atau caj tambahan secara bertulis."
+        }
       ],
-      metaTitle: "Servis Asas Aircond — Dari RM 129",
- metaDesc: "Servis asas aircond profesional. Pembersihan penapis, gegelung, semakan gas dan ujian penyejukan dari RM 129. Jaminan 1 bulan.",
+      "metaTitle": "Servis Asas Aircond Mengikut Kapasiti",
+      "metaDesc": "Semak harga servis biasa aircond mengikut jenis unit dan jalur HP yang diterbitkan. Sahkan skop kerja dan bahan secara bertulis sebelum tempahan."
     },
     zh: {
-      name: "空调基本保养",
-      tagline: "滤网与蒸发器清洁、排水检查、雪种压力与制冷测试，挂壁机从 RM 129 起。",
-      description:
-        "空调基本保养会清洁滤网、蒸发器和接水盘，然后检查雪种压力并做制冷测试。这是让机器保持制冷、高效、无异味且不滴水的日常维护。挂壁机基本保养从 RM 129 起（1.0–1.5 HP）、RM 156（2.0–2.5 HP）、RM 195（3.0–3.5 HP）。以上为最低起价，实际费用视机器状况而定，由技术团队现场检查后确认。",
-      highlights: [
-        "清洁滤网、蒸发器和接水盘",
-        "检查雪种压力与制冷剂液位",
-        "制冷测试与漏水检查",
-        "每次上门保养享 1 个月工艺保修",
+      "name": "空调常规保养",
+      "tagline": "常规空调保养价格按公开价格表中的设备类型与匹数档列出。",
+      "description": "常规保养在价格表中按设备类型和容量档收取固定价格。本页说明如何选择正确类别，并引导查看壁挂机、天花卡式机及已列价立柜机的完整费率。价格表并未说明所有施工细节或材料数量，因此应在开工前以书面确认具体范围及任何额外费用。",
+      "highlights": [
+        "按公开设备类型与匹数档收取固定价格",
+        "壁挂机、卡式机及已列价立柜机分别列出",
+        "选择价格前核对设备铭牌与容量",
+        "施工范围及额外材料需书面确认"
       ],
-      process: [
-        { step: "01", title: "初步检查", desc: "在开工前检查机器状况、风量与制冷表现。" },
-        { step: "02", title: "清洁滤网与蒸发器", desc: "清洗滤网和蒸发器，清除积尘与污垢。" },
-        { step: "03", title: "检查排水与雪种", desc: "检查排水管是否堵塞，并确认雪种压力正常。" },
-        { step: "04", title: "制冷测试与交付", desc: "做完整制冷测试，交付时机器已恢复制冷且干净。" },
+      "process": [
+        {
+          "step": "01",
+          "title": "确认设备类型",
+          "desc": "查看设备铭牌上的机型与容量，以便选择正确的价格行。"
+        },
+        {
+          "step": "02",
+          "title": "核对价格表",
+          "desc": "按获批价格表中的服务类型、设备类型与容量档匹配费率。"
+        },
+        {
+          "step": "03",
+          "title": "确认施工范围",
+          "desc": "预约前询问本次保养的具体内容，以及是否需要其他材料或工作。"
+        },
+        {
+          "step": "04",
+          "title": "开工前确认",
+          "desc": "开始施工前，以书面确认总价、服务范围及任何单独收费项目。"
+        }
       ],
-      faqs: [
-        { q: "空调多久做一次基本保养？", a: "每晚都开空调的家庭建议每 3–6 个月做一次基本保养，让机器全年保持制冷高效。" },
-        { q: "基本保养和化学清洗有什么区别？", a: "基本保养只做表面清洁，化学清洗则用药水更深层地清洗蒸发器和风轮。" },
-        { q: "基本保养能去除异味吗？", a: "对轻微异味有帮助，但严重霉味通常需要高压化学清洗彻底清洁蒸发器和风轮。" },
-        { q: "基本保养要多久？", a: "标准挂壁机通常 30–45 分钟，视机器状况和安装位置而定。" },
+      "faqs": [
+        {
+          "q": "常规保养价格如何确定？",
+          "a": "价格表按设备类型与容量档列出固定费率。请使用与实际设备相符的价格行。"
+        },
+        {
+          "q": "壁挂机费率适用于卡式机吗？",
+          "a": "不适用。壁挂机与天花卡式机各有独立容量档，请先核对设备铭牌上的类型。"
+        },
+        {
+          "q": "价格表是否包括立柜机？",
+          "a": "价格表列出3.0–5.0 HP立柜机的常规保养费率。其他容量或服务需要书面报价确认。"
+        },
+        {
+          "q": "价格包含材料或额外工作吗？",
+          "a": "价格表没有说明所有包含材料数量。请在开工前书面确认保养范围、材料及任何额外收费。"
+        }
       ],
-      metaTitle: "空调基本保养 — 从 RM 129 起",
- metaDesc: "专业空调基本保养。滤网、蒸发器清洁、雪种检查与制冷测试从 RM 129 起。1 个月保修。",
+      "metaTitle": "空调常规保养价格与容量指南说明",
+      "metaDesc": "查看壁挂机、卡式机与已列价立柜机的常规保养费率。预约前请书面确认施工范围及材料费用。"
     },
   },
   "aircon/chemical-wash": {
     ms: {
-      name: "Cucian Kimia Aircond",
-      tagline: "Cucian kimia tekanan untuk gegelung dan blower tanpa pembongkaran penuh, dari RM 156 untuk unit dinding.",
-      description:
-        "Cucian kimia menggunakan larutan alkali atau anti-mikrob bertekanan untuk mencuci gegelung evaporator, roda blower dan saliran tanpa menanggalkan unit sepenuhnya dari dinding. Ia ialah penyelesaian standard untuk bau apak, titisan air ringan dan penyejukan berkurang selepas 6–12 bulan penggunaan. Harga bermula dari RM 156 untuk unit dinding 1.0–1.5 HP, RM 195 untuk 2.0–2.5 HP, RM 234 untuk 3.0 HP, dan RM 260 untuk 4.0–5.0 HP; unit tingkap bermula dari RM 169. Ini adalah harga permulaan minimum dan disahkan selepas pemeriksaan.",
-      highlights: [
-        "Larutan kimia anti-mikrob untuk gegelung dan blower",
-        "Tiada pembongkaran penuh unit diperlukan",
-        "Menghilangkan bau kulat dan kotoran degil",
-        "Harga berperingkat mengikut HP unit dinding",
+      "name": "Cucian Kimia Aircond",
+      "tagline": "Kadar cucian kimia diterbitkan mengikut kategori unit dan kapasiti; semak skop khusus secara bertulis.",
+      "description": "Senarai harga meliputi cucian kimia untuk unit dinding, kaset siling dan unit berdiri lantai dalam kapasiti yang diterbitkan. Harga berbeza mengikut kategori dan jalur HP, jadi jangan gunakan kadar unit dinding untuk jenis unit lain. Helaian harga menetapkan kadar tetapi tidak menghuraikan setiap langkah kerja atau bahan yang termasuk; minta pengesahan bertulis tentang skop dan caj berasingan sebelum bersetuju.",
+      "highlights": [
+        "Kadar cucian kimia diterbitkan mengikut jenis dan kapasiti unit",
+        "Unit dinding, kaset dan unit berdiri lantai mempunyai baris berasingan",
+        "Tiada kapasiti atau harga yang diekstrapolasi di luar jadual",
+        "Skop dan bahan yang tidak dinyatakan perlu disahkan bertulis"
       ],
-      process: [
-        { step: "01", title: "Perlindungan Kawasan", desc: "Kami menutup dinding dan lantai dengan beg cucian untuk mengelakkan percikan kimia dan air." },
-        { step: "02", title: "Semburan Larutan Kimia", desc: "Larutan kimia bertekanan disembur ke gegelung evaporator, blower dan dulang saliran untuk melarutkan kotoran." },
-        { step: "03", title: "Bilas & Pembersihan", desc: "Kotoran yang telah larut dibilas bersih, dan penapis serta saliran dicuci semula." },
-        { step: "04", title: "Ujian & Serahan", desc: "Kami menjalankan ujian penyejukan dan memastikan tiada titisan air sebelum menyerahkan unit." },
+      "process": [
+        {
+          "step": "01",
+          "title": "Sahkan jenis unit",
+          "desc": "Kenal pasti sama ada unit dinding, kaset siling atau unit berdiri lantai sebelum memilih kadar."
+        },
+        {
+          "step": "02",
+          "title": "Padankan jalur kapasiti",
+          "desc": "Gunakan kapasiti pada plat nama dan baris cucian kimia yang sepadan dalam jadual."
+        },
+        {
+          "step": "03",
+          "title": "Semak skop kerja",
+          "desc": "Minta penerangan tentang kerja yang akan dibuat dan sebarang bahan yang tidak dinyatakan dalam helaian."
+        },
+        {
+          "step": "04",
+          "title": "Sahkan sebut harga",
+          "desc": "Dapatkan jumlah dan butiran skop secara bertulis sebelum kerja cucian bermula."
+        }
       ],
-      faqs: [
-        { q: "Apakah yang dimaksudkan dengan cucian kimia aircond?", a: "Cucian kimia menyembur larutan kimia khas ke gegelung dan blower untuk membuang kotoran, kulat dan bau tanpa menanggalkan keseluruhan unit dari dinding." },
-        { q: "Berapa lama cucian kimia mengambil masa?", a: "Sebuah unit dinding standard biasanya mengambil masa 45 hingga 60 minit, bergantung pada tahap kekotoran unit." },
-        { q: "Adakah cucian kimia selamat untuk unit saya?", a: "Ya, apabila dilakukan oleh juruteknik terlatih dengan larutan kimia yang sesuai. Kami melindungi kawasan sekitar untuk mengelakkan percikan." },
-        { q: "Bolehkah cucian kimia menghentikan kebocoran air?", a: "Jika puncanya ialah gegelung kotor atau saliran tersumbat, ya. Kebocoran kronik yang serius mungkin memerlukan overhaul kimia." },
+      "faqs": [
+        {
+          "q": "Berapa harga cucian kimia aircond?",
+          "a": "Harga berbeza mengikut jenis unit dan jalur kapasiti. Semak jadual penuh untuk kadar yang diluluskan bagi unit anda."
+        },
+        {
+          "q": "Bolehkah saya guna kadar unit dinding untuk kaset?",
+          "a": "Tidak. Kaset siling mempunyai kadar tersendiri. Pilih kategori dan kapasiti yang tepat pada jadual harga."
+        },
+        {
+          "q": "Adakah cucian kimia termasuk bahan standard?",
+          "a": "Helaian menerbitkan kadar servis tetapi tidak menyatakan kuantiti bahan standard yang termasuk. Sahkan skop dan bahan secara bertulis."
+        },
+        {
+          "q": "Bagaimana jika kapasiti tiada dalam jadual?",
+          "a": "Jangan gunakan jalur lain sebagai anggaran. Minta penilaian dan sebut harga bertulis untuk kapasiti atau jenis unit yang tidak disenaraikan."
+        }
       ],
-      metaTitle: "Cucian Kimia Aircond — Dari RM 156",
- metaDesc: "Cucian kimia aircond tekanan. Bersihkan gegelung dan blower tanpa membuka unit dari RM 156. Hilangkan bau dan kotoran degil.",
+      "metaTitle": "Harga Cucian Kimia Aircond Mengikut Unit",
+      "metaDesc": "Kadar cucian kimia mengikut jenis unit dan kapasiti yang diluluskan. Semak baris harga tepat dan sahkan skop kerja secara bertulis."
     },
     zh: {
-      name: "空调化学清洗",
-      tagline: "高压化学清洗蒸发器与风轮，无需整机拆下，挂壁机从 RM 156 起。",
-      description:
-        "化学清洗使用高压碱性或抗菌药水清洁蒸发器、风轮和排水，无需把整机从墙上拆下。它是解决霉味、轻微滴水和制冷下降的标准方案，适合使用 6–12 个月后的机器。挂壁机从 RM 156 起（1.0–1.5 HP）、RM 195（2.0–2.5 HP）、RM 234（3.0 HP）、RM 260（4.0–5.0 HP）；窗式机从 RM 169 起。以上为最低起价，现场检查后确认。",
-      highlights: [
-        "蒸发器和风轮使用抗菌药水",
-        "无需整机拆下",
-        "去除霉味和顽固污垢",
-        "挂壁机按匹数分级定价",
+      "name": "空调化学清洗",
+      "tagline": "化学清洗按价格表中的设备类型与容量档收费；具体范围请书面确认。",
+      "description": "价格表列有壁挂机、天花卡式机及已公布容量立柜机的化学清洗费率。各设备类型与匹数档价格不同，不应把壁挂机费率套用到其他机型。价格表提供收费标准，但未描述全部施工步骤或包含材料数量；预约前请书面确认工作范围及单独收费项目。",
+      "highlights": [
+        "化学清洗按公开机型与容量档计价",
+        "壁挂机、卡式机与立柜机分别列价",
+        "不对未列出的机型或容量推算价格",
+        "未说明的范围与材料应书面确认"
       ],
-      process: [
-        { step: "01", title: "保护现场", desc: "用清洗袋遮住墙面和地板，避免药水和污水飞溅。" },
-        { step: "02", title: "喷药水", desc: "将高压药水喷到蒸发器、风轮和接水盘上溶解污垢。" },
-        { step: "03", title: "冲洗与清洁", desc: "冲净溶解的污垢，并再次清洗滤网和排水。" },
-        { step: "04", title: "测试与交付", desc: "做制冷测试并确认无滴水后交付机器。" },
+      "process": [
+        {
+          "step": "01",
+          "title": "确认设备类型",
+          "desc": "选择价格前，先确认设备属于壁挂机、天花卡式机还是立柜机。"
+        },
+        {
+          "step": "02",
+          "title": "匹配容量档",
+          "desc": "查看设备铭牌容量，并在清洗价格表中选择相同档位。"
+        },
+        {
+          "step": "03",
+          "title": "核实工作范围",
+          "desc": "询问本次清洗的具体施工内容，以及价格表未说明的材料或项目。"
+        },
+        {
+          "step": "04",
+          "title": "确认书面报价",
+          "desc": "在清洗工作开始前，以书面确认总价与所有包含或另收费的内容。"
+        }
       ],
-      faqs: [
-        { q: "什么是空调化学清洗？", a: "化学清洗是把专用药水喷到蒸发器和风轮上，去除污垢、霉菌和异味，而无需把整机从墙上拆下。" },
-        { q: "化学清洗要多久？", a: "标准挂壁机通常 45–60 分钟，视机器脏污程度而定。" },
-        { q: "化学清洗对机器安全吗？", a: "由受过培训的技术员使用合适药水操作是安全的。我们会保护周围区域防止飞溅。" },
-        { q: "化学清洗能止住漏水吗？", a: "如果原因是蒸发器脏或排水堵塞，可以。严重的慢性漏水可能需要化学大修。" },
+      "faqs": [
+        {
+          "q": "空调化学清洗价格是多少？",
+          "a": "价格按设备类型与容量档区分。请查看完整价格表，选择与设备相符的获批费率。"
+        },
+        {
+          "q": "可以用壁挂机价格计算卡式机吗？",
+          "a": "不可以。天花卡式机有独立费率，请按准确的设备类型与容量档查询。"
+        },
+        {
+          "q": "化学清洗包含标准材料吗？",
+          "a": "价格表列出服务费率，但未说明包含的标准材料数量。请书面确认施工范围与材料费用。"
+        },
+        {
+          "q": "价格表没有我的设备容量怎么办？",
+          "a": "请勿套用其他容量档估算。未列出的机型或容量应先评估并取得书面报价。"
+        }
       ],
-      metaTitle: "空调化学清洗 — 从 RM 156 起",
- metaDesc: "高压空调化学清洗。无需拆机即可清洁蒸发器和风轮，从 RM 156 起。去除异味和顽固污垢。",
+      "metaTitle": "空调化学清洗价格与设备容量指南",
+      "metaDesc": "查看壁挂机、卡式机及已列价立柜机的化学清洗费率。请按设备容量选价并书面确认施工范围。"
     },
   },
   "aircon/chemical-overhaul": {
     ms: {
-      name: "Overhaul Kimia Aircond",
-      tagline: "Pembongkaran penuh dan cucian mendalam setiap bahagian unit untuk membaiki kebocoran air kronik, dari RM 286.",
-      description:
-        "Overhaul kimia menanggalkan keseluruhan unit dari dinding, membukanya dan mencuci setiap bahagian secara mendalam — gegelung, blower, sarung kipas dan dulang saliran. Ia ialah penyelesaian muktamad untuk kebocoran air kronik dan unit yang sangat tersumbat yang tidak dapat dipulihkan oleh cucian kimia biasa. Harga bermula dari RM 286 untuk unit dinding 1.0–1.5 HP, RM 364 untuk 2.0–2.5 HP dan RM 455 untuk 3.0–3.5 HP. Ini adalah harga permulaan minimum; kos akhir disahkan oleh pasukan teknikal kami selepas pemeriksaan.",
-      highlights: [
-        "Unit ditanggalkan sepenuhnya dari dinding",
-        "Setiap bahagian dicuci secara berasingan",
-        "Penyelesaian muktamad untuk kebocoran air kronik",
-        "Sesuai untuk unit yang bertahun-tahun tidak diservis",
+      "name": "Overhaul Kimia Aircond",
+      "tagline": "Harga pakej overhaul mengikut kapasiti yang diterbitkan dan menggabungkan skop komponen yang dinyatakan dalam helaian.",
+      "description": "Helaian harga menerbitkan pakej overhaul kimia untuk kapasiti unit dinding dan kaset siling yang disenaraikan. Nota harga menyatakan pakej ini menggabungkan pembongkaran, cucian kimia dan pemasangan semula pada unit serta kapasiti yang sama; jangan tambah tiga kadar tersebut sekali lagi di atas harga pakej. Skop bahan dan syarat lain yang tidak dinyatakan hendaklah diperincikan dalam sebut harga bertulis.",
+      "highlights": [
+        "Pakej mengikut kategori dan kapasiti yang diterbitkan",
+        "Harga pakej sudah menggabungkan pembongkaran, cucian kimia dan pemasangan semula",
+        "Jangan caj semula komponen pakej secara berasingan",
+        "Bahan atau syarat di luar nota perlu disahkan bertulis"
       ],
-      process: [
-        { step: "01", title: "Pembongkaran Unit", desc: "Unit ditanggalkan dari dinding dan dibuka dengan berhati-hati untuk mengakses setiap komponen dalaman." },
-        { step: "02", title: "Cucian Mendalam", desc: "Gegelung, blower, sarung kipas dan dulang saliran dicuci secara berasingan dengan larutan kimia." },
-        { step: "03", title: "Pemeriksaan Komponen", desc: "Setiap bahagian diperiksa untuk kerosakan atau kehausan, dan diganti jika perlu." },
-        { step: "04", title: "Pemasangan Semula & Ujian", desc: "Unit dipasang semula, diuji penyejukan, dan disahkan tiada kebocoran air sebelum serahan." },
+      "process": [
+        {
+          "step": "01",
+          "title": "Kenal pasti unit",
+          "desc": "Sahkan jenis unit dan kapasiti pada plat nama untuk mencari pakej overhaul yang betul."
+        },
+        {
+          "step": "02",
+          "title": "Semak harga pakej",
+          "desc": "Rujuk baris overhaul yang diterbitkan; nota menyatakan komponen gabungan dalam harga pakej."
+        },
+        {
+          "step": "03",
+          "title": "Sahkan sebarang tambahan",
+          "desc": "Tanya jika bahan atau kerja di luar komponen pakej diperlukan dan minta cajnya dinyatakan berasingan."
+        },
+        {
+          "step": "04",
+          "title": "Setuju skop bertulis",
+          "desc": "Sebelum kerja, sahkan kapasiti, harga pakej dan sebarang tambahan yang dipersetujui."
+        }
       ],
-      faqs: [
-        { q: "Apakah perbezaan overhaul kimia dan cucian kimia?", a: "Cucian kimia membersihkan unit tanpa membukanya, manakala overhaul menanggalkan dan membuka keseluruhan unit untuk mencuci setiap bahagian secara berasingan." },
-        { q: "Berapa lama overhaul kimia mengambil masa?", a: "Sebuah unit dinding standard biasanya mengambil masa 2 hingga 3 jam kerana unit perlu dibuka sepenuhnya." },
-        { q: "Bilakah saya perlu overhaul kimia?", a: "Apabila unit sentiasa bocor air, tidak diservis bertahun-tahun, atau cucian kimia biasa gagal memulihkan penyejukan." },
-        { q: "Adakah overhaul lebih mahal daripada cucian kimia?", a: "Ya, kerana ia memerlukan lebih banyak masa dan tenaga kerja untuk membuka dan mencuci setiap bahagian unit secara mendalam." },
+      "faqs": [
+        {
+          "q": "Apa beza overhaul dengan cucian kimia?",
+          "a": "Harga pakej overhaul mempunyai nota komponen gabungan tersendiri. Semak skop yang dinyatakan dalam helaian dan minta penerangan bertulis jika ada tambahan."
+        },
+        {
+          "q": "Adakah pembongkaran dan pasang semula dicaj lagi?",
+          "a": "Nota helaian menerangkan pakej sebagai gabungan pembongkaran, cucian kimia dan pemasangan semula. Komponen itu tidak patut ditambah sekali lagi kepada harga pakej."
+        },
+        {
+          "q": "Unit mana yang mempunyai kadar overhaul?",
+          "a": "Jadual menerbitkan jalur kapasiti unit dinding dan kaset siling. Jangan andaikan harga bagi unit atau kapasiti yang tidak disenaraikan."
+        },
+        {
+          "q": "Bagaimana bahan tambahan dicaj?",
+          "a": "Kadar bahan yang disenaraikan berasingan hanya digunakan apabila skop memerlukannya. Kuantiti dan caj sebenar perlu dipersetujui secara bertulis."
+        }
       ],
-      metaTitle: "Overhaul Kimia Aircond — Dari RM 286",
- metaDesc: "Overhaul kimia aircond. Unit dibuka sepenuhnya dan dicuci mendalam dari RM 286. Penyelesaian muktamad untuk kebocoran air.",
+      "metaTitle": "Harga Pakej Overhaul Kimia Aircond",
+      "metaDesc": "Semak harga pakej overhaul mengikut kapasiti yang diterbitkan. Skop komponen gabungan dinyatakan dalam helaian; sahkan tambahan secara bertulis."
     },
     zh: {
-      name: "空调化学大修",
-      tagline: "整机拆下、逐件深度清洗，根治顽固漏水，从 RM 286 起。",
-      description:
-        "化学大修会把整机从墙上拆下、打开，并逐件深度清洁——蒸发器、风轮、风扇外壳和接水盘。它是根治慢性漏水和严重堵塞机器的方案，普通化学清洗无法解决时可选择大修。挂壁机从 RM 286 起（1.0–1.5 HP）、RM 364（2.0–2.5 HP）、RM 455（3.0–3.5 HP）。以上为最低起价，最终费用由技术团队现场检查后确认。",
-      highlights: [
-        "整机从墙上拆下",
-        "每个部件单独清洗",
-        "根治慢性漏水的最终方案",
-        "适合多年未保养的机器",
+      "name": "空调化学大修",
+      "tagline": "按公开容量档列出化学大修套餐，套餐组成以价格表说明为准。",
+      "description": "价格表为指定壁挂机与天花卡式机容量档列出化学大修套餐。价格备注说明该套餐已合并同一设备、同一容量的拆机、化学清洗与重新安装费用，不应再把这三项重复加到套餐价格上。价格表未说明的材料数量或其他工作条件，应在报价中单独列明并书面确认。",
+      "highlights": [
+        "仅适用于价格表列出的机型与容量档",
+        "套餐已合并拆机、化学清洗及重新安装费用",
+        "不得将套餐组成项目重复收费",
+        "额外材料与未说明的条件须书面确认"
       ],
-      process: [
-        { step: "01", title: "拆机", desc: "小心地把机器从墙上拆下并打开，以便处理每个内部部件。" },
-        { step: "02", title: "深度清洗", desc: "用药水分别清洗蒸发器、风轮、风扇外壳和接水盘。" },
-        { step: "03", title: "检查部件", desc: "检查每个部件是否损坏或磨损，必要时更换。" },
-        { step: "04", title: "装回与测试", desc: "装回机器、做制冷测试，并确认无漏水后交付。" },
+      "process": [
+        {
+          "step": "01",
+          "title": "确认设备",
+          "desc": "根据设备铭牌确认机型和容量，再查找对应的大修套餐。"
+        },
+        {
+          "step": "02",
+          "title": "核对套餐价格",
+          "desc": "查看获批大修费率及备注中的套餐组成，避免重复计算组件费用。"
+        },
+        {
+          "step": "03",
+          "title": "确认额外项目",
+          "desc": "如需价格表未说明的材料或工作，应要求报价单单独列明。"
+        },
+        {
+          "step": "04",
+          "title": "书面确认范围",
+          "desc": "施工前确认设备容量、套餐价格及双方同意的额外项目。"
+        }
       ],
-      faqs: [
-        { q: "化学大修和化学清洗有什么区别？", a: "化学清洗无需拆机，大修则把整机拆下打开，逐件深度清洗。" },
-        { q: "化学大修要多久？", a: "标准挂壁机通常 2–3 小时，因为需要整机拆解。" },
-        { q: "什么时候需要化学大修？", a: "当机器持续漏水、多年未保养，或普通化学清洗无法恢复制冷时。" },
-        { q: "大修比化学清洗贵吗？", a: "是的，因为需要更多时间和人工来拆解并逐件深度清洗。" },
+      "faqs": [
+        {
+          "q": "化学大修与化学清洗有何不同？",
+          "a": "大修套餐在价格表中有独立的组合说明。请按表内范围确认；如有额外工作，应要求书面列明。"
+        },
+        {
+          "q": "拆机与重新安装是否另外收费？",
+          "a": "价格表说明套餐已合并拆机、化学清洗与重新安装，不应在套餐价格上再次叠加这些组件。"
+        },
+        {
+          "q": "哪些设备有大修价格？",
+          "a": "价格表列出指定壁挂机与卡式机容量档。未列出的机型或容量不能直接套用其他价格。"
+        },
+        {
+          "q": "额外材料如何收费？",
+          "a": "仅在工作范围确实需要时，才按单独列出的材料费率计算；数量与总费用须书面确认。"
+        }
       ],
-      metaTitle: "空调化学大修 — 从 RM 286 起",
- metaDesc: "空调化学大修：整机拆下并深度清洗，从 RM 286 起。清洁蒸发器、风轮与排水部件，并完成运行测试。",
+      "metaTitle": "空调化学大修套餐价格指南说明",
+      "metaDesc": "查看指定壁挂机与卡式机容量档的大修套餐。套餐组成以获批价格表说明为准，额外范围须书面确认。"
     },
   },
   "aircon/gas-top-up": {
     ms: {
-      name: "Top-Up Gas Aircond",
-      tagline: "R22 RM 2.50/PSI, R410A dan R32 RM 3.00/PSI, dengan pemeriksaan kebocoran struktur dari RM 114.",
-      description:
-        "Top-up gas aircond menambah bahan pendingin ke paras PSI yang betul selepas juruteknik memeriksa unit di tapak. R22 ialah RM 2.50 setiap PSI, manakala R410A dan R32 ialah RM 3.00 setiap PSI. Kami hanya mengisi jumlah yang diperlukan dan pemeriksaan kebocoran struktur bermula dari RM 114 serta disertakan. Ini penting kerana gas tidak 'habis' dengan sendirinya — jika unit kurang gas, hampir pasti terdapat kebocoran yang perlu dikesan dan ditutup terlebih dahulu.",
-      highlights: [
-        "R22 RM 2.50/PSI, R410A dan R32 RM 3.00/PSI",
-        "Dikenakan pada PSI sebenar selepas pemeriksaan",
-        "Pemeriksaan kebocoran struktur disertakan",
-        "Tiada cas tersembunyi atau top-up berlebihan",
+      "name": "Top-Up Gas & Pemeriksaan Aircond",
+      "tagline": "Bahan pendingin dicaj mengikut PSI sebenar selepas pengesanan kebocoran; gejala sahaja bukan diagnosis.",
+      "description": "Senarai harga menerbitkan kadar R22, R32 dan R410A bagi setiap PSI sebenar yang digunakan selepas pemeriksaan kebocoran. Pengesanan kebocoran dikenakan RM 120 setiap kerja dan caj gas adalah berasingan. Udara tidak sejuk atau pembentukan ais tidak membuktikan bahan pendingin kurang; punca perlu diperiksa dahulu. Jangan masukkan PSI anggaran atau menganggap kebocoran tanpa bacaan dan penilaian juruteknik.",
+      "highlights": [
+        "R22 RM 2.50/PSI; R32 dan R410A RM 3.00/PSI",
+        "Pengesanan kebocoran RM 120 setiap kerja, berasingan daripada gas",
+        "Caj bahan pendingin berdasarkan PSI sebenar selepas pemeriksaan",
+        "Gejala tidak mengesahkan kebocoran atau keperluan top-up"
       ],
-      process: [
-        { step: "01", title: "Semakan Tekanan", desc: "Kami mengukur tekanan gas semasa dan memeriksa prestasi penyejukan unit." },
-        { step: "02", title: "Pemeriksaan Kebocoran", desc: "Sistem diperiksa untuk sebarang kebocoran pada gegelung, sambungan dan paip." },
-        { step: "03", title: "Top-Up Gas", desc: "Bahan pendingin ditambah ke paras PSI yang betul mengikut jenis gas unit anda." },
-        { step: "04", title: "Ujian Penyejukan", desc: "Kami menjalankan ujian penyejukan penuh dan mengesahkan unit sejuk seperti sepatutnya." },
+      "process": [
+        {
+          "step": "01",
+          "title": "Kenal pasti bahan pendingin",
+          "desc": "Semak plat nama unit untuk mengesahkan sama ada ia menggunakan R22, R32 atau R410A."
+        },
+        {
+          "step": "02",
+          "title": "Periksa dan kesan kebocoran",
+          "desc": "Pengesanan kebocoran ialah RM 120 setiap kerja. Pemeriksaan menentukan skop sebelum sebarang cadangan top-up."
+        },
+        {
+          "step": "03",
+          "title": "Masukkan bacaan sebenar",
+          "desc": "Gunakan PSI yang benar-benar diukur di tapak sahaja; jumlah gas dikira mengikut kadar bahan pendingin yang berkenaan."
+        },
+        {
+          "step": "04",
+          "title": "Sahkan jumlah",
+          "desc": "Pastikan caj pengesanan dan caj gas dipaparkan berasingan serta diluluskan sebelum kerja diteruskan."
+        }
       ],
-      faqs: [
-        { q: "Berapa kos top-up gas aircond?", a: "R22 ialah RM 2.50 setiap PSI, manakala R410A dan R32 ialah RM 3.00 setiap PSI. Jumlah akhir bergantung pada PSI sebenar yang diperlukan selepas pemeriksaan." },
-        { q: "Bagaimana saya tahu jenis gas aircond saya?", a: "Jenis gas biasanya dicetak pada plat nama unit luar. Juruteknik kami juga boleh mengesahkannya semasa lawatan." },
-        { q: "Mengapa gas aircond saya sentiasa kurang?", a: "Jika gas kerap berkurang, terdapat kebocoran dalam sistem. Kebocoran mesti dikesan dan ditutup, jika tidak gas akan hilang semula." },
-        { q: "Adakah pemeriksaan kebocoran dikenakan caj berasingan?", a: "Pemeriksaan kebocoran struktur bermula dari RM 114 dan disertakan sebagai sebahagian daripada perkhidmatan top-up gas kami." },
+      "faqs": [
+        {
+          "q": "Berapakah kadar top-up bahan pendingin?",
+          "a": "Kadar helaian ialah RM 2.50 setiap PSI untuk R22 dan RM 3.00 setiap PSI untuk R32 serta R410A. Jumlah bergantung pada PSI sebenar yang digunakan."
+        },
+        {
+          "q": "Berapakah caj pengesanan kebocoran?",
+          "a": "Pengesanan kebocoran berharga RM 120 setiap kerja dan disenaraikan berasingan daripada caj bahan pendingin."
+        },
+        {
+          "q": "Adakah aircond kurang sejuk bermakna gas kurang?",
+          "a": "Tidak semestinya. Gejala itu boleh mempunyai pelbagai punca dan tidak membuktikan kebocoran; pemeriksaan perlu dibuat sebelum mencadangkan gas."
+        },
+        {
+          "q": "Bolehkah saya anggarkan PSI sendiri?",
+          "a": "Jangan teka PSI. Masukkan hanya bacaan sebenar yang diukur oleh juruteknik selepas pemeriksaan dan pengesahan jenis bahan pendingin."
+        }
       ],
-      metaTitle: "Top-Up Gas Aircond — RM 2.50/PSI",
- metaDesc: "Top-up gas aircond. R22 RM 2.50/PSI, R410A dan R32 RM 3.00/PSI. Pemeriksaan kebocoran disertakan. Harga telus tanpa cas tersembunyi.",
+      "metaTitle": "Top-Up Gas Aircond Selepas Pemeriksaan",
+      "metaDesc": "Kadar R22, R32 dan R410A mengikut PSI sebenar; pengesanan kebocoran RM 120 setiap kerja. Diagnosis dahulu, bukan andaian gejala."
     },
     zh: {
-      name: "空调加雪种",
-      tagline: "R22 每 PSI RM 2.50，R410A 与 R32 每 PSI RM 3.00，结构性检漏从 RM 114 起。",
-      description:
-        "空调加雪种会在技术员现场检查后把制冷剂补充到正确的 PSI。R22 为每 PSI RM 2.50，R410A 与 R32 为每 PSI RM 3.00。我们只加所需用量，结构性检漏从 RM 114 起并已包含。这很重要，因为雪种不会自己用完——如果机器雪种不足，几乎一定存在需要先找到并封堵的泄漏点。",
-      highlights: [
-        "R22 每 PSI RM 2.50，R410A 与 R32 每 PSI RM 3.00",
-        "按现场检查后实际所需 PSI 计费",
-        "包含结构性检漏",
-        "无隐藏收费，不多加雪种",
+      "name": "空调制冷剂补充与检漏",
+      "tagline": "检漏后按实际使用 PSI 收取制冷剂费用；症状本身不能作为诊断。",
+      "description": "价格表公布 R22、R32 与 R410A 按实际使用 PSI 计费的费率。检漏费为每次 RM 120，并与制冷剂费用分开列明。制冷不足或结冰不代表制冷剂不足，也不能单凭症状确认泄漏；应先检查并由技术人员评估。请勿自行估算 PSI，只有现场实测并确认的数值才用于计算费用。",
+      "highlights": [
+        "R22 每 PSI RM 2.50；R32 与 R410A 每 PSI RM 3.00",
+        "检漏费每次 RM 120，与制冷剂费分开",
+        "制冷剂费用按检查后的实际 PSI 计算",
+        "症状不能确认泄漏或需要补充制冷剂"
       ],
-      process: [
-        { step: "01", title: "检查压力", desc: "测量当前雪种压力并检查机器制冷表现。" },
-        { step: "02", title: "检漏", desc: "检查蒸发器、连接处和管道是否有泄漏。" },
-        { step: "03", title: "加雪种", desc: "按机器雪种类型补充到正确的 PSI。" },
-        { step: "04", title: "制冷测试", desc: "做完整制冷测试，确认机器恢复正常制冷。" },
+      "process": [
+        {
+          "step": "01",
+          "title": "确认制冷剂类型",
+          "desc": "查看设备铭牌，确认使用的是 R22、R32 还是 R410A。"
+        },
+        {
+          "step": "02",
+          "title": "先检查并检漏",
+          "desc": "检漏费为每次 RM 120；检查后再确认工作范围与是否需要补充制冷剂。"
+        },
+        {
+          "step": "03",
+          "title": "输入实测读数",
+          "desc": "仅使用技术人员现场测量的 PSI，并按对应制冷剂费率计算。"
+        },
+        {
+          "step": "04",
+          "title": "核对费用",
+          "desc": "确保检漏费与制冷剂费用分开显示，并在施工前取得客户确认。"
+        }
       ],
-      faqs: [
-        { q: "空调加雪种多少钱？", a: "R22 每 PSI RM 2.50，R410A 与 R32 每 PSI RM 3.00。最终金额取决于现场检查后实际所需的 PSI。" },
-        { q: "怎么知道我的空调用什么雪种？", a: "雪种类型通常印在室外机铭牌上。我们的技术员上门时也能确认。" },
-        { q: "为什么我的空调雪种总是少？", a: "如果雪种频繁减少，说明系统有泄漏。必须先找到并封堵泄漏，否则雪种会再次流失。" },
-        { q: "检漏另收费吗？", a: "结构性检漏从 RM 114 起，已包含在我们的加雪种服务中。" },
+      "faqs": [
+        {
+          "q": "补充制冷剂如何收费？",
+          "a": "价格表按实际使用 PSI 计费：R22 每 PSI RM 2.50，R32 与 R410A 每 PSI RM 3.00。总额取决于实际读数。"
+        },
+        {
+          "q": "检漏费是多少？",
+          "a": "检漏费为每次 RM 120，并与制冷剂费用分开列明。"
+        },
+        {
+          "q": "制冷不足是否代表雪种不足？",
+          "a": "不一定。制冷不足可能由多种原因造成，单凭症状不能确认泄漏；应先检查再决定处理方式。"
+        },
+        {
+          "q": "可以自行估算 PSI 吗？",
+          "a": "不可以猜测 PSI。费用应使用技术人员现场测量并确认制冷剂类型后的实际读数。"
+        }
       ],
-      metaTitle: "空调加雪种 — 每 PSI RM 2.50",
- metaDesc: "空调加雪种。R22 每 PSI RM 2.50，R410A 与 R32 每 PSI RM 3.00。含检漏，价格透明无隐藏收费。",
+      "metaTitle": "空调补充制冷剂与检漏价格指南",
+      "metaDesc": "R22、R32 与 R410A 按实际 PSI 计费，每次检漏 RM 120。请先检查诊断，不要凭症状推定缺雪种。"
     },
   },
   "aircon/installation": {
     ms: {
-      name: "Pemasangan Aircond",
-      tagline: "Pemasangan unit dinding, kaset siling dan tingkap dari RM 259 — pemasangan sahaja, unit tidak termasuk.",
-      description:
-        "Pemasangan aircond kami adalah untuk pemasangan sahaja — unit aircond tidak termasuk, dan anda membekalkan unit sendiri. Setiap pemasangan termasuk paip tembaga 7 kaki, penebat, pendawaian elektrik, paip saliran, braket, pentauliahan pam vakum dan ujian penyejukan. Harga bermula dari RM 259 untuk unit dinding 1.0–1.5 HP, sehingga RM 584 untuk 5.0 HP; kaset siling dari RM 377 dan unit tingkap dari RM 259. Tembaga tambahan melebihi 7 kaki dikenakan caj setiap kaki. Ini adalah harga permulaan minimum dan disahkan selepas pemeriksaan tapak.",
-      highlights: [
-        "Pemasangan sahaja — unit dibekalkan pelanggan",
-        "Paip tembaga 7 kaki, penebat dan pendawaian disertakan",
-        "Pentauliahan pam vakum dan ujian penyejukan",
-        "Harga berperingkat mengikut HP dan jenis unit",
+      "name": "Pemasangan Aircond",
+      "tagline": "Kadar pemasangan tetap diterbitkan mengikut jenis unit dan jalur kapasiti yang diluluskan.",
+      "description": "Helaian harga menerbitkan kadar pemasangan tetap untuk unit dinding hingga 3.0–3.5 HP dan unit kaset siling hingga 5.0–6.0 HP. Helaian turut menyenaraikan kadar bahan secara berasingan tetapi tidak menyatakan sama ada unit dibekalkan atau kuantiti bahan tertentu termasuk. Oleh itu, jangan menjanjikan bekalan unit, panjang paip atau bahan standard. Sahkan butiran, jumlah dan apa-apa bahan tambahan secara bertulis sebelum pemasangan.",
+      "highlights": [
+        "Kadar tetap mengikut jenis unit dan kapasiti yang disenaraikan",
+        "Unit dinding dan kaset siling mempunyai jalur kapasiti tersendiri",
+        "Unit tingkap tiada dalam skop dan tiada kadar diterbitkan",
+        "Bekalan unit serta kuantiti bahan perlu disahkan secara bertulis"
       ],
-      process: [
-        { step: "01", title: "Tinjauan Tapak", desc: "Kami menilai lokasi pemasangan, titik kuasa dan laluan paip sebelum memberi sebut harga." },
-        { step: "02", title: "Pemasangan Unit Dalaman", desc: "Unit dalaman dipasang pada dinding dengan braket dan aras yang betul, dengan saliran condong ke bawah." },
-        { step: "03", title: "Pemasangan Unit Luaran", desc: "Unit luaran diletakkan pada kedudukan stabil dan disambungkan dengan paip tembaga serta pendawaian." },
-        { step: "04", title: "Vakum, Gas & Ujian", desc: "Sistem divakum, gas disahkan, dan ujian penyejukan dijalankan sebelum serahan." },
+      "process": [
+        {
+          "step": "01",
+          "title": "Pilih baris kapasiti",
+          "desc": "Sahkan jenis unit dan HP pada plat nama, kemudian padankan dengan kadar pemasangan yang diterbitkan."
+        },
+        {
+          "step": "02",
+          "title": "Semak bahan secara berasingan",
+          "desc": "Helaian menyediakan kadar bahan tetapi tidak menentukan kuantiti standard yang termasuk dalam pemasangan."
+        },
+        {
+          "step": "03",
+          "title": "Sahkan keadaan tapak",
+          "desc": "Berikan maklumat laluan, lokasi dan akses supaya skop dan keperluan bahan dapat dinilai dengan tepat."
+        },
+        {
+          "step": "04",
+          "title": "Dapatkan persetujuan bertulis",
+          "desc": "Sebelum pemasangan, sahkan sama ada unit dibekalkan, bahan yang diperlukan, kuantiti dan jumlah caj."
+        }
       ],
-      faqs: [
-        { q: "Adakah unit aircond termasuk dalam harga pemasangan?", a: "Tidak. Harga pemasangan kami meliputi pemasangan sahaja — unit aircond tidak termasuk, dan anda membekalkan unit sendiri." },
-        { q: "Berapa panjang paip tembaga yang disertakan?", a: "Setiap pemasangan termasuk paip tembaga 7 kaki. Tembaga tambahan melebihi 7 kaki dikenakan caj setiap kaki." },
-        { q: "Apa yang termasuk dalam pemasangan?", a: "Paip tembaga 7 kaki, penebat, pendawaian elektrik, paip saliran, braket, pentauliahan pam vakum dan ujian penyejukan." },
-        { q: "Bolehkah anda pasang aircond di kondominium?", a: "Ya. Kami menyelaras dengan pengurusan kondominium untuk waktu kerja, tempahan lif dan pematuhan peraturan bangunan." },
+      "faqs": [
+        {
+          "q": "Adakah unit aircond termasuk dalam harga?",
+          "a": "Helaian harga tidak menyatakan sama ada unit dibekalkan. Jangan anggap termasuk atau tidak termasuk; sahkan dalam sebut harga bertulis."
+        },
+        {
+          "q": "Berapa panjang paip atau bahan yang termasuk?",
+          "a": "Kuantiti standard bahan tidak dinyatakan. Kadar bahan berasingan disenaraikan; sahkan jenis, kuantiti dan caj sebelum kerja."
+        },
+        {
+          "q": "Adakah unit tingkap dipasang?",
+          "a": "Unit tingkap tidak ditawarkan dalam skop yang diterbitkan dan tiada kadar pemasangan unit tingkap dalam helaian harga."
+        },
+        {
+          "q": "Adakah akses sukar mempunyai caj tetap?",
+          "a": "Helaian tidak menerbitkan pengganda akses umum. Sebarang caj tapak khusus perlu diterangkan dan dipersetujui secara bertulis."
+        }
       ],
-      metaTitle: "Pemasangan Aircond — Dari RM 259",
- metaDesc: "Pemasangan aircond profesional. Unit dinding dari RM 259, kaset siling dari RM 377. Pemasangan sahaja, unit tidak termasuk.",
+      "metaTitle": "Harga Pemasangan Aircond Mengikut Kapasiti",
+      "metaDesc": "Semak kadar tetap pemasangan mengikut unit dan HP. Bekalan unit serta kuantiti bahan tidak dinyatakan; sahkan skop secara bertulis."
     },
     zh: {
-      name: "空调安装",
-      tagline: "挂壁、天花卡式与窗式机安装从 RM 259 起——仅含安装，不含主机。",
-      description:
-        "我们的空调安装仅含安装——空调主机不包含在内，主机由您自备。每次安装包含 7 英尺铜管、保温棉、电线、排水管、支架、真空泵调试与制冷运行测试。挂壁机从 RM 259 起（1.0–1.5 HP）至 RM 584（5.0 HP）；天花卡式从 RM 377 起，窗式机从 RM 259 起。超过 7 英尺的铜管按每英尺另计。以上为最低起价，现场勘查后确认。",
-      highlights: [
-        "仅含安装——主机由客户自备",
-        "含 7 英尺铜管、保温棉和电线",
-        "真空泵调试与制冷运行测试",
-        "按匹数和机型分级定价",
+      "name": "空调安装",
+      "tagline": "价格表按获批机型与容量档列出固定安装费。",
+      "description": "价格表公布壁挂机至 3.0–3.5 HP 及天花卡式机至 5.0–6.0 HP 的固定安装费，也单独列出材料费率，但没有说明是否供应主机或包含多少材料。因此不能承诺主机供应、铜管长度或标准材料数量。预约前请书面确认设备供应、施工范围、所需材料数量及任何额外收费。",
+      "highlights": [
+        "按价格表中的机型与容量档收取固定安装费",
+        "壁挂机与卡式机使用不同容量档",
+        "不提供窗式机，也没有公开安装费率",
+        "主机供应及材料包含数量需书面确认"
       ],
-      process: [
-        { step: "01", title: "现场勘查", desc: "在报价前评估安装位置、电源点和管道走向。" },
-        { step: "02", title: "安装室内机", desc: "室内机用支架水平安装，排水管向下倾斜。" },
-        { step: "03", title: "安装室外机", desc: "室外机放在稳固位置，并用铜管和电线连接。" },
-        { step: "04", title: "抽真空、加雪种与测试", desc: "系统抽真空、确认雪种，并在交付前做制冷测试。" },
+      "process": [
+        {
+          "step": "01",
+          "title": "匹配容量档",
+          "desc": "查看设备铭牌上的机型与 HP，然后选择获批价格表中的对应安装费率。"
+        },
+        {
+          "step": "02",
+          "title": "单独核对材料费",
+          "desc": "价格表另列材料费率，但未说明安装费包含的标准材料数量。"
+        },
+        {
+          "step": "03",
+          "title": "说明现场情况",
+          "desc": "提供管线走向、安装位置与通行条件，以便准确确认工作范围和材料需求。"
+        },
+        {
+          "step": "04",
+          "title": "取得书面确认",
+          "desc": "施工前书面确认是否供应主机、所需材料种类与数量，以及费用总额。"
+        }
       ],
-      faqs: [
-        { q: "安装价格包含空调主机吗？", a: "不包含。我们的安装价仅含安装——空调主机不包含在内，主机由您自备。" },
-        { q: "包含多长的铜管？", a: "每次安装包含 7 英尺铜管，超过 7 英尺按每英尺另计。" },
-        { q: "安装包含哪些内容？", a: "7 英尺铜管、保温棉、电线、排水管、支架、真空泵调试与制冷运行测试。" },
-        { q: "能在公寓安装空调吗？", a: "可以。我们会与公寓管理处协调作业时间、电梯预约并遵守大楼规定。" },
+      "faqs": [
+        {
+          "q": "安装价格包含空调主机吗？",
+          "a": "价格表没有说明是否供应主机，因此不能默认包含或不包含；请以书面报价确认为准。"
+        },
+        {
+          "q": "安装包含多长铜管或多少材料？",
+          "a": "价格表未说明标准包含数量，并另列材料费率。请在施工前确认材料种类、数量与费用。"
+        },
+        {
+          "q": "提供窗式机安装吗？",
+          "a": "公开范围未提供窗式机安装，价格表也没有窗式机安装费率。"
+        },
+        {
+          "q": "现场通行困难是否有固定附加费？",
+          "a": "价格表没有公布通用通行附加费；如现场产生特定费用，请先书面说明并确认。"
+        }
       ],
-      metaTitle: "空调安装 — 从 RM 259 起",
- metaDesc: "专业空调安装。挂壁机从 RM 259 起、天花卡式从 RM 377 起。仅含安装，不含主机。",
+      "metaTitle": "空调安装价格与施工范围指南说明",
+      "metaDesc": "按壁挂机与卡式机容量档查看安装费。价格表未说明主机供应或材料数量，请书面确认具体范围。"
     },
   },
   "aircon/repair": {
     ms: {
-      name: "Pembaikan Aircond",
-      tagline: "Yuran diagnosis dari RM 114, diketepikan jika dibaiki lawatan sama, dengan alat ganti dari RM 195 hingga RM 1,040.",
-      description:
-        "Pembaikan aircond kami merangkumi diagnosis dari RM 114 — diketepikan jika kami membaiki unit pada lawatan yang sama — diikuti penggantian bahagian seperti kapasitor dari RM 195, motor kipas luar dari RM 390, motor kipas dalam dan pam saliran dari RM 455, papan kawalan PCB dari RM 455, sensor suhu dan kontaktor dari RM 195, serta pemampat dari RM 1,040. Semua alat ganti membawa jaminan 3 bulan, dan setiap pembaikan dilindungi jaminan kerja 1 bulan. Ini adalah harga permulaan minimum dan disahkan selepas diagnosis.",
-      highlights: [
-        "Yuran diagnosis diketepikan jika dibaiki lawatan sama",
-        "Alat ganti asli untuk semua jenama utama",
-        "Jaminan 3 bulan pada semua alat ganti",
-        "Jaminan kerja 1 bulan untuk setiap pembaikan",
+      "name": "Diagnosis & Pembaikan Aircond",
+      "tagline": "Kadar diagnosis dan julat pembaikan alat ganti diterbitkan; punca serta skop ditentukan selepas pemeriksaan.",
+      "description": "Senarai harga membezakan beberapa jenis diagnosis tetap dan julat harga untuk komponen pembaikan. Gejala seperti tidak sejuk, bunyi atau kebocoran air tidak mengesahkan bahagian yang rosak dan tidak membuktikan kekurangan bahan pendingin. Juruteknik perlu memeriksa unit, menerangkan diagnosis serta item yang dicadangkan, kemudian mendapatkan persetujuan pelanggan terhadap harga dan skop sebelum pembaikan atau penggantian komponen.",
+      "highlights": [
+        "Yuran tetap berbeza mengikut jenis diagnosis yang disenaraikan",
+        "Alat ganti mempunyai julat harga berasingan mengikut item",
+        "Gejala sahaja tidak mengesahkan kerosakan atau kebocoran gas",
+        "Pembaikan dan bahan hanya dibuat selepas skop dipersetujui"
       ],
-      process: [
-        { step: "01", title: "Diagnosis", desc: "Kami mendiagnosis kerosakan dan mengenal pasti bahagian yang gagal sebelum memberi sebut harga." },
-        { step: "02", title: "Sebut Harga Telus", desc: "Anda menerima harga permulaan minimum yang jelas untuk bahagian dan tenaga kerja." },
-        { step: "03", title: "Penggantian Bahagian", desc: "Bahagian yang rosak digantikan dengan alat ganti asli atau padanan jenama yang sesuai." },
-        { step: "04", title: "Ujian & Jaminan", desc: "Kami menguji keseluruhan sistem dan mengesahkan terma jaminan sebelum serahan." },
+      "process": [
+        {
+          "step": "01",
+          "title": "Catat gejala",
+          "desc": "Terangkan bila masalah berlaku dan gejala yang dilihat tanpa membuat andaian tentang punca kerosakan."
+        },
+        {
+          "step": "02",
+          "title": "Pemeriksaan dan diagnosis",
+          "desc": "Pilih jenis diagnosis yang sesuai berdasarkan pemeriksaan; setiap kategori mempunyai kadar yang diterbitkan."
+        },
+        {
+          "step": "03",
+          "title": "Semak komponen dan harga",
+          "desc": "Jika alat ganti dicadangkan, sahkan item, julat harga dan skop kerja sebelum penggantian."
+        },
+        {
+          "step": "04",
+          "title": "Luluskan pembaikan",
+          "desc": "Minta sebut harga bertulis yang memisahkan diagnosis, komponen dan kerja tambahan sebelum memberi persetujuan."
+        }
       ],
-      faqs: [
-        { q: "Berapa yuran diagnosis pembaikan aircond?", a: "Yuran diagnosis bermula dari RM 114 dan diketepikan jika kami membaiki unit semasa lawatan yang sama." },
-        { q: "Berapa kos menggantikan pemampat aircond?", a: "Penggantian pemampat bermula dari RM 1,040. Harga akhir bergantung pada jenama dan saiz pemampat." },
-        { q: "Adakah alat ganti anda bergaransi?", a: "Ya, semua alat ganti seperti kapasitor, motor dan papan PCB membawa jaminan 3 bulan." },
-        { q: "Bolehkah anda membaiki semua jenama aircond?", a: "Ya, kami membaiki semua 20 jenama utama dalam model inverter dan bukan inverter." },
+      "faqs": [
+        {
+          "q": "Berapakah yuran diagnosis aircond?",
+          "a": "Harga helaian menyenaraikan yuran tetap mengikut jenis diagnosis, termasuk penyelesaian masalah asas, elektrik lanjutan, inverter dan kategori khusus lain."
+        },
+        {
+          "q": "Adakah aircond tidak sejuk bermakna gas bocor?",
+          "a": "Tidak. Banyak punca boleh menyebabkan penyejukan lemah. Pemeriksaan dan diagnosis diperlukan sebelum mengesyorkan bahan pendingin atau pembaikan."
+        },
+        {
+          "q": "Adakah harga alat ganti tetap?",
+          "a": "Helaian menyenaraikan julat untuk komponen tertentu. Harga sebenar bergantung pada item dan skop yang disahkan sebelum kerja."
+        },
+        {
+          "q": "Adakah waranti atau pengecualian diagnosis diterbitkan?",
+          "a": "Jangan anggap ada tempoh waranti atau pengecualian yuran yang tidak dinyatakan. Minta semua terma yang berkenaan secara bertulis."
+        }
       ],
-      metaTitle: "Pembaikan Aircond — Dari RM 114",
- metaDesc: "Pembaikan aircond. Diagnosis dari RM 114, alat ganti dari RM 195 hingga RM 1,040. Jaminan 3 bulan alat ganti, 1 bulan kerja.",
+      "metaTitle": "Diagnosis & Pembaikan Aircond Mengikut Skop",
+      "metaDesc": "Semak yuran diagnosis dan julat alat ganti yang diterbitkan. Pemeriksaan menentukan punca; sahkan harga dan skop bertulis sebelum pembaikan."
     },
     zh: {
-      name: "空调维修",
-      tagline: "诊断费从 RM 114 起（当天维修免收），配件从 RM 195 至 RM 1,040。",
-      description:
-        "我们的空调维修包括从 RM 114 起的诊断费——当天维修则免收——以及部件更换，如电容从 RM 195 起、室外风扇电机从 RM 390 起、室内风扇电机与排水泵从 RM 455 起、PCB 控制板从 RM 455 起、温度传感器与接触器从 RM 195 起、压缩机从 RM 1,040 起。所有配件享有 3 个月保修，每次维修享有 1 个月工艺保修。以上为最低起价，诊断后确认。",
-      highlights: [
-        "当天维修免收诊断费",
-        "所有主流品牌使用正品配件",
-        "所有配件 3 个月保修",
-        "每次维修 1 个月工艺保修",
+      "name": "空调故障诊断与维修",
+      "tagline": "价格表列有不同诊断费及零件维修价格范围；故障原因须经检查确认。",
+      "description": "价格表按诊断类别列出固定费用，并为部分维修零件提供价格范围。不制冷、噪音或漏水等症状不能确认故障部件，也不能证明制冷剂不足。技术人员应先检查设备并说明诊断结果与建议项目，再由客户确认价格和施工范围后进行维修或更换零件。",
+      "highlights": [
+        "诊断费按公开的诊断类别分别收取",
+        "维修零件按项目列出价格范围",
+        "症状本身不能确认故障或制冷剂泄漏",
+        "维修或更换零件前先确认施工范围"
       ],
-      process: [
-        { step: "01", title: "诊断", desc: "在报价前诊断故障并确定故障部件。" },
-        { step: "02", title: "透明报价", desc: "您会先拿到部件和人工的清晰最低起价。" },
-        { step: "03", title: "更换部件", desc: "用正品或品牌匹配的配件更换故障部件。" },
-        { step: "04", title: "测试与保修", desc: "测试整个系统并在交付前确认保修条款。" },
+      "process": [
+        {
+          "step": "01",
+          "title": "记录问题表现",
+          "desc": "说明故障何时出现及观察到的症状，不要仅凭现象假定具体故障。"
+        },
+        {
+          "step": "02",
+          "title": "检查并诊断",
+          "desc": "根据设备检查结果确定诊断类别；各类别在价格表中有对应费率。"
+        },
+        {
+          "step": "03",
+          "title": "核对零件和价格",
+          "desc": "如建议更换零件，请在施工前确认具体项目、价格范围与工作内容。"
+        },
+        {
+          "step": "04",
+          "title": "批准维修范围",
+          "desc": "要求书面报价分列诊断费、零件及额外工作，并在同意后再进行维修。"
+        }
       ],
-      faqs: [
-        { q: "空调维修诊断费多少？", a: "诊断费从 RM 114 起，当天维修则免收。" },
-        { q: "更换空调压缩机多少钱？", a: "压缩机更换从 RM 1,040 起，最终价格取决于品牌和压缩机规格。" },
-        { q: "你们的配件有保修吗？", a: "有，电容、电机、PCB 主板等配件均享有 3 个月保修。" },
-        { q: "所有品牌的空调都能修吗？", a: "能，我们维修全部 20 个主流品牌的变频与非变频机型。" },
+      "faqs": [
+        {
+          "q": "空调故障诊断费是多少？",
+          "a": "价格表按诊断类别列出固定费用，包括基本排查、电气诊断、变频系统诊断及其他指定类别。"
+        },
+        {
+          "q": "空调不制冷是否代表雪种泄漏？",
+          "a": "不一定。制冷不足可能由多种原因造成，应先检查诊断，再决定是否需要制冷剂或维修。"
+        },
+        {
+          "q": "零件价格是固定的吗？",
+          "a": "价格表为部分零件列出价格范围。实际项目与费用须根据检查结果在施工前确认。"
+        },
+        {
+          "q": "是否公布保修或免诊断费条款？",
+          "a": "不要假设存在价格表未说明的保修期限或免收费安排。请将适用条款要求书面列明。"
+        }
       ],
-      metaTitle: "空调维修 — 从 RM 114 起",
- metaDesc: "空调维修。诊断从 RM 114 起，配件从 RM 195 至 RM 1,040。配件 3 个月保修、工艺 1 个月保修。",
+      "metaTitle": "空调故障诊断与维修价格指南说明",
+      "metaDesc": "查看公开诊断费与零件价格范围。故障原因须经检查确认，维修前请书面确认价格与施工范围。"
     },
   },
   "aircon/ceiling-cassette": {
     ms: {
-      name: "Kaset Siling Aircond",
-      tagline: "Servis, cucian kimia, overhaul dan pemasangan kaset siling komersial dari RM 195, pemasangan 3.5–6.0 HP dari RM 520.",
-      description:
-        "Servis kaset siling merangkumi unit kaset komersial yang dipasang di siling untuk pejabat, kedai dan restoran. Servis asas bermula dari RM 195 untuk 1.0–1.5 HP, RM 260 untuk 2.0–3.0 HP dan RM 325 untuk 3.5–5.0 HP. Cucian kimia bermula dari RM 286, overhaul kimia dari RM 559, dan pemasangan dari RM 455 untuk 2.0–3.0 HP serta RM 520 untuk 3.5–6.0 HP. Ini adalah harga permulaan minimum dan disahkan oleh pasukan teknikal kami selepas pemeriksaan.",
-      highlights: [
-        "Khusus untuk unit kaset siling komersial",
-        "Servis, cucian, overhaul dan pemasangan",
-        "Pemeriksaan pam saliran dan apungan",
-        "Sesuai untuk pejabat, kedai dan restoran",
+      "name": "Servis Aircond Kaset Siling",
+      "tagline": "Kadar kaset siling diterbitkan berasingan mengikut servis dan lima jalur kapasiti.",
+      "description": "Panduan harga menyediakan kadar kaset siling yang berasingan untuk servis biasa, cucian kimia, overhaul, pemasangan, pembongkaran dan pindahan. Setiap servis mempunyai kapasiti dan harga tersendiri sehingga jalur 5.0–6.0 HP untuk kategori yang disenaraikan. Jangan gunakan kadar unit dinding atau andaian unit komersial bagi kerja kaset; semak jadual untuk servis tepat dan sahkan skop tapak secara bertulis.",
+      "highlights": [
+        "Jadual kaset berasingan daripada unit dinding",
+        "Lima jalur kapasiti diterbitkan sehingga 5.0–6.0 HP",
+        "Kadar berbeza mengikut servis yang dipilih",
+        "Skop pemasangan dan bahan disahkan secara bertulis"
       ],
-      process: [
-        { step: "01", title: "Pemeriksaan Kaset", desc: "Kami memeriksa gegelung, blower, pam saliran dan apungan unit kaset." },
-        { step: "02", title: "Servis atau Cucian", desc: "Unit diservis atau dicuci kimia mengikut tahap kekotoran dan keperluan." },
-        { step: "03", title: "Pemeriksaan Pam Saliran", desc: "Pam saliran dan apungan diperiksa untuk mengelakkan kebocoran air dari siling." },
-        { step: "04", title: "Ujian & Serahan", desc: "Kami menguji penyejukan dan saliran penuh sebelum menyerahkan unit." },
+      "process": [
+        {
+          "step": "01",
+          "title": "Sahkan unit kaset",
+          "desc": "Semak plat nama unit untuk mengesahkan jenis peralatan dan kapasiti HP."
+        },
+        {
+          "step": "02",
+          "title": "Pilih servis",
+          "desc": "Gunakan jadual khusus kaset bagi servis biasa, cucian kimia, overhaul atau pemasangan."
+        },
+        {
+          "step": "03",
+          "title": "Semak kadar yang betul",
+          "desc": "Padankan kapasiti dengan baris servis; jangan pindahkan harga daripada unit dinding."
+        },
+        {
+          "step": "04",
+          "title": "Sahkan skop kerja",
+          "desc": "Sebelum tempahan, pastikan butiran kerja, bahan berasingan dan apa-apa caj khusus dinyatakan bertulis."
+        }
       ],
-      faqs: [
-        { q: "Apakah itu aircond kaset siling?", a: "Kaset siling ialah unit penghawa dingin komersial yang dipasang rata dalam siling, dengan panel empat arah yang mengedarkan udara ke seluruh ruang besar." },
-        { q: "Berapa kos servis kaset siling?", a: "Servis asas bermula dari RM 195 untuk 1.0–1.5 HP. Cucian kimia dari RM 286 dan overhaul dari RM 559." },
-        { q: "Adakah anda servis kaset di pejabat dan kedai?", a: "Ya, kami servis kaset siling untuk pejabat, kedai runcit dan restoran, termasuk penjadualan selepas waktu kerja." },
-        { q: "Mengapa kaset saya bocor air dari siling?", a: "Selalunya kerana pam saliran gagal atau apungan tersumbat. Kami memeriksa dan membaiki pam saliran untuk menghentikan kebocoran." },
+      "faqs": [
+        {
+          "q": "Adakah kaset siling mempunyai harga berasingan?",
+          "a": "Ya. Helaian harga menyediakan kategori kaset dan jalur kapasiti sendiri bagi setiap servis yang diterbitkan."
+        },
+        {
+          "q": "Apakah jalur kapasiti kaset yang diterbitkan?",
+          "a": "Jadual kaset mempunyai lima jalur daripada 1.0–1.5 HP hingga 5.0–6.0 HP. Semak sama ada servis yang diperlukan tersedia pada jalur tersebut."
+        },
+        {
+          "q": "Bolehkah harga unit dinding digunakan untuk kaset?",
+          "a": "Tidak. Kadar kaset berbeza daripada unit dinding. Pilih baris kaset yang tepat dalam jadual harga."
+        },
+        {
+          "q": "Adakah semua kerja kaset termasuk bahan yang sama?",
+          "a": "Helaian tidak menyatakan kuantiti bahan standard untuk semua servis. Sahkan bahan dan skop khusus secara bertulis sebelum kerja."
+        }
       ],
-      metaTitle: "Servis Kaset Siling Aircond — Dari RM 195",
- metaDesc: "Servis kaset siling aircond komersial. Servis asas dari RM 195, cucian kimia dari RM 286, pemasangan dari RM 455.",
+      "metaTitle": "Servis Kaset Siling Mengikut Kapasiti",
+      "metaDesc": "Semak kadar kaset untuk servis, cucian, overhaul, pemasangan dan kerja lain mengikut lima jalur HP yang diterbitkan."
     },
     zh: {
-      name: "天花卡式空调",
-      tagline: "商用天花卡式机的保养、清洗、大修与安装从 RM 195 起，3.5–6.0 HP 安装从 RM 520 起。",
-      description:
-        "天花卡式保养针对安装在天花板内的商用卡式机，适用于办公室、商铺和餐厅。基本保养从 RM 195 起（1.0–1.5 HP）、RM 260（2.0–3.0 HP）、RM 325（3.5–5.0 HP）。化学清洗从 RM 286 起，化学大修从 RM 559 起，安装从 RM 455 起（2.0–3.0 HP）及 RM 520（3.5–6.0 HP）。以上为最低起价，技术团队现场检查后确认。",
-      highlights: [
-        "专用于商用天花卡式机",
-        "保养、清洗、大修与安装",
-        "检查排水泵与浮子开关",
-        "适合办公室、商铺和餐厅",
+      "name": "天花卡式空调服务",
+      "tagline": "卡式机价格按服务项目与五个公开容量档单独列出。",
+      "description": "价格指南为天花卡式机单独列出常规保养、化学清洗、大修、安装、拆机及搬迁费率。不同服务有各自的价格与容量档，所列类别最高至 5.0–6.0 HP。请勿套用壁挂机价格或假定所有商用卡式机施工相同；应按具体服务查表，并书面确认现场工作范围。",
+      "highlights": [
+        "卡式机价格与壁挂机分开列出",
+        "公开五个容量档，最高至 5.0–6.0 HP",
+        "不同服务项目使用不同费率",
+        "安装范围与材料数量需书面确认"
       ],
-      process: [
-        { step: "01", title: "检查卡式机", desc: "检查卡式机的蒸发器、风轮、排水泵和浮子开关。" },
-        { step: "02", title: "保养或清洗", desc: "按脏污程度和需求做保养或化学清洗。" },
-        { step: "03", title: "检查排水泵", desc: "检查排水泵和浮子开关，防止天花板漏水。" },
-        { step: "04", title: "测试与交付", desc: "交付前测试完整制冷与排水。" },
+      "process": [
+        {
+          "step": "01",
+          "title": "确认卡式机类型",
+          "desc": "查看设备铭牌，确认设备类型与 HP 容量。"
+        },
+        {
+          "step": "02",
+          "title": "选择具体服务",
+          "desc": "按常规保养、化学清洗、大修、安装或其他需求查找卡式机价格表。"
+        },
+        {
+          "step": "03",
+          "title": "匹配容量价格",
+          "desc": "按对应容量档查询费率，不要使用壁挂机价格代替。"
+        },
+        {
+          "step": "04",
+          "title": "书面确认范围",
+          "desc": "预约前确认具体工作、单独收费材料及现场相关费用。"
+        }
       ],
-      faqs: [
-        { q: "什么是天花卡式空调？", a: "天花卡式是平装在天花板内的商用空调，带四向出风面板，把冷气送到整个大空间。" },
-        { q: "天花卡式保养多少钱？", a: "基本保养从 RM 195 起（1.0–1.5 HP），化学清洗从 RM 286 起，大修从 RM 559 起。" },
-        { q: "你们保养办公室和商铺的卡式机吗？", a: "保养，我们为办公室、零售商铺和餐厅保养卡式机，包括下班后时段安排。" },
-        { q: "为什么我的卡式机从天花板漏水？", a: "通常是排水泵故障或浮子开关堵塞。我们检查并维修排水泵以止住漏水。" },
+      "faqs": [
+        {
+          "q": "卡式机是否有独立价格？",
+          "a": "有。价格表为卡式机单独列出设备类别及各服务项目的容量费率。"
+        },
+        {
+          "q": "公开的卡式机容量档有哪些？",
+          "a": "价格表包括五个卡式机档位，从 1.0–1.5 HP 至 5.0–6.0 HP。请确认所需服务有对应档位。"
+        },
+        {
+          "q": "可以用壁挂机价格计算卡式机吗？",
+          "a": "不可以。卡式机费率独立列出，应在价格表中选择准确机型与服务项目。"
+        },
+        {
+          "q": "所有卡式机服务都包含相同材料吗？",
+          "a": "价格表未说明所有服务的标准材料数量。请在施工前书面确认材料与具体工作范围。"
+        }
       ],
-      metaTitle: "天花卡式空调保养 — 从 RM 195 起",
- metaDesc: "商用天花卡式空调保养。基本保养从 RM 195 起、化学清洗从 RM 286 起、安装从 RM 455 起。",
+      "metaTitle": "天花卡式空调服务价格指南说明",
+      "metaDesc": "查看卡式机保养、清洗、大修、安装与拆机搬迁费率，并按价格表中的五个容量档匹配；施工范围与材料数量请书面确认。"
     },
   },
   "aircon/dismantling-and-relocation": {
     ms: {
-      name: "Pembongkaran & Pindahan Aircond",
-      tagline: "Bongkar sahaja dari RM 117, bongkar + pasang semula berdekatan dari RM 325, dan pindahan lokasi berbeza dari RM 455.",
-      description:
-        "Pembongkaran dan pindahan aircond merangkumi menanggalkan unit dari dinding dan memasangnya semula di lokasi lain. Bongkar sahaja bermula dari RM 117. Bongkar + pasang semula berdekatan bermula dari RM 325 untuk unit 1.0–1.5 HP dan RM 377 untuk 2.0–2.5 HP. Pindahan ke lokasi berbeza bermula dari RM 455. Setiap pindahan termasuk pengumpulan gas, pembongkaran, pengangkutan dan pentauliahan semula dengan ujian penyejukan. Ini adalah harga permulaan minimum dan disahkan selepas pemeriksaan tapak.",
-      highlights: [
-        "Pengumpulan gas sebelum pembongkaran",
-        "Bongkar sahaja atau dengan pemasangan semula",
-        "Pengangkutan dan pentauliahan semula disertakan",
-        "Ujian penyejukan selepas pemasangan semula",
+      "name": "Pembongkaran & Pindahan Aircond",
+      "tagline": "Kadar pembongkaran, pemasangan semula dan pindahan diterbitkan berasingan mengikut kapasiti.",
+      "description": "Senarai harga membezakan pembongkaran, pemasangan baharu dan jumlah pindahan mengikut kapasiti unit. Untuk pasang semula di alamat yang sama, helaian menyatakan pengiraan menggunakan kadar pembongkaran ditambah kadar pemasangan tanpa komponen pengangkutan RM 50. Pindahan ke alamat lain menggunakan jumlah pindahan yang diterbitkan dengan komponen pengangkutan tersebut. Bahan tambahan dan skop tapak yang tidak dinyatakan perlu disahkan bertulis.",
+      "highlights": [
+        "Kadar pembongkaran dan pemasangan mengikut jalur kapasiti",
+        "Pasang semula alamat sama dikira daripada dua baris harga",
+        "Pindahan alamat lain mempunyai jumlah termasuk komponen pengangkutan RM 50",
+        "Bahan tambahan dan skop tapak disahkan berasingan"
       ],
-      process: [
-        { step: "01", title: "Pengumpulan Gas", desc: "Gas bahan pendingin dikumpul kembali ke dalam unit luar sebelum pembongkaran." },
-        { step: "02", title: "Pembongkaran Unit", desc: "Unit dalaman dan luaran ditanggalkan dengan berhati-hati tanpa merosakkan paip atau dinding." },
-        { step: "03", title: "Pengangkutan", desc: "Unit diangkut ke lokasi baharu dengan selamat dan penuh perlindungan." },
-        { step: "04", title: "Pemasangan Semula & Ujian", desc: "Unit dipasang semula, divakum, gas disahkan, dan ujian penyejukan dijalankan." },
+      "process": [
+        {
+          "step": "01",
+          "title": "Sahkan kapasiti dan lokasi",
+          "desc": "Catat jenis unit, kapasiti HP dan sama ada pemasangan semula di alamat sama atau lokasi berlainan."
+        },
+        {
+          "step": "02",
+          "title": "Pilih jenis kerja",
+          "desc": "Bezakan pembongkaran sahaja, pasang semula alamat sama atau pindahan ke alamat lain."
+        },
+        {
+          "step": "03",
+          "title": "Semak pengiraan",
+          "desc": "Untuk alamat sama, padankan kadar pembongkaran dan pemasangan; pindahan menggunakan jumlah yang diterbitkan."
+        },
+        {
+          "step": "04",
+          "title": "Sahkan bahan dan caj",
+          "desc": "Pastikan sebarang bahan, pengangkutan atau keadaan tapak dijelaskan dalam sebut harga bertulis."
+        }
       ],
-      faqs: [
-        { q: "Bolehkah aircond saya dipindah ke rumah baharu?", a: "Ya. Kami menanggalkan, mengangkut dan memasang semula unit anda di lokasi baharu, dengan pengumpulan gas dan pentauliahan semula yang betul." },
-        { q: "Berapa kos pindah aircond?", a: "Bongkar sahaja dari RM 117, bongkar + pasang semula berdekatan dari RM 325, dan pindahan lokasi berbeza dari RM 455." },
-        { q: "Adakah paip tembaga baru diperlukan?", a: "Bergantung pada jarak lokasi baharu. Tembaga tambahan melebihi 7 kaki dikenakan caj setiap kaki." },
-        { q: "Berapa lama pindahan aircond mengambil masa?", a: "Pindahan berdekatan biasanya mengambil masa 2 hingga 3 jam, manakala pindahan lokasi berbeza bergantung pada jarak." },
+      "faqs": [
+        {
+          "q": "Bagaimanakah harga pasang semula alamat sama dikira?",
+          "a": "Nota helaian menetapkan kadar pembongkaran ditambah kadar pemasangan baharu bagi kapasiti sama, tanpa komponen pengangkutan RM 50."
+        },
+        {
+          "q": "Adakah pindahan alamat lain mempunyai harga tersendiri?",
+          "a": "Ya. Jadual menerbitkan jumlah pindahan mengikut kapasiti yang merangkumi komponen pengangkutan RM 50 yang dinyatakan."
+        },
+        {
+          "q": "Adakah bahan paip baharu termasuk?",
+          "a": "Helaian menyenaraikan bahan tambahan secara berasingan dan tidak menyatakan kuantiti standard yang termasuk. Sahkan keperluan serta caj bertulis."
+        },
+        {
+          "q": "Adakah gas atau kerja lain termasuk dalam kadar?",
+          "a": "Jangan anggap kerja yang tidak disebut termasuk. Minta penyedia menjelaskan komponen kerja dan caj dalam sebut harga sebelum persetujuan."
+        }
       ],
-      metaTitle: "Pindah Aircond — Dari RM 117",
- metaDesc: "Pembongkaran dan pindahan aircond. Bongkar sahaja dari RM 117, pindahan berdekatan dari RM 325, lokasi berbeza dari RM 455.",
+      "metaTitle": "Harga Buka Pasang & Pindahan Aircond",
+      "metaDesc": "Bezakan pembongkaran, pasang semula alamat sama dan pindahan alamat lain mengikut jadual harga kapasiti yang diluluskan."
     },
     zh: {
-      name: "空调拆除与搬迁",
-      tagline: "仅拆除从 RM 117 起、就近重装从 RM 325 起、异地搬迁从 RM 455 起。",
-      description:
-        "空调拆除与搬迁包括把机器从墙上拆下并装到新位置。仅拆除从 RM 117 起。拆除 + 就近重装从 RM 325 起（1.0–1.5 HP）、RM 377（2.0–2.5 HP）。异地搬迁从 RM 455 起。每次搬迁包含收雪种、拆机、运输和重新调试及制冷测试。以上为最低起价，现场勘查后确认。",
-      highlights: [
-        "拆机前先回收雪种",
-        "仅拆除或含重装",
-        "含运输与重新调试",
-        "重装后做制冷测试",
+      "name": "空调拆机与搬迁",
+      "tagline": "价格表按设备容量分别列出拆机、重新安装及搬迁费率。",
+      "description": "价格表区分拆机、新安装与按容量列出的搬迁总价。同一地址重新安装按相同容量的拆机费加新安装费计算，不含 RM 50 搬运部分；异地搬迁则使用价格表公布的搬迁总价，其中包含所列 RM 50 搬运部分。价格表未说明的额外材料与现场工作范围应单独列出，并在施工前书面确认。",
+      "highlights": [
+        "拆机与安装费按容量档列出",
+        "同址重装按两项公开费率计算",
+        "异地搬迁总价含价格表注明的 RM 50 搬运部分",
+        "额外材料与现场条件另行书面确认"
       ],
-      process: [
-        { step: "01", title: "回收雪种", desc: "拆机前先把制冷剂回收到室外机。" },
-        { step: "02", title: "拆机", desc: "小心拆下室内机和室外机，不损伤管道或墙面。" },
-        { step: "03", title: "运输", desc: "把机器安全地运到新位置并做好防护。" },
-        { step: "04", title: "重装与测试", desc: "重新安装、抽真空、确认雪种并做制冷测试。" },
+      "process": [
+        {
+          "step": "01",
+          "title": "确认容量与地址",
+          "desc": "记录设备类型、HP 容量，并确认是同址重装还是搬到其他地址。"
+        },
+        {
+          "step": "02",
+          "title": "区分工作类型",
+          "desc": "确认报价对应仅拆机、同址重装或异地搬迁中的哪一种。"
+        },
+        {
+          "step": "03",
+          "title": "核对价格计算",
+          "desc": "同址重装按拆机费加安装费计算；异地搬迁使用公开的搬迁总价。"
+        },
+        {
+          "step": "04",
+          "title": "书面确认额外项目",
+          "desc": "请在报价中说明额外材料、搬运及现场条件相关费用，确认后再开工。"
+        }
       ],
-      faqs: [
-        { q: "空调能搬到新家吗？", a: "能。我们拆机、运输并在新位置重装，并正确回收雪种和重新调试。" },
-        { q: "空调搬迁多少钱？", a: "仅拆除从 RM 117 起、就近重装从 RM 325 起、异地搬迁从 RM 455 起。" },
-        { q: "需要新的铜管吗？", a: "视新位置的距离而定。超过 7 英尺的铜管按每英尺另计。" },
-        { q: "空调搬迁要多久？", a: "就近搬迁通常 2–3 小时，异地搬迁视距离而定。" },
+      "faqs": [
+        {
+          "q": "同址重新安装如何计算？",
+          "a": "价格表说明，同一容量按拆机费加新安装费计算，不包含 RM 50 搬运部分。"
+        },
+        {
+          "q": "异地搬迁有单独价格吗？",
+          "a": "有。价格表按容量列出搬迁总价，其中包含所注明的 RM 50 搬运部分。"
+        },
+        {
+          "q": "新铜管或材料包含在费用里吗？",
+          "a": "价格表单独列出额外材料费率，但未说明包含数量。请先确认材料需求、数量与收费方式。"
+        },
+        {
+          "q": "制冷剂或其他工作都包含吗？",
+          "a": "请勿推定价格表没有说明的项目已包含。施工前要求报价单列明工作组成与任何额外费用。"
+        }
       ],
-      metaTitle: "空调搬迁 — 从 RM 117 起",
- metaDesc: "空调拆除与搬迁。仅拆除从 RM 117 起、就近搬迁从 RM 325 起、异地从 RM 455 起。",
+      "metaTitle": "空调拆机、重装与搬迁价格指南",
+      "metaDesc": "按容量区分拆机、同址重装与异地搬迁；请核对价格表，并书面确认额外材料、现场工作与报价范围。"
     },
   },
 

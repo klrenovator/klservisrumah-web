@@ -13,7 +13,7 @@ export const dedicatedToolCardBySlug: Record<string, DedicatedToolCard> = {
     "stats": [
       {
         "label": "Interior rate",
-        "value": "RM 2–RM 7 / sq ft"
+        "value": "RM 1.50–RM 6.80 / sq ft"
       },
       {
         "label": "From, per room",
