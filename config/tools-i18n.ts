@@ -23,7 +23,7 @@
 
 import { RATES } from "@/lib/estimator/pricing";
 import { formatMYR, ESTIMATE_DISCLAIMER } from "@/lib/estimator/format";
-import { toolsContent, type ToolContent } from "@/config/tools-data";
+import { AIRCON_QUOTATION_ROWS, toolsContent, type ToolContent } from "@/config/tools-data";
 import { chromeMsDict } from "@/lib/estimator/i18n/chrome-ms";
 import { chromeZhDict } from "@/lib/estimator/i18n/chrome-zh";
 
@@ -235,6 +235,8 @@ export const TOOL_CROSS_LINES_EN: Record<string, string> = {
     "Free kitchen renovation cost estimator.",
   "bathroom-renovation-estimator":
     "Free bathroom renovation cost estimator.",
+  "aircon-installation-cost":
+    "Aircon quotation estimator for installation, servicing and chemical cleaning — configure multiple units and review published rates.",
   "tv-mount-advisor":
     "Free TV mount advisor — get the right bracket, fixing method and an instant cost estimate."
 };
@@ -4510,9 +4512,24 @@ function setAirconLocale(
 
 for (const locale of ["ms", "zh"] as const) {
   const ms = locale === "ms";
-  const installScopes = ms
-    ? ["Unit dinding 1.0–1.5 HP", "Unit dinding 2.0–2.5 HP", "Unit dinding 3.0–3.5 HP", "Kaset siling 1.0–1.5 HP", "Kaset siling 2.0–2.5 HP", "Kaset siling 3.0–3.5 HP", "Kaset siling 4.0–4.5 HP", "Kaset siling 5.0–6.0 HP"]
-    : ["壁挂机 1.0–1.5 HP", "壁挂机 2.0–2.5 HP", "壁挂机 3.0–3.5 HP", "天花卡式机 1.0–1.5 HP", "天花卡式机 2.0–2.5 HP", "天花卡式机 3.0–3.5 HP", "天花卡式机 4.0–4.5 HP", "天花卡式机 5.0–6.0 HP"];
+  const airconServiceNames = ms
+    ? { installation: "Pemasangan", servicing: "Servis biasa", "chemical-wash": "Cucian kimia", "chemical-overhaul": "Overhaul kimia", dismantling: "Penanggalan" }
+    : { installation: "安装", servicing: "普通保养", "chemical-wash": "化学清洗", "chemical-overhaul": "化学大拆洗", dismantling: "拆机" };
+  const airconTypeNames = ms
+    ? { wall: "Unit dinding", cassette: "Kaset siling", "floor-standing": "Unit berdiri" }
+    : { wall: "壁挂机", cassette: "天花卡式机", "floor-standing": "落地式" };
+  const quoteScopes = AIRCON_QUOTATION_ROWS.map((row) => {
+    const service = airconServiceNames[row.service as keyof typeof airconServiceNames] ?? row.serviceLabel;
+    const type = airconTypeNames[row.unit as keyof typeof airconTypeNames] ?? row.unitLabel;
+    return `${service} — ${type}${row.capacity ? ` ${row.capacity}` : ""}`;
+  });
+  const quoteNotes = AIRCON_QUOTATION_ROWS.map((row) => {
+    if (row.service === "installation") return ms ? "Kadar pemasangan seunit; sahkan skop dan bahan." : "每台安装费；材料与工程范围须确认。";
+    if (row.service === "dismantling") return ms ? "Kadar penanggalan seunit." : "每台拆机费。";
+    if (row.service === "chemical-overhaul") return ms ? "Setiap unit; diskaun pukal tidak disenaraikan." : "每台收费；未列批量优惠。";
+    if (row.unit === "floor-standing") return ms ? "Kadar setiap unit bagi setiap lawatan." : "每台每次服务费。";
+    return ms ? "Setiap unit / lawatan; kadar pukal terpakai mengikut jadual." : "每台每次保养费；按价格表适用批量价格。";
+  });
   const sizeScopes = ms
     ? ["Servis unit dinding 1.0–1.5 HP", "Servis unit dinding 2.0–2.5 HP", "Servis unit dinding 3.0–3.5 HP"]
     : ["壁挂机保养 1.0–1.5 HP", "壁挂机保养 2.0–2.5 HP", "壁挂机保养 3.0–3.5 HP"];
@@ -4522,23 +4539,23 @@ for (const locale of ["ms", "zh"] as const) {
     : ["雪种检漏", "基本故障排查", "高级电气诊断", "变频系统诊断", "漏水诊断", "不制冷诊断", "PCB故障诊断"];
 
   setAirconLocale(locale, "aircon-installation-cost", {
-    name: ms ? "Kalkulator Kos Pemasangan Aircond" : "空调安装费用计算器",
-    heading: ms ? "Kalkulator Harga Pemasangan Aircond" : "空调安装费用计算器",
-    metaTitle: ms ? "Harga Pemasangan Aircond Mengikut Jenis & HP" : "按机型与匹数计算空调安装费",
-    metaDesc: ms ? "Harga pemasangan mengikut jalur HP untuk unit dinding dan kaset. Kuantiti bahan termasuk dan pembekalan unit perlu disahkan." : "按壁挂机与卡式机匹数档查看安装价格；材料数量与主机供应情况需确认。",
-    keywords: ms ? ["harga pemasangan aircond", "pasang aircond mengikut HP"] : ["空调安装价格", "空调安装匹数收费"],
-    eyebrow: ms ? "Harga daripada senarai diluluskan" : "获批价格表",
-    intro: ms ? "Pilih jenis unit dan jalur HP yang disenaraikan untuk melihat kadar pemasangan. Kuantiti bahan termasuk dan pembekalan unit perlu disahkan secara bertulis." : "选择价格表列出的机型与匹数查看安装费；材料包含数量与主机供应情况需书面确认。",
-    directQuestion: ms ? "Berapakah harga pemasangan aircond?" : "空调安装费用是多少？",
-    directAnswer: ms ? "Harga pemasangan diterbitkan mengikut jenis unit dan jalur HP. Senarai harga tidak menyatakan sama ada unit atau kuantiti bahan tertentu termasuk. Sahkan skop dan caj bahan secara bertulis." : "安装价格按机型与匹数列出。价格表未说明是否包含主机或材料数量，请以书面报价确认范围与材料费用。",
-    heroAlt: ms ? "Kalkulator harga pemasangan aircond" : "空调安装价格计算器",
-    stats: ms ? [{ label: "Unit dinding", value: toolsContent["aircon-installation-cost"].stats[0].value }, { label: "Kaset siling", value: toolsContent["aircon-installation-cost"].stats[1].value }, { label: "Bekalan unit", value: "Tidak dinyatakan" }] : [{ label: "壁挂机", value: toolsContent["aircon-installation-cost"].stats[0].value }, { label: "卡式机", value: toolsContent["aircon-installation-cost"].stats[1].value }, { label: "主机供应", value: "未说明" }],
-    howTo: ms ? [{ title: "Pilih unit dan HP", desc: "Unit dinding hanya sehingga 3.0–3.5 HP; kaset mempunyai lima jalur kapasiti. Unit tingkap tidak ditawarkan." }, { title: "Lihat kadar yang diterbitkan", desc: "Kalkulator menunjukkan kadar pemasangan tetap bagi jenis dan kapasiti pilihan sahaja." }, { title: "Sahkan skop bertulis", desc: "Kuantiti bahan dan pembekalan unit tidak dinyatakan dalam sheet; sahkan sebelum tempahan." }] : [{ title: "选择机型与匹数", desc: "壁挂机列价最高至3.0–3.5 HP；卡式机有五个匹数档。不提供窗式机。" }, { title: "查看公开价格", desc: "计算器仅显示所选机型与匹数对应的固定安装费。" }, { title: "书面确认范围", desc: "价格表没有说明材料数量及主机供应情况，请预约前确认。" }],
-    priceTableNote: ms ? "Senarai harga menerbitkan kadar pemasangan tetap dan kadar bahan berasingan tetapi tidak menyatakan kuantiti bahan atau pembekalan unit. Sahkan skop secara bertulis; tiada elaun diandaikan." : "价格表列有固定安装费及单独材料费，但未说明包含材料数量或主机供应。请书面确认范围；本页不作包含量假设。",
-    faqs: ms ? [{ q: "Adakah unit aircond termasuk?", a: "Sheet tidak menyatakan sama ada unit dibekalkan. Sahkan dalam sebut harga bertulis." }, { q: "Adakah kuantiti bahan standard dinyatakan?", a: "Tidak. Harga bahan disenaraikan berasingan dan kuantiti termasuk tidak dinyatakan; sahkan skop secara bertulis." }, { q: "Adakah unit tingkap ditawarkan?", a: "Tidak. Unit tingkap tidak ditawarkan dan tiada harga pemasangan diterbitkan." }, { q: "Adakah caj akses tambahan diandaikan?", a: "Tidak. Harga standard tambahan akses tidak diterbitkan dalam senarai harga; sahkan sebarang caj khusus secara bertulis." }] : [{ q: "安装价格含空调主机吗？", a: "价格表未说明是否供应主机，请以书面报价确认为准。" }, { q: "标准材料数量有说明吗？", a: "没有。材料价格单独列出，但未说明包含数量，请书面确认范围。" }, { q: "提供窗式机安装吗？", a: "不提供窗式机，也没有公开安装价格。" }, { q: "是否默认收取额外通行费？", a: "价格表没有公布通用通行附加费；如有特定费用，请书面确认。" }],
-    covers: ms ? ["Unit dinding dan kaset", "Jalur HP yang diterbitkan", "Kadar bahan berasingan", "Skop perlu disahkan"] : ["壁挂机与卡式机", "公开匹数档", "单独材料价格", "书面确认范围"],
-    relatedServices: ms ? [{ label: "Servis, Baiki & Pasang Aircond", href: "" }, { label: "Pemasangan Aircond", href: "" }, { label: "Panduan Harga Aircond", href: "" }] : [{ label: "空调保养、维修与安装", href: "" }, { label: "空调安装", href: "" }, { label: "空调价格指南", href: "" }]
-  }, installScopes, installScopes.map(() => ms ? "Harga tetap per unit mengikut HP." : "按匹数收取每台固定价格。"));
+    name: ms ? "Penganggar Sebut Harga Aircond" : "空调报价估算器",
+    heading: ms ? "Penganggar Sebut Harga Pemasangan & Servis Aircond" : "空调安装与保养报价估算器",
+    metaTitle: ms ? "Sebut Harga Pemasangan & Servis Aircond | Penganggar" : "空调安装与保养报价估算｜价格估算器",
+    metaDesc: ms ? "Anggarkan kadar pemasangan atau servis aircond mengikut jenis unit, HP dan kuantiti. Semak kadar pukal yang disenaraikan, bahan tambahan dan minta sebut harga bertulis." : "按机型、匹数与台数估算空调安装或保养费用。查看已公布的批量价格与额外材料，并索取书面报价。",
+    keywords: ms ? ["sebut harga pemasangan aircond", "harga servis aircond", "kos cucian kimia aircond"] : ["空调安装报价", "空调保养价格估算", "空调化学清洗费用"],
+    eyebrow: ms ? "Anggaran berbutir daripada kadar diterbitkan" : "依据已公布价格逐项估算",
+    intro: ms ? "Pilih pemasangan baharu atau penggantian, servis biasa, cucian kimia atau overhaul. Tambah beberapa konfigurasi HP dan kuantiti untuk melihat kadar diterbitkan serta bahan tambahan yang dipilih." : "选择新装或更换、普通保养、化学清洗或大拆洗。可分别添加不同匹数和台数，查看已公布服务价格及所选额外材料。",
+    directQuestion: ms ? "Berapakah anggaran kos pemasangan atau servis aircond?" : "空调安装或保养费用如何估算？",
+    directAnswer: ms ? "Kadar pemasangan dan servis diterbitkan mengikut jenis unit dan jalur HP. Penganggar memaparkan kadar seunit, diskaun pukal yang disenaraikan bagi servis tertentu, penanggalan serta bahan tambahan berharga secara berasingan. Pembekalan unit dan kuantiti bahan standard pemasangan tidak dinyatakan; sahkan skop penuh secara bertulis." : "安装与保养价格按机型和匹数范围公布。估算器会列出单台价格、特定服务适用的批量优惠、拆机费和额外材料。价格表未说明设备供应及标准安装材料包含量，请以书面报价确认完整范围。",
+    heroAlt: ms ? "Penganggar sebut harga pemasangan dan servis aircond dengan pecahan kadar" : "空调安装与保养报价明细估算器",
+    stats: ms ? [{ label: "Pemasangan dinding", value: toolsContent["aircon-installation-cost"].stats[0].value }, { label: "Servis biasa", value: toolsContent["aircon-installation-cost"].stats[1].value }, { label: "Cucian kimia", value: toolsContent["aircon-installation-cost"].stats[2].value }] : [{ label: "壁挂机安装", value: toolsContent["aircon-installation-cost"].stats[0].value }, { label: "普通保养", value: toolsContent["aircon-installation-cost"].stats[1].value }, { label: "化学清洗", value: toolsContent["aircon-installation-cost"].stats[2].value }],
+    howTo: ms ? [{ title: "Pilih pemasangan atau servis", desc: "Pilih pemasangan baharu/penggantian, servis biasa, cucian kimia atau overhaul. Gejala kerosakan tidak menambah caj pembaikan." }, { title: "Konfigurasikan setiap unit", desc: "Tambah kumpulan unit mengikut jenis, jalur HP dan kuantiti. Jenama, inverter serta jenis premis direkodkan tanpa pelarasan harga yang tidak diterbitkan." }, { title: "Semak pecahan dan minta sebut harga", desc: "Kadar diterbitkan, diskaun pukal yang layak, penanggalan dan bahan pilihan dipaparkan berasingan. Hantar butiran untuk sebut harga bertulis; tiada janji temu disahkan." }] : [{ title: "选择安装或保养", desc: "选择新装/更换、普通保养、化学清洗或大拆洗。故障症状不会自动增加维修费用。" }, { title: "分别配置每组机组", desc: "按机型、匹数和台数添加不同配置。品牌、变频和场所类型会作为报价资料，不会产生未公布的价格调整。" }, { title: "核对明细并索取报价", desc: "已公布的服务费、适用批量优惠、拆机费和额外材料会分项显示。提交联系方式以索取书面报价；不会自动预约。" }],
+    priceTableNote: ms ? "Harga mengikut senarai Aircond diluluskan. Diskaun pukal hanya digunakan pada servis biasa dan cucian kimia unit dinding/kaset seperti jadual. Harga bahan pemasangan disenaraikan berasingan; kuantiti termasuk dan bekalan unit tidak dinyatakan." : "价格取自已批准的空调价格表。批量优惠仅用于表中列明的壁挂机/卡式机普通保养及化学清洗。安装材料另行计价；价格表未说明标准包含量或设备供应。",
+    faqs: ms ? [{ q: "Adakah harga pemasangan termasuk unit aircond?", a: "Senarai harga diluluskan tidak menyatakan sama ada unit dibekalkan. Anggaran hanya menunjukkan kadar pemasangan yang disenaraikan; sahkan bekalan unit dan skop penuh secara bertulis." }, { q: "Adakah kuantiti paip, wayar dan saliran standard termasuk?", a: "Harga bahan tambahan disenaraikan, tetapi kuantiti standard yang termasuk tidak dinyatakan. Hanya kuantiti tambahan yang dimasukkan pengguna dikira; sahkan skop asas secara bertulis." }, { q: "Adakah pembaikan atau gas termasuk dalam anggaran servis?", a: "Tidak. Gejala hanya direkodkan sebagai maklumat. Diagnosis, bahan pendingin, alat ganti dan pembaikan tidak ditambah secara automatik." }, { q: "Diskaun pukal apakah yang digunakan?", a: "Hanya kadar pukal servis biasa dan cucian kimia untuk unit dinding dan kaset digunakan jika memenuhi jadual. Tiada diskaun pemasangan atau overhaul kimia diandaikan." }, { q: "Adakah jenama atau inverter mengubah anggaran?", a: "Tidak. Senarai harga tidak menerbitkan pelarasan mengikut jenama atau inverter. Maklumat ini direkodkan untuk semakan semasa menyediakan sebut harga." }] : [{ q: "安装价格包含空调设备吗？", a: "已批准价格表没有说明是否供应设备。估算只显示所选的安装费；设备供应及完整工程范围须以书面报价确认为准。" }, { q: "标准铜管、电线和排水管数量包含吗？", a: "价格表列有额外材料价格，但没有说明标准包含数量。估算只计算用户填写的额外数量，基本范围请以书面报价确认。" }, { q: "保养估算包含维修或加雪种吗？", a: "不包含。故障症状仅作为备注，不会自动增加诊断、制冷剂、零件或维修费用。" }, { q: "哪些情况会使用批量优惠？", a: "仅按价格表对符合条件的壁挂机和卡式机普通保养、化学清洗使用批量价格；不假设安装或化学大拆洗有优惠。" }, { q: "品牌或变频类型会改变估算金额吗？", a: "不会。已公布价格表没有品牌或变频调价，这些资料仅供团队准备详细报价时参考。" }],
+    covers: ms ? ["Kadar pemasangan wall-mounted dan kaset", "Servis biasa, cucian dan overhaul kimia", "Konfigurasi pelbagai unit dan diskaun disenaraikan", "Penanggalan serta bahan tambahan berasingan", "Permintaan sebut harga tanpa pengesahan janji temu"] : ["壁挂机与卡式机安装价格", "普通保养、化学清洗与大拆洗", "多组机型配置及已公布优惠", "拆机费与额外材料分项", "提交报价询问，不自动确认预约"],
+    relatedServices: ms ? [{ label: "Servis, Pembaikan & Pemasangan Aircond", href: "/services/aircon" }, { label: "Pemasangan Aircond", href: "/services/aircon/installation" }, { label: "Panduan Harga Aircond", href: "/services/aircon/cost" }] : [{ label: "空调保养、维修与安装", href: "/services/aircon" }, { label: "空调安装", href: "/services/aircon/installation" }, { label: "空调价格指南", href: "/services/aircon/cost" }]
+  }, quoteScopes, quoteNotes);
 
   setAirconLocale(locale, "aircon-gas-topup-cost", {
     name: ms ? "Kalkulator Kos Top-Up Gas Aircond" : "空调加雪种费用计算器",
@@ -4564,9 +4581,9 @@ for (const locale of ["ms", "zh"] as const) {
     setAirconLocale(locale, slug, {
       name: ms ? (isSize ? "Kalkulator Saiz Aircond" : "Kalkulator BTU Aircond") : (isSize ? "空调匹数计算器" : "空调 BTU 计算器"),
       heading: ms ? "Anggaran Awal Kapasiti Penyejukan Bilik" : "房间制冷负荷初步估算",
-      metaTitle: ms ? "Kalkulator BTU dan Saiz Aircond" : "空调BTU与匹数估算",
-      metaDesc: ms ? "Anggaran ilustrasi sahaja berdasarkan input bilik; bukan pengiraan beban haba rasmi atau cadangan kapasiti unit. Penilaian bilik dan tapak diperlukan." : "仅根据房间输入作示例估算；并非正式热负荷计算或设备容量建议。最终选型前需评估房间与现场。",
-      keywords: ms ? ["kalkulator saiz aircond", "kalkulator BTU aircond"] : ["空调匹数计算器", "空调BTU估算"],
+      metaTitle: ms ? (isSize ? "Kalkulator Saiz Aircond Mengikut Keluasan Bilik" : "Kalkulator BTU Aircond Berdasarkan Dimensi Bilik") : (isSize ? "空调匹数估算器｜按房间面积参考" : "空调BTU计算器｜房间制冷量参考"),
+      metaDesc: ms ? (isSize ? "Anggar panduan awal saiz aircond daripada keluasan bilik. Bukan pengiraan beban haba rasmi atau pemilihan kapasiti; penilaian tapak diperlukan." : "Anggar beban penyejukan BTU daripada dimensi dan penggunaan bilik. Hasil ilustrasi sahaja, bukan cadangan unit; minta penilaian juruteknik.") : (isSize ? "按房间面积与环境因素查看空调匹数参考估算。结果仅供初步参考，不是正式热负荷计算或设备选型。" : "根据房间尺寸和使用情况估算制冷BTU负荷。结果仅为示例参考，不构成空调机型建议。"),
+      keywords: ms ? (isSize ? ["kalkulator saiz aircond", "saiz aircond ikut keluasan bilik"] : ["kalkulator BTU aircond", "anggaran BTU bilik"]) : (isSize ? ["空调匹数计算器", "房间面积匹数估算"] : ["空调BTU计算器", "房间制冷BTU估算"]),
       eyebrow: ms ? "Panduan awal sahaja" : "仅供初步参考",
       intro: ms ? "Masukkan keluasan atau dimensi bilik, penghuni, ketinggian siling dan pendedahan matahari jika tersedia." : "输入房间面积或尺寸、人数；如适用，再调整层高与日照情况。",
       directQuestion: ms ? "Berapa kapasiti penyejukan yang diperlukan?" : "房间需要多大制冷量？",

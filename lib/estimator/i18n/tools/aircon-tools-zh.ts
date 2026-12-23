@@ -15,7 +15,7 @@ export const airconToolsZhDict: MessageDictionary = {
     }
   },
   "install": {
-    "meta": { "name": "空调安装费用计算器" },
+    "meta": { "name": "空调报价估算器" },
     "unit": {
       "wall1": "挂壁机 1.0–1.5 HP",
       "wall2": "挂壁机 2.0–2.5 HP",

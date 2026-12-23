@@ -28,7 +28,7 @@ export default function Page() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getToolGraph(content)) }} />
       <Breadcrumbs items={[{ label: "Free Tools", href: "/tools" }, { label: content.name, href: "/tools/aircon-installation-cost" }]} />
-      <ToolPage content={content} intro={content.intro} wizard={<Wizard />} />
+      <ToolPage content={content} intro={content.intro} wizard={<Wizard />} wideEstimator />
     </>
   );
 }

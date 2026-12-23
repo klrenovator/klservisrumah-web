@@ -51,13 +51,15 @@ export function ToolPage({
   intro,
   wizard,
   locale = "en",
-  localeUrls
+  localeUrls,
+  wideEstimator = false
 }: {
   content: ToolContent;
   intro: string;
   wizard: React.ReactNode;
   locale?: SiteLocale;
   localeUrls?: Record<SiteLocale, string>;
+  wideEstimator?: boolean;
 }) {
   const shell = toolShellCopy[locale];
   const waLink = getWhatsAppLink({ service: content.name, lang: locale });
@@ -168,7 +170,7 @@ export function ToolPage({
       {/* ── Estimator: keep the interactive tool directly under the title/intro. ── */}
       <section id="estimator" className="scroll-mt-20 bg-white py-6 sm:py-8">
         <div className="container-default">
-          <div className="mx-auto max-w-3xl">
+          <div className={`mx-auto ${wideEstimator ? "max-w-7xl" : "max-w-3xl"}`}>
             <div className="mb-5 rounded-2xl border border-sky-100 bg-sky-50/60 p-4 text-sm font-bold leading-relaxed text-[#075985]">
               {shell.onePageNote}
             </div>

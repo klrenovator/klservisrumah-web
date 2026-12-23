@@ -1,10 +1,13 @@
 /**
- * Approved KL Servis Rumah air-conditioning rate card.
+ * Authoritative Aircon pricing from Alfazal_Air_Care_Simple_Price_List
+ * (Price List and Bulk & Discounts tabs; all prices in RM).
  *
- * Transcribed from the owner-provided Google Sheet (Price List and
- * Bulk & Discounts tabs; all prices in RM). Keep pricing changes here rather
- * than copying numeric rates into components. Price bands are literal sheet
- * values; never derive/round prices at render time.
+ * The supplied sheet's listed service, installation, dismantling, relocation,
+ * material, and bulk prices match the values below. It lists material extra
+ * rates but does not state standard included/free material lengths; do not
+ * infer those allowances. Keep pricing changes here rather than copying rates
+ * into components. Price bands are literal sheet values; never derive or
+ * round prices at render time.
  */
 export type AirconUnit = "wall" | "cassette" | "floor-standing" | "job" | "material" | "annual";
 export type AirconPriceKind = "fixed" | "from" | "range" | "annual";
