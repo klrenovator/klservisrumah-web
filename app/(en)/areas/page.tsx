@@ -14,6 +14,7 @@ export const metadata = buildMetadata({
   description:
     "See every Klang Valley area we cover — Kuala Lumpur, Petaling Jaya, Subang Jaya, Shah Alam, Puchong, Klang and more. Same-day home service available.",
   path: "/areas",
+  languageUrls: { en: "/areas", ms: "/ms/areas", zh: "/zh/areas" },
   keywords: [
     "home service areas KL",
     "handyman coverage Selangor",

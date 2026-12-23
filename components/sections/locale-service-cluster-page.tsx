@@ -3,7 +3,6 @@ import { CheckCircle2, MessageCircle } from "lucide-react";
 import Link from "next/link";
 import type { GenericContentPage } from "@/config/content-data";
 import { servicesData } from "@/config/services-data";
-import type { Locale } from "@/lib/i18n";
 import { getServerTranslator } from "@/lib/i18n-server";
 import { localizeContentBody } from "@/lib/content-body-i18n";
 import { getArticleSchema, getFAQSchema } from "@/lib/seo";

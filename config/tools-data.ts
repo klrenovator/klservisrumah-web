@@ -11,7 +11,7 @@
 import { RATE_YEAR_LABEL } from "./rate-year";
 import { RATES } from "@/lib/estimator/pricing";
 import { formatMYR } from "@/lib/estimator/format";
-import { AIRCON_PRICE_ROWS, getAirconPrice, getAirconStartingPrice, airconPriceLabel } from "@/config/aircon-pricing";
+import { AIRCON_PRICE_ROWS, getAirconStartingPrice, airconPriceLabel } from "@/config/aircon-pricing";
 
 export type ToolFaq = { q: string; a: string };
 

@@ -14,10 +14,12 @@ import { Reveal } from "@/components/ui/reveal";
 
 export function ServicesGrid({
   heading,
-  lede
+  lede,
+  localizedLinks = false
 }: {
   heading?: string;
   lede?: string;
+  localizedLinks?: boolean;
 } = {}) {
   const t = useTranslations();
   const { lang } = useLang();
@@ -103,7 +105,7 @@ export function ServicesGrid({
               {/* Matching paired service actions: clear detail path + instant booking. */}
               <div className="mt-8 flex flex-col gap-3 border-t border-slate-100 pt-6">
                 <Link
-                  href={`/services/${service.slug}`}
+                  href={localizedLinks && lang !== "en" ? `/${lang}/services/${service.slug}` : `/services/${service.slug}`}
                   aria-label={`${t("common.viewDetails")} — ${service.title}`}
                   className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#0284C7] py-3.5 text-xs font-black uppercase tracking-widest text-white transition-all duration-200 hover:bg-[#0369A1] active:scale-[0.98]"
                 >

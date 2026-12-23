@@ -97,7 +97,7 @@ export function CctvMainPage({ locale: forcedLocale }: { locale?: Locale }) {
   const cameraUnit = locale === "zh" ? " / 台" : locale === "ms" ? " / kamera" : " / camera";
   const perUnit = locale === "zh" ? " / 个" : locale === "ms" ? " / unit" : " / unit";
   const startsAt = locale === "zh" ? "起" : locale === "ms" ? "daripada " : "from ";
-  return <main className="container-default py-8 sm:py-12">
+  return <div className="container-default py-8 sm:py-12">
     <section className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-slate-950 via-sky-950 to-blue-900 px-6 py-10 text-white sm:px-10 sm:py-14">
       <div className="relative z-10 max-w-4xl"><p className="text-sm font-semibold uppercase tracking-[0.18em] text-cyan-200">KL Servis Rumah · Kuala Lumpur · Selangor · Putrajaya</p><h1 className="mt-4 text-3xl font-extrabold leading-tight sm:text-5xl">{getText(locale,"h1")}</h1><p className="mt-5 max-w-3xl text-base leading-7 text-slate-200">{getText(locale,"intro")}</p><div className="mt-7 flex flex-wrap gap-3"><a className="rounded-xl bg-emerald-500 px-5 py-3 font-bold text-white hover:bg-emerald-600" href="#cctv-estimator">{getText(locale,"estimatorHeading")}</a><a className="rounded-xl border border-white/40 px-5 py-3 font-semibold text-white hover:bg-white/10" href="#cctv-prices">{getText(locale,"packageHeading")}</a></div></div>
     </section>
@@ -124,7 +124,7 @@ export function CctvMainPage({ locale: forcedLocale }: { locale?: Locale }) {
     <section className="mt-12 rounded-2xl bg-sky-50 p-5 sm:p-7"><h2 className="text-2xl font-bold">{getText(locale,"cablingHeading")}</h2><p className="mt-3 text-sm leading-7 text-slate-700">{cableCopy}</p></section>
 
     <section className="mt-12"><h2 className="text-2xl font-bold">{getText(locale,"faqHeading")}</h2><div className="mt-4 space-y-3">{faqQ.map((q,i)=><details key={q} className="group rounded-xl border border-slate-200 p-4"><summary className="cursor-pointer font-semibold">{q}</summary><p className="mt-3 text-sm leading-6 text-slate-600">{faqA[i]}</p></details>)}</div><p className="mt-6 rounded-xl bg-slate-50 p-4 text-xs leading-6 text-slate-600">{getText(locale,"note")}</p></section>
-  </main>;
+  </div>;
 }
 
 function CctvCard({id,locale}:{id:string;locale:Locale}) {

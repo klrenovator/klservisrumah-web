@@ -6,6 +6,7 @@ import { servicesData } from "@/config/services-data";
 import { getFAQSchema, getLocalBusinessServiceSchema } from "@/lib/seo";
 import { buildAreaBundle, buildAreaServicePairBundle, buildServiceBundle, buildServiceLinks } from "@/lib/location-bundles";
 import { LocaleAreaServiceView } from "@/components/sections/locale-area-service-view";
+import { LOCATION_LOCALE_SERVICE_SLUGS, locationLanguageUrls } from "@/lib/location-localized-routes";
 
 // Every valid param is enumerated in `generateStaticParams()`, so anything
 // else must 404 rather than be rendered on demand and cached as a 200
@@ -27,6 +28,9 @@ export async function generateMetadata(props: { params: Promise<{ slug: string; 
     title: `${area.name} ${service.title}`,
     description: `Book ${service.title.toLowerCase()} in ${area.name}. Review local scope and upfront pricing, then request a clear quote on WhatsApp.`,
     path: `/areas/${area.slug}/${service.slug}`,
+    ...(LOCATION_LOCALE_SERVICE_SLUGS.includes(service.slug as (typeof LOCATION_LOCALE_SERVICE_SLUGS)[number])
+      ? { languageUrls: locationLanguageUrls("areas", area.slug, service.slug) }
+      : {}),
     image: service.heroImage
   });
 }

@@ -10,6 +10,8 @@ import { getWhatsAppLink } from "@/lib/whatsapp";
 import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { LocationPairContent } from "@/components/sections/location-pair-content";
 import { suburbServicePath } from "@/lib/bp1-consolidation";
+import { localizeExistingLocationHref, locationDirectoryPath, locationHubPath } from "@/lib/location-localized-routes";
+import { getSuburbParent } from "@/lib/location-hierarchy";
 
 export type NearbySuburbLink = { slug: string; name: string };
 
@@ -45,6 +47,7 @@ export function LocaleSuburbServiceView({
   const { lang } = useLang();
   const t = useTranslations();
   const suburb = suburbBundle[lang] ?? suburbBundle.en;
+  const parent = getSuburbParent(suburbSlug, lang);
   const service = serviceBundle[lang] ?? serviceBundle.en;
   const pairCopy = pairBundle[lang] ?? pairBundle.en;
 
@@ -60,14 +63,15 @@ export function LocaleSuburbServiceView({
     <>
       <Breadcrumbs
         items={[
-          { label: t("location.suburbs"), href: "/areas" },
+          { label: t("location.suburbs"), href: locationDirectoryPath(lang) },
+          ...(parent ? [{ label: parent.name, href: locationHubPath(parent.slug, lang) }] : []),
           // BP-1 phase 1: `suburbServicePath` is used even for this page's own
           // URL so the breadcrumb can never point at a 301. Today this route
           // only renders non-twin suburbs (where the helper returns the same
           // `/suburbs/...` path), but routing it through the shared helper means
           // a future twin could not reintroduce a self-link to a redirect.
-          { label: suburbName, href: suburbServicePath(suburbSlug, serviceSlug) },
-          { label: service.title, href: suburbServicePath(suburbSlug, serviceSlug) }
+          { label: suburbName, href: localizeExistingLocationHref(suburbServicePath(suburbSlug, serviceSlug), lang) },
+          { label: service.title, href: localizeExistingLocationHref(suburbServicePath(suburbSlug, serviceSlug), lang) }
         ]}
       />
 
@@ -92,6 +96,13 @@ export function LocaleSuburbServiceView({
                   issues: suburb.commonIssues.slice(0, 3).join(", "),
                   service: service.title
                 })}
+              </p>
+              <p className="mt-4 rounded-xl border border-sky-100 bg-sky-50 p-4 text-sm font-semibold leading-relaxed text-slate-700">
+                {lang === "ms"
+                  ? "Kongsi alamat tepat dan butiran akses bangunan supaya pasukan kami boleh menyelaras dispatch dan anggaran ketibaan."
+                  : lang === "zh"
+                    ? "请提供准确地址和楼宇进出信息，方便团队安排派工与到达时间。"
+                    : "Share your exact address and building-access details so our team can coordinate dispatch and arrival timing."}
               </p>
             </div>
 
@@ -133,7 +144,7 @@ export function LocaleSuburbServiceView({
                     // would send the click through a 301 to `/areas/<twin>/<svc>`
                     // — a wasted hop that also spends the link equity the sibling
                     // card exists to pass.
-                    href={suburbServicePath(item.slug, serviceSlug)}
+                    href={localizeExistingLocationHref(suburbServicePath(item.slug, serviceSlug), lang)}
                     className="rounded-2xl bg-slate-50 p-4 text-sm font-extrabold text-[#075985] hover:bg-[#E0F2FE]"
                   >
                     {item.name} — {service.title}
@@ -156,7 +167,7 @@ export function LocaleSuburbServiceView({
                     return (
                       <Link
                         key={entry.href}
-                        href={entry.href}
+                        href={localizeExistingLocationHref(entry.href, lang)}
                         className="rounded-2xl bg-slate-50 p-4 text-sm font-extrabold text-[#075985] hover:bg-[#E0F2FE]"
                       >
                         {title}

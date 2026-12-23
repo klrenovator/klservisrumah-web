@@ -8,7 +8,6 @@ import {
   AIRCON_PRICE_ROWS,
   airconPriceLabel,
   type AirconServiceKey,
-  type AirconUnit,
 } from "@/config/aircon-pricing";
 
 const GROUP_LABELS: Record<string, { ms: string; zh: string }> = {

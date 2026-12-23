@@ -235,7 +235,10 @@ if (twinInSitemap.length > 0) {
   ok("suburb twins in sitemap", "0 URLs");
 }
 
-const keptSuburbs = sitemapPaths.filter((p) => /^\/suburbs\/[^/]+\/[^/]+\/?$/.test(p));
+const keptSuburbs = sitemapPaths.filter((p) => {
+  const match = /^\/suburbs\/[^/]+\/([^/]+)\/?$/.exec(p);
+  return match ? serviceSlugs.includes(match[1]) : false;
+});
 if (keptSuburbs.length !== SUBURB_ORIGINAL_SLUGS.length * serviceSlugs.length) {
   fail(`sitemap lists ${keptSuburbs.length} suburb pages, expected ${SUBURB_ORIGINAL_SLUGS.length * serviceSlugs.length}`);
 } else {
@@ -358,7 +361,10 @@ if (!SOURCE_ONLY) {
       ok("built suburb-twin pages", "0");
     }
 
-    const builtSuburbs = built.filter((u) => /^\/suburbs\/[^/]+\/[^/]+$/.test(u));
+    const builtSuburbs = built.filter((u) => {
+      const match = /^\/suburbs\/[^/]+\/([^/]+)$/.exec(u);
+      return match ? serviceSlugs.includes(match[1]) : false;
+    });
     if (builtSuburbs.length !== SUBURB_ORIGINAL_SLUGS.length * serviceSlugs.length) {
       fail(`build contains ${builtSuburbs.length} suburb pages, expected ${SUBURB_ORIGINAL_SLUGS.length * serviceSlugs.length}`);
     } else {
