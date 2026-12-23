@@ -28,7 +28,7 @@ type Copy = {
 
 const COPY: Record<Locale, Copy> = {
   en: {
-    title: "Aircon quotation estimator", intro: "Build an itemized installation or servicing estimate from our published Aircon rate card. Configure each unit separately; rates without a verified scope are flagged for confirmation.",
+    title: "Get a clear Aircon estimate in minutes", intro: "Choose installation or servicing, configure each unit and review published rates and extra materials before requesting a written quotation. Unpriced or unverified scope is flagged for confirmation.",
     progress: ["Choose service", "Configure units", "Review & enquire"], install: "Installation", service: "Servicing & cleaning", property: "Property type", home: "Residential", commercial: "Commercial",
     serviceKind: "Service type", normal: "General servicing", chemical: "Chemical wash", overhaul: "Chemical overhaul", units: "Your aircon units", addUnit: "Add another unit configuration", unit: "Configuration", type: "Aircon type",
     wall: "Wall-mounted", cassette: "Ceiling cassette", floor: "Floor-standing", other: "Other / not sure", capacity: "Capacity (HP band)", quantity: "Number of units", inverter: "Inverter type", inverterYes: "Inverter", inverterNo: "Non-inverter", unsure: "Not sure", brand: "Brand (optional)", brandHelp: "Brand and inverter choice are recorded for the quote only; no price adjustment is published for them.", replacing: "Replacing existing units? Include listed dismantling rate", replaceHelp: "Removal is shown as a separate line using the published dismantling rate. Disposal is not specified.", copper: "Additional copper pipe required (total feet for this unit)",
@@ -41,7 +41,7 @@ const COPY: Record<Locale, Copy> = {
     ]
   },
   ms: {
-    title: "Penganggar Sebut Harga Aircond", intro: "Bina anggaran pemasangan atau servis berbutir daripada senarai harga Aircond yang diterbitkan. Konfigurasikan setiap unit secara berasingan; skop yang tiada kadar disahkan akan ditandakan untuk pengesahan.",
+    title: "Anggaran Aircond Jelas, Siap Dalam Beberapa Minit", intro: "Pilih pemasangan atau servis, konfigurasikan setiap unit dan semak kadar serta bahan tambahan sebelum meminta sebut harga bertulis. Skop yang belum mempunyai kadar disahkan akan ditandakan untuk semakan.",
     progress: ["Pilih servis", "Konfigurasi unit", "Semak & tanya"], install: "Pemasangan", service: "Servis & pembersihan", property: "Jenis premis", home: "Kediaman", commercial: "Komersial",
     serviceKind: "Jenis servis", normal: "Servis biasa", chemical: "Cucian kimia", overhaul: "Overhaul kimia", units: "Unit aircond anda", addUnit: "Tambah konfigurasi unit", unit: "Konfigurasi", type: "Jenis aircond",
     wall: "Jenis dinding", cassette: "Kaset siling", floor: "Jenis berdiri", other: "Lain-lain / tidak pasti", capacity: "Kapasiti (julat HP)", quantity: "Bilangan unit", inverter: "Jenis inverter", inverterYes: "Inverter", inverterNo: "Bukan inverter", unsure: "Tidak pasti", brand: "Jenama (pilihan)", brandHelp: "Jenama dan pilihan inverter direkodkan untuk sebut harga sahaja; tiada pelarasan harga diterbitkan.", replacing: "Menggantikan unit sedia ada? Masukkan kadar penanggalan yang disenaraikan", replaceHelp: "Penanggalan dipaparkan sebagai item berasingan pada kadar yang diterbitkan. Caj pelupusan tidak dinyatakan.", copper: "Paip tembaga tambahan diperlukan (jumlah kaki bagi unit ini)",
@@ -54,7 +54,7 @@ const COPY: Record<Locale, Copy> = {
     ]
   },
   zh: {
-    title: "空调安装与保养报价估算器", intro: "依据已公布的空调价格表，估算安装或保养项目。可分别配置不同机组；未有核实价格或范围的项目会标明需进一步报价。",
+    title: "几分钟获取清晰的空调费用估算", intro: "选择安装或保养，逐台配置机组，并在索取书面报价前查看已公布价格与额外材料费用。尚未核实的工程范围会标明需进一步确认。",
     progress: ["选择服务", "配置机组", "核对并询价"], install: "安装", service: "保养与清洗", property: "场所类型", home: "住宅", commercial: "商业", serviceKind: "服务项目", normal: "普通保养", chemical: "化学清洗", overhaul: "化学大拆洗", units: "空调机组", addUnit: "添加另一组机型配置", unit: "配置", type: "空调类型",
     wall: "壁挂机", cassette: "天花卡式机", floor: "落地式", other: "其他 / 不确定", capacity: "匹数范围", quantity: "台数", inverter: "变频类型", inverterYes: "变频", inverterNo: "定频", unsure: "不确定", brand: "品牌（选填）", brandHelp: "品牌和变频信息仅供报价时参考；已公布价格表没有对应的价格调整。", replacing: "是否更换旧机？另列已公布的拆机费", replaceHelp: "拆机费按公布价格单独列出；价格表未说明废旧设备处理费。", copper: "需增加铜管（本组总长度，英尺）",
     extraRequirements: "额外安装材料 / 工程", extraHelp: "只填写已确认需要额外增加的数量。以下为单独公布的收费，不代表标准包含量；价格表没有说明默认包含数量。", insulation: "额外保温材料（英尺）", wire: "额外电线（英尺）", drain: "额外排水管（英尺）", pvc: "小型PVC线槽（英尺）", metal: "金属线槽（英尺）", copperCasing: "铜管线槽（英尺）", concealment: "墙面开槽 / 暗管（英尺）", bracket: "标准室外支架（套）", heavyBracket: "加固室外支架（套）", wallBracket: "墙面安装支架（套）", plugPoint: "新增插座点（点）", drainPump: "排水泵安装（项）", rateLabel: "公布单价", perSet: "/ 套", perPoint: "/ 点", perJob: "/ 项",

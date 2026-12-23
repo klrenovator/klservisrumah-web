@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import dynamic from "next/dynamic";
 import { useLang } from "@/context/lang-context";
 import type { ServiceDetail } from "@/config/services-data";
 import { getLocalizedService } from "@/lib/service-i18n";
@@ -12,6 +13,10 @@ import type { SubService } from "@/config/services-data";
 import { ServiceEstimatorBlock } from "@/components/tools/service-estimator-block";
 import { NapContactStrip } from "@/components/content/nap-contact-strip";
 import { AirconPricingCatalog } from "@/components/sections/aircon-pricing-catalog";
+const AirconQuotationEstimator = dynamic(
+  () => import("@/components/tools/aircon-quotation-estimator").then((module) => module.AirconQuotationEstimator),
+  { ssr: true },
+);
 
 type LocaleServiceViewProps = {
   service: ServiceDetail;
@@ -58,9 +63,15 @@ export function LocaleServiceView({ service, sub, scopeSummary }: LocaleServiceV
       {/* Uses the localized title/warranty (not the raw English service) so the
           estimator wizard, package name and share-bar text stay in the
           visitor's language. */}
-      {service.slug !== "aircon" && <ServiceEstimatorBlock slug={service.slug} title={localized.title} warranty={localized.warranty} />}
+      {service.slug === "aircon" ? (
+        <div className="container-default py-5 sm:py-8">
+          <AirconQuotationEstimator locale={lang} />
+        </div>
+      ) : (
+        <ServiceEstimatorBlock slug={service.slug} title={localized.title} warranty={localized.warranty} />
+      )}
       
-      {/* Hero section comes AFTER estimator */}
+      {/* Hero section comes AFTER the estimator on the Aircon page */}
       <ServiceDetailHero service={localized} />
       
       {/* Rest of content (overviews, FAQs, etc.) */}
