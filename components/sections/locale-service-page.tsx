@@ -35,6 +35,7 @@ import { LocaleTreeLinks } from "@/components/sections/locale-tree-links";
 import { ProcessTimeline } from "@/components/content/process-timeline";
 import { ServiceGuideSection } from "@/components/sections/service-guide-section";
 import { SERVICE_COST_LOCALE_PATHS } from "@/components/sections/locale-service-cost-page";
+import { AirconQuotationEstimator } from "@/components/tools/aircon-quotation-estimator";
 
 /**
  * Fully-localised, indexable service page (`/ms/services/<slug>`,
@@ -49,9 +50,10 @@ import { SERVICE_COST_LOCALE_PATHS } from "@/components/sections/locale-service-
  * service + the full site dictionary (same keys the client components use),
  * so the SSR output is 100% in-language with zero English flash.
  *
- * Interactive chrome (estimator) is intentionally not embedded: the pages
- * link to `/estimate/<slug>` and `/tools/*`, which are already trilingual
- * client-side, keeping the initial HTML lean and single-language.
+ * Interactive chrome is generally linked to `/estimate/<slug>` and `/tools/*`
+ * to keep localized landing-page HTML lean. The Aircon service page is the
+ * deliberate exception: it embeds its dedicated trilingual quotation estimator
+ * above the hero because customers asked to see it immediately.
  */
 
 export const SERVICE_LOCALE_PATHS: Record<"ms" | "zh", (slug: string) => string> = {
@@ -149,6 +151,12 @@ export function LocaleServicePage({ locale, slug }: { locale: "ms" | "zh"; slug:
           { name: localized.title, href: path },
         ]}
       />
+
+      {slug === "aircon" && (
+        <div className="container-default py-5 sm:py-8">
+          <AirconQuotationEstimator locale={locale} />
+        </div>
+      )}
 
       {/* ── Hero ─────────────────────────────────────────────────────── */}
       <section className="relative bg-white section border-b border-slate-100 overflow-hidden">
