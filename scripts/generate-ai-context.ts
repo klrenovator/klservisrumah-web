@@ -50,6 +50,10 @@ const url = (p: string) => `${BASE}${p === "/" ? "/" : p}`;
 
 const services = Object.values(servicesData);
 
+// Some service startPrice values already include a "From" prefix. Keep the
+// AI-facing prose grammatical when the surrounding sentence adds its own.
+const startingPriceAmount = (value: string) => value.replace(/^from\s+/i, "");
+
 /* ── Page count ─────────────────────────────────────────────────────────────
    Taken straight from `app/sitemap.ts` rather than re-derived here. Any second
    implementation of this arithmetic would be one more thing that can drift —
@@ -84,7 +88,7 @@ function keyServiceLines(limit: number): string[] {
     }
     const priced = /RM\s*\d/.test(service.startPrice);
     // Quote-only services publish no numeric rate; say so honestly instead of emitting "from On Quote".
-    return `- ${service.title}: ${priced ? `from ${service.startPrice}` : "project-quoted"} — ${scope}`;
+    return `- ${service.title}: ${priced ? `from ${startingPriceAmount(service.startPrice)}` : "project-quoted"} — ${scope}`;
   });
 }
 
@@ -101,7 +105,7 @@ function buildLlms(): string {
     .filter((link) => link.slug === "cctv" || /RM\s*\d/.test(link.startPrice))
     .map((link) => link.slug === "cctv"
       ? `- CCTV quotation estimator (short link redirects here): ${url("/services/cctv/cctv-quotation-estimator")} · ${url(link.path)}`
-      : `- ${link.title} (from ${link.startPrice}): ${url(link.path)}`);
+      : `- ${link.title} (from ${startingPriceAmount(link.startPrice)}): ${url(link.path)}`);
 
   return `# ${siteConfig.name} — AI Context
 > ${siteConfig.metaDescription}
@@ -274,7 +278,7 @@ function buildAeoFaq(): string {
   const priced = (slug: string) => {
     const service = servicesData[slug];
     if (!service) throw new Error(`aeo-faq: unknown service "${slug}"`);
-    return service.startPrice.replace(/\s+/g, "");
+    return startingPriceAmount(service.startPrice).replace(/\s+/g, "");
   };
 
   const qa: [string, string][] = [

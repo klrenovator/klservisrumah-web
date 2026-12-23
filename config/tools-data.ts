@@ -2347,10 +2347,10 @@ export const toolsContent: Record<string, ToolContent> = {
     priceTable: [],
     priceTableNote: "Minimum starting prices. The final price depends on the nature and scope of your job and is confirmed after a site visit or photo review.",
     faqs: [
-      { q: "How do I know which aircon service I need?", a: "Match your symptoms: not cold usually means gas, leaking or smell means chemical wash or overhaul, and not turning on means repair." },
-      { q: "What if I have several symptoms?", a: "Select them all — the diagnostic picks the most appropriate single service and explains the recommendation." },
-      { q: "Are the prices in the diagnostic final?", a: "No. They are minimum starting prices. The final price is confirmed after a site visit or photo review." },
-      { q: "Can I book straight from the result?", a: "Yes. Send the recommended service to our WhatsApp desk and we confirm availability and price." }
+      { q: "How do I know which aircon service I need?", a: "Symptoms alone do not identify a fault or prove a refrigerant leak. Arrange an inspection and diagnosis first; the appropriate service and charge depend on the findings." },
+      { q: "What if I have several symptoms?", a: "Select them all. The result helps summarize what you observed and directs you to assessment; it does not diagnose a fault or prescribe a repair." },
+      { q: "Are the prices in the diagnostic final?", a: "No. The applicable diagnosis fee depends on the assessment, and any repair or refrigerant charge is confirmed separately in writing before work." },
+      { q: "Can I book straight from the result?", a: "Yes. Send the symptom summary to our WhatsApp desk; the technician will assess the unit and confirm the appropriate scope and price." }
     ],
     covers: ["Symptom matching", "Service recommendation", "Starting prices", "WhatsApp booking"],
     relatedTools: ["aircon-gas-topup-cost", "aircon-installation-cost", "aircon-size-calculator"],

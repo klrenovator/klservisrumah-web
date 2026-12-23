@@ -1,6 +1,6 @@
 # Aircon Department Upgrade — Implementation Audit
 
-**Branch:** `arena/7dfeb1fa-klservisrumah-web`  
+**Branch:** `arena/a15e116b-klservisrumah-web`<br>
 **Updated:** 6 December 2026 
 **Status:** Implementation and validation complete; production build and generated-page smoke checks passed.  
 **Only price authority:** [Alfazal Air Care Simple Price List — Google Sheet](https://docs.google.com/spreadsheets/d/1mO1dPbcvOs1KWfCTKcZ1qqBgBVK4hr_wJhDv8eYjUdo/edit)
@@ -45,6 +45,7 @@ Cassette pricing uses its own five-band ladder and the same 5% / 10% / 15% / 20%
 - Aircon problem pages had obsolete cost bands removed, and symptom-to-diagnosis claims were reviewed across English, Malay and Chinese. Possible causes and remedies are labeled as conditional on inspection; symptom pages do not claim a specific failed part, refrigerant loss, chemical wash requirement or repair cost based on symptoms alone. Breaker-trip content also warns against repeated resetting or bypassing protection.
 - All eight Aircon specialty entries have Malay and Chinese native content. Installation-focused content no longer asserts a 7-foot included material quantity or whether the customer supplies the unit.
 - Four Aircon articles were revised in English, Malay and Chinese: reading the approved rate card, chemical wash vs overhaul, refrigerant/leak detection, and installation scope. They link to the valid Aircon service route.
+- The five Aircon installation service-cluster pages now also have separate, server-rendered Malay and Chinese URLs, authored native title/intro copy, localized bullet/FAQ content, written-scope guidance, and three-way hreflang. Previously those five cluster URLs existed only in English.
 - Five Aircon installation specialty cluster summaries were rewritten to remove unsupported installation material, supply and sizing claims. Existing specialty route names were retained for native-locale route coverage.
 
 ## Validation results
@@ -64,3 +65,19 @@ All validation ran on the active branch. `npm run build` ran the repository's co
 - Generated HTML smoke checks across all 9 Aircon symptom pages × English/Malay/Chinese (27 pages) found no obsolete RM129/RM156/RM455/RM1,040/RM114 repair assumptions or sampled symptom-to-diagnosis claims. Localized problem-body cost details now require assessment and written scope confirmation instead of assigning a repair price or component fault from symptoms.
 
 The localized installation calculator problem was traced to the calculator's old detail content in `config/tools-data.ts`, not just the Malay/Chinese page-level copy. It has been replaced and verified in built English/Malay/Chinese output. The removed equipment recommendation in the size tools is likewise verified in generated Chinese output.
+
+## Follow-up rate and content audit — 6 December 2026
+
+Compared the approved `Price List`, `Bulk & Discounts` and `Notes` tabs against the Aircon catalog, service/cost content, FAQs, blogs, localized copies and generated AI files. The active price rows and the product-facing pricing content match, including the cassette overhaul split: RM1,250 at 4.0–4.5 HP and RM1,300 at 5.0–6.0 HP. Blogs explain how to use the rate card and refer to current price tables rather than duplicating a competing set of rates; published refrigerant rates remain RM2.50/PSI for R22, RM3.00/PSI for R32 and R410A, and RM120/job for leak detection.
+
+Two cleanup items were found and fixed:
+
+- The Google Sheet's older `Notes!B10` overhaul note still said both large cassette bands were RM1,250 and incorrectly implied both rates equal the sum of components. It now reflects the current approved package rows: RM1,250 (4.0–4.5 HP) and RM1,300 (5.0–6.0 HP), with the upper two bands explicitly noted as owner-set package figures.
+- AI context generation prepended “from” to an Aircon `startPrice` that already contained “From”, creating “from From RM 120” in `/llms.txt`, `/aeo-faq.txt` and the Aircon estimator entry. `scripts/generate-ai-context.ts` now strips a leading “From” before adding the sentence prefix; generated AI files were rebuilt and checked.
+- Found a stale base English FAQ in `config/tools-data.ts` that mapped “not cold” to gas, leaking/smell to cleaning, and “not turning on” to repair. The active English and localized tool copy already routes to inspection, but the dormant source FAQ contradicted the no-diagnosis-from-symptoms rule. Replaced it with assessment-first guidance and corrected the related booking/price answers.
+
+Follow-up validation: `npm run build` passed (including its full prebuild audits and 321,327 estimator assertions); `npm run type-check`, `npm run audit:price-i18n`, `npm run audit:service-i18n` and `npm run audit:trilingual-leak` passed. Build reports the existing Edge-runtime static-generation warning; blog validation also reports the same 9 unrelated CCTV metadata-length warnings. Re-read `Notes!A10:B10` after the sheet edit to confirm the corrected source note.
+
+### Trilingual URL coverage follow-up
+
+The Aircon installation-cluster localization gap is now closed. The five pages each have EN/MS/ZH URLs under `/services/aircon/`, `/ms/services/aircon/` and `/zh/services/aircon/`; all 15 URLs are in the sitemap. Sitemap total increased from 4,029 to **4,039 indexable URLs**. Production build output confirmed all ten new localized pages render static HTML; checks verified native Malay and Chinese headings and scope guidance in every page. The current sitemap contains 45 Aircon service/cluster URLs and 61 CCTV service URLs; CCTV's 18 detail pages and service hubs are already present in all three languages.

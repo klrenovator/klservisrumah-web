@@ -35,9 +35,10 @@ import { POD_FAMILY_BASE_PATHS, POD_LOCALE_TREES } from "@/config/pod-family-pat
  * pattern) and only changes the path prefix, exactly like
  * `/ms/services/<slug>` / `/zh/problems/<slug>`.
  *
- * Kept English-only on purpose: `clusterPages` render under `/services/…`
- * (service-cluster children, a different tree), and the `/estimate/*` share
- * links are deliberately NOINDEX.
+ * Most `clusterPages` render under `/services/…` (service-cluster children,
+ * a different tree) and remain English-only. The five Aircon installation
+ * clusters have explicit MS/ZH translations and real localized service routes.
+ * The `/estimate/*` share links are deliberately NOINDEX.
  */
 
 export type ContentPodFamily =
