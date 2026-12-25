@@ -1,5 +1,6 @@
 import { CCTV_SERVICE_I18N, CCTV_SERVICE_SUBSERVICES } from "@/config/cctv-catalog";
 import { getAirconStartingPrice, type AirconServiceKey, type AirconUnit } from "@/config/aircon-pricing";
+import { wallpaperServices } from "@/config/wallpaper-service-data";
 
 const requiredAirconStartingPrice = (service: AirconServiceKey, unit?: AirconUnit) => {
   const row = getAirconStartingPrice(service, unit);
@@ -3930,5 +3931,6 @@ export const servicesData: Record<string, ServiceDetail> = {
         warranty: "12 个月制作与安装工艺保修，以报价单为准"
       }
     }
-  }
+  },
+  ...wallpaperServices
 };

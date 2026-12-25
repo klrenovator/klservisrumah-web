@@ -49,7 +49,7 @@ export default async function ChineseAreaServicePage({ params }: { params: Promi
       <LocaleAreaServiceView
         areaSlug={area.slug}
         serviceSlug={service.slug}
-        startPrice={localizedStartingPrice(service)}
+        startPrice={localizedStartingPrice(service, "zh")}
         landmarks={area.landmarks}
         areaBundle={buildAreaBundle(area)}
         serviceBundle={buildServiceBundle(service)}

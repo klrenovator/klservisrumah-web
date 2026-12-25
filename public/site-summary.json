@@ -214,6 +214,20 @@
       "startPrice": "RM 1,800",
       "warranty": "12-month workmanship warranty on fabrication & installation, as stated in your quotation",
       "path": "/services/awning-installation"
+    },
+    {
+      "slug": "wallpaper-installation",
+      "title": "Wallpaper & Wallcovering Installation",
+      "startPrice": "Quote required",
+      "warranty": "Ask for any applicable workmanship or product warranty terms to be stated in the written quotation.",
+      "path": "/services/wallpaper-installation"
+    },
+    {
+      "slug": "wallpaper-removal",
+      "title": "Wallpaper & Wallcovering Removal",
+      "startPrice": "Quote required",
+      "warranty": "Ask for any applicable workmanship or product warranty terms to be stated in the written quotation.",
+      "path": "/services/wallpaper-removal"
     }
   ],
   "primaryHubs": [
@@ -610,12 +624,12 @@
     }
   ],
   "counts": {
-    "services": 28,
+    "services": 30,
     "subServices": 231,
     "areaPages": 37,
     "problemPages": 83,
     "blogPosts": 206,
-    "indexablePages": 4791
+    "indexablePages": 7845
   },
   "pricingPrinciple": "fair, itemised pricing confirmed in writing before work begins",
   "hours": "Mon–Sun · 9:00 AM – 6:00 PM (Everyday Open)",

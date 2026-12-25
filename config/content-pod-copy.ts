@@ -291,6 +291,26 @@ export const commercialCopy: Record<string, PodCopy> = {
       { q: "What does a commercial awning cost?", a: "Quoted per site on span, material and fixing condition — no generic 'starting from' price, because every awning is engineered to the building it goes on." },
       { q: "Does the install include take-down of the old awning?", a: "Yes — removal, patching of fixings and paint touch-in around the new anchorage are quoted line items, not surprises." }
     ]
+  },
+  "wallpaper-installation": {
+    intro: "Wallcovering installation for offices, shops and commercial interiors, planned around product instructions, measured elevations, access and the finish required at handover.",
+    bullets: ["Paper, vinyl, non-woven and specialty products assessed", "Mural panels and pattern alignment reviewed before work", "Wall preparation and material supply explicitly scoped", "Quote based on measured area and site conditions"],
+    faqs: [
+      { q: "Can mural or peel-and-stick wallpaper be used in our unit?", a: "Suitability depends on the product instructions, wall finish and room conditions. Share the specification and site photos before choosing a method." },
+      { q: "Can installation happen outside trading hours?", a: "The requested work window and building access can be included in the scope discussion; confirm management rules and available access before booking." },
+      { q: "Do you supply the wallcovering?", a: "Supply is not assumed. The quotation should state whether the client or contractor provides the product and identify its specification." },
+      { q: "Is wall repair included before fitting?", a: "Only preparation expressly listed in the agreed scope is included. Plastering, structural repair and damp treatment require separate assessment." }
+    ]
+  },
+  "wallpaper-removal": {
+    intro: "Commercial wallpaper and wallcovering removal, scoped around the number of layers, adhesive, occupied-space protection, access and the condition of the wall revealed afterward.",
+    bullets: ["Covering and adhesive assessed before method selection", "Protection, access and waste handling agreed in writing", "Concealed wall condition checked after removal", "Adhesive treatment, repairs and repainting quoted separately"],
+    faqs: [
+      { q: "Can removal be scheduled without disrupting our business?", a: "The work area, access window and protection plan can be discussed before quoting. Actual scheduling depends on the site and management approval." },
+      { q: "Will removal leave the wall ready for a new finish?", a: "Not necessarily. Adhesive residue or previously hidden defects may remain; any extra preparation must be inspected and agreed as separate work." },
+      { q: "How is removal waste handled?", a: "The quotation should specify the agreed collection and disposal scope, especially where building access or waste rules apply." },
+      { q: "Can you remove several layers at once?", a: "Layers and adhesive are assessed first. A suitable test area may help establish a method, but concealed damage cannot be ruled out in advance." }
+    ]
   }
 };
 
@@ -573,6 +593,26 @@ export const residentialCopy: Record<string, PodCopy> = {
       { q: "How much does an awning cost?", a: "Quoted per site — span, material, fixing condition and drainage. No generic 'starting from' number, because a wrong-sized quote is a wrong-sized bill later." },
       { q: "Will install damage my new paint or tiles?", a: "Fixings are set into structure, not finishes; protection is laid, seal lines are finished, and the site is left clean at handover — the 12-month warranty covers the workmanship." },
       { q: "Will the fixings leak through my tiles?", a: "Anchor points are sealed and set with the right fastener family for the substrate; after works the wall is left as found, not filled with foam." }
+    ]
+  },
+  "wallpaper-installation": {
+    intro: "Wallpaper and wallcovering installation for homes, assessed against the product directions, wall finish, room layout and the pattern or panel alignment you want.",
+    bullets: ["Paper, vinyl and non-woven coverings reviewed", "Mural, peel-and-stick and specialty products assessed for suitability", "Material supply and surface preparation stated in scope", "Quote based on wall measurements and condition"],
+    faqs: [
+      { q: "Which wallcoverings can I ask about?", a: "Paper, vinyl, non-woven, murals, peel-and-stick and specialty coverings can be reviewed. The product instructions and wall condition determine whether a particular one is suitable." },
+      { q: "Can wallpaper go over textured or previously painted walls?", a: "It depends on the finish, adhesion, repairs and product requirements. Send clear photos and product details so the surface can be assessed before work is agreed." },
+      { q: "Do I need to buy the wallpaper first?", a: "Confirm material responsibility before booking. If you have selected a product, share its specification and the measured wall area for the quotation." },
+      { q: "Does the quote include filling or plastering?", a: "Only preparation specifically listed in the written scope is included. Major plastering, structural repair and damp treatment are not assumed." }
+    ]
+  },
+  "wallpaper-removal": {
+    intro: "Wallpaper and wallcovering removal for home decorating projects, with the existing finish, adhesive, room protection and the wall revealed underneath considered before follow-up work is agreed.",
+    bullets: ["Existing material, layers and adhesive reviewed", "Furniture and floor protection included only as scoped", "Exposed wall checked after covering is removed", "Repair, primer and repainting discussed separately"],
+    faqs: [
+      { q: "Will the wall be smooth after wallpaper is removed?", a: "Not necessarily. Adhesive, old repairs or damage may be revealed, so the surface should be assessed after removal before planning a new finish." },
+      { q: "Can peel-and-stick or vinyl coverings be removed?", a: "They can be assessed, but backing, adhesive, age and the wall finish affect the method. Share product details or photos before agreeing the scope." },
+      { q: "Is repainting included after removal?", a: "Repainting, primer and wall repairs are separate unless the written quotation specifically includes them." },
+      { q: "Can you guarantee removal will not damage paint or plaster?", a: "No such guarantee should be assumed. The result depends on the material, adhesive and wall condition; removal may uncover damage that was already hidden." }
     ]
   }
 };

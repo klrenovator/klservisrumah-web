@@ -17,6 +17,56 @@ const LEGACY_DETAIL_TARGETS: Record<string, string> = {
   "cctv-system-health-check-and-relocation": "cctv-maintenance",
 };
 
+type CctvMetaCopy = { metaTitle: string; metaDesc: string };
+const CCTV_METADATA: Record<string, Record<"en" | "ms" | "zh", CctvMetaCopy>> = {
+  "cctv-installation-kl": {
+    en: {
+      metaTitle: "CCTV Installation: Cameras, Cabling & Setup | KL",
+      metaDesc: "Plan CCTV camera placement, cabling, recording and app setup in KL & Selangor. Final scope and price are confirmed in a written quotation."
+    },
+    ms: {
+      metaTitle: "Pemasangan CCTV: Kamera, Kabel & Tetapan KL",
+      metaDesc: "Rancang penempatan kamera, kabel, rakaman dan aplikasi CCTV di KL & Selangor. Skop serta harga akhir disahkan melalui sebut harga bertulis."
+    },
+    zh: {
+      metaTitle: "吉隆坡与雪兰莪监控安装：摄像头、布线与设置",
+      metaDesc: "规划吉隆坡与雪兰莪的监控摄像头位置、布线、录像和应用程序设置。最终施工范围与价格以书面报价确认为准。"
+    }
+  },
+  "condo-wifi-cctv-package-kl": {
+    en: {
+      metaTitle: "Condo Wi-Fi CCTV: Four-Camera Planning Guide",
+      metaDesc: "Review a four-camera Wi-Fi CCTV layout for managed condos, including camera placement, power, Wi-Fi coverage and recording options. Confirm equipment and scope by quote."
+    },
+    ms: {
+      metaTitle: "Pakej CCTV Wi-Fi Kondominium: Panduan 4 Kamera",
+      metaDesc: "Semak susun atur CCTV Wi-Fi empat kamera, bekalan kuasa, liputan Wi-Fi dan pilihan rakaman untuk kondominium. Model serta skop disahkan melalui sebut harga."
+    },
+    zh: {
+      metaTitle: "公寓 Wi-Fi 监控：四摄像头方案指南",
+      metaDesc: "了解公寓四摄像头 Wi-Fi 监控的布点、电源、无线覆盖与录像选项。设备型号和施工范围须以报价确认。"
+    }
+  },
+  "landed-house-poe-cctv-kl": {
+    en: {
+      metaTitle: "Landed-Home PoE CCTV: Eight-Camera Planning Guide",
+      metaDesc: "Plan an eight-camera wired PoE CCTV layout for a landed home, including cable routes, NVR capacity and storage. Confirm system specification and final scope by quote."
+    },
+    ms: {
+      metaTitle: "CCTV PoE Rumah Landed: Panduan 8 Kamera KL",
+      metaDesc: "Rancang susun atur CCTV PoE lapan kamera untuk rumah landed, termasuk laluan kabel, kapasiti NVR dan storan. Spesifikasi serta skop akhir disahkan dalam sebut harga."
+    },
+    zh: {
+      metaTitle: "有地住宅 PoE 监控：八摄像头规划指南",
+      metaDesc: "规划有地住宅八摄像头 PoE 监控的布线、NVR 容量与存储方案。设备规格和最终范围须按现场以书面报价确认为准。"
+    }
+  }
+};
+
+export function getCctvBlogMetaCopy(slug: string, locale: "en" | "ms" | "zh") {
+  return CCTV_METADATA[slug]?.[locale];
+}
+
 /**
  * Replace stale, unapproved CCTV claims in the migrated editorial records while
  * retaining the useful article URLs and diagnostic context. Current prices and
@@ -71,6 +121,11 @@ export function sanitizeCctvEnglishPost<T extends BlogPost>(post: T): T {
   const next = { ...post };
   for (const key of ["title", "excerpt", "metaTitle", "metaDesc", "content"] as const) {
     next[key] = sanitizeCctvBlogText(post[key], "en") as T[typeof key];
+  }
+  const metadata = getCctvBlogMetaCopy(post.slug, "en");
+  if (metadata) {
+    next.metaTitle = metadata.metaTitle;
+    next.metaDesc = metadata.metaDesc;
   }
   return next;
 }

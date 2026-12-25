@@ -93,7 +93,9 @@ export function buildSuburbBundle(suburb: SuburbDetail): LocaleMap<SuburbBundleE
 export type ServiceBundleEntry = {
   title: string;
   description: string;
+  highlights: string[];
   subServices: SubServiceCopy[];
+  quoteOnly: boolean;
 };
 
 /**
@@ -127,11 +129,13 @@ export function buildServiceBundle(service: ServiceDetail): LocaleMap<ServiceBun
     return {
       title: localized.title,
       description: localized.description,
+      highlights: localized.highlights,
       subServices: localized.subServices.map((sub) => ({
         name: sub.name,
         price: sub.price,
         desc: sub.desc
-      }))
+      })),
+      quoteOnly: !/RM\s*\d/i.test(service.startPrice) && service.subServices.every((sub) => !/RM\s*\d/i.test(sub.price))
     };
   });
 }

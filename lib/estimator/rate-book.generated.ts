@@ -163,7 +163,7 @@ export type ServiceScopeBook = {
 };
 
 /**
- * Published sub-service pricing for all 28 services, powering the generic
+ * Published sub-service pricing for all 30 services, powering the generic
  * per-service estimator at `/services/[slug]` and `/tools/[slug]-calculator`.
  */
 export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
@@ -1755,6 +1755,16 @@ export const SERVICE_SCOPES: Record<string, ServiceScopeBook> = {
         "desc": "Outdoor and zip roller blinds for balconies, patios, windows and shopfronts — manual or motorised shade, privacy and rain screening that rolls away when not needed."
       }
     ],
+    "quoteOnly": []
+  },
+  "wallpaper-installation": {
+    "startPrice": 0,
+    "scopes": [],
+    "quoteOnly": []
+  },
+  "wallpaper-removal": {
+    "startPrice": 0,
+    "scopes": [],
     "quoteOnly": []
   }
 };

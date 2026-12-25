@@ -317,6 +317,16 @@ export const serviceSeo: Record<string, LocalizedServiceSeo> = {
       description:
         "吉隆坡与雪兰莪定制雨棚安装：车棚、阳台、入口及店面雨棚，可选聚碳酸酯、金属瓦、ACP、玻璃或布艺，并提供雨棚更换与户外卷帘。WhatsApp 免费获取报价。"
     }
+  },
+  "wallpaper-installation": {
+    en: { title: "Wallpaper Installation & Wallcovering Fitting", description: "Quote-based wallpaper installation for paper, vinyl, non-woven, murals, peel-and-stick and specialty wallcoverings, subject to product and surface suitability." },
+    ms: { title: "Pemasangan Kertas Dinding & Penutup Dinding", description: "Pemasangan kertas dan penutup dinding secara sebut harga, tertakluk pada jenis produk, keadaan permukaan serta persediaan yang dipersetujui." },
+    zh: { title: "墙纸与墙面饰材安装", description: "墙纸及墙面饰材安装按现场报价；纸质、乙烯基、无纺布、壁画及背胶产品须先评估墙面适用性。" }
+  },
+  "wallpaper-removal": {
+    en: { title: "Wallpaper & Wallcovering Removal Service", description: "Request a quote to remove wallpaper or wallcoverings. Layers, adhesive and wall condition are assessed; repairs and repainting are scoped separately." },
+    ms: { title: "Servis Menanggalkan Kertas Dinding", description: "Minta sebut harga untuk menanggalkan kertas dinding. Lapisan, pelekat dan keadaan permukaan dinilai; pembaikan serta cat semula diasingkan." },
+    zh: { title: "墙纸与墙面饰材拆除服务", description: "索取墙纸拆除报价。先评估覆盖层、胶黏剂和墙面状况；修补与重涂另行确认。" }
   }
 };
 

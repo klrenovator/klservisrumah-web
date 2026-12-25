@@ -4187,6 +4187,50 @@ export const quoteCatalogBySlug: Record<string, QuoteCatalogEntry> = {
         ]
       }
     }
+  },
+  "wallpaper-installation": {
+    "slug": "wallpaper-installation",
+    "title": "Wallpaper & Wallcovering Installation",
+    "startPrice": "Quote required",
+    "tagline": "Installation for paper, vinyl, non-woven, mural, peel-and-stick and specialty wallcoverings, subject to product and wall suitability.",
+    "warranty": "Ask for any applicable workmanship or product warranty terms to be stated in the written quotation.",
+    "subServices": [],
+    "i18n": {
+      "ms": {
+        "title": "Pemasangan Kertas Dinding & Penutup Dinding",
+        "tagline": "Pemasangan kertas, vinil, bukan tenunan, mural, jenis lekat sendiri dan penutup dinding khusus, tertakluk pada kesesuaian produk serta permukaan.",
+        "warranty": "Minta sebarang terma waranti kerja atau produk yang berkaitan dinyatakan dalam sebut harga bertulis.",
+        "subServices": []
+      },
+      "zh": {
+        "title": "墙纸与墙面饰材安装",
+        "tagline": "可评估纸质、乙烯基、无纺布、壁画、背胶及特色墙面饰材，须先确认产品与墙面是否适用。",
+        "warranty": "如有适用的施工或产品保修，请要求在书面报价中列明。",
+        "subServices": []
+      }
+    }
+  },
+  "wallpaper-removal": {
+    "slug": "wallpaper-removal",
+    "title": "Wallpaper & Wallcovering Removal",
+    "startPrice": "Quote required",
+    "tagline": "Removal of existing wallpaper and wallcoverings, with the method and follow-up wall preparation confirmed after assessment.",
+    "warranty": "Ask for any applicable workmanship or product warranty terms to be stated in the written quotation.",
+    "subServices": [],
+    "i18n": {
+      "ms": {
+        "title": "Penanggalan Kertas Dinding & Penutup Dinding",
+        "tagline": "Penanggalan kertas dinding sedia ada dengan kaedah dan persediaan susulan disahkan selepas penilaian.",
+        "warranty": "Minta sebarang terma waranti kerja atau produk yang berkaitan dinyatakan dalam sebut harga bertulis.",
+        "subServices": []
+      },
+      "zh": {
+        "title": "墙纸与墙面饰材拆除",
+        "tagline": "拆除现有墙纸及墙面饰材；施工方法和后续墙面处理须先评估确认。",
+        "warranty": "如有适用的施工或产品保修，请要求在书面报价中列明。",
+        "subServices": []
+      }
+    }
   }
 };
 

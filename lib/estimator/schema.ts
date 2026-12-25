@@ -83,7 +83,8 @@ export function getToolGraph(
             "@type": "Offer",
             name: row.scope,
             description: row.note,
-            priceCurrency: "MYR",
+            // Keep the currency on PriceSpecification only; repeating it on
+            // both Offer and its nested price spec bloats tool-page graphs.
             priceSpecification: {
               "@type": "PriceSpecification",
               priceCurrency: "MYR",

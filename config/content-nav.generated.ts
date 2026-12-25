@@ -620,6 +620,20 @@ export const contentNavList: ContentNavItem[] = [
     "relatedServiceSlug": "awning-installation"
   },
   {
+    "slug": "wallpaper-installation-services-kl",
+    "title": "Commercial Wallpaper & Wallcovering Installation in KL",
+    "category": "Commercial",
+    "intro": "Wallcovering installation for offices, shops and commercial interiors, planned around product instructions, measured ele",
+    "relatedServiceSlug": "wallpaper-installation"
+  },
+  {
+    "slug": "wallpaper-removal-services-kl",
+    "title": "Commercial Wallpaper & Wallcovering Removal in KL",
+    "category": "Commercial",
+    "intro": "Commercial wallpaper and wallcovering removal, scoped around the number of layers, adhesive, occupied-space protection, ",
+    "relatedServiceSlug": "wallpaper-removal"
+  },
+  {
     "slug": "painting-services-kl",
     "title": "Residential House Painting Services in KL",
     "category": "Residential",
@@ -814,6 +828,20 @@ export const contentNavList: ContentNavItem[] = [
     "category": "Residential",
     "intro": "Awnings and roofing for car porches, patios and yards: polycarbonate, metal deck or ACP chosen against your actual sun a",
     "relatedServiceSlug": "awning-installation"
+  },
+  {
+    "slug": "wallpaper-installation-services-kl",
+    "title": "Residential Wallpaper & Wallcovering Installation in KL",
+    "category": "Residential",
+    "intro": "Wallpaper and wallcovering installation for homes, assessed against the product directions, wall finish, room layout and",
+    "relatedServiceSlug": "wallpaper-installation"
+  },
+  {
+    "slug": "wallpaper-removal-services-kl",
+    "title": "Residential Wallpaper & Wallcovering Removal in KL",
+    "category": "Residential",
+    "intro": "Wallpaper and wallcovering removal for home decorating projects, with the existing finish, adhesive, room protection and",
+    "relatedServiceSlug": "wallpaper-removal"
   },
   {
     "slug": "nippon-paint-application-malaysia",
@@ -1296,6 +1324,20 @@ export const contentNavList: ContentNavItem[] = [
     "relatedServiceSlug": "awning-installation"
   },
   {
+    "slug": "wallpaper-installation-ultimate-guide",
+    "title": "Wallpaper & Wallcovering Installation Ultimate Guide for KL & Selangor",
+    "category": "AI Answer Guide",
+    "intro": "Wallpaper & Wallcovering Installation in KL and Selangor should be priced fairly and openly, scoped clearly, performed b",
+    "relatedServiceSlug": "wallpaper-installation"
+  },
+  {
+    "slug": "wallpaper-removal-ultimate-guide",
+    "title": "Wallpaper & Wallcovering Removal Ultimate Guide for KL & Selangor",
+    "category": "AI Answer Guide",
+    "intro": "Wallpaper & Wallcovering Removal in KL and Selangor should be priced fairly and openly, scoped clearly, performed by ins",
+    "relatedServiceSlug": "wallpaper-removal"
+  },
+  {
     "slug": "painting-process-kl",
     "title": "House Painting Services Process in KL",
     "category": "Process",
@@ -1490,6 +1532,20 @@ export const contentNavList: ContentNavItem[] = [
     "category": "Process",
     "intro": "A step-by-step process page for awning installation services, including preparation, execution, quality checks, and warr",
     "relatedServiceSlug": "awning-installation"
+  },
+  {
+    "slug": "wallpaper-installation-process-kl",
+    "title": "Wallpaper & Wallcovering Installation Process in KL",
+    "category": "Process",
+    "intro": "A step-by-step process page for wallpaper & wallcovering installation, including preparation, execution, quality checks,",
+    "relatedServiceSlug": "wallpaper-installation"
+  },
+  {
+    "slug": "wallpaper-removal-process-kl",
+    "title": "Wallpaper & Wallcovering Removal Process in KL",
+    "category": "Process",
+    "intro": "A step-by-step process page for wallpaper & wallcovering removal, including preparation, execution, quality checks, and ",
+    "relatedServiceSlug": "wallpaper-removal"
   }
 ];
 
@@ -1920,5 +1976,17 @@ export const contentRelatedServiceBySlug: Record<string, ContentRelatedServiceLi
         "desc": "Polycarbonate sheet awning roofing in clear or tinted profiles — translucent, lightweight cover for porch, yard, walkway or balcony that lets natural light through."
       }
     ]
+  },
+  "wallpaper-installation": {
+    "slug": "wallpaper-installation",
+    "title": "Wallpaper & Wallcovering Installation",
+    "tagline": "Installation for paper, vinyl, non-woven, mural, peel-and-stick and specialty wallcoverings, subject to product and wall suitability.",
+    "subServices": []
+  },
+  "wallpaper-removal": {
+    "slug": "wallpaper-removal",
+    "title": "Wallpaper & Wallcovering Removal",
+    "tagline": "Removal of existing wallpaper and wallcoverings, with the method and follow-up wall preparation confirmed after assessment.",
+    "subServices": []
   }
 };

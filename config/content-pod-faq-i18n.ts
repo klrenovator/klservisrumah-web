@@ -2039,4 +2039,60 @@ export const CONTENT_POD_FAQ_I18N: Record<string, LocalizedPodFaqSet> = {
       { q: "固定件会从瓷砖渗水吗？", a: "锚点会封填并按基层选用正确紧固件；完工后墙面恢复原样，而不是用泡沫填充。" }
     ]
   },
+  "commercial:wallpaper-installation-services-kl": {
+    ms: [
+      { q: "Bolehkah mural atau kertas lekat sendiri digunakan di premis kami?", a: "Kesesuaian bergantung pada arahan produk, kemasan dinding dan keadaan ruang. Kongsi spesifikasi serta foto tapak supaya kaedah boleh dibincangkan sebelum bahan dipilih." },
+      { q: "Bolehkah pemasangan dibuat di luar waktu operasi?", a: "Waktu kerja dan akses bangunan boleh dimasukkan dalam perbincangan skop. Sahkan peraturan pengurusan serta slot yang tersedia sebelum tarikh kerja dipersetujui." },
+      { q: "Adakah pihak pemasang membekalkan penutup dinding?", a: "Bekalan tidak dianggap termasuk secara automatik. Sebut harga perlu menyatakan siapa menyediakan produk dan spesifikasi bahan yang akan digunakan." },
+      { q: "Adakah pembaikan dinding termasuk sebelum pemasangan?", a: "Hanya persediaan yang dinyatakan dalam skop bertulis dianggap termasuk. Plaster utama, pembaikan struktur dan rawatan lembap perlu dinilai berasingan." }
+    ],
+    zh: [
+      { q: "店面可以使用壁画或背胶墙纸吗？", a: "是否适用取决于产品说明、墙面饰面和室内条件。选材前请提供产品规格与现场照片，以便先讨论施工方法。" },
+      { q: "可以安排在营业时间以外施工吗？", a: "可以先把期望时段和楼宇通道列入范围讨论；预约前仍须确认物业规定和可用施工档期。" },
+      { q: "墙面饰材由施工方提供吗？", a: "材料供应不默认包含。报价应写明由哪一方提供产品，并注明选用材料的规格。" },
+      { q: "安装前会包含墙面维修吗？", a: "只有书面范围列明的准备项目才算包含。大面积批灰、结构维修和潮湿处理须另行评估。" }
+    ]
+  },
+  "commercial:wallpaper-removal-services-kl": {
+    ms: [
+      { q: "Bolehkah penanggalan dijadualkan tanpa mengganggu perniagaan?", a: "Kawasan kerja, waktu akses dan pelan perlindungan boleh dibincangkan sebelum sebut harga. Jadual sebenar bergantung pada keadaan tapak serta kelulusan pengurusan." },
+      { q: "Adakah dinding terus sedia untuk kemasan baharu selepas ditanggalkan?", a: "Tidak semestinya. Sisa pelekat atau kecacatan yang sebelum ini tersembunyi mungkin kekal; persediaan tambahan perlu diperiksa dan dipersetujui sebagai kerja berasingan." },
+      { q: "Bagaimanakah sisa penanggalan dikendalikan?", a: "Sebut harga patut menerangkan skop pengumpulan dan pelupusan yang dipersetujui, khususnya jika akses bangunan atau peraturan sisa terpakai." },
+      { q: "Bolehkah beberapa lapisan ditanggalkan sekali gus?", a: "Lapisan dan pelekat perlu dinilai dahulu. Kawasan ujian mungkin membantu menentukan kaedah, tetapi kerosakan tersembunyi tidak boleh diketepikan lebih awal." }
+    ],
+    zh: [
+      { q: "拆除工作能安排在不影响营业的时段吗？", a: "报价前可讨论施工区域、进场时段和防护安排。实际排期仍取决于现场状况及物业管理批准。" },
+      { q: "拆除后墙面就能直接做新饰面吗？", a: "不一定。可能留有胶黏剂，或露出原先被遮盖的缺陷；额外准备须检查后再作为独立工作确认。" },
+      { q: "拆除产生的废料如何处理？", a: "报价应写明双方确认的收集和清运范围，尤其是楼宇通道或废弃物管理有特别规定时。" },
+      { q: "多层墙纸可以一次全部拆掉吗？", a: "应先检查层数和胶黏剂。适用时，小范围测试有助于判断方法，但不能预先排除隐藏损坏。" }
+    ]
+  },
+  "residential:wallpaper-installation-services-kl": {
+    ms: [
+      { q: "Jenis penutup dinding apakah yang boleh saya tanyakan?", a: "Kertas, vinil, bukan tenunan, mural, jenis lekat sendiri dan bahan khusus boleh dinilai. Arahan produk serta keadaan dinding menentukan sama ada pilihan tertentu sesuai." },
+      { q: "Bolehkah kertas dinding dipasang pada dinding bertekstur atau bercat lama?", a: "Ia bergantung pada kemasan, lekatan, tampalan dan kehendak produk. Hantar foto jelas serta butiran bahan supaya permukaan boleh dinilai sebelum kerja dipersetujui." },
+      { q: "Perlukah saya membeli kertas dinding dahulu?", a: "Sahkan pihak yang membekalkan bahan sebelum tempahan. Jika anda sudah memilih produk, kongsi spesifikasi dan ukuran dinding untuk menyediakan sebut harga." },
+      { q: "Adakah tampalan atau plaster termasuk dalam harga?", a: "Hanya persediaan yang dinyatakan dalam skop bertulis dianggap termasuk. Plaster utama, pembaikan struktur dan rawatan lembap tidak dianggap termasuk." }
+    ],
+    zh: [
+      { q: "可以咨询哪些墙纸或墙面饰材？", a: "纸质、乙烯基、无纺布、壁画、背胶和特色饰材都可以先评估。能否使用取决于产品说明和墙面状况。" },
+      { q: "旧漆墙或有纹理的墙面可以贴墙纸吗？", a: "要看现有饰面、粘附情况、修补位置和产品要求。请提供清晰照片及材料资料，先评估再确认施工范围。" },
+      { q: "我需要先买好墙纸吗？", a: "预约前请确认材料由谁提供。若已选好产品，请发送规格和墙面尺寸，以便准备报价。" },
+      { q: "报价包含墙面填补或批灰吗？", a: "只有书面范围明确列出的准备工作才包含。大面积批灰、结构维修和潮湿处理不默认包含。" }
+    ]
+  },
+  "residential:wallpaper-removal-services-kl": {
+    ms: [
+      { q: "Adakah dinding akan licin selepas kertas dinding ditanggalkan?", a: "Tidak semestinya. Pelekat, tampalan lama atau kerosakan mungkin kelihatan selepas ditanggalkan; nilai permukaan dahulu sebelum merancang kemasan seterusnya." },
+      { q: "Bolehkah penutup vinil atau jenis lekat sendiri ditanggalkan?", a: "Jenis ini boleh dinilai, tetapi lapisan belakang, pelekat, usia bahan dan kemasan dinding mempengaruhi kaedah. Kongsi foto atau maklumat produk sebelum skop dipersetujui." },
+      { q: "Adakah cat semula termasuk selepas penanggalan?", a: "Primer, pembaikan dinding dan cat semula adalah kerja berasingan melainkan sebut harga bertulis menyatakannya dengan jelas sebagai termasuk." },
+      { q: "Bolehkah anda menjamin cat atau plaster tidak terjejas?", a: "Jaminan begitu tidak patut dianggap tersedia. Hasil bergantung pada bahan, pelekat dan keadaan dinding; penanggalan juga boleh mendedahkan kecacatan tersembunyi." }
+    ],
+    zh: [
+      { q: "墙纸拆除后墙面会平整吗？", a: "不一定。拆除后可能留下胶黏剂、旧修补痕迹或原有损伤；应先检查墙面，再安排下一道饰面。" },
+      { q: "乙烯基或背胶墙纸可以拆吗？", a: "可以先评估，但底层、胶黏剂、材料年限和墙面饰面都会影响方法。确认范围前请提供照片或产品资料。" },
+      { q: "拆除后重新粉刷包含在内吗？", a: "底漆、墙面修补和重新粉刷属于独立工作，除非书面报价明确列为包含项目。" },
+      { q: "能保证拆除时不会损伤漆面或灰泥吗？", a: "不应预先承诺不会造成影响。结果取决于材料、胶黏剂和墙体状况，拆除也可能暴露此前隐藏的缺陷。" }
+    ]
+  }
 };

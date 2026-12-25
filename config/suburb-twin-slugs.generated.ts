@@ -150,4 +150,6 @@ export const SERVICE_SLUGS: readonly string[] = [
   "kitchen-renovation",
   "bathroom-renovation",
   "awning-installation",
+  "wallpaper-installation",
+  "wallpaper-removal",
 ];

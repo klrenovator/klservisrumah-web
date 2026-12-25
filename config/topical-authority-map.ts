@@ -699,6 +699,26 @@ export const topicalAuthorityMap: Record<string, TopicalSilo> = {
       { specialtySlug: "bathroom-leak-repair", relatedProblems: ["leaking-bathroom", "bathroom-leak-upper-floor"], relatedBlogs: ["how-to-fix-leaking-ceiling-without-tile-hacking"] },
     ],
   },
+  "wallpaper-installation": {
+    serviceSlug: "wallpaper-installation",
+    relatedServices: ["painting", "skim-coat", "carpentry"],
+    relatedProblems: [],
+    topAreas: KL_SELANGOR_AREAS,
+    faqSlugs: [],
+    relatedBlogs: [],
+    targetQueries: ["wallpaper installation Kuala Lumpur", "pemasangan kertas dinding Selangor", "吉隆坡墙纸安装"],
+    specialties: [],
+  },
+  "wallpaper-removal": {
+    serviceSlug: "wallpaper-removal",
+    relatedServices: ["painting", "skim-coat", "wallpaper-installation"],
+    relatedProblems: [],
+    topAreas: KL_SELANGOR_AREAS,
+    faqSlugs: [],
+    relatedBlogs: [],
+    targetQueries: ["wallpaper removal Kuala Lumpur", "tanggalkan kertas dinding Selangor", "吉隆坡墙纸拆除"],
+    specialties: [],
+  },
 };
 
 /* ──────────────────────────────────────────────────────────────────────────
