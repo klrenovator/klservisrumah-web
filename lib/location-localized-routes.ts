@@ -2,8 +2,12 @@ import { buildMetadata } from "@/lib/seo-meta";
 import type { Locale } from "@/lib/i18n";
 import type { ServiceDetail } from "@/config/services-data";
 import { getLocalizedService } from "@/lib/service-i18n";
+import { SERVICE_SLUGS } from "@/config/suburb-twin-slugs.generated";
 
-export const LOCATION_LOCALE_SERVICE_SLUGS = ["aircon", "cctv"] as const;
+// Every catalog service receives localized area/suburb routes. The generated
+// slug list stays client-safe and is refreshed by gen:bp1-map in prebuild and
+// predev, avoiding a services-data import in shared location UI modules.
+export const LOCATION_LOCALE_SERVICE_SLUGS: readonly string[] = SERVICE_SLUGS;
 export const LOCATION_INTENT_SLUGS = ["aircon-installation", "cctv-installation", "aircon-servicing"] as const;
 export const ALL_LOCATION_PAGE_SLUGS = [...LOCATION_LOCALE_SERVICE_SLUGS, ...LOCATION_INTENT_SLUGS] as const;
 
@@ -28,8 +32,17 @@ export function locationServicePath(
   return `${localePrefix(locale)}/${kind}/${placeSlug}/${serviceSlug}`;
 }
 
-export function localizedStartingPrice(service: ServiceDetail): string {
-  return service.startPrice.replace(/^From\s+/i, "");
+export function localizedStartingPrice(service: ServiceDetail, locale?: Locale): string {
+  const value = service.startPrice.replace(/^From\s+/i, "");
+  if (/^quote required$/i.test(value)) {
+    return locale === "ms" ? "Sebut harga diperlukan" : locale === "zh" ? "需报价" : "Quote required";
+  }
+  return value;
+}
+
+function isQuoteOnly(service: ServiceDetail): boolean {
+  const hasNumericPrice = (value: string) => /RM\s*\d/i.test(value);
+  return !hasNumericPrice(service.startPrice) && service.subServices.every((item) => !hasNumericPrice(item.price));
 }
 
 export function locationLanguageUrls(
@@ -70,16 +83,35 @@ export function localizedLocationServiceMetadata({
   languageUrls: { en: string; ms: string; zh: string };
 }) {
   const localized = getLocalizedService(service, locale);
-  const title = locale === "ms"
+  const wallpaperTitles: Record<string, Record<Locale, string>> = {
+    "wallpaper-installation": {
+      en: `Wallpaper Installation in ${placeName}`,
+      ms: `Pasang Kertas Dinding · ${placeName}`,
+      zh: `墙纸安装 · ${placeName}`
+    },
+    "wallpaper-removal": {
+      en: `Wallpaper Removal in ${placeName}`,
+      ms: `Tanggalkan Kertas Dinding · ${placeName}`,
+      zh: `拆除墙纸 · ${placeName}`
+    }
+  };
+  const title = wallpaperTitles[service.slug]?.[locale] ?? (locale === "ms"
     ? `${localized.title} di ${placeName}`
     : locale === "zh"
       ? `${placeName}${localized.title}`
-      : `${placeName} ${localized.title}`;
+      : `${placeName} ${localized.title}`);
+  const quoteOnly = isQuoteOnly(service);
   const description = locale === "ms"
-    ? `Tempah ${localized.title.toLowerCase()} di ${placeName}. Semak skop setempat dan harga diterbitkan, kemudian minta sebut harga jelas melalui WhatsApp.`
+    ? quoteOnly
+      ? `Minta sebut harga ${localized.title.toLowerCase()} di ${placeName}. Skop, bahan dan akses disemak sebelum kerja dipersetujui.`
+      : `Tempah ${localized.title.toLowerCase()} di ${placeName}. Semak skop setempat dan harga diterbitkan, kemudian minta sebut harga jelas melalui WhatsApp.`
     : locale === "zh"
-      ? `预约${placeName}${localized.title}。查看本地服务范围与已公布价格，并通过 WhatsApp 索取清晰报价。`
-      : `Book ${localized.title.toLowerCase()} in ${placeName}. Review local scope and published pricing, then request a clear quote on WhatsApp.`;
+      ? quoteOnly
+        ? `索取${placeName}${localized.title}报价。确认施工前先核对范围、材料与现场通道。`
+        : `预约${placeName}${localized.title}。查看本地服务范围与已公布价格，并通过 WhatsApp 索取清晰报价。`
+      : quoteOnly
+        ? `Request a quote for ${localized.title.toLowerCase()} in ${placeName}. Scope, materials and access are reviewed before work is agreed.`
+        : `Book ${localized.title.toLowerCase()} in ${placeName}. Review local scope and published pricing, then request a clear quote on WhatsApp.`;
 
   return buildMetadata({
     title,
@@ -99,24 +131,25 @@ export function localizedLocationServiceFaqs(
   locale: Locale
 ): { q: string; a: string }[] {
   const localized = getLocalizedService(service, locale);
-  const price = service.startPrice.replace(/^From\s+/i, "");
+  const quoteOnly = isQuoteOnly(service);
+  const price = localizedStartingPrice(service, locale);
   if (locale === "ms") {
     return [
-      { q: `Berapa cepat pasukan boleh sampai ke ${placeName} untuk ${localized.title}?`, a: `Masa ketibaan bergantung pada lokasi kru dan trafik. Sahkan alamat serta slot yang tersedia melalui WhatsApp sebelum tempahan.` },
-      { q: `Kawasan manakah berhampiran ${placeName} yang diliputi?`, a: `Kami menyediakan servis di semua kawasan liputan yang disenaraikan. Hantar alamat tepat dan pin lokasi supaya pasukan boleh merancang akses serta masa ketibaan.` },
-      { q: `Berapakah harga ${localized.title} di ${placeName}?`, a: `Harga permulaan yang diterbitkan ialah ${price}. Sebut harga akhir disahkan selepas skop, akses dan bahan diperiksa.` },
+      ...(localized.faqs.slice(0, 2)),
+      { q: `Bagaimana akses kerja ${localized.title} di ${placeName} disahkan?`, a: `Hantar alamat tepat, foto tapak dan butiran akses bangunan. Waktu serta kaedah kerja disahkan selepas skop dan keadaan lokasi disemak.` },
+      { q: `Bagaimanakah harga ${localized.title} di ${placeName}?`, a: quoteOnly ? `Servis ini memerlukan sebut harga. Skop, bahan, ukuran dan akses disemak sebelum jumlah bertulis dipersetujui.` : `Harga permulaan yang diterbitkan ialah ${price}. Sebut harga akhir disahkan selepas skop, akses dan bahan diperiksa.` },
     ];
   }
   if (locale === "zh") {
     return [
-      { q: `你们多久可以到${placeName}提供${localized.title}？`, a: `到达时间取决于团队位置和交通。预约前请通过 WhatsApp 确认地址与可用时段。` },
-      { q: `${placeName}附近哪些地区可以服务？`, a: `我们在所列覆盖地区均提供服务。请发送准确地址和位置 Pin，方便团队安排进场与到达时间。` },
-      { q: `${placeName}的${localized.title}费用是多少？`, a: `已公布的起价为 ${price}。最终报价会在确认工作范围、现场通道和材料后提供。` },
+      ...(localized.faqs.slice(0, 2)),
+      { q: `在${placeName}安排${localized.title}要先确认什么？`, a: `请提供准确地址、现场照片和进场信息。施工时段与方法会在核对范围及现场条件后确认。` },
+      { q: `${placeName}${localized.title}如何报价？`, a: quoteOnly ? `此服务需按现场报价。确认书面金额前会核对施工范围、材料、尺寸与通道。` : `已公布的起价为 ${price}。最终报价会在确认工作范围、现场通道和材料后提供。` },
     ];
   }
   return [
-    { q: `How soon can a team reach ${placeName} for ${localized.title}?`, a: `Arrival depends on crew location and traffic. Confirm your address and an available slot on WhatsApp before booking.` },
-    { q: `Which nearby areas around ${placeName} do you cover?`, a: `We provide service throughout the listed coverage areas. Send the exact address and a location pin so the team can plan access and arrival timing.` },
-    { q: `How much does ${localized.title} cost in ${placeName}?`, a: `The published starting price is ${price}. A final quote is confirmed after scope, access and materials are checked.` },
+    ...localized.faqs.slice(0, 2),
+    { q: `What should I provide to arrange ${localized.title} in ${placeName}?`, a: `Send the exact address, site photos and building-access details. The work method and timing are confirmed after the scope and site conditions are reviewed.` },
+    { q: `How is ${localized.title} in ${placeName} quoted?`, a: quoteOnly ? `This service requires a quotation. Scope, materials, measurements and access are reviewed before a written amount is agreed.` : `The published starting price is ${price}. A final quote is confirmed after scope, access and materials are checked.` },
   ];
 }

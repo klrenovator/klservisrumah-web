@@ -2,7 +2,7 @@ import React from "react";
 import { buildMetadata } from "@/lib/seo-meta";
 import { notFound } from "next/navigation";
 import { suburbPages } from "@/config/suburb-data";
-import { servicesData } from "@/config/services-data";
+import { isQuoteOnlyService, servicesData } from "@/config/services-data";
 import { SUBURB_ORIGINAL_SLUGS } from "@/config/suburb-twin-slugs.generated";
 import { getFAQSchema, getLocalBusinessServiceSchema } from "@/lib/seo";
 import { buildServiceBundle, buildServiceLinks, buildSuburbBundle, buildSuburbServicePairBundle } from "@/lib/location-bundles";
@@ -48,7 +48,10 @@ export async function generateMetadata(props: { params: Promise<{ slug: string; 
 
   return buildMetadata({
     title: `Local ${suburb.name} ${service.title}`,
-    description: `Book ${service.title.toLowerCase()} in ${suburb.name}. View local service scope and upfront pricing, then request a clear quote on WhatsApp.`,
+    description: isQuoteOnlyService(service)
+      ? `Request a quote for ${service.title.toLowerCase()} in ${suburb.name}. Scope, materials and access are reviewed before work is agreed.`
+      : `Book ${service.title.toLowerCase()} in ${suburb.name}. View local service scope and upfront pricing, then request a clear quote on WhatsApp.`,
+
     path: `/suburbs/${suburb.slug}/${service.slug}`,
     ...(LOCATION_LOCALE_SERVICE_SLUGS.includes(service.slug as (typeof LOCATION_LOCALE_SERVICE_SLUGS)[number])
       ? { languageUrls: locationLanguageUrls("suburbs", suburb.slug, service.slug) }
@@ -67,7 +70,7 @@ export default async function SuburbServicePage(props: { params: Promise<{ slug:
   // localised client-side by LocaleSuburbServiceView.
   const faqs = [
     ...suburb.faqs.slice(0, 2),
-    { q: `How much does ${service.title} cost in ${suburb.name}?`, a: `${service.title} starts from ${service.startPrice}. Final pricing is fair and confirmed after checking scope, access and materials.` }
+    { q: `How much does ${service.title} cost in ${suburb.name}?`, a: isQuoteOnlyService(service) ? `This service requires a quote. Scope, materials, measurements and access are reviewed before a written amount is agreed.` : `${service.title} starts from ${service.startPrice}. Final pricing is fair and confirmed after checking scope, access and materials.` }
   ];
 
   return (

@@ -56,7 +56,7 @@ export default async function ChineseSuburbServicePage({ params }: { params: Pro
         suburbSlug={suburb.slug}
         suburbName={suburb.name}
         serviceSlug={service.slug}
-        startPrice={localizedStartingPrice(service)}
+        startPrice={localizedStartingPrice(service, "zh")}
         landmarks={suburb.landmarks}
         nearby={suburb.nearbySuburbs.map((nearbySlug) => ({ slug: nearbySlug, name: suburbPages.find((item) => item.slug === nearbySlug)?.name ?? nearbySlug.replace(/-/g, " ") }))}
         suburbBundle={buildSuburbBundle(suburb)}

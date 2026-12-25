@@ -49,7 +49,7 @@ export default async function MalayAreaServicePage({ params }: { params: Promise
       <LocaleAreaServiceView
         areaSlug={area.slug}
         serviceSlug={service.slug}
-        startPrice={localizedStartingPrice(service)}
+        startPrice={localizedStartingPrice(service, "ms")}
         landmarks={area.landmarks}
         areaBundle={buildAreaBundle(area)}
         serviceBundle={buildServiceBundle(service)}

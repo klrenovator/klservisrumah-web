@@ -67,6 +67,8 @@ export const SERVICE_NOUN_MS: Record<string, string> = {
   "kitchen-renovation": "Pengubahsuaian Dapur",
   "bathroom-renovation": "Pengubahsuaian Bilik Mandi",
   "awning-installation": "Pemasangan Awning",
+  "wallpaper-installation": "Pemasangan Kertas Dinding",
+  "wallpaper-removal": "Penanggalan Kertas Dinding",
 };
 
 export const SERVICE_NOUN_ZH: Record<string, string> = {
@@ -99,6 +101,8 @@ export const SERVICE_NOUN_ZH: Record<string, string> = {
   "kitchen-renovation": "厨房翻新",
   "bathroom-renovation": "卫生间翻新",
   "awning-installation": "雨棚安装",
+  "wallpaper-installation": "墙纸安装",
+  "wallpaper-removal": "墙纸拆除",
 };
 
 /* ────────────────────────────────────────────────────────────────────────

@@ -366,13 +366,39 @@ export const serviceNavBySlug: Record<string, ServiceNavItem> = {
         "title": "雨棚安装服务"
       }
     }
+  },
+  "wallpaper-installation": {
+    "slug": "wallpaper-installation",
+    "title": "Wallpaper & Wallcovering Installation",
+    "startPrice": "Quote required",
+    "i18n": {
+      "ms": {
+        "title": "Pemasangan Kertas Dinding & Penutup Dinding"
+      },
+      "zh": {
+        "title": "墙纸与墙面饰材安装"
+      }
+    }
+  },
+  "wallpaper-removal": {
+    "slug": "wallpaper-removal",
+    "title": "Wallpaper & Wallcovering Removal",
+    "startPrice": "Quote required",
+    "i18n": {
+      "ms": {
+        "title": "Penanggalan Kertas Dinding & Penutup Dinding"
+      },
+      "zh": {
+        "title": "墙纸与墙面饰材拆除"
+      }
+    }
   }
 };
 export const serviceNavList = Object.values(serviceNavBySlug);
 // Number of services in the registry — the ONLY source for "N+ services" copy
 // (homepage FAQ, smart finder, /services hub). Regenerated on every prebuild,
 // so a new service can never re-create the 28+/29 drift (P3-07).
-export const SERVICE_COUNT = 28;
+export const SERVICE_COUNT = 30;
 export function getLocalizedServiceNav(item: ServiceNavItem, locale: "en" | "ms" | "zh") {
   return locale === "en" ? item : { ...item, title: item.i18n[locale].title };
 }

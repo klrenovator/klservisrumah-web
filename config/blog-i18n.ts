@@ -4875,7 +4875,7 @@ Beritahu kami bahan awning, apa yang bermasalah dan lokasi anda. Hantar foto di 
 // the production article store. Keeping full bodies here is safe because every
 // browser-side consumer uses the lightweight generated blog index instead.
 import productionBlogRecords from "@/config/blog-production.generated.json" with { type: "json" };
-import { CCTV_LEGACY_BLOG_SLUGS, sanitizeCctvBlogText } from "@/config/cctv-blog-sanitize";
+import { CCTV_LEGACY_BLOG_SLUGS, getCctvBlogMetaCopy, sanitizeCctvBlogText } from "@/config/cctv-blog-sanitize";
 for (const record of productionBlogRecords) {
   const localized = { ms: record.ms as LocalizedBlogPost, zh: record.zh as LocalizedBlogPost };
   if (CCTV_LEGACY_BLOG_SLUGS.has(record.en.slug)) {
@@ -4883,6 +4883,11 @@ for (const record of productionBlogRecords) {
       const copy = localized[locale];
       for (const key of ["title", "excerpt", "metaTitle", "metaDesc", "content"] as const) {
         if (typeof copy[key] === "string") copy[key] = sanitizeCctvBlogText(copy[key], locale) as never;
+      }
+      const metadata = getCctvBlogMetaCopy(record.en.slug, locale);
+      if (metadata) {
+        copy.metaTitle = metadata.metaTitle;
+        copy.metaDesc = metadata.metaDesc;
       }
     }
   }

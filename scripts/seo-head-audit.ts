@@ -39,7 +39,6 @@ type Page = {
   twitterDescription: string;
   twitterImage: string;
   hreflangCount: number;
-  html: string;
 };
 
 function walk(dir: string): string[] {
@@ -91,8 +90,7 @@ function parse(file: string): Page {
     twitterTitle: content(html, /<meta\b[^>]*name="twitter:title"[^>]*content="([^"]*)"[^>]*>/i),
     twitterDescription: content(html, /<meta\b[^>]*name="twitter:description"[^>]*content="([^"]*)"[^>]*>/i),
     twitterImage: content(html, /<meta\b[^>]*name="twitter:image"[^>]*content="([^"]*)"[^>]*>/i),
-    hreflangCount: (html.match(/<link\b[^>]*hreflang="[^"]+"[^>]*>/gi) ?? []).length,
-    html
+    hreflangCount: (html.match(/<link\b[^>]*hreflang="[^"]+"[^>]*>/gi) ?? []).length
   };
 }
 

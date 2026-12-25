@@ -28,7 +28,7 @@ export type LocationPairCopy = {
  * Families group trades that share access / protection constraints — they are
  * not a public taxonomy and must not invent new services.
  */
-type ServiceFamily = "wet" | "finish" | "build" | "systems" | "light";
+type ServiceFamily = "wet" | "finish" | "wallcovering" | "build" | "systems" | "light";
 
 const SERVICE_FAMILY: Record<string, ServiceFamily> = {
   plumbing: "wet",
@@ -48,6 +48,8 @@ const SERVICE_FAMILY: Record<string, ServiceFamily> = {
   "epoxy-flooring": "build",
   "roof-repair": "build",
   "awning-installation": "build",
+  "wallpaper-installation": "wallcovering",
+  "wallpaper-removal": "wallcovering",
   welding: "build",
   "glass-aluminium": "build",
   door: "build",
@@ -100,6 +102,28 @@ function familyParagraph(
   place: string,
   service: string
 ): string {
+  const removingWallcovering = /remove|penanggal|拆除/i.test(service);
+  if (family === "wallcovering" && removingWallcovering) {
+    if (locale === "ms") {
+      return stock === "highrise"
+        ? `Untuk penanggalan penutup dinding di menara ${place}, skop bermula dengan kenal pasti bahan, bilangan lapisan dan cara mengawal habuk serta sisa ketika kerja dibawa melalui lif servis. Pelekat, cat atau lapisan lama mungkin meninggalkan permukaan yang perlu dinilai berasingan; pembaikan dan kemasan semula tidak dianggap termasuk sehingga diperiksa.`
+        : stock === "landed"
+          ? `Bagi penanggalan penutup dinding di rumah ${place}, ambil foto setiap dinding dan sambungan, kemudian semak sama ada bahan sedia ada ialah kertas, mural, vinil atau produk lekat sendiri. Keadaan substrat selepas lapisan dibuka tidak boleh dipastikan lebih awal; sebut harga memisahkan penanggalan daripada pembaikan atau kemasan seterusnya.`
+          : `Untuk penanggalan penutup dinding di ${place}, catat bahan yang kelihatan, bilangan ruang dan keadaan permukaan di bawah tepi yang longgar. Kaedah bergantung pada lapisan serta pelekat sebenar; kami semak risiko kerosakan dan perlindungan perabot sebelum mengesahkan skop. Kerja menyediakan atau mengecat semula dinding dinilai secara berasingan.`;
+    }
+    if (locale === "zh") {
+      return stock === "highrise"
+        ? `${place}高层单位拆除墙面饰材时，先确认材料、层数，以及经服务电梯搬运时如何控制粉尘和废料。旧胶、油漆或底层饰面可能影响露出的墙面；未检查前，不把修补或重新饰面视为拆除报价的一部分。`
+        : stock === "landed"
+          ? `${place}有地住宅拆除墙面饰材前，请拍摄每面墙和接缝，并确认现有材料是墙纸、壁画、乙烯基还是背胶产品。拆开后基层状况无法预先保证；报价会把拆除与后续修补、饰面分开。`
+          : `在${place}拆除墙面饰材，请记录可见材料、房间数量，以及松脱边缘下的表面状况。做法取决于实际覆盖层和胶黏剂；确认范围前先评估损伤风险与家具防护。墙面修整或重涂须另行评估。`;
+    }
+    return stock === "highrise"
+      ? `For wallcovering removal in a ${place} tower, first identify the material and layer count, then plan dust and waste control along the service-lift route. Adhesive, paint or an older finish may remain on the exposed wall; repairs and redecoration are not included unless separately inspected and quoted.`
+      : stock === "landed"
+        ? `For wallcovering removal at a landed ${place} home, photograph each wall and seam, then identify whether the existing finish is paper, a mural, vinyl or a peel-and-stick product. The substrate cannot be guaranteed before removal; the quote separates stripping from later repair or refinishing.`
+        : `For wallcovering removal in ${place}, record the visible material, room count and condition beneath any loose edge. The method depends on the actual layers and adhesive, so damage risk and furniture protection are reviewed before scope is confirmed. Wall preparation or repainting is assessed separately.`;
+  }
   if (locale === "ms") {
     if (family === "wet") {
       return stock === "highrise"
@@ -114,6 +138,13 @@ function familyParagraph(
         : stock === "landed"
           ? `Untuk ${service} pada rumah landed di ${place}, cuaca luaran, tepi bumbung dan dinding teres berkongsi biasanya menetapkan urutan — bilik dalam menunggu sehingga langkah basah atau berhabuk terkawal.`
           : `Untuk ${service} di ${place}, asingkan unit JMB daripada lot landed dahulu. Trade yang sama menggunakan akses, waktu dan perlindungan berbeza pada setiap jenis hartanah.`;
+    }
+    if (family === "wallcovering") {
+      return stock === "highrise"
+        ? `Untuk ${service} di menara ${place}, semak peraturan kerja, slot lif dan laluan membawa gulungan atau mengeluarkan sisa sebelum menetapkan jadual. Foto dinding, ukuran panel dan jenis kemasan membantu membezakan pemasangan daripada penanggalan.`
+        : stock === "landed"
+          ? `Untuk ${service} di rumah landed ${place}, nilai setiap dinding, sambungan sudut, perabot dan ruang kerja secara berasingan. Bagi penanggalan, lapisan serta pelekat lama boleh mengubah keadaan permukaan yang terdedah; persediaan susulan perlu disahkan selepas pemeriksaan.`
+          : `Untuk ${service} di ${place}, jenis hartanah, permukaan dinding, akses bahan dan ruang perlindungan perlu disemak bersama. Jangan anggap kertas dinding, mural atau bahan lekat sendiri sesuai untuk setiap permukaan.`;
     }
     if (family === "build") {
       return stock === "highrise"
@@ -151,6 +182,13 @@ function familyParagraph(
           ? `${place}有地住宅的${service}，室外天气、屋檐和共用排屋隔墙通常决定工序——室内房间要等潮湿或扬尘步骤被控制住。`
           : `${place}的${service}先把管委会单位和有地地段分开。同一工种在两类房产上的通道、工时和防护都不同。`;
     }
+    if (family === "wallcovering") {
+      return stock === "highrise"
+        ? `${place}高层单位安排${service}前，应先确认物业施工时段、电梯预约，以及墙纸卷料运入或旧饰材运出的通道。墙面照片、尺寸和现有饰面有助于区分安装与拆除所需范围。`
+        : stock === "landed"
+          ? `${place}有地住宅的${service}应逐面核对墙体、转角接缝、家具和施工空间。拆除旧饰材时，覆盖层和胶黏剂会影响露出的表面；后续准备工作须检查后再确认。`
+          : `${place}的${service}须同时核对房产类型、墙面基层、材料通道和现场防护空间。不能假设每种墙纸、壁画或背胶产品都适合每面墙。`;
+    }
     if (family === "build") {
       return stock === "highrise"
         ? `${place}的${service}若在塔楼内施工，受电梯预约、建筑垃圾限额和安静时段约束。请说明材料能否现场预切，还是必须从卸货区进。`
@@ -185,6 +223,13 @@ function familyParagraph(
       : stock === "landed"
         ? `For ${service} on landed homes in ${place}, exterior weather, roof edges and shared terrace walls usually set the sequence — interior rooms wait until wet or dusty steps are contained.`
         : `For ${service} in ${place}, separate JMB units from landed lots first. The same trade uses different access, hours and protection on each property type.`;
+  }
+  if (family === "wallcovering") {
+    return stock === "highrise"
+      ? `For ${service} in a ${place} tower, confirm work hours, a service-lift slot and the route for carrying rolls in or removing old coverings. Wall photos, panel measurements and the existing finish help distinguish installation from removal scope.`
+      : stock === "landed"
+        ? `For ${service} at a landed ${place} home, assess each wall, corner seam, furniture layout and working space separately. During removal, old layers and adhesive can change the exposed surface; agree on follow-up preparation only after it is inspected.`
+        : `For ${service} in ${place}, review property type, wall substrate, material access and protection space together. Do not assume every wallpaper, mural or peel-and-stick product suits every surface.`;
   }
   if (family === "build") {
     return stock === "highrise"
@@ -275,6 +320,11 @@ function headings(locale: Locale, place: string, service: string) {
   };
 }
 
+function scopeSource(service: ServiceDetail): SubService[] {
+  if (service.subServices.length > 0) return service.subServices;
+  return service.highlights.slice(0, 4).map((title) => ({ name: title, price: "", desc: title }));
+}
+
 function scopeItems(
   subs: SubService[],
   stock: HousingStock,
@@ -340,7 +390,8 @@ export function buildAreaServicePairCopy(
   const profile = getAreaWorkProfile(area.slug);
   const family = familyOf(service.slug);
   const heads = headings(locale, place.name, work.title);
-  const firstSub = work.subServices[0]?.name ?? work.title;
+  const scope = scopeSource(work);
+  const firstSub = scope[0]?.name ?? work.title;
 
   return {
     contextHeading: heads.contextHeading,
@@ -353,7 +404,7 @@ export function buildAreaServicePairCopy(
     ],
     scopeHeading: heads.scopeHeading,
     scopeIntro: heads.scopeIntro,
-    scopeItems: scopeItems(work.subServices, profile.stock, locale, place.name),
+    scopeItems: scopeItems(scope, profile.stock, locale, place.name),
     quoteHeading: heads.quoteHeading,
     quoteIntro: heads.quoteIntro,
     quoteItems: quoteItems(work.process, locale, place.name, area.landmarks, firstSub)
@@ -383,7 +434,8 @@ export function buildSuburbServicePairCopy(
         : locale === "zh"
           ? `${suburb.name}常见情况包括${issues.join("、")}。每一项都可能有不同原因——请记下准确位置，以及下雨或使用后是否变化，不要把地标当成地址。`
           : `Typical observations in ${suburb.name} include ${issues.join(", ")}. Each one can have a different cause — record the exact position and whether it changes after rain or use, and do not treat a landmark as the address.`;
-  const firstSub = work.subServices[0]?.name ?? work.title;
+  const scope = scopeSource(work);
+  const firstSub = scope[0]?.name ?? work.title;
 
   return {
     contextHeading: heads.contextHeading,
@@ -397,7 +449,7 @@ export function buildSuburbServicePairCopy(
     ],
     scopeHeading: heads.scopeHeading,
     scopeIntro: heads.scopeIntro,
-    scopeItems: scopeItems(work.subServices, stock, locale, suburb.name),
+    scopeItems: scopeItems(scope, stock, locale, suburb.name),
     quoteHeading: heads.quoteHeading,
     quoteIntro: heads.quoteIntro,
     quoteItems: quoteItems(work.process, locale, suburb.name, suburb.landmarks, firstSub)

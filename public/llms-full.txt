@@ -22,7 +22,7 @@
 - **Office**: Jalan Kiara, Mont Kiara, 50480 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia
 - **Hours**: Mon–Sun · 9:00 AM – 6:00 PM (Everyday Open)
 
-## Service Offerings (28 service categories)
+## Service Offerings (30 service categories)
 All prices are the published starting prices shown on the live service pages. Final pricing is confirmed in an itemised written quote before work begins.
 
 ### House Painting Services
@@ -423,6 +423,20 @@ All prices are the published starting prices shown on the live service pages. Fi
 - Awning Replacement & Repair — From RM 280
 - Outdoor Roller Blinds — From RM 15 / sq ft
 - Cost guide: https://www.klservisrumah.my/services/awning-installation/cost
+
+### Wallpaper & Wallcovering Installation
+- Page: https://www.klservisrumah.my/services/wallpaper-installation
+- Starting price: Project-quoted (request a project-specific quotation)
+- Warranty: Ask for any applicable workmanship or product warranty terms to be stated in the written quotation.
+
+- Request a quote: https://www.klservisrumah.my/contact
+
+### Wallpaper & Wallcovering Removal
+- Page: https://www.klservisrumah.my/services/wallpaper-removal
+- Starting price: Project-quoted (request a project-specific quotation)
+- Warranty: Ask for any applicable workmanship or product warranty terms to be stated in the written quotation.
+
+- Request a quote: https://www.klservisrumah.my/contact
 
 ## Coverage Areas (37 dedicated area pages)
 - Kuala Lumpur (Kuala Lumpur) — https://www.klservisrumah.my/areas/kuala-lumpur
@@ -838,6 +852,6 @@ KL Servis Rumah publishes fair, upfront pricing benchmarked against the Klang Va
 - Sitemap: https://www.klservisrumah.my/sitemap.xml
 
 ## Scale
-- 28 services · 231 sub-services
+- 30 services · 231 sub-services
 - 37 area pages · 83 problem pages · 206 articles
-- 4,791 indexable pages listed in the sitemap
+- 7,845 indexable pages listed in the sitemap

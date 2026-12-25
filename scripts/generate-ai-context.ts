@@ -88,7 +88,8 @@ function keyServiceLines(limit: number): string[] {
     }
     const priced = /RM\s*\d/.test(service.startPrice);
     // Quote-only services publish no numeric rate; say so honestly instead of emitting "from On Quote".
-    return `- ${service.title}: ${priced ? `from ${startingPriceAmount(service.startPrice)}` : "project-quoted"} — ${scope}`;
+    const rate = priced ? `from ${startingPriceAmount(service.startPrice)}` : "project-quoted";
+    return `- ${service.title}: ${rate}${scope ? ` — ${scope}` : ""}`;
   });
 }
 

@@ -53,7 +53,7 @@ type JsonValue = Record<string, unknown> | unknown[] | string | number | boolean
 const EXEMPT_PAGES = new Set(["/_not-found"]);
 
 /** Hub patterns whose single City node is the page's own area (audit-allowed). */
-const PAGE_LOCAL_CITY = /^\/(areas|suburbs)\/[^/]+$/;
+const PAGE_LOCAL_CITY = /^\/(?:ms\/|zh\/)?(?:areas|suburbs)\/[^/]+$/;
 
 type PageStats = {
   url: string;

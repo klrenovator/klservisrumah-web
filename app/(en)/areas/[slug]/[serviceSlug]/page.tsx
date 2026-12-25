@@ -2,7 +2,7 @@ import React from "react";
 import { buildMetadata } from "@/lib/seo-meta";
 import { notFound } from "next/navigation";
 import { areaPages } from "@/config/area-data";
-import { servicesData } from "@/config/services-data";
+import { isQuoteOnlyService, servicesData } from "@/config/services-data";
 import { getFAQSchema, getLocalBusinessServiceSchema } from "@/lib/seo";
 import { buildAreaBundle, buildAreaServicePairBundle, buildServiceBundle, buildServiceLinks } from "@/lib/location-bundles";
 import { LocaleAreaServiceView } from "@/components/sections/locale-area-service-view";
@@ -26,7 +26,10 @@ export async function generateMetadata(props: { params: Promise<{ slug: string; 
     // Lead with the location so long service names cannot truncate the local
     // intent or collide with another area in search results.
     title: `${area.name} ${service.title}`,
-    description: `Book ${service.title.toLowerCase()} in ${area.name}. Review local scope and upfront pricing, then request a clear quote on WhatsApp.`,
+    description: isQuoteOnlyService(service)
+      ? `Request a quote for ${service.title.toLowerCase()} in ${area.name}. Scope, materials and access are reviewed before work is agreed.`
+      : `Book ${service.title.toLowerCase()} in ${area.name}. Review local scope and upfront pricing, then request a clear quote on WhatsApp.`,
+
     path: `/areas/${area.slug}/${service.slug}`,
     ...(LOCATION_LOCALE_SERVICE_SLUGS.includes(service.slug as (typeof LOCATION_LOCALE_SERVICE_SLUGS)[number])
       ? { languageUrls: locationLanguageUrls("areas", area.slug, service.slug) }
@@ -46,7 +49,7 @@ export default async function AreaServicePage(props: { params: Promise<{ slug: s
   const faqs = [
     { q: `How fast can you reach ${area.name} for ${service.title}?`, a: `Timing depends on crew location and traffic, but ${area.name} is part of our active KL & Selangor dispatch coverage. Same-day slots are offered when available.` },
     { q: `Which ${area.name} neighbourhoods do you cover?`, a: `We cover key landmarks and neighbourhoods including ${area.landmarks.join(", ")}. Send your exact address on WhatsApp to confirm.` },
-    { q: `How much does ${service.title} cost in ${area.name}?`, a: `${service.title} starts from ${service.startPrice}. Final price is confirmed at our published fair rate after scope, access and materials are checked.` },
+    { q: `How much does ${service.title} cost in ${area.name}?`, a: isQuoteOnlyService(service) ? `This service requires a quote. Scope, materials, measurements and access are reviewed before a written amount is agreed.` : `${service.title} starts from ${service.startPrice}. Final price is confirmed at our published fair rate after scope, access and materials are checked.` },
     // BP-1 phase 1 — near-me consolidation.
     //
     // The 1,073 `/areas/<area>/<svc>/near-me` pages 301 here, and their only
@@ -60,7 +63,7 @@ export default async function AreaServicePage(props: { params: Promise<{ slug: s
     // get after it.
     { q: `Is ${service.title} available near me in ${area.name}?`, a: `Yes. We cover ${area.name} and nearby landmarks such as ${area.landmarks.slice(0, 4).join(", ")}.` },
     { q: "How do I confirm nearest dispatch?", a: "Send your exact address or pin location on WhatsApp so we can check the closest available crew." },
-    { q: "Will near-me pricing be higher?", a: "No arbitrary uplift. Prices stay the same fair rate, with travel or access factors stated before work begins." }
+    { q: "Will near-me pricing be higher?", a: isQuoteOnlyService(service) ? "Request a quote using the exact address and agreed scope. Any access or travel factors will be explained before work is approved." : "No arbitrary uplift. Prices stay the same fair rate, with travel or access factors stated before work begins." }
   ];
 
   return (

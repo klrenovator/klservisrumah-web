@@ -55,7 +55,13 @@ export function LocaleSuburbServiceView({
     ...suburb.faqs.slice(0, 2),
     {
       q: t("location.faqHowMuch", { area: suburbName, service: service.title }),
-      a: t("location.faqHowMuchSuburbA", { service: service.title, price: startPrice })
+      a: service.quoteOnly
+        ? lang === "ms"
+          ? "Servis ini memerlukan sebut harga. Skop, bahan, ukuran dan akses disemak sebelum jumlah bertulis dipersetujui."
+          : lang === "zh"
+            ? "此服务需按现场报价。确认书面金额前会核对施工范围、材料、尺寸与通道。"
+            : "This service requires a quote. Scope, materials, measurements and access are reviewed before a written amount is agreed."
+        : t("location.faqHowMuchSuburbA", { service: service.title, price: startPrice })
     }
   ];
 
@@ -83,11 +89,17 @@ export function LocaleSuburbServiceView({
                 <MapPin className="h-4 w-4" /> {suburbName}
               </span>
               <h1 className="mt-4 text-3xl font-extrabold text-[#075985] sm:text-5xl">
-                {t("location.serviceInArea", {
-                  service: service.title,
-                  area: suburbName,
-                  price: startPrice
-                })}
+                {service.quoteOnly
+                  ? lang === "ms"
+                    ? `${service.title} di ${suburbName}`
+                    : lang === "zh"
+                      ? `${suburbName}${service.title}`
+                      : `${service.title} in ${suburbName}`
+                  : t("location.serviceInArea", {
+                      service: service.title,
+                      area: suburbName,
+                      price: startPrice
+                    })}
               </h1>
               <p className="mt-4 text-base font-semibold leading-relaxed text-[#475569]">{suburb.housingProfile}</p>
               <p className="mt-4 text-base font-semibold leading-relaxed text-[#475569]">
@@ -97,6 +109,14 @@ export function LocaleSuburbServiceView({
                   service: service.title
                 })}
               </p>
+              <p className="mt-4 text-base font-semibold leading-relaxed text-[#475569]">{service.description}</p>
+              {service.highlights.length > 0 && (
+                <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                  {service.highlights.slice(0, 4).map((highlight) => (
+                    <li key={highlight} className="rounded-xl border border-slate-100 bg-white p-3 text-sm font-semibold leading-relaxed text-slate-700">{highlight}</li>
+                  ))}
+                </ul>
+              )}
               <p className="mt-4 rounded-xl border border-sky-100 bg-sky-50 p-4 text-sm font-semibold leading-relaxed text-slate-700">
                 {lang === "ms"
                   ? "Kongsi alamat tepat dan butiran akses bangunan supaya pasukan kami boleh menyelaras dispatch dan anggaran ketibaan."

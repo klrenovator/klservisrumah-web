@@ -62,7 +62,13 @@ export function LocaleAreaServiceView({
     },
     {
       q: t("location.faqHowMuch", { area: area.name, service: service.title }),
-      a: t("location.faqHowMuchA", { service: service.title, price: startPrice })
+      a: service.quoteOnly
+        ? lang === "ms"
+          ? "Servis ini memerlukan sebut harga. Skop, bahan, ukuran dan akses disemak sebelum jumlah bertulis dipersetujui."
+          : lang === "zh"
+            ? "此服务需按现场报价。确认书面金额前会核对施工范围、材料、尺寸与通道。"
+            : "This service requires a quote. Scope, materials, measurements and access are reviewed before a written amount is agreed."
+        : t("location.faqHowMuchA", { service: service.title, price: startPrice })
     }
   ];
 
@@ -90,7 +96,13 @@ export function LocaleAreaServiceView({
     },
     {
       q: t("location.nearMeFaqPricing"),
-      a: t("location.nearMeFaqPricingA")
+      a: service.quoteOnly
+        ? lang === "ms"
+          ? "Minta sebut harga berdasarkan skop dan alamat tepat. Sebarang faktor akses atau perjalanan akan dijelaskan sebelum kerja dipersetujui."
+          : lang === "zh"
+            ? "请按施工范围和准确地址索取报价；任何通道或交通因素都会在确认工作前说明。"
+            : "Request a quote based on the scope and exact address. Any access or travel factors will be explained before work is agreed."
+        : t("location.nearMeFaqPricingA")
     }
   ];
 
@@ -113,11 +125,17 @@ export function LocaleAreaServiceView({
                 <MapPin className="h-4 w-4" /> {area.name}
               </span>
               <h1 className="mt-4 text-3xl font-extrabold leading-tight text-[#075985] sm:text-5xl">
-                {t("location.serviceInArea", {
-                  service: service.title,
-                  area: area.name,
-                  price: startPrice
-                })}
+                {service.quoteOnly
+                  ? lang === "ms"
+                    ? `${service.title} di ${area.name}`
+                    : lang === "zh"
+                      ? `${area.name}${service.title}`
+                      : `${service.title} in ${area.name}`
+                  : t("location.serviceInArea", {
+                      service: service.title,
+                      area: area.name,
+                      price: startPrice
+                    })}
               </h1>
               <p className="mt-4 text-base font-semibold leading-relaxed text-[#475569]">
                 {t("location.areaLocalContext", {
@@ -127,6 +145,13 @@ export function LocaleAreaServiceView({
                 })}
               </p>
               <p className="mt-4 text-base font-semibold leading-relaxed text-[#475569]">{service.description}</p>
+              {service.highlights.length > 0 && (
+                <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                  {service.highlights.slice(0, 4).map((highlight) => (
+                    <li key={highlight} className="rounded-xl border border-slate-100 bg-white p-3 text-sm font-semibold leading-relaxed text-slate-700">{highlight}</li>
+                  ))}
+                </ul>
+              )}
               <p className="mt-4 rounded-xl border border-sky-100 bg-sky-50 p-4 text-sm font-semibold leading-relaxed text-slate-700">
                 {lang === "ms"
                   ? "Kongsi alamat tepat dan butiran akses bangunan supaya pasukan kami boleh menyelaras dispatch dan anggaran ketibaan."
