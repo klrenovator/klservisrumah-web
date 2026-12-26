@@ -8,6 +8,8 @@ import { hasAreaTwin } from "../lib/bp1-consolidation.ts";
 import { LOCATION_LOCALE_SERVICE_SLUGS, locationLanguageUrls } from "../lib/location-localized-routes.ts";
 import { AREA_PARENT_BY_SLUG, LOCATION_HIERARCHY_ROOTS, STANDALONE_SUBURB_PARENT_BY_SLUG } from "../config/location-hierarchy.ts";
 import { LOCATION_INTENT_SLUGS, locationIntentLanguageUrls } from "../lib/location-intent-routes.ts";
+import { AREA_SPECIALTY_ROUTE_MATRIX, AREA_SPECIALTY_ROUTE_COUNT } from "../config/area-specialty-route-matrix.ts";
+import { areaSpecialtyLanguageUrls } from "../lib/location-subservice-routes.ts";
 
 const root = process.cwd();
 const entries = sitemap();
@@ -49,6 +51,14 @@ for (const area of areaPages) {
   for (const serviceSlug of LOCATION_LOCALE_SERVICE_SLUGS) {
     if (!servicesData[serviceSlug]) fail(`Unknown localized location service: ${serviceSlug}`);
     expectCluster(locationLanguageUrls("areas", area.slug, serviceSlug), `${area.slug}/${serviceSlug}`);
+  }
+  for (const [serviceSlug, subserviceSlugs] of Object.entries(AREA_SPECIALTY_ROUTE_MATRIX)) {
+    for (const subserviceSlug of subserviceSlugs) {
+      expectCluster(
+        areaSpecialtyLanguageUrls(area.slug, serviceSlug, subserviceSlug),
+        `${area.slug}/${serviceSlug}/${subserviceSlug}`,
+      );
+    }
   }
 }
 
@@ -97,6 +107,12 @@ for (const area of areaPages) {
     expectedLocalizedPaths.add(`/ms/areas/${area.slug}/${serviceSlug}`);
     expectedLocalizedPaths.add(`/zh/areas/${area.slug}/${serviceSlug}`);
   }
+  for (const [serviceSlug, subserviceSlugs] of Object.entries(AREA_SPECIALTY_ROUTE_MATRIX)) {
+    for (const subserviceSlug of subserviceSlugs) {
+      expectedLocalizedPaths.add(`/ms/areas/${area.slug}/${serviceSlug}/${subserviceSlug}`);
+      expectedLocalizedPaths.add(`/zh/areas/${area.slug}/${serviceSlug}/${subserviceSlug}`);
+    }
+  }
   for (const intentSlug of LOCATION_INTENT_SLUGS) {
     expectedLocalizedPaths.add(`/ms/areas/${area.slug}/${intentSlug}`);
     expectedLocalizedPaths.add(`/zh/areas/${area.slug}/${intentSlug}`);
@@ -123,7 +139,7 @@ for (const pathname of actualLocalizedLocationPaths) {
   if (!expectedLocalizedPaths.has(pathname)) fail(`Unexpected localized location URL in sitemap: ${pathname}`);
 }
 
-const expectedCount = 2 + areaPages.length * 2 + areaPages.length * LOCATION_LOCALE_SERVICE_SLUGS.length * 2 + standaloneSuburbs.length * LOCATION_LOCALE_SERVICE_SLUGS.length * 2 + (areaPages.length + standaloneSuburbs.length) * LOCATION_INTENT_SLUGS.length * 2;
+const expectedCount = 2 + areaPages.length * 2 + areaPages.length * LOCATION_LOCALE_SERVICE_SLUGS.length * 2 + standaloneSuburbs.length * LOCATION_LOCALE_SERVICE_SLUGS.length * 2 + areaPages.length * AREA_SPECIALTY_ROUTE_COUNT * 2 + (areaPages.length + standaloneSuburbs.length) * LOCATION_INTENT_SLUGS.length * 2;
 if (actualLocalizedLocationPaths.size !== expectedCount) {
   fail(`Expected ${expectedCount} localized location URLs, found ${actualLocalizedLocationPaths.size}`);
 }
@@ -194,7 +210,7 @@ for (const locale of ["(en)", "(ms)", "(zh)"]) {
 if (process.exitCode) {
   console.error("\nLocation locale route audit failed.");
 } else {
-  ok(`Location locale clusters valid: ${areaPages.length} area hubs, ${areaPages.length * LOCATION_LOCALE_SERVICE_SLUGS.length} existing area-service pairs, ${standaloneSuburbs.length * LOCATION_LOCALE_SERVICE_SLUGS.length} existing standalone-suburb pairs, and ${(areaPages.length + standaloneSuburbs.length) * LOCATION_INTENT_SLUGS.length} dedicated intent/location pairs.`);
+  ok(`Location locale clusters valid: ${areaPages.length} area hubs, ${areaPages.length * LOCATION_LOCALE_SERVICE_SLUGS.length} existing area-service pairs, ${areaPages.length * AREA_SPECIALTY_ROUTE_COUNT} curated area-specialty pairs, ${standaloneSuburbs.length * LOCATION_LOCALE_SERVICE_SLUGS.length} existing standalone-suburb pairs, and ${(areaPages.length + standaloneSuburbs.length) * LOCATION_INTENT_SLUGS.length} dedicated intent/location pairs.`);
   ok(`${actualLocalizedLocationPaths.size} localized URLs are listed, with reciprocal EN/MS/ZH sitemap alternates; area/suburb twin redirects remain excluded.`);
   ok(`Navigation hierarchy covers ${areaSlugs.size} area hubs and ${standaloneSlugs.size} standalone suburbs; maximum parent/child coordinate distance is ${maxParentDistance.toFixed(1)} km.`);
   if (farthestPairs.length > 0) {

@@ -26,6 +26,8 @@ function visibleTokens(file: string, contextOnly = false) {
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
   if (main) html = main[1];
   if (contextOnly) {
+    const markedContext = html.match(/<section\b[^>]*data-location-context=["']true["'][^>]*>[\s\S]*?<\/section>/i);
+    if (markedContext) html = markedContext[0];
     // Location-vs-location comparison should measure authored planning copy,
     // not identical service catalogs, price tables or site-wide chrome.
     const headings = [...html.matchAll(/<h2\b[^>]*>[\s\S]*?<\/h2>/gi)];
@@ -89,11 +91,22 @@ function auditGroups(groups: Map<string, Page[]>, compareLocalContext = false): 
 
 const files = walk(appRoot);
 const areaService: Page[] = [];
+const areaSpecialty: Page[] = [];
 const nearMe: Page[] = [];
 const suburbService: Page[] = [];
 for (const file of files) {
   const relative = path.relative(appRoot, file).replaceAll(path.sep, "/");
-  let match = relative.match(/^areas\/([^/]+)\/([^/]+)\.html$/);
+  const locale = relative.startsWith("ms/") ? "ms" : relative.startsWith("zh/") ? "zh" : "en";
+  const routePath = relative.replace(/^(?:ms|zh)\//, "");
+  let match = routePath.match(/^areas\/([^/]+)\/([^/]+)\/([^/]+)\.html$/);
+  if (match) areaSpecialty.push({
+    file: relative,
+    place: match[1],
+    service: `${locale}/${match[2]}/${match[3]}`,
+    shingles: shingles(file),
+    contextShingles: shingles(file, true)
+  });
+  match = relative.match(/^areas\/([^/]+)\/([^/]+)\.html$/);
   if (match) areaService.push({
     file: relative,
     place: match[1],
@@ -121,12 +134,13 @@ for (const file of files) {
 
 const audits = [
   ["area-service across areas (local context)", auditGroups(groupBy(areaService, (page) => page.service), true)],
+  ["area-specialty across areas (local context)", auditGroups(groupBy(areaSpecialty, (page) => page.service), true)],
   ["area-service across services (full page)", auditGroups(groupBy(areaService, (page) => page.place))],
   ["suburb-service across suburbs (local context)", auditGroups(groupBy(suburbService, (page) => page.service), true)],
   ["suburb-service across services (full page)", auditGroups(groupBy(suburbService, (page) => page.place))]
 ] as const;
 
-console.log(`Location similarity audit: ${areaService.length} area-service, ${nearMe.length} near-me and ${suburbService.length} suburb-service pages.`);
+console.log(`Location similarity audit: ${areaService.length} area-service, ${areaSpecialty.length} area-specialty, ${nearMe.length} near-me and ${suburbService.length} suburb-service pages.`);
 console.log(`Metric: Jaccard similarity of normalized ${shingleSize}-word shingles; location comparisons use the local-planning section, while service comparisons use the full page. Required maximum < ${(threshold * 100).toFixed(0)}%.`);
 
 // BP-1 phase 1 retired all 1,073 `/areas/<a>/<s>/near-me` pages (301 → parent).
