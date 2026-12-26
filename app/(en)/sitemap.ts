@@ -21,6 +21,8 @@ import { isEmergencyService } from "@/config/emergency-services";
 import { CCTV_PAGE_IDS } from "@/config/cctv-catalog";
 import { LOCATION_LOCALE_SERVICE_SLUGS, locationLanguageUrls } from "@/lib/location-localized-routes";
 import { LOCATION_INTENT_SLUGS, locationIntentLanguageUrls } from "@/lib/location-intent-routes";
+import { AREA_SPECIALTY_ROUTE_MATRIX } from "@/config/area-specialty-route-matrix";
+import { areaSpecialtyLanguageUrls } from "@/lib/location-subservice-routes";
 
 const baseUrl = "https://www.klservisrumah.my";
 
@@ -264,6 +266,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ...serviceEntries,
     ];
   });
+  const areaSpecialtyRoutes: Entry[] = areaPages.flatMap((area) =>
+    Object.entries(AREA_SPECIALTY_ROUTE_MATRIX).flatMap(([serviceSlug, subserviceSlugs]) =>
+      subserviceSlugs.flatMap((subserviceSlug) => {
+        const languages = areaSpecialtyLanguageUrls(area.slug, serviceSlug, subserviceSlug);
+        return [
+          { path: languages.en, priority: 0.78, languages },
+          { path: languages.ms, priority: 0.74, languages },
+          { path: languages.zh, priority: 0.74, languages },
+        ];
+      })
+    )
+  );
   // Only list suburbs that do NOT have an `/areas` twin. The 37 overlapping
   // suburbs 301 to `/areas/<slug>/<service>` (BP-1 phase 1 — they are no longer
   // generated at all), and a sitemap should never advertise a URL that answers
@@ -376,6 +390,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...clusterRoutes,
     ...localeAreaDirectoryRoutes,
     ...areaRoutes,
+    ...areaSpecialtyRoutes,
     ...suburbRoutes,
     ...locationIntentAreaRoutes,
     ...locationIntentSuburbRoutes,

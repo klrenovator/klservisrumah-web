@@ -13,6 +13,9 @@ import {
   buildSuburbServicePairCopy,
   type LocationPairCopy
 } from "@/lib/location-pair-copy";
+import { areaSpecialtySubserviceSlugs } from "@/lib/location-subservice-routes";
+import { getSpecialtyLocaleContent } from "@/config/specialty-locale-content";
+import { slugify } from "@/lib/utils";
 
 /**
  * Server-side locale bundle builders for the location pages.
@@ -199,6 +202,34 @@ export function buildServiceLinks(
     titles: forEachLocale((locale) => getLocalizedService(service, locale).title),
     descs: forEachLocale((locale) => getLocalizedService(service, locale).tagline)
   }));
+}
+
+export type AreaSpecialtyLinkEntry = {
+  slug: string;
+  titles: LocaleMap<string>;
+  descriptions: LocaleMap<string>;
+};
+
+/** Only the curated, non-overlapping specialty leaves are linked from area pages. */
+export function buildAreaSpecialtyLinks(serviceSlug: string): AreaSpecialtyLinkEntry[] {
+  const service = servicesData[serviceSlug];
+  if (!service) return [];
+  return areaSpecialtySubserviceSlugs(serviceSlug).flatMap((slug) => {
+    const sub = service.subServices.find((item) => slugify(item.name) === slug);
+    if (!sub) return [];
+    const msContent = getSpecialtyLocaleContent(serviceSlug, slug, "ms");
+    const zhContent = getSpecialtyLocaleContent(serviceSlug, slug, "zh");
+    if (!msContent || !zhContent) throw new Error(`Missing native locale copy for area specialty ${serviceSlug}/${slug}`);
+    return [{
+      slug,
+      titles: { en: sub.name, ms: msContent.name, zh: zhContent.name },
+      descriptions: {
+        en: `Review the work scope and site requirements for ${sub.name}.`,
+        ms: `Semak skop kerja dan keperluan tapak bagi ${msContent.name}.`,
+        zh: `查看${zhContent.name}的工作范围与现场要求。`,
+      },
+    }];
+  });
 }
 
 /** Localized area names for the near-me hub area cards. */

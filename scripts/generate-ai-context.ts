@@ -43,6 +43,10 @@ import { blogPosts } from "../config/blog-data.ts";
 import { toolsList } from "../config/tools-data.ts";
 import { TOOLS_INDEX_PATH, toolLocaleUrls } from "../config/tools-i18n.ts";
 import { ESTIMATE_INDEX_PATH, buildEstimateLinks } from "../config/estimate-links.ts";
+import { AREA_SPECIALTY_ROUTE_MATRIX } from "../config/area-specialty-route-matrix.ts";
+import { areaSpecialtyLanguageUrls } from "../lib/location-subservice-routes.ts";
+import { getSpecialtyLocaleContent } from "../config/specialty-locale-content.ts";
+import { slugify } from "../lib/utils.ts";
 import sitemap from "../app/(en)/sitemap.ts";
 
 const BASE = "https://www.klservisrumah.my";
@@ -183,6 +187,21 @@ ${subs}
     (area) => `- ${area.name} (${area.state}) — ${url(`/areas/${area.slug}`)}`
   );
 
+  const areaSpecialtyLines = areaPages.flatMap((area) =>
+    Object.entries(AREA_SPECIALTY_ROUTE_MATRIX).flatMap(([serviceSlug, subserviceSlugs]) => {
+      const service = servicesData[serviceSlug];
+      if (!service) throw new Error(`AI context: unknown area-specialty service ${serviceSlug}`);
+      return subserviceSlugs.map((subserviceSlug) => {
+        const sub = service.subServices.find((item) => slugify(item.name) === subserviceSlug);
+        const ms = getSpecialtyLocaleContent(serviceSlug, subserviceSlug, "ms");
+        const zh = getSpecialtyLocaleContent(serviceSlug, subserviceSlug, "zh");
+        if (!sub || !ms || !zh) throw new Error(`AI context: incomplete area-specialty locale cluster ${serviceSlug}/${subserviceSlug}`);
+        const paths = areaSpecialtyLanguageUrls(area.slug, serviceSlug, subserviceSlug);
+        return `- ${sub.name} · ${area.name}: EN ${url(paths.en)} · BM ${url(paths.ms)} · 中文 ${url(paths.zh)}`;
+      });
+    })
+  );
+
   const problemLines = problemPages.map(
     (problem) => `- ${problem.title} — ${url(`/problems/${problem.slug}`)}`
   );
@@ -215,6 +234,10 @@ ${serviceSections}
 ${areaLines.join("\n")}
 
 Broader coverage list: ${siteConfig.areas.join(", ")}.
+
+## Area-Specific Specialty Pages (${areaSpecialtyLines.length} EN/MS/ZH clusters)
+These specialty pages are available only for the 37 area hubs listed above; standalone-suburb routes remain unchanged.
+${areaSpecialtyLines.join("\n")}
 
 ## Diagnostic Problem Pages (${problemPages.length})
 Symptom-first pages that identify a likely cause, the fix and the expected cost.

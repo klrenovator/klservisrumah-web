@@ -10,6 +10,7 @@ import type {
   LocaleMap,
   ServiceBundleEntry,
   ServiceLinkEntry,
+  AreaSpecialtyLinkEntry,
   LocationPairBundleEntry
 } from "@/lib/location-bundles";
 import { getWhatsAppLink } from "@/lib/whatsapp";
@@ -17,6 +18,7 @@ import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { InternalLinkGrid } from "@/components/internal-link-grid";
 import { LocationPairContent } from "@/components/sections/location-pair-content";
 import { localizeExistingLocationHref, locationDirectoryPath, locationHubPath, locationServicePath } from "@/lib/location-localized-routes";
+import { areaSpecialtyPath } from "@/lib/location-subservice-routes";
 import { getAreaParent } from "@/lib/location-hierarchy";
 
 /**
@@ -33,6 +35,7 @@ export function LocaleAreaServiceView({
   areaBundle,
   serviceBundle,
   pairBundle,
+  specialtyLinks,
   relatedLinks
 }: {
   areaSlug: string;
@@ -42,6 +45,7 @@ export function LocaleAreaServiceView({
   areaBundle: LocaleMap<AreaBundleEntry>;
   serviceBundle: LocaleMap<ServiceBundleEntry>;
   pairBundle: LocaleMap<LocationPairBundleEntry>;
+  specialtyLinks: AreaSpecialtyLinkEntry[];
   relatedLinks: ServiceLinkEntry[];
 }) {
   const { lang } = useLang();
@@ -196,6 +200,33 @@ export function LocaleAreaServiceView({
             </div>
 
             <LocationPairContent copy={pairCopy} />
+
+            {specialtyLinks.length > 0 && (
+              <section className="rounded-3xl border border-slate-100 bg-white p-6 shadow-xs sm:p-8" aria-label={lang === "ms" ? "Skop kerja khusus" : lang === "zh" ? "具体服务项目" : "Specific service work"}>
+                <h2 className="text-2xl font-extrabold text-[#075985]">
+                  {lang === "ms" ? `${service.title} khusus di ${area.name}` : lang === "zh" ? `${area.name}${service.title}细分项目` : `${service.title} work in ${area.name}`}
+                </h2>
+                <p className="mt-3 text-sm font-medium leading-7 text-[#475569]">
+                  {lang === "ms"
+                    ? "Pilih skop kerja yang sepadan. Keadaan tapak, ukuran, bahan dan akses perlu disahkan sebelum sebut harga dipersetujui."
+                    : lang === "zh"
+                      ? "按实际工作范围选择项目。确认报价前，须核对现场状况、尺寸、材料和进场条件。"
+                      : "Choose the page that matches the requested work. Site condition, measurements, materials and access should be checked before a quotation is agreed."}
+                </p>
+                <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                  {specialtyLinks.map((link) => (
+                    <Link
+                      key={link.slug}
+                      href={areaSpecialtyPath(areaSlug, serviceSlug, link.slug, lang)}
+                      className="rounded-2xl border border-slate-100 bg-slate-50 p-4 transition hover:border-sky-200 hover:bg-sky-50"
+                    >
+                      <h3 className="font-extrabold text-[#075985]">{link.titles[lang] ?? link.titles.en}</h3>
+                      <p className="mt-2 text-sm font-medium leading-relaxed text-[#475569]">{link.descriptions[lang] ?? link.descriptions.en}</p>
+                    </Link>
+                  ))}
+                </div>
+              </section>
+            )}
 
             <div className="rounded-3xl border border-slate-100 bg-white p-6 shadow-xs sm:p-8">
               <h2 className="text-2xl font-extrabold text-[#075985]">

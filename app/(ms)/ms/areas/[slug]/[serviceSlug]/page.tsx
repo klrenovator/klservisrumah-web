@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { areaPages } from "@/config/area-data";
 import { servicesData } from "@/config/services-data";
 import { getFAQSchema, getLocalBusinessServiceSchema } from "@/lib/seo";
-import { buildAreaBundle, buildAreaServicePairBundle, buildServiceBundle, buildServiceLinks } from "@/lib/location-bundles";
+import { buildAreaBundle, buildAreaServicePairBundle, buildAreaSpecialtyLinks, buildServiceBundle, buildServiceLinks } from "@/lib/location-bundles";
 import { getLocalizedArea } from "@/lib/location-i18n";
 import { getLocalizedService } from "@/lib/service-i18n";
 import { LocaleAreaServiceView } from "@/components/sections/locale-area-service-view";
@@ -54,6 +54,7 @@ export default async function MalayAreaServicePage({ params }: { params: Promise
         areaBundle={buildAreaBundle(area)}
         serviceBundle={buildServiceBundle(service)}
         pairBundle={buildAreaServicePairBundle(area, service)}
+        specialtyLinks={buildAreaSpecialtyLinks(service.slug)}
         relatedLinks={buildServiceLinks(Object.values(servicesData).filter((item) => item.slug !== service.slug), (item) => `/areas/${area.slug}/${item.slug}`)}
       />
     </>
